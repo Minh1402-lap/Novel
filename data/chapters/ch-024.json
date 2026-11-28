@@ -1,0 +1,542 @@
+{
+  "id": "ch-024",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 24,
+  "title": "Hẻm đá máu",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6061,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch24-anbu-gorge.png",
+          "alt": "Đội Ám Bộ Konoha trong nhiệm vụ phục kích sinh tử",
+          "caption": "Đội Hồ trong cuộc phục kích sinh tử tại hẻm đá Vách Đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "#### I. Hết hạn lệnh cấm"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáu giờ sáng ngày thứ bảy sau lễ nhậm chức Hokage Đệ Ngũ, sương mù chưa kịp tan hết trên sân tập phía sau sở chỉ huy Phân bộ Tác chiến đặc biệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng giữa khoảng đất nện ẩm nước, tay phải cầm thanh tantō vừa rút khỏi vỏ da sau lưng. Đã đúng mười ngày kể từ lúc tháo đai vai, và đây là buổi kiểm tra thể lực cuối cùng trước khi bác sĩ trưởng khoa ký giấy gỡ bỏ hoàn toàn giới hạn dồn chakra Phong vào tay thuận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn hít sâu một hơi để thử độ giãn nở của lá phổi phải. Không khí lạnh đầu hạ tràn vào lồng ngực không còn gây ra tiếng khò khè hay cơn đau nhói ở thùy dưới, chỉ để lại cảm giác hơi căng nhẹ quanh đường sẹo cũ trên xương bả vai. Ren xoay cổ tay, ép một luồng chakra Phong mỏng chạy dọc sống lưỡi thép. Lưỡi tantō rung lên khe khẽ, phát ra tiếng rít sắc mảnh cắt gọn một cành thông khô rơi ngang tầm mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khả năng dẫn chakra ở vai phải đạt tám phần rưỡi so với trước khi bị thương, — Thạch đứng ở mép sân, tay ghi nhanh vài dòng vào tập hồ sơ y bạ. — Nhịp tim và hơi thở ổn. Nhưng nhớ kỹ: *Liên Không Nhận* là chiêu rút cạn sức rất nhanh, mới tháo hạn chế thì đừng cố quá một lần trong một trận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách đó năm bước, Vũ vừa tháo bỏ thanh nẹp nhựa nhỏ cố định ngón cái tay phải. Cô thử co duỗi năm ngón tay, rồi cầm một thanh kunai lên xoay nhẹ giữa các khớp ngón. Lực nắm ở gốc ngón cái vẫn hơi sượng khi siết chặt hết cỡ, nhưng đủ để giữ vũ khí ở cự ly gần nếu kết hợp hỗ trợ bằng tay trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cuối cùng cũng hết cảnh cầm đũa rơi lên rơi xuống, — Vũ nói, cất kunai vào bao đùi. — Tuy nhiên lực cổ tay phải chưa đủ để đỡ trực diện đòn chém nặng đâu. Ra trận tôi vẫn ưu tiên đánh tầm trung bằng ảo thuật và khóa góc bằng tay trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, cánh cửa hậu của sở chỉ huy bật mở mạnh hơn thường lệ. Một liên lạc viên Ám Bộ mặc giáp nhẹ lao xuống bậc thang đá, trên tay giơ cao ống tre niêm phong màu đỏ sẫm — dấu hiệu báo động cấp khẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng Hồ! Chỉ huy Ưng triệu tập khẩn cấp toàn đội lên phòng tác chiến số hai ngay lập tức!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tra tantō vào vỏ, ra hiệu cho Thạch và Vũ đi cùng mình chạy thẳng vào tòa nhà, vừa lên tới hành lang đã gom luôn Miêu đang đứng chờ sẵn để lao lên tầng hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng tác chiến, không khí đặc quánh mùi thuốc lá rẻ tiền mà Ưng hiếm khi dùng tới. Nha đứng bên cạnh tấm bản đồ biên giới phía bắc, sắc mặt căng cứng, ngón tay chỉ thẳng vào một khe núi hẹp nằm trên đất Hỏa Quốc, cách đường biên giới với Thảo Quốc bốn dặm về phía nội địa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mười lăm phút trước, trạm gác bắc nhận được chim đưa tin mang tín hiệu cầu cứu từ tổ công tác của Cục Tình báo, — Ưng nói thẳng, không vòng vo. — Đêm qua, một đội hai người thuộc Đội Phản gián đã bắt giữ thành công một kẻ liên lạc cấp trung tại bến đò sông Thảo Quốc cùng xấp chứng từ đối chiếu khớp với lô giấy của Hagiwara. Nhưng trên đường áp giải về làng rạng sáng nay, họ bị phục kích tại hẻm đá Vách Đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước sát lại mặt bàn. — Tình trạng của tổ Phản gián?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chim đưa tin mang theo một mảnh giấy viết vội bằng máu trước khi bị bắn hạ gần trạm gác, — Nha đẩy mảnh giấy nhăn nhúm dính vệt nâu sẫm ra giữa bàn. — Ít nhất sáu tên, có kỹ thuật chặn cảm nhận và bẫy sương độc. Một người trong tổ Phản gián đã tử trận ngay loạt đòn đầu. Sĩ quan chỉ huy tổ Phản gián đang giữ túi mật mã cùng tên tù binh bị ghìm chặt trong hang đá cụt giữa hẻm núi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại sao không điều đội chính quy ở trạm bắc tới tiếp ứng? — Miêu hỏi nhanh, tay phải đặt lên chuôi dao găm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội chính quy ở trạm bắc chỉ có sáu chūnin giữ chốt, nếu kéo sang hẻm đá Vách Đen sẽ hở sườn đường tiếp tế và không đủ sức phá vòng vây của bọn đánh thuê chuyên nghiệp, — Ưng đáp dứt khoát. — Các đội Ám Bộ khác đang rải mỏng theo lệnh tuần tra hậu lễ nhậm chức. Đội Hồ là phân đội tác chiến đặc biệt duy nhất vừa hết hạn hạn chế tác chiến và đang ở trạng thái sẵn sàng xuất phát ngay tại sở chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn thẳng vào vết máu khô trên mảnh giấy, rồi nhìn lướt qua đồng đội mình: vai phải hắn mới vừa gỡ lệnh cấm sáng nay, ngón cái của Vũ vừa tháo nẹp, tay trái Miêu mới hết đau vài ngày. Nhưng trước mắt là đồng nghiệp Cục Tình báo và đầu mối duy nhất dẫn tới kẻ mặc áo choàng xám đứng sau toàn bộ vụ rò rỉ trong làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mệnh lệnh cụ thể là gì, thưa chỉ huy? — Ren hỏi, giọng trầm xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— **Phá vòng vây, giải cứu sĩ quan Phản gián và thu hồi túi mật mã bằng mọi giá**, — Ưng nhấn từng chữ. — Nếu tù binh còn sống thì kéo về; nếu hắn cản đường rút hoặc sắp rơi lại vào tay địch, ưu tiên mạng sống của người Konoha và tài liệu mật. Thời gian chạy hết tốc lực từ đây tới hẻm đá Vách Đen là hai tiếng rưỡi. Nếu sau bốn tiếng không phá được vây, sĩ quan trong hang sẽ hết đạn dược và không thể cầm cự nổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — Ren đáp gọn, quay sang nhìn ba người của mình. — Năm phút lấy đủ mặt nạ, dây trói, thuốc giải độc và hai quả pháo khói dự phòng ngoài bộ lựu đạn khói cay tiêu chuẩn. Lần này không phải đi tuần ở Nam Môn đâu. Chuẩn bị đánh thật."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### II. Vùng chết ở hẻm đá Vách Đen"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tiếng hai mươi phút sau, đội Hồ dừng lại trên đỉnh vách đá xám phủ đầy rêu ẩm phía nam hẻm đá Vách Đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trên cao nhìn xuống, hẻm núi giống một vết nứt sâu ngoằn ngoèo giữa hai vách đá dựng đứng cao gần ba chục thước, ở giữa chỉ có một lòng suối khô ngổn ngang tảng đá lớn và những bụi gai rậm. Cách cửa vào hẻm khoảng ba trăm thước, tại chỗ vách đá lõm sâu vào tạo thành một hốc hang hẹp, vài vệt khói đen từ bùa nổ mới cháy sém còn bốc lên lờ mờ, bên dưới nằm vắt ngang hai xác người mặc đồng phục tối màu bị đá lở đè lấp một nửa — một người của Đội Phản gián và một tên địch đã chết từ loạt đụng độ đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không thấy bóng địch di chuyển lộ thiên dưới lòng suối, — Miêu nheo mắt quan sát qua ống nhòm dã chiến, giọng hạ thấp hết mức. — Nhưng mặt đá trước cửa hốc hang có ít nhất ba vết chém sâu và dấu cháy xém của Hỏa độn. Bọn chúng đang ép người bên trong không dám ló đầu ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ quỳ một gối xuống sau tảng đá lớn, hai ngón tay trái ấn nhẹ lên thái dương để mở rộng tầm cảm nhận chakra. Chỉ sau ba giây, lông mày cô nhíu chặt lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáu luồng chakra rõ rệt chia làm hai lớp, — Vũ báo cáo nhanh, hơi thở giữ đều. — Lớp trong gồm ba tên đang áp sát hai bên cửa hốc hang để canh chừng người của Phản gián. Lớp ngoài gồm ba tên nấp trên các mỏm đá cao dọc hai bên sườn hẻm: hai tên ở sườn tây, một tên ở sườn đông. Dọc theo lòng suối khô phía dưới còn có cảm giác chakra rất loãng bị nhiễu bởi sương ẩm — nhiều khả năng là bẫy dây cước gắn bùa nổ hoặc bẫy độc giăng sẵn để đón đội tiếp ứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren liếc nhìn đồng hồ dây đeo ở cổ tay trái. Đã quá hai tiếng rưỡi kể từ lúc chim đưa tin rời khỏi đây; sĩ quan Phản gián bên trong hang chắc chắn đã kiệt sức hoặc trúng thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng biết Konoha sẽ gửi người tới cứu nên giăng sẵn túi mai phục chờ ở cửa hẻm, — Ren nhận xét lạnh lùng. — Nếu lao thẳng từ lòng suối vào, chúng ta sẽ ăn trọn loạt đòn từ ba tên bắn tỉa trên cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy chia hai mũi, — Thạch đề nghị ngay, tay phải kiểm tra lại hai ống kim giải độc và cuộn băng cầm máu. — Đội trưởng và Miêu đánh vòng theo triền đá phía đông hạ tên cảnh giới trên cao trước để mở góc, tôi với Vũ bọc sườn tây đánh thọc xuống cửa hang rút người ra?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không được, — Ren bác bỏ ngay. — Tay phải Vũ chưa đủ lực đỡ đòn trực diện nếu đụng phải kẻ dùng vũ khí nặng trên sườn đá. Để tôi và Vũ đánh vòng sườn tây — tôi khóa cận chiến, Vũ dùng ảo thuật ngắt nhịp từ phía sau. Miêu bám vách đá phía đông dọn sạch tên bắn tỉa bằng Thủy độn tầm trung, còn Thạch giữ vị trí trung tâm phía sau lưng chúng tôi mười lăm bước: vừa che góc mù, vừa sẵn sàng lao vào hang cấp cứu ngay khi cửa hang mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — Cả ba người đồng thanh đáp khẽ sau lớp mặt nạ sứ trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả đội lập tức tản ra hai bên mép vách đá ẩm ướt, tuyệt đối không bước xuống lòng suối khô đầy bẫy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở sườn tây, Ren và Vũ di chuyển sát theo rãnh đá khuất tầm nhìn, mũi chân đặt nhẹ lên từng kẽ đá rêu phong để không làm rơi bất kỳ viên sỏi nhỏ nào xuống hẻm. Chỉ còn cách mỏm đá nơi tên lính gác đầu tiên đang nấp chừng mười thước, một làn khói màu tím nhạt đột ngột phì ra từ kẽ đá ngay dưới chân Ren — một chiếc ống trúc nhỏ kích hoạt bằng sợi tơ nhện mảnh hơn cả dây cước thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Độc sương! Nín thở! — Ren hét ngắn qua lớp mặt nạ, tay trái túm lấy vạt áo Vũ kéo giật lùi lại phía sau hai bước trong tích tắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dù đã kịp nín thở ngay lập tức, hơi độc tím vẫn tạt ngang qua khe mắt mặt nạ làm mắt Ren và Vũ cay xè, tầm nhìn mờ nhòe đi trong vài giây. Ngay khoảnh khắc làn khói tím phủ kín đoạn rãnh đá, ba thanh phi tiêu buộc bùa nổ từ trên mỏm đá cao lập tức phóng thẳng xuống đúng vị trí hai người vừa đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Rầm!! Rầm!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sóng nổ xé toạc vách đá, hất tung đất đá và mảnh vỡ bay rào rào xuống lòng hẻm. Ren xoay người lấy lưng che chắn mảnh đá văng cho Vũ, cảm nhận rõ một mảnh đá nhọn sượt qua bả vai trái làm rách toạc lớp áo khoác xám. Chưa kịp định thần giữa làn khói cay mắt, từ trên mỏm đá cao, hai bóng người mặc áo giáp da sẫm màu đã đồng loạt nhảy xuống lao thẳng vào màn khói với thanh trường đao lăm lăm trên tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt được chuột rồi! — Tên đi đầu gầm lên một tiếng khàn đặc, vung thanh trường đao chém thẳng xuống đầu Ren từ trên cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vẫn nín thở để tránh hít phải dư lượng khí độc còn quẩn quanh rãnh đá, phổi phải căng tức khó chịu. Hắn không rút tantō bằng tay phải để đỡ trực diện một đòn bổ từ trên xuống đầy uy lực như vậy, mà đạp mạnh mũi chân trái vào vách đá lách sang bên nửa bước, tay trái rút sẵn một thanh kunai gạt chệch sống đao của đối thủ sang hướng đá, đồng thời dùng khuỷu tay phải thúc thẳng vào mạng sườn tên kia khi gã vừa mất đà lao qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đánh thuê hự lên một tiếng nhưng phản xạ cực kỳ lão luyện: gã lập tức vung chân đá ngược vào đầu gối Ren để giữ khoảng cách, trong khi tên thứ hai từ phía sau đã vòng qua màn khói, phóng hai chiếc phi tiêu móc xích nhắm thẳng vào cổ họng Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nín thở lách đầu né cặp phi tiêu xích, đưa hai tay lên trước ngực kết nhanh một ấn ảo thuật đơn giản — ngay lập tức, mặt đất đá dưới chân tên thứ hai bỗng biến thành một vũng bùn đen sủi bọt nuốt chửng mắt cá chân gã trong ảo giác. Tên này khựng lại nửa giây vì tưởng mình sập bẫy Thổ độn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chớp lấy nửa giây đó, Ren bật người lao tới, lần này tay phải rút gọn thanh tantō từ sau lưng, dồn một luồng chakra Phong vừa đủ bén dọc lưỡi thép chém ngang qua bả vai tên thứ hai. Máu đỏ sẫm bắn tung lên vách đá. Tên đánh thuê rú lên một tiếng, lăn tròn xuống sườn dốc thoát thân nhưng bị Thạch từ phía sau lao tới phóng một mũi kim tẩm thuốc tê găm thẳng vào huyệt sau gáy, gục bất tỉnh tại chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Thạch lật vội cổ áo trong của tên vừa ngất để kiểm tra nhận dạng, cậu ta lập tức nhận ra một ký hiệu nhỏ thêu bằng chỉ xám đã sờn — giống hệt mẫu vải Ren từng thu ở trạm Nam Môn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng tên cầm trường đao đầu tiên không dễ xơi như đồng bọn. Gã lộn một vòng lấy lại thăng bằng, nhìn thấy đồng đội bị hạ liền không ham chiến mà rút ngay một quả bom khói cay ném xuống giữa khoảng trống, đồng thời huýt một tiếng còi chói tai rồi lao thẳng xuống lòng suối hội quân với nhóm lớp trong quanh cửa hang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có biến! Bọn chúng gọi hội tụ về cửa hang! — Ren quát lớn, tay phải ấn mạnh vào tai nghe liên lạc bên tai phải. — Miêu, bên sườn đông thế nào rồi?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ bên kia vách đá, tiếng nước va đập dữ dội vang lên kèm theo tiếng thở dốc sắc lạnh của Miêu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi vừa hạ tên bắn tỉa trên mỏm đông bằng *Thủy Trận Bích* phun cận chiến rồi đâm gục hắn, nhưng phải tốn khá nhiều chakra vì lòng suối không có nước. Khoan đã — có một luồng chakra rất nặng vừa xuất hiện từ phía cuối hẻm! Không phải sáu tên như ban đầu, chúng có người thứ bảy ẩn chakra từ đầu!"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### III. Cái giá dưới lòng hẻm"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lời cảnh báo của Miêu vừa dứt, từ phía lòng suối khô dưới chân vách đá, một luồng áp lực chakra nặng nề bùng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người đàn ông cao lớn mặc áo choàng vải thô màu nâu đất bám đầy bụi, khuôn mặt bị che kín nửa dưới bằng khăn vải đen để lộ vết sẹo chéo qua sống mũi, bước ra khỏi khe đá đối diện cửa hốc hang. Hắn không cầm đao nhỏ như đám đàn em, mà vác trên vai một thanh đại đao bản rộng có gắn dây xích sắt ở chuôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một đội Ám Bộ bốn người mà dám chui vào hẻm đá Vách Đen đón đầu ta à? — Gã thủ lĩnh cất giọng trầm đục, ánh mắt lạnh lẽo quét lên sườn đá phía tây nơi Ren và Vũ vừa lộ diện. — Lũ chó săn Konoha dạo này cạn người đến mức phải điều cả bọn thương binh chưa lành sẹo ra chết thay rồi sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã thủ lĩnh vung thanh đại đao nện thẳng lưỡi thép xuống nền đá lòng suối để truyền một luồng chakra Thổ cực mạnh vào mặt đất. Mặt đá nứt toác thành một đường dài, hất tung hàng loạt tảng đá nặng bay thẳng lên sườn tây nơi Ren và Vũ đang đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tản ra! — Ren hét lớn, đẩy mạnh Vũ sang hốc đá bên trái còn mình lộn người nhảy xuống tảng đá thấp hơn để né luồng đá văng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đó chỉ là đòn nghi binh. Ngay khi đội hình của Ren bị ép tách ra khỏi sườn cao, hai tên đánh thuê trong nhóm lớp trong lập tức bỏ qua cửa hốc hang, lao thẳng về phía Miêu đang trượt từ vách đông xuống lòng suối để hợp vây cô vào thế hai đánh một."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu tiếp đất bằng cả hai chân lộn một vòng giảm chấn, lập tức thu tay kết ấn bằng hai tay thi triển *Thủy Độn: Thủy Trận Bích* phiên bản nhỏ phun thẳng dòng nước từ miệng tạo thành bức tường xoáy chắn ngang trước mặt để đỡ loạt phi tiêu tẩm độc phóng tới. Nhưng từ góc mù phía sau lưng cô, một sợi dây xích thép gắn móc sắt từ lòng suối bất ngờ phóng vọt lên như rắn độc — gã thủ lĩnh đã ngầm nối xích từ chuôi đại đao luồn dưới lớp sỏi khô từ lúc nào không hay!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Miêu, coi chừng dưới chân! — Thạch hét to từ rìa vách đá, lao xuống định đánh chệch sợi xích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu phản xạ cực nhanh, nghiêng người né được mũi móc sắt nhắm vào tim, nhưng cạnh sắc của lưỡi móc vẫn rạch toạc một đường dài qua bắp đùi trái của cô, kéo theo chất lỏng đen sẫm rỉ ra từ đầu móc tẩm độc. Miêu khuỵu một gối xuống nền sỏi, sắc mặt sau mặt nạ tái đi thấy rõ khi chất độc bắt đầu làm bắp chân trái tê cứng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên đánh thuê lập tức chớp cơ hội lao vào định kết liễu cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Xoẹt!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai thanh kunai bọc lá bùa nổ của Thạch bay vút xuống cắm chặt trước mũi giày hai tên địch, nổ tung thành một cột khói lửa ép chúng phải lùi bước vào sau tảng đá lớn bên bờ suối. Thạch trượt xuống ngay sau màn khói, kéo xốc Miêu lùi lại sau một hốc đá, tay trái rút phăng cuộn băng garô siết chặt phía trên vết thương đùi trái để chặn độc chạy về tim."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Độc tê liệt thần kinh cấp trung, — Thạch cắn răng báo nhanh qua bộ đàm, tay phải lấy ống tiêm giải độc cắm thẳng vào cơ đùi cho Miêu. — Miêu tạm thời mất lực chân trái, tôi phải giữ chỗ này cầm máu cho cô ấy. Đội trưởng, tên thủ lĩnh đang tiến thẳng tới cửa hang rồi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn xuống lòng suối. Gã thủ lĩnh có vết sẹo sống mũi đang bước tới hốc hang đá, phía sau lưng gã là hai tên đàn em vừa tập hợp lại — gồm tên lớp trong thứ ba và tên sườn tây vừa chạy xuống. Nếu để ba kẻ này ném bùa nổ vào cửa hang hẹp, sĩ quan Phản gián bên trong chắc chắn chết ngay lập tức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không còn đường chọn an toàn. Hắn nhìn sang Vũ lúc này đang áp sát từ hốc đá bên trái, hơi thở cô cũng bắt đầu gấp gáp vì phải liên tục duy trì cảm nhận và ảo thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ, tôi xuống chặn gã thủ lĩnh ở cửa hang, — Ren nói nhanh, tay phải siết chặt chuôi tantō. — Cô giữ góc cao bên trái, dùng ảo thuật phá nhịp kết ấn của gã ta mỗi lần gã định dùng Thổ độn diện rộng. Đừng xuống gần tầm đại đao!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vai anh chưa chịu nổi lực va chạm của thanh đao đó đâu! — Vũ đáp gắt lại, ánh mắt lo ngại rõ rệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không đỡ đao, chỉ câu giờ cho Thạch giải độc xong cho Miêu để rút người ra khỏi hang, — Ren đáp ngắn gọn, rồi lao thẳng xuống lòng suối khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã thủ lĩnh thấy Ren lao tới một mình liền nhếch mép cười lạnh dưới lớp khăn che mặt. Gã vung thanh đại đao quét ngang tầm ngực với lực chém đủ xẻ đôi một tảng đá nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không đón đỡ. Khi lưỡi đao chỉ còn cách ngực hai tấc, hắn đạp mũi chân phải vào một hòn đá tảng bật ngược lên không trung, tay trái tung liền ba thanh shuriken buộc dây thép nhỏ nhắm vào hai mắt và cổ họng gã thủ lĩnh để buộc đối thủ phải thu đao che mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã thủ lĩnh hừ nhẹ một tiếng, xoay cổ tay gạt phăng ba thanh shuriken rồi lập tức giậm mạnh chân xuống đất chuẩn bị kết ấn Thổ độn hất tung cả mặt đất dưới chân Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc hai bàn tay gã vừa chạm vào nhau, tầm nhìn của gã đột ngột chao đảo trong nửa giây — từ dưới lớp sỏi khô, những sợi dây leo đen kịt trong ảo giác của Vũ trồi lên siết chặt lấy hai cổ tay gã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã thủ lĩnh phản ứng cực nhanh, tự cắn mạnh vào đầu lưỡi để lấy cơn đau sắc lẹm đánh thức thần kinh giải ảo thuật chỉ trong tích tắc — nhưng nửa giây khựng lại đó là quá đủ cho Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đáp xuống ngay bên sườn trái — góc chết của thanh đại đao — tay phải ép toàn bộ lượng chakra Phong tích tụ vào lưỡi tantō tung thẳng chiêu *Liên Không Nhận*."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba luồng gió chém cực sắc liên tiếp xé toạc không khí rít lên chói tai, đập thẳng vào mạng sườn và giáp da bên trái của gã thủ lĩnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phập! Rắc!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lớp giáp da dày bị xé toạc làm đôi, máu phun ra ướt đẫm vạt áo choàng nâu đất. Nhưng ngay cả khi trúng đòn cấp A ở cự ly gần, gã thủ lĩnh vẫn kịp nghiến răng vặn người tránh chỗ hiểm, đồng thời vung ngược chuôi đại đao nặng trịch đập thẳng vào mạn sườn trái của Ren như một quả chùy sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Bịch!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bị lực va chạm khủng khiếp đánh văng ngược lại năm thước, lưng đập mạnh vào vách đá cạnh cửa hang. Một cơn đau buốt xé toạc lồng ngực, cổ họng hắn trào lên vị tanh nồng của máu tươi. Hắn ho sặc một tiếng sau lớp mặt nạ sứ trắng, cảm nhận rõ lá phổi phải vừa bị chấn động mạnh đang co thắt lại từng cơn khó thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng!! — Vũ hét lên từ trên sườn đá, lao xuống ném hai quả lựu đạn khói cay chắn ngang trước mặt Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã thủ lĩnh ôm mạng sườn đang rỉ máu ướt đẫm chiếc khăn che mặt, hơi thở rít lên khò khè trong lồng ngực, nhưng vẫn chưa gục. Thấy hai tên đàn em — tên lớp trong thứ ba và tên sườn tây — vừa vòng qua màn khói chạy tới, gã gầm lên như thú bị dồn góc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giết hết bọn chúng! Phá sập cái hang kia luôn đi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã thủ lĩnh cùng hai tên đàn em đồng loạt rút ra hai cuộn bùa nổ liên hoàn loại lớn, chuẩn bị kích hoạt để chôn vùi cả cửa hang lẫn đội Hồ trong một trận lở đá."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### IV. Tứ Trụ Hộ Giới giữa trận lở"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong tích tắc nhìn thấy hai cuộn bùa nổ liên hoàn sáng rực lên trên tay đối phương, Ren biết nếu lùi lại để mặc cửa hang, sĩ quan Phản gián bên trong sẽ chết chắc — còn Thạch và Miêu đang kẹt ở hốc đá phía đông cũng không kịp chạy thoát khỏi bán kính đá lở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chống tay trái đứng dậy, lau vệt máu chảy xuống cằm bên dưới lớp mặt nạ, cắm thẳng thanh tantō xuống kẽ đá bên cạnh để rảnh cả hai tay, rồi rút phăng cuộn phong ấn *Tứ Trụ Hộ Giới* dự phòng thứ hai mà Arai vẽ cho hắn từ trong túi áo giáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch! Kéo Miêu vào sát cửa hang ngay bây giờ! — Ren gầm lên qua bộ đàm, giọng khàn đặc nhưng dứt khoát. — Vũ, lùi về sát lưng ta!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch không chần chừ nửa giây, vác xốc Miêu lên vai chạy bán sống bán chết băng qua làn phi tiêu lạc hướng của hai tên địch còn bị kìm chân ở phía bờ suối, lao thẳng vào khoảng đất lõm ngay sát cửa hốc hang. Cùng lúc đó, Vũ cũng trượt từ sườn đá xuống, dùng tay trái phóng hai thanh kunai ép tên đánh thuê gần nhất phải nhảy lùi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đập mạnh bàn tay phải xuống nền sỏi khô ở chính giữa khoảng đất trước cửa hang, tung cuộn giấy phong ấn bung rộng ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— *Tứ Trụ Hộ Giới!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn nét mực đỏ trên giấy cháy sáng rực lên. Bốn cột ánh sáng chakra mỏng nhưng đặc quánh lập tức bắn ra bốn góc, dựng lên một mái vòm kết giới hình vuông ôm trọn lấy cả bốn thành viên đội Hồ cùng cửa hốc hang phía sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng nửa giây sau khi kết giới vừa khép kín, hai cuộn bùa nổ liên hoàn của bọn đánh thuê đồng loạt phát nổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "*ẦM!! ẦM!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mảng vách núi phía trên cửa hang rung chuyển dữ dội rồi ầm ầm sụp xuống lòng suối khô. Sóng xung kích và những tảng đá lớn dội thẳng vào mái vòm *Tứ Trụ Hộ Giới* khiến bốn nét mực trên mặt giấy rung lên bần bật, phát ra tiếng rít chói tai như thủy tinh sắp vỡ. Kết giới gồng mình làm lệch hướng phần lớn đá rơi xuống mép hẻm, nhưng mỗi một cú va chạm nặng vẫn rút cạn thêm một mảng chakra trong người Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong kết giới, Ren quỳ một gối xuống đất, cả hai tay ấn chặt xuống tâm cuộn giấy để giữ nhịp dẫn, còn lá phổi phải thì đau rát như có ai đổ than hồng vào trong. Máu tươi từ khóe miệng Ren nhỏ từng giọt xuống lớp sỏi khô bên dưới lớp mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng! Đường mực góc đông sắp rạn rồi! — Thạch kêu lên, một tay giữ chặt vai Miêu, tay kia đặt sẵn lên tay cầm túi y tế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ quỳ sát bên cạnh Ren, đặt bàn tay trái lên vai trái hắn để truyền một chút chakra thô tiếp sức giữ cho thần kinh hắn không lả đi vì mất máu, trong khi tay phải cô nắm chặt quả pháo khói dự phòng sẵn sàng ném ngay khi kết giới hạ xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn giây nữa! — Vũ nói nhanh, mắt không rời màn bụi đang cuộn lên ngoài vòm sáng. — Đá lở đang che kín tầm nhìn của bọn chúng rồi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi tảng đá cuối cùng lăn xuống mép kết giới, Ren thu tay khỏi cuộn giấy. Bốn góc mực đỏ trên giấy đã cháy đen nham nhở, hóa thành tro bụi bay tan theo gió. Hắn khuỵu hẳn xuống nền đất, phải chống một tay lên đầu gối mới không ngã sấp mặt xuống sỏi, hơi thở dốc nặng nhọc vang lên rõ mồn một qua lớp mặt nạ sứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vào hang lấy người và túi mật mã! — Ren nói đứt quãng, tay phải vươn sang rút lại thanh tantō cắm ở kẽ đá. — Không được ở lại đây quá một phút!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch lập tức bò vào trong hốc hang đá ngập mùi khói. Bên trong, một sĩ quan Phản gián trẻ của Konoha đang dựa lưng vào vách đá với vết đâm sâu ở bả vai và chân phải gãy gập, hơi thở yếu ớt nhưng tay vẫn ôm chặt chiếc túi da niêm phong; cách anh ta hai bước là xác tên tù binh liên lạc từ Thảo Quốc — ngực áo rách toạc vì một mảnh đá nhọn bắn xuyên vào cửa hang trong loạt nổ sau khi chim đưa tin đã bay đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sĩ quan Phản gián còn sống, nhưng tên tù binh chết rồi! — Thạch báo nhanh, kiểm tra mạch cổ rồi giật lấy chiếc túi da đựng mật mã đeo chéo qua vai mình. — Túi mật mã còn nguyên niêm phong!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch cõng anh ta! Ta dìu Miêu! — Ren đứng dậy, tay trái rút một quả pháo khói dự phòng ném thẳng ra phía trước màn bụi để kéo dài thời gian che mắt địch. — Vũ giữ bọc hậu, rút thẳng lên triền đá phía nam hướng về trạm gác bắc!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren xốc một tay đỡ lấy bắp tay phải của Miêu kéo cô leo ngược lên dốc đá phía nam ngay sau lưng Thạch. Nhưng vừa leo lên được nửa triền đá, từ trong đám mây bụi phía bắc bất ngờ vang lên tiếng gầm giận dữ của gã thủ lĩnh mang vết sẹo sống mũi — gã đã kịp nhảy lùi vào khe đá tránh trận lở nhưng cánh tay trái đã buông thõng bê bết máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng hòng chạy!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã dốc toàn bộ sức lực từ cánh tay phải lành lặn còn lại phóng thẳng thanh đại đao sứt mẻ xuyên qua màn bụi nhắm thẳng vào lưng Thạch đang cõng viên sĩ quan Phản gián."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Miêu, giữ chặt mép đá! — Ren đẩy gọn Miêu áp sát vào hốc đá bên sườn dốc, rồi xoay người lại, dùng thanh tantō trên tay phải đánh hất lưỡi đại đao chệch hướng lên trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lực quán tính cực mạnh của thanh đại đao nặng vẫn quật sượt qua cẳng tay trái của hắn, rạch một đường sâu hoắm làm máu bắn tung tóe lên lớp mặt nạ trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chết tiệt...! — Ren nghiến răng chịu đau, gượng dùng bàn tay trái đang đẫm máu vơ nhanh một nắm đá sỏi ném thẳng vào mặt gã thủ lĩnh qua màn bụi để ép gã giơ tay che mắt, rồi quay người kéo Miêu vọt nốt lên đỉnh triền đá phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ở phía sau tung nốt quả pháo khói cuối cùng cùng hai quả lựu đạn khói cay xuống khe đá hẹp, cắt đứt hoàn toàn đường truy kích của gã thủ lĩnh và tên đánh thuê duy nhất còn đủ sức đi theo gã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vừa khuất khỏi đỉnh dốc phía nam sau một tảng đá lớn, Ren lập tức khuỵu xuống để Thạch và Vũ xé băng garô ép chặt cầm máu ngang cẳng tay trái đang tuôn máu đỏ thẫm của mình. Trong khi Vũ siết dây băng, Ren ho thêm một ngụm máu nữa, nhìn thẳng vào mắt Vũ qua khe mặt nạ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Theo đúng chỉ định của bác sĩ trưởng khoa: ta vừa ho ra máu lại. Từ giờ tới lúc về trạm bắc, cô nắm quyền chỉ huy đội hình rút lui."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ khựng lại nửa giây rồi gật đầu dứt khoát. — Rõ, đội trưởng. Thạch, cõng thương binh đi trước; tôi dìu Miêu giữ sườn trái, anh đi giữa giữ nhịp thở. Rút hết tốc lực về trạm gác bắc!"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### V. Đường về trong máu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn mươi phút sau, đội Hồ mới dám dừng lại thở dốc trong một khe rừng thông rậm rạp cách trạm gác bắc chưa đầy một dặm, nơi đội tuần tra tiếp ứng của Konoha đã nhận được pháo hiệu xanh của Vũ và đang chạy ngược ra đón."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên thảm lá thông khô, cả bốn thành viên đội Hồ trông thảm hại hơn bao giờ hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cẳng tay trái của Ren quấn dày băng vải thấm đẫm máu đỏ thẫm, chiếc mặt nạ sứ trắng tiêu chuẩn mới đeo được vài ngày giờ dính đầy vệt bụi đất và hai vệt máu sẫm vắt ngang gò má. Bên cạnh hắn, Miêu ngồi tựa lưng vào gốc thông với cái đùi trái sưng tấy được nẹp tạm bằng hai cành cây thẳng, sắc mặt nhợt nhạt vì chất độc tuy đã được tiêm thuốc giải nhưng vẫn khiến cơ thể rét run từng hồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Viên sĩ quan Phản gián bất tỉnh nằm trên chiếc cáng vải dã chiến, hơi thở yếu ớt nhưng đều đặn nhờ hai mũi thuốc trợ tim của Thạch; chiếc túi mật mã niêm phong vẫn nằm nguyên vẹn trong ngực áo của Thạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mất một người của Phản gián và tên tù binh liên lạc, — Ren nói khẽ, giọng khàn đặc khi Thạch bắt đầu thay lớp băng garô tạm bằng băng vô trùng và rửa vết rách bằng nước muối sinh lý. — Nhưng túi mật mã còn nguyên. Và bọn chúng cũng mất ít nhất ba tên ở hẻm đá Vách Đen, chưa kể một tên có thể bị đá lở đè gãy người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài lại ho ra máu rồi đấy, đội trưởng, — Thạch nói thẳng, giọng không giấu nổi vẻ bực dọc nghề nghiệp. — Đợi về tới bệnh viện, bác sĩ trưởng khoa chắc chắn lại treo tay anh với nhốt trong phòng bệnh thêm hai tuần nữa cho coi. Nguy cơ xơ phổi lần này không phải chuyện đùa đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chờ lúc đó hãy mắng, — Ren đáp tỉnh bơ dù hơi thở vẫn nặng nề. — Ít nhất lần này cả bốn đứa còn sống về đủ để nghe cậu cằn nhằn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên thủ lĩnh mặt sẹo kia vẫn chưa chết, — Vũ ngồi bên cạnh, tay trái cô hơi run lên từng nhịp nhẹ vì quá tải sau khi dìu người và dốc chakra suốt đường rút. — Gã ta biết rõ cách đối phó với đội hình Ám Bộ, lại có cả đòn đánh tầm rộng và kỹ thuật xích sắt ngầm. Không phải hạng ninja lưu vong đánh thuê bình thường đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chắc chắn là lính tinh nhuệ giải ngũ từ các làng nhỏ hoặc đội quân đánh thuê từng đánh thuê cho các nước lớn thời chiến tranh, — Ren gật đầu, nhắm mắt lại một giây khi Thạch siết chặt vòng băng quanh cẳng tay trái. — Và kẻ mặc áo choàng xám đủ tiền thuê cả bọn này đi chặn giết tổ Phản gián ngay trên đất Hỏa Quốc... không phải chỉ muốn thăm dò thông tin bệnh viện nữa rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ phía con đường mòn phía nam, tiếng bước chân dồn dập vang lên. Bốn chūnin của trạm gác bắc cùng hai y nhẫn mang theo cáng cứu thương chuyên dụng đã chạy tới nơi, lập tức tiếp nhận viên sĩ quan Phản gián và đỡ Miêu lên cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng dậy, dù đầu gối hơi chùng xuống một nhịp vì mất máu và cạn kiệt chakra nhưng lưng vẫn giữ thẳng. Hắn nhìn ngược về phía rặng núi mờ sương nơi hẻm đá Vách Đen nằm khuất phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần đầu tiên kể từ sau kỳ thi Chūnin, đội Hồ vừa bước ra khỏi một cuộc phục kích sinh tử mà cả Ren lẫn Miêu đều mang thương tích nặng trở về, còn phổi phải của hắn lại phải trả thêm một cái giá mới. Kẻ đứng sau bức màn áo choàng xám kia đã bắt đầu dùng tới máu thật để bịt đầu mối — và cuộc chơi giấu mặt trong bóng tối Konoha từ ngày hôm nay đã chính thức bước sang một giai đoạn mới, tàn khốc hơn gấp nhiều lần."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 24 — Hẻm đá máu."
+}
