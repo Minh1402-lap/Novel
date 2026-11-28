@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 28). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–27 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 29). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–28 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–27",
+      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–28",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 27,
-      "nextChapter": 28,
-      "verifiedFullTextRange": "12–27",
+      "latestVerifiedChapter": 28,
+      "nextChapter": 29,
+      "verifiedFullTextRange": "12–28",
       "summaryOnlyRange": "01–11",
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 27).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 28).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -70,7 +70,8 @@
             "ch-024",
             "ch-025",
             "ch-026",
-            "ch-027"
+            "ch-027",
+            "ch-028"
           ]
         }
       ],
@@ -344,6 +345,16 @@
           "sectionCount": 1,
           "wordCount": 5106,
           "dataPath": "data/chapters/ch-027.json"
+        },
+        {
+          "id": "ch-028",
+          "number": 28,
+          "title": "Cái giá của một cái tên",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 4135,
+          "dataPath": "data/chapters/ch-028.json"
         }
       ]
     }
