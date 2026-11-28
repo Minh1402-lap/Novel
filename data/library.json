@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "isPreviewBuild": true,
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 19). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–18 là nguyên văn đã xác minh.",
+  "stories": [
+    {
+      "id": "hoa-anh-nhung-ke-khong-co-ten",
+      "title": "Hỏa Ảnh: Những kẻ không có tên",
+      "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
+      "status": "ongoing",
+      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–18",
+      "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
+      "latestVerifiedChapter": 18,
+      "nextChapter": 19,
+      "verifiedFullTextRange": "12–18",
+      "summaryOnlyRange": "01–11",
+      "tags": [
+        "Naruto",
+        "ANBU",
+        "Chiến tranh tối",
+        "Tâm lý"
+      ],
+      "synopsis": "Theo chân Kurose Ren (mật danh Hồ), jōnin xuất thân dân thường chỉ huy đội phản ứng nhanh của ANBU Konoha, giữa những cuộc chiến không tên, mệnh lệnh mật và cái giá phải trả của người còn sống.",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "order": 1,
+          "title": "Phần I — Những kẻ không có tên",
+          "note": "Chương 01–11 hiện mới có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn.",
+          "chapterIds": [
+            "ch-001",
+            "ch-002",
+            "ch-003",
+            "ch-004",
+            "ch-005",
+            "ch-006",
+            "ch-007",
+            "ch-008",
+            "ch-009",
+            "ch-010",
+            "ch-011"
+          ]
+        },
+        {
+          "id": "arc-02",
+          "order": 2,
+          "title": "Phần II — Kỳ thi Chūnin & Biến cố Konoha",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc.",
+          "chapterIds": [
+            "ch-012",
+            "ch-013",
+            "ch-014"
+          ]
+        },
+        {
+          "id": "arc-03",
+          "order": 3,
+          "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 18).",
+          "chapterIds": [
+            "ch-015",
+            "ch-016",
+            "ch-017",
+            "ch-018"
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "id": "ch-001",
+          "number": 1,
+          "title": "Người chết không cần tên",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-002",
+          "number": 2,
+          "title": "Bốn tuần không có nhiệm vụ",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-003",
+          "number": 3,
+          "title": "Nơi trời không bao giờ tạnh mưa",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-004",
+          "number": 4,
+          "title": "Người được phép nói dối",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-005",
+          "number": 5,
+          "title": "Chó săn không sủa",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-006",
+          "number": 6,
+          "title": "Mệnh lệnh loại bỏ",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-007",
+          "number": 7,
+          "title": "Bài học đầu tiên của Ám Bộ",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-008",
+          "number": 8,
+          "title": "Chiến thắng không thuộc về kẻ mạnh nhất",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-009",
+          "number": 9,
+          "title": "Đừng chạm vào mặt nạ của ta",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-010",
+          "number": 10,
+          "title": "Những người không được tha thứ",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-011",
+          "number": 11,
+          "title": "Một thế hệ mới",
+          "arcId": "arc-01",
+          "availability": "summary_only",
+          "sectionCount": 0,
+          "wordCount": 0,
+          "dataPath": null
+        },
+        {
+          "id": "ch-012",
+          "number": 12,
+          "title": "Vị khách của kỳ thi Chūnin",
+          "arcId": "arc-02",
+          "availability": "verified_prose",
+          "sectionCount": 11,
+          "wordCount": 6429,
+          "dataPath": "data/chapters/ch-012.json"
+        },
+        {
+          "id": "ch-013",
+          "number": 13,
+          "title": "Phía ngoài ngọn lửa",
+          "arcId": "arc-02",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 3519,
+          "dataPath": "data/chapters/ch-013.json"
+        },
+        {
+          "id": "ch-014",
+          "number": 14,
+          "title": "Mệnh lệnh cuối cùng",
+          "arcId": "arc-02",
+          "availability": "verified_prose",
+          "sectionCount": 10,
+          "wordCount": 4553,
+          "dataPath": "data/chapters/ch-014.json"
+        },
+        {
+          "id": "ch-015",
+          "number": 15,
+          "title": "Những con quạ sau tang lễ",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 4298,
+          "dataPath": "data/chapters/ch-015.json"
+        },
+        {
+          "id": "ch-016",
+          "number": 16,
+          "title": "Những cái tên trong danh sách người chết",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 8,
+          "wordCount": 5425,
+          "dataPath": "data/chapters/ch-016.json"
+        },
+        {
+          "id": "ch-017",
+          "number": 17,
+          "title": "Khi bóng tối khoác áo mây đỏ",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 5732,
+          "dataPath": "data/chapters/ch-017.json"
+        },
+        {
+          "id": "ch-018",
+          "number": 18,
+          "title": "Đường đi của người ở lại",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 5713,
+          "dataPath": "data/chapters/ch-018.json"
+        }
+      ]
+    }
+  ]
+}

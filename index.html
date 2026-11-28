@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="anbu-dark" data-font="serif">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Hỏa Ảnh: Những kẻ không có tên — Bản xem trước</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Reading progress bar (visible in reader view) -->
+  <div id="reading-progress-bar" class="reading-progress-bar" aria-hidden="true">
+    <div id="reading-progress-fill" class="reading-progress-fill"></div>
+  </div>
+
+  <!-- Global Top Header -->
+  <header id="app-header" class="app-header">
+    <div class="header-inner">
+      <button id="brand-btn" class="brand-btn" type="button" aria-label="Về thư viện">
+        <svg class="brand-mask" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+          <path d="M16 3L6 8.5V17.5C6 23.5 10.5 28 16 29.5C21.5 28 26 23.5 26 17.5V8.5L16 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M9.5 13.5L13.5 15L11 16.5Z" fill="currentColor"/>
+          <path d="M22.5 13.5L18.5 15L21 16.5Z" fill="currentColor"/>
+          <path d="M16 7.5V11.5M12 20.5C13.5 22 18.5 22 20 20.5" stroke="#A83B3B" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">Thư Viện Bản Thảo</span>
+      </button>
+
+      <div id="header-reader-meta" class="header-reader-meta hidden">
+        <button id="btn-back-toc" class="icon-btn" type="button" title="Mục lục">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          <span class="hide-sm">Mục lục</span>
+        </button>
+        <div class="header-chapter-title" id="header-chapter-title"></div>
+      </div>
+
+      <div class="header-actions">
+        <span class="preview-pill" title="Bản xem trước giao diện đọc truyện, dữ liệu chưa trọn bộ">Bản xem trước</span>
+        <button id="btn-quick-theme" class="icon-btn" type="button" title="Đổi nền sáng/tối" aria-label="Đổi nền sáng/tối">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <button id="btn-open-settings" class="icon-btn settings-trigger" type="button" title="Tùy chỉnh hiển thị đọc" aria-label="Tùy chỉnh hiển thị đọc">
+          <span class="aa-label">Aa</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="app-main" class="app-main">
+    <!-- VIEW 1: LIBRARY -->
+    <section id="view-library" class="view-section">
+      <div class="container">
+        <div class="preview-banner" role="status">
+          <div class="preview-banner-badge">BẢN XEM TRƯỚC</div>
+          <p id="preview-notice-text" class="preview-banner-text"></p>
+        </div>
+
+        <div class="section-heading-row">
+          <h1 class="page-title">Tủ truyện</h1>
+          <span class="muted-meta" id="library-count-meta"></span>
+        </div>
+
+        <div id="library-grid" class="library-grid"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: TOC (ARC & CHAPTERS) -->
+    <section id="view-toc" class="view-section hidden">
+      <div class="container">
+        <div class="toc-topbar">
+          <button id="btn-back-library" class="ghost-btn" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            Thư viện
+          </button>
+          <span class="muted-meta">Nguồn: Google Doc chính thức (bản xem trước)</span>
+        </div>
+
+        <div class="toc-layout">
+          <aside id="toc-story-card" class="toc-story-card"></aside>
+          <div class="toc-list-panel">
+            <div class="toc-filter-row">
+              <h2 class="toc-heading">Mục lục Arc &amp; Chương</h2>
+              <div class="filter-pills" role="group" aria-label="Lọc chương">
+                <button class="filter-pill active" data-filter="all" type="button">Tất cả</button>
+                <button class="filter-pill" data-filter="verified_prose" type="button">Có nguyên văn</button>
+              </div>
+            </div>
+            <div id="toc-arcs-container" class="toc-arcs-container"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: READER -->
+    <section id="view-reader" class="view-section hidden">
+      <article class="reader-shell">
+        <div class="reader-column">
+          <div class="reader-preview-strip">
+            <span>Bản xem trước • Nguyên văn từ Google Doc</span>
+            <select id="section-jump-select" class="section-jump-select hidden" aria-label="Chuyển nhanh phân đoạn"></select>
+          </div>
+
+          <header class="chapter-header">
+            <div id="reader-arc-label" class="reader-arc-label"></div>
+            <h1 id="reader-chapter-title" class="reader-chapter-title"></h1>
+            <div id="reader-chapter-meta" class="reader-chapter-meta"></div>
+          </header>
+
+          <div id="reader-body" class="reader-body"></div>
+
+          <footer class="reader-footer">
+            <div id="reader-ending-box" class="reader-ending-box hidden"></div>
+            <nav class="chapter-nav" aria-label="Điều hướng chương">
+              <button id="btn-prev-chapter" class="nav-btn" type="button">
+                <span class="nav-dir">← Chương trước</span>
+                <span id="prev-chapter-name" class="nav-title"></span>
+              </button>
+              <button id="btn-toc-footer" class="nav-btn nav-btn-center" type="button">
+                <span class="nav-dir">Mục lục</span>
+                <span class="nav-title">Danh sách chương</span>
+              </button>
+              <button id="btn-next-chapter" class="nav-btn nav-btn-right" type="button">
+                <span class="nav-dir">Chương sau →</span>
+                <span id="next-chapter-name" class="nav-title"></span>
+              </button>
+            </nav>
+          </footer>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Reader Settings Drawer / Popover -->
+  <div id="settings-backdrop" class="settings-backdrop hidden" aria-hidden="true"></div>
+  <aside id="settings-panel" class="settings-panel hidden" role="dialog" aria-label="Tùy chỉnh đọc truyện">
+    <div class="settings-header">
+      <h3>Tùy chỉnh trang đọc</h3>
+      <button id="btn-close-settings" class="icon-btn" type="button" aria-label="Đóng">✕</button>
+    </div>
+
+    <div class="setting-group">
+      <label class="setting-label">Nền đọc</label>
+      <div class="theme-options">
+        <button class="theme-chip" data-theme-val="anbu-dark" type="button">
+          <span class="swatch swatch-anbu"></span>
+          <span>Tối Ám Bộ</span>
+        </button>
+        <button class="theme-chip" data-theme-val="slate-dusk" type="button">
+          <span class="swatch swatch-slate"></span>
+          <span>Xám Đêm</span>
+        </button>
+        <button class="theme-chip" data-theme-val="paper-light" type="button">
+          <span class="swatch swatch-paper"></span>
+          <span>Giấy Ngà</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <label class="setting-label">Kiểu chữ</label>
+      <div class="segmented-control">
+        <button class="seg-btn" data-font-val="serif" type="button">Serif (Đọc lâu)</button>
+        <button class="seg-btn" data-font-val="sans" type="button">Sans (Gọn nhẹ)</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label-row">
+        <label class="setting-label">Cỡ chữ</label>
+        <span id="val-font-size" class="setting-value">19px</span>
+      </div>
+      <div class="stepper-row">
+        <button id="btn-font-dec" class="stepper-btn" type="button" aria-label="Giảm cỡ chữ">A-</button>
+        <input id="range-font-size" type="range" min="16" max="24" step="1" value="19" />
+        <button id="btn-font-inc" class="stepper-btn" type="button" aria-label="Tăng cỡ chữ">A+</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <label class="setting-label">Độ rộng dòng</label>
+      <div class="segmented-control">
+        <button class="seg-btn" data-width-val="56ch" type="button">Hẹp</button>
+        <button class="seg-btn" data-width-val="66ch" type="button">Vừa</button>
+        <button class="seg-btn" data-width-val="76ch" type="button">Rộng</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <label class="setting-label">Giãn dòng</label>
+      <div class="segmented-control">
+        <button class="seg-btn" data-lh-val="1.55" type="button">1.55</button>
+        <button class="seg-btn" data-lh-val="1.75" type="button">1.75</button>
+        <button class="seg-btn" data-lh-val="1.95" type="button">1.95</button>
+      </div>
+    </div>
+
+    <div class="settings-footer">
+      <button id="btn-reset-settings" class="ghost-btn" type="button">Đặt lại mặc định</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Fallback bundle for file:// access without local server -->
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

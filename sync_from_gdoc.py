@@ -1,0 +1,280 @@
+import argparse
+import json
+import os
+import re
+import subprocess
+from datetime import date
+
+DOC_ID = "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg"
+READER_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(READER_DIR, "data")
+CH_DIR = os.path.join(DATA_DIR, "chapters")
+
+SUMMARY_CHAPTERS = [
+    (1, "Người chết không cần tên", "arc-01"),
+    (2, "Bốn tuần không có nhiệm vụ", "arc-01"),
+    (3, "Nơi trời không bao giờ tạnh mưa", "arc-01"),
+    (4, "Người được phép nói dối", "arc-01"),
+    (5, "Chó săn không sủa", "arc-01"),
+    (6, "Mệnh lệnh loại bỏ", "arc-01"),
+    (7, "Bài học đầu tiên của Ám Bộ", "arc-01"),
+    (8, "Chiến thắng không thuộc về kẻ mạnh nhất", "arc-01"),
+    (9, "Đừng chạm vào mặt nạ của ta", "arc-01"),
+    (10, "Những người không được tha thứ", "arc-01"),
+    (11, "Một thế hệ mới", "arc-01"),
+]
+
+CH_HEADER_RE = re.compile(r"^(?:###\s*)?Chương\s+(\d+)\s*(?:[:—–-])\s*(.+)$")
+ROMAN_RE = re.compile(r"^(?:###\s*)?((?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV|XV)\.\s+.+)$")
+ENDING_RE = re.compile(r"^\*{0,2}(Hết chương\s+\d+[^*]*)\*{0,2}$")
+DIVIDER_RE = re.compile(r"^(?:\\?\*\\?\*\\?\*|---|===)$")
+
+
+def clean_markdown_escapes(text: str) -> str:
+    return (
+        text.replace(r"\*", "*")
+        .replace(r"\#", "#")
+        .replace(r"\_", "_")
+        .replace(r"\[", "[")
+        .replace(r"\]", "]")
+    )
+
+
+def assign_arc(ch_num: int) -> str:
+    if ch_num <= 11:
+        return "arc-01"
+    if ch_num <= 14:
+        return "arc-02"
+    return "arc-03"
+
+
+def fetch_archive_text() -> list[str]:
+    proc = subprocess.run(
+        ["gdocs", "readonly", "read", DOC_ID, "--tab", "t.0", "--comments=false"],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        check=True,
+    )
+    return [line.rstrip("\r\n") for line in proc.stdout.splitlines()]
+
+
+def detect_full_chapters(lines: list[str]) -> list[dict]:
+    # Start scanning only after the summary dossier section ("## NGUYÊN VĂN CHƯƠNG")
+    start_scan = 0
+    for i, line in enumerate(lines):
+        if line.strip().startswith("## NGUYÊN VĂN CHƯƠNG"):
+            start_scan = i
+            break
+
+    found = []
+    for i in range(start_scan, len(lines)):
+        s = clean_markdown_escapes(lines[i].strip())
+        m = CH_HEADER_RE.match(s)
+        if m:
+            num = int(m.group(1))
+            title = m.group(2).strip()
+            found.append({"number": num, "title": title, "start_idx": i})
+
+    for idx, item in enumerate(found):
+        item["end_idx"] = found[idx + 1]["start_idx"] if idx + 1 < len(found) else len(lines)
+        item["arcId"] = assign_arc(item["number"])
+    return found
+
+
+def parse_chapter(lines: list[str], spec: dict) -> dict:
+    num = spec["number"]
+    ch_id = f"ch-{num:03d}"
+    slice_lines = lines[spec["start_idx"] : spec["end_idx"]]
+
+    sections = []
+    current_section = {"id": "sec-1", "order": 1, "heading": None, "blocks": []}
+    ending_line = None
+    word_count = 0
+
+    for idx, line in enumerate(slice_lines):
+        s = line.strip()
+        if not s:
+            continue
+        if idx == 0 and "Chương " in s:
+            continue
+        if s.startswith("## NGUYÊN VĂN CHƯƠNG"):
+            continue
+        if s in ("Hỏa Ảnh: Những kẻ không có tên", "# HỎA ẢNH: NHỮNG KẺ KHÔNG CÓ TÊN", r"\# HỎA ẢNH: NHỮNG KẺ KHÔNG CÓ TÊN"):
+            continue
+
+        s_clean = clean_markdown_escapes(s)
+
+        m_end = ENDING_RE.match(s_clean)
+        if m_end:
+            ending_line = m_end.group(1).strip()
+            continue
+
+        if DIVIDER_RE.match(s) or DIVIDER_RE.match(s_clean):
+            current_section["blocks"].append({"type": "scene_break", "marker": "***"})
+            continue
+
+        m_rom = ROMAN_RE.match(s_clean)
+        if m_rom:
+            heading_text = m_rom.group(1).strip()
+            if current_section["blocks"] or current_section["heading"] is not None:
+                sections.append(current_section)
+                sec_order = len(sections) + 1
+                current_section = {
+                    "id": f"sec-{sec_order}",
+                    "order": sec_order,
+                    "heading": heading_text,
+                    "blocks": [],
+                }
+            else:
+                current_section["heading"] = heading_text
+            continue
+
+        current_section["blocks"].append({"type": "paragraph", "text": s_clean})
+        word_count += len(s_clean.split())
+
+    if current_section["blocks"] or current_section["heading"] is not None:
+        sections.append(current_section)
+
+    return {
+        "id": ch_id,
+        "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+        "number": num,
+        "title": spec["title"],
+        "arcId": spec["arcId"],
+        "availability": "verified_prose",
+        "wordCount": word_count,
+        "source": {
+            "docId": DOC_ID,
+            "tabId": "t.0",
+            "verifiedAt": date.today().isoformat(),
+        },
+        "sections": sections,
+        "endingLine": ending_line,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Sync verified chapters from Google Doc into reader JSON.")
+    parser.add_argument("--input", help="Optional local Chapter Archive text export path.")
+    args = parser.parse_args()
+
+    os.makedirs(CH_DIR, exist_ok=True)
+    if args.input:
+        with open(args.input, "r", encoding="utf-8") as f:
+            lines = [l.rstrip("\r\n") for l in f]
+    else:
+        lines = fetch_archive_text()
+
+    specs = detect_full_chapters(lines)
+    if not specs:
+        raise RuntimeError("Không tìm thấy chương nguyên văn nào trong Chapter Archive.")
+
+    chapters_meta = []
+    chapters_bundle = {}
+
+    for num, title, arc_id in SUMMARY_CHAPTERS:
+        chapters_meta.append({
+            "id": f"ch-{num:03d}",
+            "number": num,
+            "title": title,
+            "arcId": arc_id,
+            "availability": "summary_only",
+            "sectionCount": 0,
+            "wordCount": 0,
+            "dataPath": None,
+        })
+
+    arc3_ids = []
+    for spec in specs:
+        ch_data = parse_chapter(lines, spec)
+        ch_id = ch_data["id"]
+        with open(os.path.join(CH_DIR, f"{ch_id}.json"), "w", encoding="utf-8") as f:
+            json.dump(ch_data, f, ensure_ascii=False, indent=2)
+
+        chapters_bundle[ch_id] = ch_data
+        chapters_meta.append({
+            "id": ch_id,
+            "number": ch_data["number"],
+            "title": ch_data["title"],
+            "arcId": ch_data["arcId"],
+            "availability": "verified_prose",
+            "sectionCount": len(ch_data["sections"]),
+            "wordCount": ch_data["wordCount"],
+            "dataPath": f"data/chapters/{ch_id}.json",
+        })
+        if ch_data["arcId"] == "arc-03":
+            arc3_ids.append(ch_id)
+
+    first_num = specs[0]["number"]
+    latest_num = specs[-1]["number"]
+    next_num = latest_num + 1
+
+    library_data = {
+        "schemaVersion": "1.0.0",
+        "isPreviewBuild": True,
+        "previewNotice": (
+            f"Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: {next_num}). "
+            f"Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; "
+            f"Chương {first_num}–{latest_num} là nguyên văn đã xác minh."
+        ),
+        "stories": [
+            {
+                "id": "hoa-anh-nhung-ke-khong-co-ten",
+                "title": "Hỏa Ảnh: Những kẻ không có tên",
+                "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
+                "status": "ongoing",
+                "statusLabel": f"Đang cập nhật • Mới xác minh nguyên văn Ch. {first_num}–{latest_num}",
+                "sourceDocUrl": f"https://docs.google.com/document/d/{DOC_ID}/edit",
+                "latestVerifiedChapter": latest_num,
+                "nextChapter": next_num,
+                "verifiedFullTextRange": f"{first_num}–{latest_num}",
+                "summaryOnlyRange": "01–11",
+                "tags": ["Naruto", "ANBU", "Chiến tranh tối", "Tâm lý"],
+                "synopsis": (
+                    "Theo chân Kurose Ren (mật danh Hồ), jōnin xuất thân dân thường chỉ huy đội phản ứng nhanh "
+                    "của ANBU Konoha, giữa những cuộc chiến không tên, mệnh lệnh mật và cái giá phải trả của người còn sống."
+                ),
+                "arcs": [
+                    {
+                        "id": "arc-01",
+                        "order": 1,
+                        "title": "Phần I — Những kẻ không có tên",
+                        "note": "Chương 01–11 hiện mới có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn.",
+                        "chapterIds": [f"ch-{n:03d}" for n in range(1, 12)],
+                    },
+                    {
+                        "id": "arc-02",
+                        "order": 2,
+                        "title": "Phần II — Kỳ thi Chūnin & Biến cố Konoha",
+                        "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc.",
+                        "chapterIds": ["ch-012", "ch-013", "ch-014"],
+                    },
+                    {
+                        "id": "arc-03",
+                        "order": 3,
+                        "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
+                        "note": f"Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương {latest_num}).",
+                        "chapterIds": arc3_ids,
+                    },
+                ],
+                "chapters": chapters_meta,
+            }
+        ],
+    }
+
+    with open(os.path.join(DATA_DIR, "library.json"), "w", encoding="utf-8") as f:
+        json.dump(library_data, f, ensure_ascii=False, indent=2)
+
+    with open(os.path.join(DATA_DIR, "bundle.js"), "w", encoding="utf-8") as f:
+        f.write("window.__READER_BUNDLE__ = ")
+        json.dump({"library": library_data, "chapters": chapters_bundle}, f, ensure_ascii=False)
+        f.write(";\n")
+
+    print(f"Synced Ch.{first_num}-{latest_num} ({len(specs)} full chapters):")
+    for ch_id, d in chapters_bundle.items():
+        print(f"  {ch_id}: {d['title']} | sections={len(d['sections'])} | words={d['wordCount']} | ending={d['endingLine']!r}")
+
+
+if __name__ == "__main__":
+    main()

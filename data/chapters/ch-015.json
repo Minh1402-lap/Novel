@@ -1,0 +1,2371 @@
+{
+  "id": "ch-015",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 15,
+  "title": "Những con quạ sau tang lễ",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 4298,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Người sống phải xếp hàng",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bệnh viện Konoha chưa bao giờ yên tĩnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng hôm nay, nó ồn đến mức khiến người ta muốn quay lại chiến trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kurose Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuổi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba mươi tư."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghề nghiệp?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn cô y tá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô y tá nhìn lại hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghề nghiệp, thưa anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người sửa mái nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngòi bút dừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch, đang đứng phía sau, lập tức chen vào:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Jōnin. Thành viên Ám Bộ. Bị thương ở phổi phải, nghi tổn thương thính giác bên trái, suy kiệt chakra và có khả năng gãy xương sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta không gãy xương sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài có muốn tôi ấn thử không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có muốn trực đêm cả tháng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô y tá thở dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người có thể cãi nhau sau khi tôi ghi xong bệnh án được không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngậm miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch mỉm cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một chiến thắng hiếm hoi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng khám số bảy nằm ở cuối hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài có mười hai chiếc cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba chiếc phủ vải trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một chiếc cáng khác được đặt sát tường, trên đó là một thiếu niên mặc áo giáp chūnin đã bị cắt rời một nửa. Cậu ta không ngừng hỏi về đồng đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn đứa trẻ lâu hơn bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn từng nhìn thấy cảnh này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhiều lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong Đại chiến Ninja lần thứ ba, hắn cũng từng nằm trên một chiếc cáng tương tự, hỏi một câu tương tự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi ấy, một người đàn ông đã nói với hắn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người sống không được quyền đòi câu trả lời ngay lập tức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười sáu năm trôi qua, Ren vẫn ghét câu nói đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bởi vì nó đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch kéo rèm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đến lượt ngài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cho thằng bé kia khám trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nó đã có y nhẫn phụ trách. Ngài vào đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta vẫn đi được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng. Và tôi vẫn có thể dùng thuật làm ngài bất tỉnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch nhìn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi học được cách đe dọa cấp trên từ bao giờ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ cấp trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đúng là đã đào tạo ra một lũ mất dạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn lời khen."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kết quả khám không đẹp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phổi phải của Ren có dấu hiệu viêm và tổn thương tái phát do hít khói nóng, kết hợp với di chứng cũ. Tai trái bị ảnh hưởng bởi sóng xung kích. Hai xương sườn bầm nặng nhưng chưa phát hiện gãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chakra đã hồi phục một phần sau khi nghỉ ngơi, song hệ thống kinh mạch vẫn chịu áp lực sau những lần thi triển nhẫn thuật liên tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn phụ trách, một phụ nữ ngoài bốn mươi, đọc kết quả rồi nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bảy ngày không nhận nhiệm vụ chiến đấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bảy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Năm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà đặt hồ sơ xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Muốn thương lượng tiếp không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không, thưa bác sĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Bảy ngày. Ta sẽ ghi rõ hạn chế sử dụng nhẫn thuật tiêu hao lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhăn mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta có thể làm công việc văn phòng chứ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được. Miễn là anh không biến văn phòng thành chiến trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch ho khẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren liếc hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi muốn nói gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ nhớ lần trước ngài ném cả bàn báo cáo vào tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái bàn đã bị mối ăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bàn bằng thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mối làng Lá rất khỏe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bác sĩ xoa trán."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ra ngoài."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi chiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi trên mái một tòa nhà thấp gần bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiếc mặt nạ cáo được đặt bên cạnh. Một vết nứt chạy từ thái dương trái xuống mép hàm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đã dùng keo cố định tạm thời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trông chẳng đẹp hơn chút nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía xa, các đội công trình đang dọn đống đổ nát của kỳ thi Chūnin. Những cột gỗ dựng tạm thay thế cửa hàng bị phá hủy. Khói bếp bắt đầu xuất hiện trở lại giữa những con phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Làng Lá vẫn còn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điều ấy đáng mừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng Ren không thấy vui."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bóng người đáp xuống phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi trốn viện à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta được xuất viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe nói ngươi mặc cả với bác sĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đề xuất phương án tối ưu nguồn nhân lực."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và bị đuổi ra ngoài?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quy trình thương lượng không thuận lợi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha bước đến ngồi xuống bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong một lúc, cả hai im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gió đưa mùi gỗ cháy từ khu phố phía nam tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ưng đang tổng hợp danh sách thương vong, — Nha nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bao nhiêu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa có số cuối cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng đưa ta số tạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng không định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lúc sau, Nha nói tiếp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Hồ tạm thời ngừng nhiệm vụ tác chiến. Thạch được giữ lại bệnh viện hỗ trợ cứu thương. Miêu nghỉ điều trị cánh tay. Vũ đang hoàn tất báo cáo ở bộ chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn ta?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghỉ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có loại hình công việc nào tên là nghỉ trong biên chế Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy coi như đó là mệnh lệnh đặc biệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai ký?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi không còn là đội trưởng trực tiếp của ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha quay sang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi muốn ta gọi Ưng tới ký không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cân nhắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần làm phiền cấp trên vì một vấn đề hành chính nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết điều đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha nhìn chiếc mặt nạ nứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi vẫn chưa thay nó?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì Hiruzen?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không trả lời ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn cầm mặt nạ lên, xoay nó trong tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã đeo thứ này lâu rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thay cái khác thấy hơi phí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi nói dối tệ lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt mặt nạ xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn ngươi hỏi những câu ngu ngốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai cười."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Ngày làng Lá mặc đồ đen",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mưa rơi vào ngày tang lễ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ đủ khiến áo quần ẩm lạnh và tóc dính vào trán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàng trăm người đứng trước di ảnh Hokage Đệ Tam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên những mái nhà xa hơn, các đội canh gác vẫn tiếp tục nhiệm vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bởi một ngôi làng vừa mất người lãnh đạo không thể cho phép tất cả ninja cùng cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng trong hàng ngũ Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không đeo mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên phải hắn là Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trái là Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch đứng ở khu vực y nhẫn. Miêu mặc thường phục, cánh tay trái được quấn băng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía trước, Konohamaru đang cố nén khóc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé cắn môi đến bật máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi nhìn di ảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sarutobi Hiruzen mỉm cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là kiểu cười của một người đã sống đủ lâu để biết thế giới này chẳng tốt đẹp gì, nhưng vẫn muốn tin rằng ngày mai sẽ khá hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren từng ghét nụ cười ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhất là sau những nhiệm vụ thất bại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng ta đã mất ba người, Hokage-sama."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ta biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Biết rồi thì sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen không trả lời ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chỉ đặt chiếc tẩu xuống và bảo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngồi đi, Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi ấy, Ren đã đứng suốt bốn giờ để tranh luận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và cuối cùng vẫn không nhận được câu trả lời mình muốn."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giọng nói vang lên phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka Umino đứng đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người biết nhau từ những đợt bảo vệ Học viện và một số nhiệm vụ an ninh trước đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nghe nói anh đã cứu nhiều dân thường ở khu phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người của ta làm phần lớn công việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dù sao, cảm ơn anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cảm ơn ta. Hãy cảm ơn những người đã kéo họ ra khỏi đống gạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka nhìn về phía di ảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không nghĩ chuyện này lại xảy ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không ai nghĩ thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hokage-sama luôn có mặt ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó mới là điều đáng sợ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con người có thể quen với việc một ai đó luôn hiện diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quen đến mức quên mất rằng người ấy cũng sẽ chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka cúi chào rồi trở về hàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh di ảnh, những bó hoa trắng ngày càng nhiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước lên khi đến lượt mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đặt xuống một bó hoa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không nói lời cầu nguyện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không hứa sẽ báo thù."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không hứa sẽ trở nên mạnh mẽ hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chỉ đứng đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rất lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuối cùng, Ren cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần này ngài trốn ký báo cáo thật rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng hắn nhỏ đến mức gần như bị tiếng mưa nuốt mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đồ khốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi hắn quay đi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Những người muốn kế thừa ngọn lửa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai ngày sau tang lễ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cuộc họp kín được tổ chức trong tòa nhà hành chính tạm thời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai vị cố vấn Homura Mitokado và Koharu Utatane có mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shimura Danzō ngồi ở góc phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai có vẻ hài lòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Jiraiya là lựa chọn phù hợp, — Homura nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu tìm được ông ấy, — Koharu đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ninja phụ trách liên lạc trình báo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội tìm kiếm đã nhận chỉ thị. Hiện chưa có xác nhận về việc Jiraiya-sama chấp nhận chức vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō chống tay lên gậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một ngôi làng không thể chờ mãi một kẻ thích đi lang thang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Koharu nhìn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta đang xử lý vấn đề kế nhiệm. Không phải tranh cãi về sở thích cá nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sở thích cá nhân của một người có thể trở thành điểm yếu của cả làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Homura thở dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây không phải lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng trong đầu ông, những phép tính đã bắt đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Orochimaru còn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các đơn vị chiến đấu bị tổn thất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quyền lực đang phân tán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và những ninja trung thành với Hokage quá cố sẽ sớm phải quyết định mình trung thành với điều gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một con người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hay một thể chế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Câu trả lời sẽ quyết định ai đáng được sử dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và ai cần bị loại bỏ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng thời điểm đó, tại phòng chỉ huy Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng đứng trước một tấm bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bàn là những báo cáo mang dấu niêm phong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha và ba đội trưởng phân bộ đang chờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi ở cuối bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đến với tư cách người cung cấp lời khai về cuộc xâm lược, không phải chỉ huy tác chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồ, — Ưng gọi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo về diễn biến tại Tứ Tử Viêm Trận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn trình bày những gì mình tận mắt chứng kiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Orochimaru."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai nhân vật có hình dạng Hokage Đệ Nhất và Đệ Nhị."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người bị bỏng gần kết giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc rút lực lượng sang khu dân cư phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thời điểm Đệ Tam sử dụng một thuật phong ấn không xác định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không suy đoán quá mức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không thêm chi tiết mà bản thân không biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng nghe xong mới hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có nhận ra thuật cuối cùng của Hokage-sama không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dấu hiệu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chakra thay đổi bất thường. Orochimaru tỏ ra hoảng sợ. Hokage-sama kết ấn và có dấu hiệu suy kiệt rất nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn gì nữa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren im lặng một chút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài ấy biết mình sẽ chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn phòng lặng đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó là quan sát hay suy đoán?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Suy đoán của tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ghi rõ như vậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thư ký lập tức viết xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đội trưởng khác lên tiếng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại sao ngươi không tìm cách can thiệp lần cuối?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quay sang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì Tứ Tử Viêm Trận vẫn còn hoạt động."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể đồng loạt tấn công bốn điểm duy trì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng có lớp bảo hộ riêng. Tấn công mái nhà có nguy cơ ảnh hưởng đến Hokage-sama. Chúng tôi không đủ khả năng phá kết giới trong thời gian cần thiết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng ngươi chưa thử mọi phương án."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn người đối diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Câu trả lời khiến đối phương hơi khựng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta không thử mọi phương án, — Ren tiếp tục. — Ta đánh giá những phương án có thể thực hiện với lực lượng, thời gian và thông tin lúc đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đặt tay lên mép bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu ngươi có phương án khả thi hơn, hãy ghi vào báo cáo đánh giá sau tác chiến. Ta sẵn sàng chịu trách nhiệm về quyết định của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng cắt ngang:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai nói thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng khép hồ sơ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cuộc họp tạm dừng. Những đơn vị chưa có nhiệm vụ trực tiếp chuyển sang chế độ phòng thủ tăng cường. Hồ, ở lại."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi cánh cửa đóng lại, Ưng lấy ra một tập tài liệu khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta nghe nói bác sĩ cấm ngươi chiến đấu bảy ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có tuân thủ không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang ngồi đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Điều đó không trả lời câu hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ tuân thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Ta không có ý định để một đội trưởng kỳ cựu chết vì cố chứng minh mình vẫn hữu dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không phản bác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng đặt tập tài liệu trước mặt hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta có vấn đề khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên trang đầu là một danh sách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tiêu đề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ có mật danh, số hiệu nhiệm vụ và thời điểm báo cáo cuối cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vài dòng được đánh dấu màu đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người mất tích?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong cuộc xâm lược?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một phần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng chỉ vào ba cái tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Những người này biến mất trước cuộc tấn công. Không có lệnh điều động phù hợp. Không có xác nhận thương vong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đọc kỹ hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại sao báo cho tôi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một trong những người mất tích từng tham gia xử lý vật chứng thuộc hồ sơ Bạch Hạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không ngẩng đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng các ngón tay hắn ngừng chuyển trang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồ sơ đó vẫn do Cục Tình báo phụ trách."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy đây là thông báo phối hợp?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa. Đây là yêu cầu rà soát giới hạn. Ngươi chỉ xác nhận những chi tiết đã biết từ hồ sơ cũ và chuyển lại kết quả. Không được tự mở điều tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn Ưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người muốn giấu chuyện gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta chưa có bằng chứng để kết luận điều đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hiểu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng đẩy thêm một tờ giấy qua bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và còn một việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên giấy là bản sao danh sách cán bộ Ám Bộ được yêu cầu xác nhận tình trạng sau cuộc xâm lược."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn thấy tên mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurose Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh là Vũ, Thạch và Miêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người yêu cầu kiểm tra riêng đội Hồ? — hắn hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có một yêu cầu bổ sung ngoài luồng báo cáo thường lệ. Nguồn chưa xác minh được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gấp tờ giấy lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy tôi có cần lo lắng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi đã làm Ám Bộ bao nhiêu năm rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ lâu để biết khi cấp trên hỏi câu đó, câu trả lời thường là có."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy ngươi không cần ta giải thích."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Có những con mắt không cần ánh sáng",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Đêm xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khu dân cư phía đông Konoha đã bắt đầu có điện trở lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vài cửa hàng mở cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trẻ con vẫn chơi đùa dưới đường, dù cha mẹ liên tục gọi chúng về sớm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mái một căn nhà cách nơi Ren ở hai con phố, một bóng đen đang quan sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt nạ trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có hoa văn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đó cầm một cuộn giấy nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong chỉ có bốn dòng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurose Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba mươi tư tuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng đội Hồ, Ám Bộ chính quy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưu tiên theo dõi: Trung bình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giọng nói vang lên sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tình hình?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đối tượng trở về lúc mười chín giờ mười hai phút. Không phát hiện tiếp xúc bất thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đồng đội?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa có dấu hiệu tụ tập ngoài nhiệm vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiếp tục."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai bóng người biến mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không tiếng động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không dấu vết."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đang ngồi trước một chiếc bàn thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bàn có một bát mì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đã nguội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một chai rượu chưa mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và chiếc mặt nạ cáo đang được sửa bằng một bộ dụng cụ nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn cẩn thận ép hai mép vết nứt lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keo kết dính đã khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thử kéo nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vẫn chắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đặt mặt nạ lên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cầm bát mì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ăn một miếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhăn mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Như cứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vẫn ăn tiếp."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng gõ cửa vang lên lúc gần chín giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt đũa xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vào đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ bước vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không mặc trang phục Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô mặc một chiếc áo khoác tối màu, tóc buộc gọn phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên tay có một túi giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta có nhớ mình gọi đồ ăn đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi mang thuốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang trực bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Miêu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy sao ngươi không ngủ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đặt túi thuốc lên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi có chuyện cần báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn cô một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi chỉ chiếc ghế đối diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ngồi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có một người đã hỏi về đội chúng ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không rõ danh tính."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỏi qua kênh nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một nhân viên lưu trữ tiếp nhận yêu cầu đối chiếu hồ sơ nhiệm vụ. Người đó dùng giấy phép đọc tài liệu nội bộ, nhưng yêu cầu không có mã công tác tương ứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt đũa xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi lấy thông tin ở đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người lưu trữ báo cho bộ phận kiểm soát tài liệu. Tôi được yêu cầu đối chiếu danh sách đội Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Đừng tự truy ngược người đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ hơi bất ngờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài không muốn biết là ai sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Muốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy tại sao..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì ta không muốn ngươi chết chỉ để thỏa mãn trí tò mò của ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tiếp tục:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Những người có thể truy cập hồ sơ nhân sự Ám Bộ không nhiều. Một yêu cầu không có mã công tác chưa đủ để kết luận là âm mưu, nhưng đủ để bộ phận kiểm soát kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hiểu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo theo kênh chính thức. Không nói với Thạch và Miêu những gì họ chưa cần biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lúc sau, cô nhìn chiếc mặt nạ trên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài sửa được rồi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tạm thời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trông vẫn xấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nói thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta biết. Đó là lý do ta chưa từng thích ngươi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ mỉm cười rất nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi nụ cười biến mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi vẫn nghĩ về ngày hôm đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu chúng ta ở lại..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng nếu có cách nào..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng Ren trở nên nghiêm khắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô ngẩng đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có ba loại sai lầm mà ninja thường mắc phải sau một nhiệm vụ thất bại, — hắn nói. — Thứ nhất, cho rằng mọi chuyện đều do mình gây ra. Thứ hai, cho rằng nếu làm lại thì chắc chắn mình sẽ cứu được tất cả."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn thứ ba?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dùng hai suy nghĩ đầu tiên làm lý do để tự sát ở nhiệm vụ tiếp theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mưa bắt đầu rơi ngoài hiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ cảm thấy mình đã bỏ lại Hokage-sama."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn chiếc mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng vậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong suốt nhiều năm làm việc chung, cô hiếm khi nghe Ren thừa nhận những điều như thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn tiếp tục:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta không biết liệu chúng ta có thể làm khác đi hay không. Có thể có. Có thể không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đẩy chai rượu chưa mở sang một bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng ta biết một chuyện. Khi nhận lệnh đi bảo vệ khu dân cư, chúng ta đã cứu được người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Những người đó không phải những con số dùng để an ủi chúng ta. Họ vẫn đang sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ im lặng rất lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi cô nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài đúng là không biết an ủi người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đang cố đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tệ lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy lần sau tìm Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi thà nghe ngài mắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khẩu vị tệ thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, Vũ bật cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng cười ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đủ để căn phòng bớt lạnh."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Chiếc ghế trống",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ở sâu bên dưới Konoha, Shimura Danzō đọc bản báo cáo mới nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thuộc hạ quỳ trước mặt ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kurose Ren đã nhận nhiệm vụ rà soát giới hạn từ chỉ huy Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō ngẩng đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Về vấn đề gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một nhóm nhân sự mất tích. Có dấu vết liên quan đến hồ sơ cũ do Cục Tình báo quản lý."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồ sơ nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa có quyền xác nhận, thưa ngài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō nhìn người thuộc hạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không giận dữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sự im lặng ấy khiến đối phương cúi đầu thấp hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi có thể tiếp tục thu thập..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō đặt tài liệu xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng để một cuộc kiểm tra nhân sự biến thành cuộc xung đột giữa các đơn vị."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn Ren?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn đang bị hạn chế nhiệm vụ chiến đấu. Chưa có hành động bất thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō khép mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đã chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những người từng phục vụ dưới quyền Hiruzen sẽ cần một trật tự mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một số có thể được thu phục."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một số sẽ chống đối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và một số, nếu bị ép quá sớm, sẽ biến thành vấn đề không đáng có."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiếp tục quan sát, — ông nói. — Không tiếp xúc. Không can thiệp vào nhiệm vụ của hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng, Danzō-sama."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thuộc hạ rời đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō ngồi một mình trong bóng tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhớ Sarutobi Hiruzen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải người anh hùng trên tượng đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải vị Hokage được dân làng yêu mến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mà là cậu thiếu niên từng đứng cạnh mình trước mặt Tobirama Senju."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngày đó, họ đều muốn trở thành người bảo vệ Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ khác nhau ở cách thực hiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hiruzen..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō nhìn chiếc ghế trống đối diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đến cuối cùng, ngươi vẫn để lại cho ta một đống rắc rối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giống như rất nhiều năm trước."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "order": 6,
+      "heading": "VI. Món nợ chưa trả",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gần nửa đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đã rời đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vẫn chưa ngủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn ngồi bên cửa sổ, nhìn xuống con đường vắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong tay là một tờ giấy cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giấy đã ngả vàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là một phiếu đề nghị cấp kinh phí sửa chữa vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đề nghị: Kurose Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đơn vị: Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lý do: Tantō bị hư hại trong nhiệm vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Số tiền đề nghị không lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cuối trang có một dòng chữ viết tay:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đồng ý thanh toán một nửa. Nửa còn lại trừ vào tiền thưởng vì tự ý phá hủy mục tiêu cần thu giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên dưới là chữ ký."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sarutobi Hiruzen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn dòng chữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhớ ngày ấy mình đã tức giận đến mức nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn còn nhớ mình đã tranh cãi suốt nửa giờ để đòi đủ tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen cuối cùng cũng chịu thua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng không sửa quyết định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chỉ nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren, nếu ta trả toàn bộ, tháng sau ngươi lại đập hỏng thêm một thanh nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi ấy hắn đã đáp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vậy ngài nên tăng ngân sách Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cái kiểu cười làm người khác chỉ muốn ném một thứ gì đó vào ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gấp tờ giấy lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đặt nó vào ngăn kéo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi lấy ra một cuốn sổ nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bìa đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn mở trang đầu tiên còn trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Viết:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngày thứ ba sau tang lễ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội Hồ: Bốn người còn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hokage Đệ Tam: Hy sinh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngòi bút dừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn những chữ vừa viết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đã ghi chép thương vong rất nhiều năm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thường thì ở cuối trang sẽ có một dòng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhiệm vụ hoàn thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hoặc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhiệm vụ thất bại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng lần này, hắn không biết nên viết gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuộc xâm lược đã bị đẩy lùi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Làng vẫn còn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đồng đội hắn vẫn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vậy là thắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phải không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi suy nghĩ rất lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuối cùng, hắn viết thêm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngày mai tiếp tục làm việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đóng sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tắt đèn."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên một mái nhà không xa, hai ninja trực gác thay ca."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người trẻ hỏi người lớn tuổi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh nghĩ làng sẽ ổn chứ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia nhìn về phía tượng đá Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn khuôn mặt lặng im dưới ánh trăng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy chúng ta làm gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người lớn tuổi kiểm tra lại túi vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Canh gác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ vậy thôi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ vậy thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới kia, trong một ngôi nhà nhỏ, Kurose Ren cuối cùng cũng chìm vào giấc ngủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không biết có người đang quan sát mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không biết bộ chỉ huy đang kiểm tra những hồ sơ thất lạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cũng không biết những quyết định chính trị sau cái chết của Hiruzen sẽ ảnh hưởng đến tương lai của đội Hồ như thế nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng điều đó có thể chờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm nay, làng Lá vẫn còn những người đứng gác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và đôi khi, đó là tất cả những gì cần thiết để một ngôi làng được ngủ yên."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 15 — Những con quạ sau tang lễ."
+}

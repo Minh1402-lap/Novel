@@ -1,0 +1,1519 @@
+{
+  "id": "ch-017",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 17,
+  "title": "Khi bóng tối khoác áo mây đỏ",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 5732,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Lệnh điều động",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ngày thứ bảy sau tang lễ, Kurose Ren trở lại phòng khám để xin một tờ giấy chứng nhận rằng mình chưa chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn phụ trách lật bệnh án của hắn. Bà đặt một ngón tay lên dòng cuối, nhìn người đàn ông đối diện rồi nhìn chiếc mặt nạ cáo nứt đang treo bên hông hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phổi còn đau khi chạy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tai trái?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe được bà mắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tức là vẫn nghe kém."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bà mắng nhỏ quá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà đóng bệnh án."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được phép làm nhiệm vụ quan sát và điều phối. Không giao chiến kéo dài, không sử dụng thuật cấp A, không leo lên mái nhà đang cháy. Nếu ho ra máu, quay lại ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bà có thể viết ngắn hơn không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã bỏ bớt phần “không cãi lời thầy thuốc”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh cửa, Thạch không giấu được nụ cười. Ren nhận tờ giấy, liếc hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi báo cáo tình trạng của ta sau lưng ta?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi báo cáo tình trạng của ngài trước mặt ngài. Ngài không nghe vì tai trái kém."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lũ y nhẫn thường hay được phép nói nhiều thế à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ với bệnh nhân khiến họ phải làm thêm giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gấp giấy. Nụ cười vụt tắt khi hắn ra hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cuối dãy, một bé gái đang kiễng chân xem bảng tên người được chuyển viện. Cô bé chừng tám tuổi, tay cầm chiếc băng trán méo mó. Không có người lớn đứng cạnh. Thạch nhận thấy ánh mắt hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ hỏi cô bé cần tìm ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước tiếp. Không phải vì hắn không quan tâm. Hắn biết có những câu trả lời mà một người đang đi nhận lệnh không nên hứa sẽ đem tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng chỉ huy của Ưng có thêm một chiếc bản đồ so với tuần trước. Trên bản đồ, những ghim đỏ chỉ các đoạn tường vừa được sửa, ghim vàng chỉ đường tiếp tế, ghim đen đánh dấu vị trí không được mở lại cho dân thường. Trong một góc, bốn chiếc cốc uống trà xếp chồng bên cạnh một chồng giấy dày đến nửa cánh tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng không mời hắn ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giấy y tế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt lên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng đọc kỹ, lâu hơn mức Ren thấy cần thiết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không giao chiến kéo dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết chữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng biết. Nên mới nhắc lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha đứng cạnh cửa, tay cầm bản ghi phân công. Vũ đã có mặt từ trước, áo giáp còn nguyên bụi đường. Cô gật đầu với Ren, không nói gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng kéo bản đồ phụ ra. Ba điểm xanh được khoanh trên tuyến dẫn từ cổng tây đến khu lưu trú của khách."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáng nay có một tin tình báo về hai người lạ đi vào Hỏa Quốc. Trang phục đặc biệt: áo choàng đen, hoa văn đỏ. Chưa xác định danh tính, năng lực hay mục tiêu. Nguồn tin đáng tin ở mức vừa. Đơn vị tuần tra đã tăng cảnh giác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làng bị xâm lược xong thì áo choàng đỏ cũng thành trọng án à? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trước đây ta có thể cười. Hiện giờ cổng làng thiếu người, văn phòng Hokage trống, và có một số kẻ ngoài kia biết điều đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha đưa Ren một tờ sơ đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhiệm vụ của đội Hồ là kiểm tra các lối thoát dân cư ở khu lưu trú, bảo đảm đường chuyển thương hoạt động. Không theo dõi mục tiêu nếu không có lệnh bổ sung. Đơn vị giám sát trực tiếp do chỉ huy an ninh bố trí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đọc dòng cuối: “Không tự ý liên hệ với hồ sơ số 19 hoặc BH-09.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn ngẩng đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câu này cũng có trong lệnh tuần tra?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ bản của ngươi, — Ưng đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vinh dự quá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta không biết hai việc có liên quan hay không. Ta không muốn ngươi nghĩ rằng chúng có."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cúi mắt trở lại tờ giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng giữ tờ giấy khám lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ sẽ có quyền rút ngươi khỏi hiện trường nếu thấy khó thở. Ta đã ký."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài đang giao quyền chỉ huy đội tôi cho đội phó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đang giữ ngươi sống để còn ký báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn Vũ. Cô không hề tỏ ra ngạc nhiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi biết trước?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đề nghị điều khoản đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phản bội trong nội bộ. Làng ta quả thật đang suy yếu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha ho khan. Ưng chỉ cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi làm việc."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Người đến khi ghế còn trống",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tại một quán trà ở rìa khu trung tâm, người phục vụ mang ra hai chén nước. Khách ngồi sát cửa sổ không chạm vào chén nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người đàn ông cao lớn, vai rộng, da xanh xám. Thanh kiếm dài quấn băng đặt bên cạnh ghế, trông như một món hàng quá lớn mà chủ quán không dám yêu cầu để bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người còn lại gầy hơn. Mái tóc đen, gương mặt bình tĩnh và đôi mắt đang nhìn con đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu nhìn thấy gì? — người cao lớn hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một làng đang chữa vết thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Những người canh gác cố làm như không có gì thay đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người cao lớn cười bằng khóe miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ làm cũng khá. Ta đã đi qua hai trạm, không ai hỏi đến thanh kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng không giữ lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì họ chưa quyết định ta là khách, hay là một vấn đề lớn hơn lực lượng ở trạm có thể xử lý."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phục vụ đến châm nước, tay hơi run. Gã cao lớn giữ thanh kiếm nằm yên, không nói một lời. Khi cô đi khỏi, hắn mới hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mục tiêu có ở trong làng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu không định vào thẳng chỗ đó?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Động tĩnh sẽ lớn. Cần xác nhận vị trí trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người cao lớn nhìn chiếc ghế trống thứ ba bên bàn lân cận. Nó vẫn đeo một dải vải trắng để tưởng niệm Hokage. Quán trà nào trong làng cũng có thứ tương tự, hoặc một bức ảnh cũ, hoặc nén hương cháy dở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một vị Kage chết, một Jinchūriki còn nhỏ. Kẻ giao nhiệm vụ này hẳn có khiếu chọn thời điểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông mắt đen ngước lên. Trong thoáng chốc, người kia thôi cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng nhắc đến mục tiêu ở đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được. Cậu đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài đường, một đội thợ mang gỗ đi qua. Một cậu bé đang chạy theo, hỏi liệu chiều nay người ta có sửa xong cầu thang lên nhà nó không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mắt đen nhìn cậu bé, rồi cúi xuống chén trà vẫn còn nguyên."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không thấy hai người ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn thấy thứ họ để lại phía sau: những người bất chợt quay đầu nhìn con phố vừa đi qua, và một quán trà có chủ quán lặng lẽ đóng nửa cửa giữa trưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở mái nhà đối diện, Miêu giơ hai ngón tay. Không phải tín hiệu báo địch. Chỉ là báo đã kiểm tra hai lối hẻm. Cô hạ người xuống cạnh thùng nước mưa, tay bị thương vẫn đeo băng nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đứng ở đầu phố, giả làm người kiểm kê gỗ. Thạch đi cùng nhóm cứu thương, khảo sát đường cáng qua ngã tư. Mỗi người có công việc riêng; không ai xúm vào một dấu hiệu chưa rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước vào quán trà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có khách gây phiền à? — hắn hỏi chủ quán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông đang lau cốc dừng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người lạ. Trả tiền đầy đủ. Không gây chuyện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy sao ông đóng cửa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta muốn nghỉ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt đồng xu xuống quầy, gọi nước. Hắn không hỏi thêm cho đến khi chủ quán tự nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta từng thấy áo choàng của họ trên một tờ cảnh báo của thương đoàn. Không nhớ rõ. Có thể nhầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông làm đúng khi báo trạm gần nhất chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giờ làm đi. Nói đúng những gì ông nhìn thấy. Không cần đoán họ là ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chủ quán gật đầu. Ren uống nước bằng tay phải, tay trái vẫn đặt gần túi áo. Khi ra khỏi cửa, hắn thấy Vũ ngẩng đầu khỏi tấm bảng kê."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gửi mô tả qua kênh trực, — hắn nói nhỏ. — Không tự bám đuôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ưng đã nhắc ba lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta thích nghe lại một quyết định đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ quan sát hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài có muốn nghỉ năm phút không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ khi ngươi định trả tiền trà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tín hiệu gương lóe lên trên mái xa. Nha gửi từ trạm phía đông: đội gác đã ghi nhận hai khách áo đen. Đơn vị an ninh tiếp nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ghi giờ. Hắn quay lại bản đồ sơ tán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở thời điểm ấy, hắn không biết một trong hai khách kia từng sống ở Konoha, và một trong hai người có thể khiến một jōnin ngã xuống trước khi kịp hét cầu cứu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chỉ biết phần việc của mình nằm ở con phố này. Nếu có đánh nhau, dân thường phải ra khỏi đây trước khi những người mạnh nhất làng bắt đầu chứng minh ai mạnh hơn."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Nước ở chân tường",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tin đầu tiên đến bằng một con chim đưa thư không mang giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ống chân nó bị gãy. Người nuôi chim ở trạm nhận ra ký hiệu khẩn ở vòng cổ, lập tức chuyển tín hiệu đến Nha. Từ đó đến Vũ chỉ mất ba lần phản quang giữa những mái ngói, nhưng mỗi lần phản quang là một lựa chọn: có gửi cho Ren một điều chưa xác minh hay chờ tin đầy đủ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ chọn gửi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người áo đen xuất hiện ở bờ kênh phía đông. Chưa rõ giao chiến. Yêu cầu dân thường tránh tuyến nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đọc dấu tay của cô. Hắn thổi còi ba nhịp. Thạch đáp từ ngã tư. Miêu biến khỏi mép mái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuyến phía nam còn thông? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có, — Vũ đáp. — Trừ cầu hẹp sau xưởng mộc. Chưa được kiểm định tải trọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dùng đường chợ. Đóng đường kênh. Ngươi báo lại cho đơn vị trực: ta di tản, không truy kích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ đã tập quy trình này nhiều năm, nhưng tập với hình nhân khác với việc kéo người sống khỏi một khu phố có quán ăn còn mở và nhà dân còn khóa cửa từ bên trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch bảo nhóm cứu thương biến những chiếc cáng trống thành rào chắn ngang ngã ba. Miêu dùng dòng nước từ bể công cộng cuốn bụi vôi thành một vệt trắng trên nền đường, chỉ lối về phía nam. Một bà cụ mắng họ vì không cho bà trở vào lấy hộp tiền. Miêu không tranh luận. Cô hỏi địa chỉ, ghi lại, đưa bà cho người dẫn đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiểu thương cố đẩy xe hàng ngược chiều người chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren giữ càng xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi cùng người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hàng tôi trị giá hai tháng tiền nhà!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy sống thêm hai tháng để đòi bồi thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài là ai mà đòi quyết?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người sẽ phải viết giấy bồi thường nếu xe ngươi bị đập nát. Làm ơn đừng khiến công việc của ta tệ hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông chửi một câu rồi buông xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía bờ kênh, một tiếng động trầm như cánh cổng sắt đóng dưới nước vọng đến. Mấy con chim sẻ bay tán loạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không chạy tới. Hắn nhìn những ô cửa trên tầng hai. Ba nhà vẫn có người. Một nhà có khói bếp. Hắn phân cho Thạch và hai chūnin kiểm tra từng cửa, gọi đủ số hộ khẩu trên sổ mới chuyển đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng động thứ hai là tiếng nước bị ép ngược dòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ tái mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chakra lớn. Nhiều hơn một người. Một nguồn lùi về phía bắc, hai nguồn áp tới từ phía đông. Không chắc khoảng cách."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cố cảm nhận sâu. Họ có thể phát hiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một con cá bằng nước bắn khỏi miệng cống cạnh xe hàng. Nó không có mắt, nhưng mang lực đập đủ xé cả nắp đá. Ren xoay ngang càng xe, ném nó về phía vách trống. Con cá nổ tung. Sóng nước cuốn hai người dân trượt ngã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đòn đi lạc. Hoặc một đòn thử."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không có quyền biết ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ, lùi cùng người dân. Thạch, đừng dùng thuật giữ đường ở đây; tìm người mắc kẹt. Miêu, lấp miệng cống bằng đất đá vụn, dùng tay và dây, không dùng Thủy Độn mạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu nhảy xuống đường, quấn dây vào tảng đá. Cánh tay cô còn đau, nhưng kéo vật nặng cùng hai người khác không vượt quá chỉ định của thầy thuốc. Thạch vừa chạy vừa quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài thì sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta giải thích với con cá rằng nó đi sai tuyến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rất buồn cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng nghĩ vậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giọng khác vang lên từ trên cao:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi đặt cả con phố dưới quyền mình à, Hồ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sarutobi Asuma đáp xuống mái cổng, cặp đao chakra nằm trong tay. Kurenai ở sau anh, ánh mắt đo khoảng cách từ con phố đến bờ kênh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chỉ vào vòng dây trắng trên nền đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi phụ trách lối dân chạy. Nếu các vị cần giao chiến, xin đừng đưa khách sang đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma nhìn vệt nước văng lên tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không hứa được. Có kẻ đang chuyển hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy cho tôi ba phút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai nhìn sang dãy nhà còn sáng đèn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai phút. Địch không đứng chờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren biết cô nói đúng. Hắn bảo Vũ ra tín hiệu đỏ với trạm xa. Ngay lúc ấy, một bóng đen lướt qua cây cầu. Không phải mục tiêu. Một con chó của đội tuần tra, lông ướt sũng, đang kéo lê dây buộc vào một túi dụng cụ rỗng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma và Kurenai đi theo hướng bờ kênh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quay đi, gõ cửa nhà cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— An ninh làng! Mở cửa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giọng trẻ con đáp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cha cháu bảo không mở cho người lạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cha cháu dạy rất đúng. Bảo cha cháu ra cửa nhìn băng trán và ba người mặc giáp đằng kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai trả lời. Ren nghe tiếng vật nặng rơi. Hắn thử nắm cửa: khóa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đã chạy lại. Cô nhìn khe cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người trong đó. Ba. Một nằm sát bếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dùng một thanh thép bẩy khóa. Ván cửa kêu răng rắc. Phổi phải nhói lên khi hắn đẩy vai. Thạch từ sau tới, gạt hắn ra, dùng dao mở chốt ở bản lề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong nhà, người cha nằm co bên bếp vì đau tim; người mẹ đang giữ con trai tránh khỏi một chậu nước sôi đổ. Thạch quỳ xuống khám mạch. Ren bế đứa trẻ, bảo người mẹ đi trước. Chú bé nắm chặt cổ áo hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ có vào đây không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa. Nếu có, chúng ta đã ra khỏi đây rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không hứa rằng không ai sẽ chết. Trẻ con đủ thông minh để nhận ra người lớn nói dối khi sợ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở bờ kênh, Itachi đứng trước ba jōnin Konoha. Kisame nhấc Samehada lên vai, nước từ lưỡi kiếm quấn băng nhỏ xuống từng giọt. Asuma hít một hơi, đổi vị trí để chắn nửa thân Kurenai. Kakashi vừa đến, băng trán kéo lên để lộ Sharingan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai trong bốn người có thể thấy một con phố đang được di tản ở phía sau bức tường. Nhưng tất cả đều hiểu nếu trận đánh vượt khỏi bờ kênh, con phố ấy sẽ nhận đòn trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làng các ngươi đón khách lúc nào cũng đông đủ vậy sao? — Kisame hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đám khách vác kiếm vào giờ người ta đi làm thường được chăm sóc đặc biệt, — Asuma đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai không rời mắt khỏi người đàn ông tóc đen. Ảo thuật của cô vừa bị trả ngược nhanh đến mức cơ thể vẫn còn phản ứng. Kakashi nói rất thấp, chỉ đủ cho hai đồng đội nghe:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không nhìn vào mắt hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không giải thích dài. Trong chiến đấu, một câu ngắn đúng lúc đáng giá hơn cả bản báo cáo mười trang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi không nhìn những người phía sau tường. Hắn nhận ra tiếng còi xa, nhịp sơ tán, vị trí rào chắn. Konoha vẫn biết cách làm công việc của một ngôi làng có chiến tranh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame bước tới một bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới chân hắn, nước bỗng đổi màu vì đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu, ở cách đó hai con phố, đang dồn bùn và đá vụn vào miệng cống. Dòng chảy mất lối thoát. Kisame liếc xuống, nhận ra hướng nước bị đổi bằng một biện pháp thô vụng. Hắn cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người bịt ống thoát cho ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng đuổi theo, — Itachi nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame hạ vai. Ánh mắt hắn đi từ Kakashi sang Asuma, rồi đến đường mái ở phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta chưa đuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ánh nước sáng lóe trên mặt kênh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi vừa mở miệng cảnh báo thì khoảng cách giữa anh và Itachi đã biến thành một thứ khác: thời gian bị kéo dài đến bất tận trong đôi mắt đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma thấy Kakashi khựng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai lập tức bọc sườn, giữ khoảng trống giữa đồng đội và Kisame. Cô không biết Kakashi đang nhìn thấy gì. Điều cô biết là cơ thể anh sẽ ngã nếu không có ai giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên kia bức tường, Ren nghe thấy một tiếng va nhỏ. Không phải tiếng thắng trận. Tiếng một người được đỡ trước khi đầu chạm đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đặt đứa trẻ xuống bên nhóm dẫn đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ, toàn bộ dân đã ra chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai mươi tám trong danh sách ba mươi. Hai người là thợ xây làm ở cổng tây. Đã xác nhận. Không còn ai trong nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuyển người bệnh đi. Ta khóa cửa bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài không được tham chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta định khóa cửa, không định xin họ ký hiệp ước hòa bình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ biết Ren đang nói thật. Cô cũng biết hắn sẽ không đứng yên nếu cánh cửa ấy bị phá."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Ba mươi bước",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cửa bắc không phải một cánh cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nó là lối mở rộng bốn bước chân giữa hai dãy nhà, vừa đủ cho xe chở củi đi qua. Ren đặt hai thùng nước rỗng ở giữa, căng một sợi dây có gắn chuông về phía mái thấp. Một cái bẫy trẻ con; một chūnin vội vàng cũng sẽ nhìn ra. Nó chỉ cần báo cho hắn biết khi có người lướt qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu tới bên cạnh, ống tay áo ướt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cống đã nghẹt. Nước sẽ dồn lên đường bên kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Độ cao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đến đầu gối nếu họ dùng thêm một thuật lớn. Tôi không giữ được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần giữ. Mở nắp cống ở lối chợ sau khi dân rời khỏi đó. Cho nước đi qua chỗ không có người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu cau mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Như thế khác gì giúp địch thoát?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường trống, nhà không trống. Ta cứu nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô nhìn hắn hai nhịp rồi chạy đi. Ren không giải thích thêm. Đội Hồ đã học từ lâu rằng trận chiến gần khu dân cư có hai bản đồ: nơi ninja có thể đứng, và nơi mọi người khác có thể chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sợi dây chuông rung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hạ thấp người. Một bóng nước ào qua lối mở, đập vào thùng gỗ khiến ván vỡ tung. Trong làn nước có những mảnh kim loại nhỏ, sắc như lưỡi câu. Hắn dựng tường đất thấp, vừa đủ che chân. Kim loại cắm vào mặt tường. Nếu hắn dựng cao hơn, dòng nước sẽ dâng ngược vào cửa sổ nhà bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thân hình đồ sộ đáp xuống ngoài mép tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Áo choàng đen. Mây đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi kiếm quấn băng như một con thú vừa tỉnh ngủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame không bước hẳn vào con phố. Hắn nhìn bờ tường đất, sợi dây chuông, những dấu chân đang rời về phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi là kẻ khóa đường nước?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe giọng hắn hơi lệch về tai phải. Tai trái vẫn có tiếng ù khó chịu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta chỉ là thợ sửa cống. Có hóa đơn đây, nếu ngươi muốn thanh toán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có vị thợ nào sửa bằng nhẫn thuật cấp jōnin?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ở Konoha, mọi thứ đều đắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không nhìn vào chiếc kiếm quá lâu. Hắn thấy các mảnh nước quanh lưỡi kiếm chuyển động theo chakra, và nghĩ đến việc một đòn trực diện sẽ lấy đi sức lực mình đang thiếu. Một bên phải giữ lối mở; bên kia có thể phá lối mở bất cứ lúc nào. Không phải cuộc đấu ngang sức."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khách của ngươi ở đâu? — Kisame hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không đáp. Đó là câu hỏi để dò xem hắn biết đến đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame giơ Samehada lên. Ren ném hai phi tiêu về phía đất dưới chân hắn; dây mảnh phía sau kéo rời một phiến gỗ có buộc bột vôi. Bột tung lên giữa hai người. Kisame chém một nhát ngang qua màn trắng. Vôi bị nước ép thành bùn, rơi xuống, nhưng Ren đã không ở vị trí ban đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn xuất hiện trên mái thấp bên phải, dùng Thổ Độn tách ba viên ngói khỏi hàng mái, bắn chúng vào bàn tay đang giữ kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame gạt dễ dàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trò con nít."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Trẻ con đang ra khỏi đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nói câu ấy để giữ ánh mắt đối phương thêm một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía tây, Thạch cùng hai chūnin khiêng người cha đau tim qua ngã tư. Người mẹ đếm bước bên cáng, không dám quay đầu. Nếu Kisame nghiêng người, hắn sẽ thấy họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hất một lưỡi gió mỏng vào cột gỗ bên trái. Cột gãy, mái hiên đổ chắn góc nhìn. Vết cắt nông, thuật nhẹ. Hắn có thể chịu được. Phổi phải vẫn thắt lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame nhìn mái hiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi cẩn thận hơn người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi cũng chưa giết ta. Ta nên cảm ơn chứ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đồng đội bảo ta không làm ồn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy ngươi thất bại rồi. Cả khu phố đều biết nhà ngươi dùng nước dơ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame vung kiếm lên. Một khối nước hình cá mập hiện ra, lớn hơn miệng lối mở. Ren tính khoảng cách: từ đây đến đầu đường chợ ba mươi bước. Miêu phải mất mười bước để mở nắp cống. Nếu đòn này đánh thẳng, nước ngập cả dãy nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không thể thắng nó bằng tường đất. Cũng không được dùng Liên Không Nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cắm tantō xuống mái, giật hai cuộn dây đã đặt từ trước. Tấm bạt của xưởng mộc đổ xuống, phủ vào luồng nước. Chỉ một thoáng. Dưới bạt, các cọc sắt giữ giàn giáo cản góc tạo hình của thuật, khiến đầu cá mập lệch lên trên một đoạn. Cả mái xưởng vỡ tung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bị sóng va vào tường. Không khí biến khỏi phổi. Hắn trượt xuống, vai đập mạnh vào máng nước. Từ phía chợ, tiếng nắp cống bật lên, nước rút ào xuống đường thoát đã bỏ trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu làm kịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame đứng giữa khoảng mái đổ, áo choàng rách một đường nhỏ ở tay. Hắn quan sát những cọc sắt bị nước bẻ cong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không định chặn đòn. Chỉ đổi hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bám vào mép tường đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi nhận ra hơi chậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thực ra Kisame đã nhận ra từ đầu. Hắn không thèm đổi thuật vì tưởng lực đủ nghiền cả vật cản. Ren đã cược vào một sai lầm nhỏ của kẻ mạnh hơn. Thứ may mắn không nên đem dùng lần thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi kiếm lớn hạ xuống. Ren cảm thấy một luồng chakra bị kéo khỏi lớp Phong đang bọc tantō. Hắn buông cấp thuật, lùi khỏi tầm chém. Cổ tay tê dại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kiếm hút chakra, — hắn nói, vừa đủ để một con chim đưa thư đậu trên mái sau nghe tín hiệu giọng của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con chim vụt bay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame liếc theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi gửi tin khi ta ở ngay đây?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu chết, ít ra người viết báo cáo sẽ có thông tin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi thú vị hơn mấy kẻ đứng cổng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng nổ khô vang lên từ phía bờ kênh. Không phải nước. Một người vừa phá vỡ khoảng cách bằng tốc độ quá lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame ngẩng đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xem ra đồng đội ta xong việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe chuông từ trạm phía đông: hai nhịp ngắn, một nhịp dài. Tín hiệu tiếp viện đã tới. Hắn giữ tantō thấp, không đuổi theo khi Kisame xoay người về phía kênh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thợ sửa cống, — Kisame nói. — Tên gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn gã qua lớp bụi gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hóa đơn ghi Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame cười lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta sẽ nhớ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi hắn biến mất qua dãy mái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng yên cho đến khi không còn cảm thấy nước chuyển động dưới chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn mới cúi xuống, ho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu bắn lên ngón tay. Không nhiều. Hắn ghét việc phải đếm số giọt."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Người không còn đứng được",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Maito Guy đến như một cú đá thẳng vào nhịp trận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame vừa quay lại bờ kênh đã phải xoay Samehada đỡ một đòn không mang chakra theo cách lưỡi kiếm của hắn ưa thích. Cây cầu rung. Guy đáp xuống trước Kakashi, nụ cười trên mặt chẳng ăn nhập với ánh mắt nhìn đồng đội đang bất tỉnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỗ này để ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma không tranh quyền. Anh đỡ Kakashi cùng Kurenai lui khỏi mép nước. Hai kẻ áo mây đỏ trao đổi một cái nhìn. Không ai trong số họ muốn biến một cuộc do thám thành chiến tranh toàn diện trong lòng làng Lá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi là người ra quyết định."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisame vẫn còn nhìn hướng Ren đứng, nhưng không cãi. Hai bóng áo đen tách khỏi đường kênh. Guy đuổi được một quãng, rồi dừng lại khi thấy Asuma đang giữ Kakashi khỏi trượt khỏi vai. Một cuộc truy bắt thiếu người chăm sóc thương binh cũng có thể là cái bẫy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren trở lại ngã tư sau năm phút. Vũ đứng ở đó, mặt lạnh như tấm kính mùa đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài ho ra máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ có một ít."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài đã đánh với kẻ địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn định làm ngập nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết. Tôi đã thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Câu cuối làm hắn im lặng. Vũ đỡ cánh tay hắn, không cần hỏi. Bên kia đường, Thạch đang hướng dẫn người bệnh thở đều; Miêu buộc lại cánh tay, cố làm như không đau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma bước đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một tên đã bị ngươi giữ lại?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một phút, có lẽ hai. Tôi không có đồng hồ trong lúc bị nước tạt vào mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn mang kiếm quấn băng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hút chakra khi tiếp xúc. Sử dụng Thủy Độn quy mô lớn. Áo đen mây đỏ. Hắn biết đánh, cũng biết khi nào nên ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma nhìn về phía con đường đã thoát nạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường dân cư?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã kiểm hai lượt. Một bệnh nhân chuyển đến bệnh viện. Không có thương vong dân thường tại tuyến của đội Hồ. Ba mái nhà hỏng, một đoạn cống cần thay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi sắp phải viết báo cáo dài đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câu an ủi tệ nhất hôm nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy xuất hiện sau Asuma. Anh quan sát Ren, rồi nhìn vị trí Thạch giữ người bệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kakashi cần bác sĩ chuyên về tổn thương tinh thần do ảo thuật. Chúng tôi đang đưa cậu ấy về. Đội ngươi giữ được lối chuyển thương?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ được. Đi qua chợ, tránh đường kênh. Thạch dẫn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy gật đầu. Một cái gật đầu của người vừa nhận được thứ mình cần, không thêm lời khen cho đẹp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn Kakashi được Asuma dìu đi. Người đàn ông với con mắt Sharingan có thể theo dõi đòn của rất nhiều kẻ địch mà vẫn ngã xuống không kịp trở tay. Đó là lời nhắc đủ rõ về giới hạn của bất cứ ai trong ngày hôm nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người tóc đen là ai? — hắn hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma cân nhắc trong một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thông tin đang được chỉ huy xác nhận. Ngươi sẽ được biết phần cần thiết trong buổi báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không ép. Câu trả lời còn khó chịu hơn một lời từ chối thẳng, nhưng đúng thẩm quyền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ áp ngón tay lên cổ tay hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mạch nhanh. Ngài về bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta còn báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi viết phần sự kiện. Ngài ký sau khi bác sĩ xác nhận ngài còn khả năng cầm bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tàn bạo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi học từ cấp trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren để cô dìu đi. Khi họ ngang qua quán trà, chủ quán đã mở cửa. Ông đang dùng khăn lau nước trên sàn, chậm rãi và kiên nhẫn, như thể cả làng sẽ hồi phục nếu ai cũng lau hết phần nước ở trước nhà mình."
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "order": 6,
+      "heading": "VI. Hai thứ chưa được phép kết luận",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Buổi tối, Ren được chuyển từ phòng khám về phòng làm việc vì bác sĩ nói hắn cần nghỉ, còn Ren nói ngồi đâu cũng là ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thỏa hiệp của họ là hắn ngồi ở phòng khám cho đến khi Thạch mang báo cáo đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tờ thứ nhất ghi: địch danh khả nghi Uchiha Itachi, thành viên tổ chức Akatsuki. Thông tin cấp an ninh, không phát rộng. Người đi cùng chưa được xác nhận bằng hồ sơ tại chỗ. Mục tiêu có thể liên quan đến Naruto Uzumaki, nhưng chưa được phép biến phỏng đoán thành kết luận trong biên bản hiện trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đọc hai lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Uchiha, — hắn nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài biết gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết cái tên. Biết nó không cho phép ta suy ra chuyện đã xảy ra nhiều năm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tờ thứ hai là kết quả bàn giao hồ sơ số 19 cho bộ phận phong ấn chuyên trách. Chỉ có một dòng mới: dấu thuật thức cần đối chiếu, chưa có kết luận. Ưng gửi kèm chỉ thị giữ hai cuộc điều tra tách biệt. Ren gần như thấy được nét mặt của ông khi viết nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng nghĩ vậy, — hắn nói, đẩy tờ giấy trở lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch cất hồ sơ đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người hỏi ngài có thể quay lại tuần tra ngày mai không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nha. Tôi đã trả lời thay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi trả lời thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rằng ngài sẽ được trả về sau khi chịu nằm yên đủ một đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các ngươi đang tập đảo chính bằng phương pháp y tế à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu thành công, làng sẽ đỡ tốn tiền thuốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu đứng ở cửa, cánh tay vừa thay băng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mái xưởng mộc đòi bồi thường. Ông chủ nói đội trưởng làm hỏng toàn bộ lô gỗ mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhắm mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bảo ông ấy gửi đơn qua ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn con cống?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gửi qua ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xe của người bán hàng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Qua ta luôn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu vui vẻ ghi vào sổ. Ren mở một mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có vẻ rất thích công việc này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài từng bảo ai gây thiệt hại thì người đó viết báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đúng là một chỉ huy khốn nạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng, — ba người đồng thanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn im lặng một lúc rồi bật cười. Tiếng cười kéo theo cơn đau ở ngực. Hắn đặt bàn tay lên sườn, chờ nó qua đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ không cười nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn hỏi tên ngài?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỏi một cách rất lịch sự, trước khi định chém ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài nói gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô nhìn chiếc mặt nạ nứt trên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy giờ có kẻ ngoài làng biết mật danh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cũng có thể ngày mai hắn quên. Đừng lấy nỗi sợ làm thành sự thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ gấp bản báo cáo. Cô không nói rằng kẻ như vậy ít khi quên điều khiến hắn chú ý."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài hành lang, người ta đang đẩy cáng của Kakashi qua khu điều trị chuyên sâu. Guy đi bên cạnh, bước chậm hơn hẳn lúc chiến đấu. Không có lời hô hào nào về tuổi trẻ. Chỉ có tiếng bánh xe lăn qua mối nối trên sàn gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn ra cửa một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở làng Lá, chiến thắng hôm nay được tính bằng những người dân kịp đi khỏi con phố ngập nước. Còn thất bại nằm trong một căn phòng mà người mạnh như Kakashi vẫn chưa mở mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hai đều là thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến khuya, Nha mang tới một lệnh mới của hội đồng điều hành lâm thời. Một cuộc tìm kiếm đang được chuẩn bị để đưa một người có thể trở thành Hokage trở về. Tên bà được ghi rõ trên giấy: Senju Tsunade. Đội Hồ chưa được phân công tham gia đoàn đi tìm; họ được yêu cầu đánh giá an ninh các tuyến trở về và chờ lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đọc đến cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngày mai ta có được rời giường không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha nhìn chiếc ống nghe đặt cạnh hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỏi người đang cầm ống nghe ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn phụ trách đứng ở cửa, khoanh tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt lệnh xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta ghét nền dân chủ trong bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài, đêm phủ lên những mái nhà còn thơm mùi gỗ mới. Ở đâu đó rất xa, hai chiếc áo choàng đen mang mây đỏ đã ra khỏi tầm mắt lính gác. Chúng không mang đi đứa trẻ chúng tìm kiếm. Chúng cũng chưa rời bỏ mục tiêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khép cuốn sổ bìa đen, sau khi viết thêm một dòng dưới danh sách bốn người của đội Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hôm nay dân ở tuyến nam: đã ra hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chưa viết tên kẻ địch bên cạnh chữ “đã đánh bại”. Hắn không đánh bại Kisame. Hắn chỉ mua được một đoạn thời gian bằng ba mái nhà, một vết đau ở phổi và sự khéo léo của những người dưới quyền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đoạn thời gian ấy đủ cho người bệnh qua đường chợ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm nay, thế là đủ."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 17 — Khi bóng tối khoác áo mây đỏ."
+}
