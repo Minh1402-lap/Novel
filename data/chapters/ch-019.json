@@ -1,0 +1,1231 @@
+{
+  "id": "ch-019",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 19,
+  "title": "Máu dưới móng tay",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 5852,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Lệnh bắt sống",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ba ngày sau khi đưa Sasuke về làng, Kurose Ren được bác sĩ cho phép ra khỏi bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà không nói “khỏi bệnh”. Bà nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phổi phải không còn chảy máu mới. Anh có thể đi bộ, làm việc tại hiện trường nếu không phải người đánh đầu tiên. Không dùng thuật cấp A. Nếu đau ngực trở lại hoặc ho ra máu, người chỉ huy còn tỉnh táo nhất phải kéo anh về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn Thạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi nghe thấy không? Bà ấy nói “người chỉ huy còn tỉnh táo nhất”. Ta vẫn có cơ hội."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã ghi tên Vũ vào sổ y tế, — Thạch đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một hệ thống thiếu công bằng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bác sĩ ký. Bà giữ bút trong tay khi Ren định lấy tờ giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Những người đánh nhau nhiều năm có thói quen coi giới hạn là lời xúc phạm. Đây là mô phổi của anh. Nó không quan tâm anh thấy bị xúc phạm hay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ cố nhớ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh từng nói câu đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần này có người ghi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà không cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài sân, một đội Ám Bộ đang khiêng bao cát để xây lại tường tập. Ren đi ngang, nhìn một người trẻ phải dừng vì đau lưng nhưng vẫn cố mang. Hắn ra hiệu người ấy đặt bao xuống. Người trẻ nhìn mặt nạ cáo nứt đeo lệch bên hông hắn, lập tức nghe lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đội trưởng có thể bắt người khác tuân lệnh. Điều khó hơn là tự tuân một lời cảnh cáo ghi trên giấy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng đã đợi trong phòng tác chiến. Bên cạnh ông là Nha và một nữ chūnin của đội công trình, mặt tái đi vì thiếu ngủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai giờ sáng, tổ khảo sát đường tiếp tế bắc không trở về, — Ưng nói. — Họ gồm ba công nhân sửa cầu và một chūnin hộ tống. Tín hiệu cuối ở kho trữ gỗ bỏ hoang cạnh hẻm đá Kuro. Đến sáng, một người đưa tin tìm thấy xác chūnin dưới rãnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nữ chūnin đặt một túi vải niêm phong lên bàn. Bên trong là miếng thẻ nhận diện dính máu nâu sẫm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên anh ấy là Morita Jun, — cô nói. — Hai mươi sáu tuổi. Không phải “một chūnin” trong danh sách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng nhìn cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Morita Jun."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ghi tên vào trí nhớ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai thấy hiện trường?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuần tra ngoài làng, — Nha đáp. — Họ chưa vào kho. Có dây báo động quanh lối đá và dấu của ít nhất bốn người không thuộc tổ khảo sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thi thể?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nữ chūnin siết hai tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cổ bị rạch. Sau gáy có hai lỗ nhỏ. Túi thư đã bị lấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Túi thư chứa sơ đồ các đường đưa gỗ, lương thực và thương binh về làng. Một tờ giấy vô hại trong thời bình. Sau cuộc xâm lược, nó cho kẻ địch biết nơi nào tường đang hở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng kéo bản đồ ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhiệm vụ: cứu ba công nhân nếu còn sống, thu hồi sơ đồ và bắt ít nhất một kẻ có thể khai nơi nhận tin. Kẻ nào đe dọa tính mạng con tin, được phép hạ sát. Đội Hồ chịu trách nhiệm, có hai chūnin từ công trình hỗ trợ nhận diện địa hình nhưng không vào mũi xung kích. Vũ chỉ huy mũi vào. Ren chỉ huy vòng ngoài và điều phối. Giấy y tế của ngươi nằm trong hồ sơ lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn các lối lên kho. Phía nam là vách dựng. Phía bắc có đường kéo gỗ, rộng đủ hai xe. Bên dưới là rãnh thoát nước mùa lũ, khô phần lớn trong năm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội hình địch có biết chúng ta tới không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu họ từng làm ninja, — Ưng đáp, — họ sẽ mong chúng ta tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thêm một việc. Morita có gia đình?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nữ chūnin trả lời:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vợ. Con gái ba tuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng gấp nắp túi vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội tìm kiếm tử sĩ sẽ đưa anh ấy về. Các ngươi lấy người sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật đầu. Hẻm đá Kuro cách làng hơn nửa ngày đường khi phải vòng tránh tuyến vừa sạt lở. Đội xuất phát ngay giữa trưa, đến nơi lúc đêm xuống. Trên giấy, mục tiêu được xếp theo thứ tự. Ở hiện trường, thứ tự ấy thường bị máu làm nhòe."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Cái kho không chứa gỗ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kho nằm giữa hai sườn đá màu xám, mái thấp phủ rêu. Từ phía đường kéo, nó trông như một cái hộp gỗ lớn bỏ quên sau mùa mưa. Bên trong có bốn gian. Gian giữa đặt máy tời. Gian sau thông xuống rãnh thoát nước qua một cửa sập. Chỉ có một đường xe ra phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng cách kho một trăm hai mươi bước, dưới bụi gai đủ che áo choàng. Hắn không mang áo trắng ngà vào một đêm như thế. Giáp đen, khăn cổ, mặt nạ cáo nứt. Vết nứt được Thạch dán cố định để mảnh sứ không rơi vào mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta bảo sửa mặt nạ, — Vũ nói qua ống truyền âm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta bảo ngươi đi đúng đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang đi đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ở lối rãnh cùng Thạch. Miêu nằm trên cây bên sườn nam, quan sát qua những cành lá khô. Tay trái cô còn băng nhưng đã được phép vận động nhẹ; đêm nay cô mang cung ngắn, không dùng Thủy Độn mạnh. Hai chūnin công trình chờ sau Ren, nhiệm vụ là giữ đường cáng và đọc các bản vẽ nếu lấy được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tín hiệu từ Miêu: bốn nguồn chuyển động. Ba trong kho, một tuần quanh mái. Không thấy công nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không hỏi cô có chắc không. Ban đêm, cách phân biệt người bị trói với bao tải dưới sàn gỗ kém hơn bất cứ ai muốn thừa nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ, lối rãnh?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khô. Có bột trắng trên ba viên đá đầu. Tôi chưa chạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch cúi gần mặt đất. Hắn lấy một cành khô đưa vào vệt bột. Đầu cành đổi màu tím."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỗn hợp gây tê. Gió đêm sẽ đưa vào kho nếu ai đá nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe báo cáo, nhìn hướng gió. Một cái bẫy đặt để bắt người lao xuống rãnh, hoặc khiến chính đội cứu hộ làm con tin bất tỉnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đánh dấu. Đi vòng qua bờ cao, — hắn nói. — Không dùng Hỏa phù trong rãnh. Nếu có người bên dưới, họ sẽ hít khói trước địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mái, bóng tuần tra dừng lại. Người ấy tháo găng, đưa tay vào miệng huýt một tiếng rất ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng khác trả lời từ trong kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Địch đang canh bằng âm thanh. Ren ra hiệu Miêu giữ mũi tên. Giết lính gác ngay có thể khiến người trong kho chém con tin. Để hắn sống thêm một nhịp có thể khiến hắn bắn báo động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chọn nhịp thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu bắn một mũi tên nhỏ mang dây, không nhắm người. Dây quấn vào trục quay của máy tời lộ qua lỗ mái. Vũ giật đầu kia. Trục kêu một tiếng chói tai như gỗ hỏng. Lính gác quay về phía tiếng động, đủ lâu để Miêu trườn sát mép mái, đặt lưỡi dao ngang cổ hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Im, — cô nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn gồng vai. Miêu ấn dao vừa đủ cắt da. Một đường đỏ mảnh nổi lên. Hắn ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô trói khuỷu tay gã bằng dây của chính máy tời, kiểm tra miệng xem có giấu viên thuốc báo động không. Có. Một hạt sáp xanh dưới lưỡi. Cô nhổ nó vào túi niêm phong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong kho vang lên tiếng kéo ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Toma?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu không đáp. Vũ dùng giọng nam từ ảo thuật âm đơn giản, bắt chước tiếng người đang ho vì lạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ván mái mục."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng chửi. Cửa bên hông mở ra. Kẻ thứ hai bước tới, cổ áo kéo cao, tay cầm đèn nhưng tay còn lại đặt ở túi kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ chờ hắn ra quá bậc cửa. Cô tóm cổ tay vũ khí, xoay lưng áp hắn vào vách. Đòn không đẹp mắt. Mũi dao hắn rạch một đường dài qua bàn tay cô, từ ngón cái đến cổ tay. Máu chảy nóng dưới găng, trơn cả cán dao. Vũ nghiến răng, đập cùi chỏ vào cằm hắn lần thứ nhất, rồi lần thứ hai khi hắn vẫn cố cắn viên thuốc trong răng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Răng gãy. Một chiếc rơi vào lòng bàn tay Thạch khi hắn đỡ đầu tên địch khỏi đập xuống đá. Máu và nước bọt thấm vai áo anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn sống, — Thạch nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ cuốn dây quanh cổ kẻ bị bắt cho đến khi hắn ngất, nới ra trước khi mạch mất. Cô buộc hai chân hắn vào cột rồi ép gạc lên bàn tay mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vào kho, — cô thì thầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch nhìn vết cắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gân ngón cái có thể bị thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khi nào cần cầm đũa thì ta sẽ lo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bây giờ ngươi cần cầm dao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đổi dao sang tay trái. Cử động ngón cái tay phải không trọn vẹn. Cô không tranh cãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vòng từ bụi gai tới điểm chặn cửa xe, men theo tường bắc rồi nhìn qua khe cửa mở. Trên sàn có vệt kéo lê sẫm màu. Máu còn ướt ở chỗ gỗ vênh, khô đen ở đoạn gần gian sau. Một người đã bị lôi qua đây nhiều lần hoặc nhiều người bị lôi một lần. Không thể biết bằng mắt nhìn từ ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn báo Vũ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tường phía đông của gian giữa có hai lỗ thông. Miêu nhìn được một. Ta giữ đường xe. Nếu sơ đồ ở trong, ưu tiên người bị trói trước giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Người còn biết đau",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Công nhân đầu tiên nằm dưới bàn bào gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ta còn sống. Một cẳng chân bị dây thép siết đến tím đen; da ở cổ chân phồng, mạch chân yếu. Miệng nhét giẻ, mắt mở trừng trừng theo từng cử động của Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch áp tay lên miệng anh trước khi rút giẻ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi từ Konoha. Tôi sẽ bỏ giẻ. Đừng gọi to nếu muốn giữ người ở gian sau sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông gật. Khi miệng được giải phóng, anh chỉ về phía cửa sập."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Aya, — anh nói. — Cô làm cùng tổ. Họ đưa cô ấy xuống. Còn Kashiwa ở gian sau. Hắn nói nếu chúng tôi chỉ chỗ cầu gỗ, sẽ tha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn tên gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không biết. Có cái ống bạc ở cổ. Khi thổi, đầu óc tôi... tiếng cứ chui vào răng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nhìn Thạch. Âm thanh thay vì ảo thuật mắt. Một thứ rất tệ trong kho kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận tin qua ống truyền âm. Tai trái của hắn vẫn yếu. Nếu địch đánh bằng tiếng, điểm yếu ấy vừa giúp vừa hại: hắn có thể không bị một số tần âm tác động, nhưng không nghe được hiệu lệnh từ phía ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch đưa người này ra, — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chân không chịu được kéo thẳng. Tôi cần nới dây, băng trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm. Vũ giữ gian giữa, Miêu tới lỗ mái nhìn gian sau. Ta chuyển sang cửa xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước men tường bắc. Hắn không chạy. Trong kho, tiếng thở của người công nhân vỡ ra khi Thạch cắt dây. Máu dồn về bàn chân làm anh hét nghẹn dù tay đã tự bịt miệng. Thạch đặt kim ổn định mạch, không hứa giữ được chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở gian sau, một người đàn ông ngồi trên thùng gỗ, cổ đeo ống bạc dài hai đốt tay. Kashiwa, công nhân thứ hai, bị buộc đứng vào cột bằng dây xuyên qua lớp áo và lớp thịt ở vai. Không phải sợi dây trói thông thường. Một móc câu nhỏ ghim dưới xương đòn giữ anh thẳng dù đầu gối đã khuỵu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu từ vai chảy thành từng giọt, đều đặn, xuống miếng gỗ khắc thô. Người đàn ông cổ ống bạc đang dùng máu đó để viết các dấu định hướng lên một bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cầu nào? — hắn hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kashiwa lắc đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia bẻ ngón áp út của anh. Tiếng gãy nhỏ hơn tiếng máy tời, nhưng Miêu nghe rõ qua mái. Kashiwa gào một tiếng khàn đục, rồi cắn vào môi mình đến bật máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông ngẩng đầu. Hắn đã thấy bóng trên lỗ mái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vào đi, — hắn nói. — Ta biết các ngươi đang ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ không lao ngay. Cô đặt hai ngón tay lên ống truyền âm, báo Ren đã lộ. Bên dưới sàn, cửa sập hé một khe. Một bàn tay phụ nữ thò lên rồi rút lại như bị kéo xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai con tin ở hai độ cao. Một kẻ canh ngay giữa. Một kẻ khác dưới sàn. Người tuần mái và cửa bên đã bị khống chế; nếu nguồn tin ban đầu đúng ít nhất bốn địch, còn hai. Nếu sai, có thể nhiều hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông cổ ống bạc nhìn xuống vết máu trên bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mười nhịp. Mang người chỉ huy của các ngươi tới. Nếu không, ta lấy ngón kế tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe qua ống. Ưng ra lệnh bắt sống ít nhất một. Họ đã có hai tù binh. Mục tiêu về giấy và con tin vẫn chưa xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta tới, — hắn nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ lập tức đáp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không. Ngài ở vòng ngoài. Tôi có lệnh trực tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có tù binh ở cửa, một người bị thương dưới bàn và hai con tin ở gian sau. Ta tới cửa xe, không vào giữa. Ngươi giữ quyền chỉ huy mũi vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu ngài ho máu, tôi rút ngài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cứ thử."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tắt ống truyền âm trước khi cô kịp đáp lại câu châm chọc. Hắn biết cô sẽ thực hiện lệnh y tế thật, không quan tâm hắn nói thế nào."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Mười nhịp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ren đứng ở cửa xe, hai tay mở để người trong kho nhìn thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không mang mặt nạ lên mặt. Mặt nạ nứt che tầm nhìn bên trái nhiều hơn trước, còn việc lộ mặt có thể khiến kẻ địch nghĩ hắn đủ tự tin để nói chuyện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đeo ống bạc nhìn hắn qua hàng máy tời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồ, phải không? Bọn họ nói ngươi vẫn còn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng bên ngoài vạch sáng từ chiếc đèn dầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bọn họ là ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người biết đếm xác của các ngươi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy họ đếm sai nhiều rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên kia mỉm cười. Ngón tay hắn còn đặt lên bàn tay Kashiwa. Móng tay Kashiwa đã bong ở ngón út, vết thương cũ dính với máu mới. Ren không cho mắt mình dừng ở đó quá lâu. Kẻ giữ con tin thích nhìn đối phương nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sơ đồ nằm đâu? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên kia nhấc tờ giấy có vệt máu lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi muốn nó hơn người?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta muốn cả hai. Thường thì ta được nhiều hơn cái ta muốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó là lý do các ngươi chết nhiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đưa ống bạc lên môi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đã chờ. Hắn đập ngón tay vào đầu ống truyền âm: hai nhịp ngắn, một nhịp dài. Vũ rút khỏi đường thẳng giữa hai lỗ thông. Miêu áp miếng vải ướt lên tai, đặt mũi tên vào điểm đã chọn từ mái. Thạch bịt tai cho người dưới bàn rồi tiếp tục băng chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng đầu tiên phát ra thấp đến mức Ren không chắc mình nghe. Nó đi qua xương hàm. Đèn dầu rung nhẹ; sợi bụi trên máy tời chuyển hướng. Tai phải hắn đau nhói. Tai trái gần như im lặng, nhưng sự chênh lệch khiến căn phòng nghiêng đi. Hắn thấy hai đường cửa xe thay vì một."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên kia nhận ra sự mất thăng bằng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tai ngươi hỏng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một bên, — Ren đáp. — Bên còn lại nghe đủ để biết ngươi thổi dở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lời cà khịa làm đối phương đổi nhịp một phần. Chỉ một phần. Miêu bắn qua lỗ mái. Mũi tên có móc ghim vào tấm bạt phủ máy tời; cô giật dây. Tấm bạt sập xuống chắn chiếc đèn mà không chạm bấc. Gian sau tối sầm, chỉ còn một vệt sáng mỏng dưới mép vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ đeo ống bạc phản ứng đúng kiểu người đã từng bị phục kích. Hắn kéo Kashiwa về trước làm khiên, chân đá bản đồ xuống cửa sập. Bàn tay phụ nữ bên dưới bắt được nó. Cô không giữ được; một bàn tay khác lôi giấy khỏi tay cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thấy hai hành động trong cùng một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu hắn đánh tên trên, bản đồ rời qua rãnh. Nếu hắn lao xuống, Kashiwa có thể bị dùng làm lá chắn đến chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ, Kashiwa. Miêu, cửa sập. Ta giữ cửa xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có câu hỏi. Đội đã biết hắn chọn ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ bật khỏi hốc tường. Tay phải đang băng không đủ sức nắm kunai, cô dùng khuỷu đẩy một cánh gỗ vào mặt tên địch. Hắn lùi, kéo Kashiwa theo. Chiếc móc ghim vào vai Kashiwa giật mạnh. Một mảng thịt xé ở mép vết thương; máu vọt xuống áo như nước đổ khỏi túi rách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kashiwa rú lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu bắn mũi tên thứ hai vào bản lề cửa sập. Gỗ kẹt ở góc hẹp. Kẻ dưới sàn vẫn đủ chỗ trườn, nhưng phải bỏ con tin lại nếu mang bản đồ qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đeo ống bạc không buông Kashiwa. Hắn rút một con dao mảnh, lưỡi kề động mạch cổ người công nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lùi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ dừng, chân vẫn giữ thế. Đúng lúc ấy, Kashiwa cắn vào cổ tay kẻ giữ mình. Hắn cắn đến khi máu trào giữa hai hàm răng. Kẻ địch rít lên, lưỡi dao cắt qua cổ Kashiwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không sâu hết. Đủ sâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ không chờ tiếng lệnh. Cô lao tới bằng vai, húc tên kia vào trụ máy tời. Ren ở cửa xe nghe tiếng đầu người đập gỗ, rồi tiếng ống bạc rơi xuống sàn. Hắn bước vào ba bước, đúng giới hạn mình đã nói sẽ không vượt qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu Kashiwa bắn lên mu bàn tay Vũ. Cô ép ngón cái vào cổ anh, chỗ động mạch đang đập dưới vết cắt. Máu tràn qua khe ngón tay cô. Tay phải bị rạch không giữ chặt được; ngón cái trượt. Cô dùng cả lòng bàn tay trái, bỏ dao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên địch vẫn chưa bất tỉnh. Hắn giật một cây kim từ cổ áo, chĩa vào gáy Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không có khoảng trống cho một thuật lớn. Hắn xoay tantō ngắn, Phong chakra phủ mỏng đúng một gang trên cạnh thép, chém từ thấp lên cổ tay cầm kim. Lưỡi dao đi qua gân duỗi. Bàn tay tên kia mở ra, cây kim rơi. Ren đạp nó dưới gót."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên kia gầm lên, hất đầu vào cằm Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh sáng vỡ thành những mảnh trắng. Ren lùi đụng cột. Phổi phải co chặt đến mức hắn phải há miệng mới lấy được một chút không khí. Hắn không thể giữ Phong trên tantō nữa. Lưỡi thép trở lại bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu từ mái trượt qua lỗ xuống, đè tên địch bằng cả trọng lượng người. Cánh tay trái cô đau nhói khi giữ vai hắn, nên cô đổi sang chân và khuỷu tay phải. Thạch bỏ người dưới bàn cho hai chūnin công trình vừa vào nhận, chạy tới Kashiwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ áp lực! — hắn quát Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đang giữ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thêm phía dưới. Đừng đè lên khí quản!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ dịch bàn tay. Máu nhuộm đỏ găng rồi chảy thành từng dòng xuống kẽ sàn. Kashiwa nhìn cô. Mắt anh không còn nhìn thấy gian sau. Anh cố nói điều gì đó, nhưng mỗi lần môi chuyển động, vết cổ lại bọt hồng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch đưa chakra y liệu vào mép cắt. Ánh sáng xanh run vì hắn đang đồng thời giữ mạch, chống sốc và đối phó với bàn tay mình trơn máu. Một y nhẫn giỏi vẫn chỉ có hai tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kashiwa, nghe tôi, — hắn nói. — Đừng nuốt. Nhìn vào mặt tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kashiwa nhìn. Rồi mắt anh đi sang chỗ khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch tăng chakra, biết sẽ không đủ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới sàn, người phụ nữ tên Aya bò khỏi cửa sập khi kẻ canh thứ tư chạy qua rãnh với tờ bản đồ. Mắt cô sưng một bên, cổ tay có vết dây cắt sâu đến lớp da trắng. Cô có thể kêu cứu. Cô không kêu. Cô chỉ chĩa về hướng hắn chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu nhìn Ren. Một mũi tên còn lại. Khoảng cách tới cửa rãnh hơn ba mươi bước, góc bị trục máy tời che. Nếu cô đổi vị trí, kẻ kia sẽ biến vào chỗ ngoặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đi, — Miêu nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi giữ người trên, — Ren đáp. — Ta có cửa xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn ném ống truyền âm cho Vũ, bước ra đường bắc. Không chạy nhanh. Hắn biết phổi sẽ không cho phép. Hắn cũng biết người mang bản đồ phải vượt đoạn đất trống giữa kho và khe đá. Chỉ cần đến trước ở cửa xe, không cần đuổi sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ chạy từ rãnh lên đúng khi Ren vòng qua đống gỗ. Dưới cánh tay hắn là tờ sơ đồ ướt máu. Trên má hắn có một vết bầm cũ; quần áo là đồ công nhân nhưng băng bảo vệ cổ tay theo cách ninja đeo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người nhìn nhau qua khoảng đất trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đặt giấy xuống, — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên kia lấy từ áo ra một Hỏa phù."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi muốn giấy nguyên vẹn thì tránh đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi đốt nó sẽ không được trả công."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã liếc rất nhanh về phía kho. Không phải cái liếc của người lo cho đồng đội. Gã đang đếm xem có bao nhiêu kẻ đuổi tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thấy đầu dây mỏng từ Hỏa phù dẫn xuống nắm tay phải gã. Bẫy kép. Nếu hắn lao chém, ngón tay buông, giấy cháy. Nếu hắn đứng yên, gã đi qua. Nếu dùng Thổ Độn cắt đất dưới chân, lửa có thể đốt cả gỗ khô quanh kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chọn một thứ không nằm trong tay đối phương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Aya còn sống, — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã khựng. Một thoáng rất nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ném chiếc mặt nạ nứt vào cổ tay giữ bùa, không nhắm mặt gã. Gốm vỡ thành ba mảnh. Bàn tay gã giật lên; lá bùa rời khỏi bó giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã châm chakra. Hỏa phù nổ ngay giữa hai người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đã đổ người xuống sau đống gỗ. Một mảnh sứ cắm vào má. Lửa liếm dọc tay áo phải. Hắn lăn trên đất ẩm, đập tắt trước khi chạm giáp. Không còn khí trong phổi để chửi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã kia cũng bị sức nổ hất lùi. Giấy trong tay cháy mất mép ngoài, phần giữa vẫn còn. Hắn bò dậy, giơ kunai đâm xuống nơi Ren đang chống khuỷu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren giữ cổ tay hắn bằng tay trái. Đòn đâm chậm đi, không dừng. Thép xuyên qua lớp giáp ở vai, trượt vào thịt sát xương. Máu nóng tràn xuống ngực. Ren không cảm thấy đau ngay. Hắn cảm thấy sức nặng của bàn tay kia đè lên mình và bùn lạnh dưới gáy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn quật hông, ép đầu gối vào sườn gã, dùng chuôi tantō đập vào thái dương. Một. Hai. Đến lần thứ ba, gã không còn giữ được kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không chém cổ. Ưng cần người sống. Hắn siết cùi chỏ gã, trói bằng dây từ túi chân, cướp tờ giấy. Mép cháy còn đỏ, hắn vùi vào bùn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi đứng dậy, cơn đau phổi cuối cùng bắt kịp. Hắn ho vào mặt trong cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhìn lượng máu rồi nhìn về phía kho. Trong đó, Thạch vẫn chưa gửi tín hiệu người sống hay người chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt lệnh trước mặt mình như một cái cọc: địch đã bị bắt, sơ đồ đã lấy, còn người ở gian sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đi trở lại."
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Không phải ai cũng được đưa về",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thạch ngừng phát chakra y liệu trước khi bất cứ ai bảo hắn ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ vẫn ép tay lên cổ Kashiwa. Cô thấy ánh sáng xanh tắt, nhưng không rút tay. Máu tiếp tục rỉ qua găng thêm vài nhịp, chậm dần rồi hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh ấy chết rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh ấy nhìn tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ rút tay. Phần găng tay dính vào vết thương; Thạch phải giúp cô tách ra để không kéo thêm da thịt người đã chết. Kashiwa ngã đầu về phía cột, đôi mắt vẫn mở. Miêu lấy một mảnh vải sạch phủ lên mặt anh. Cô không làm động tác ấy trước khi Thạch xác nhận; trong nghề này, che mặt quá sớm đôi khi là cách người sống quyết định thay người chưa chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aya ngồi cạnh cửa sập. Cô nghe tên Kashiwa, hai tay xiết lấy mép áo. Máu ở cổ tay cô đã khô thành lớp cứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh ấy đã chỉ sai cầu, — cô nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai hiểu ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn hỏi cầu Rễ Thông. Kashiwa chỉ sang tuyến đá. Anh ấy cố làm họ đi lạc. Hắn bẻ tay anh ấy vì biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nhìn bản đồ máu trên sàn. Các dấu trên đó không chỉ là vật chứng; Kashiwa đã mua thời gian cho những người trong đội mà anh chưa từng gặp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô tên gì? — Thạch hỏi nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mizuno Aya. Đội sửa cầu. Kashiwa là người sửa dầm. Anh ấy có một đứa con trai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai hỏi thêm. Thạch băng cổ tay cô, kiểm tra đồng tử và những vết kim trên gáy. Cô nhăn mặt, không kêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở gian trước, công nhân dưới bàn cuối cùng được đưa lên cáng. Chân anh còn ấm nhưng các ngón không có cảm giác. Thạch nói thẳng rằng phải đưa đến phẫu thuật ngay, có thể không giữ được bàn chân. Người đàn ông gật, rồi hỏi Kashiwa ở đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ trả lời khi anh lên xe, — Thạch nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không thích câu trả lời của chính mình. Trì hoãn một sự thật vài phút không làm nó bớt thật. Nhưng người kia đang mất máu và không thể chịu cú sốc khi chưa đặt được đường truyền. Thạch chấp nhận làm người mang lời nói dối ngắn ấy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đến cửa kho với vai phải băng tạm bằng vải từ chính áo choàng. Một vệt đỏ đã thấm qua, nhỏ xuống những mảnh gỗ khi hắn bước. Vũ nhìn thấy ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài rút khỏi hiện trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta vừa về hiện trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không hỏi ngài thích ở đâu. Giấy y tế trao quyền này cho tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn Thạch. Thạch đã quay sang hắn, gương mặt còn máu của Kashiwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phổi? — Thạch hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có máu khi ho."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kunai xuyên qua giáp, không kẹt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này Ren không đùa. Hắn ngồi xuống một thùng gỗ. Vũ giao tay phải cho Thạch kiểm tra. Khi thử khép ngón cái, cô chỉ khép được một nửa. Gân có thể bị rạch. Cô nhìn máu dưới móng tay mình, không phải máu của cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã bảo giữ người sống, — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ngẩng lên, mắt lạnh đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi giữ. Hắn cắn tay địch. Kẻ ấy cắt cổ hắn. Tôi đã ở cách hai bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta không trách ngươi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài vừa nói như thể tôi làm sai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn thi thể dưới mảnh vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta nói với chính mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ không đáp. Cô đi kiểm tra dây trói tù binh bằng tay trái. Đó là việc hữu ích nhất cô có thể làm trước khi nổi giận với hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch gỡ lớp giáp vai của Ren. Máu đọng bên trong thành một vũng nhỏ, chảy ra khi tấm kim loại được nhấc lên. Vết đâm không chạm động mạch lớn, nhưng sâu đến mức đầu ngón tay Thạch không thể kiểm tra đáy mà không khiến Ren nghiến răng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng sờ vào đáy, — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi phải biết có mảnh thép ở đó không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có thể nói trước khi thò cả bàn tay vào người ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang dùng một ngón."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một ngón rất mất dạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch luồn nhíp vào. Một mảnh kim loại nhỏ từ lớp giáp vỡ chạm khay, tiếng leng keng rất nhẹ. Hắn rửa vết thương, băng ép. Khi Ren ho, vết ở vai lại rịn đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bệnh viện, — Thạch nói. — Không tranh luận."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ vừa nói rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nói để ngài biết có hai phiếu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha đến khi trời sắp sáng cùng đội tiếp viện. Hai tù binh ở mái và cửa bên còn sống; người mang bản đồ cũng còn sống, trán sưng và một răng hàm lung lay. Tên đeo ống bạc bị trói riêng, bàn tay không cử động được hai ngón. Miêu kiểm tra lần cuối viên thuốc dưới lưỡi hắn trước khi chuyển giao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn người, — Nha đếm. — Có đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn tù binh, — Ren nói. — Ba công nhân: hai sống, một chết. Morita Jun chết trước khi đội đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha không sửa cách đếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tờ sơ đồ cháy mất góc ngoài, nhưng các đường chính còn đọc được. Đội công trình xác nhận nó là bản mang đi đêm qua; chưa biết có bản sao bị chuyển đi hay chưa. Ren ghi rõ: “chưa biết”. Cả bốn tù binh sẽ bị thẩm vấn riêng; không có lý do nào để lấy sự bất định ấy làm bằng chứng cho một âm mưu lớn hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ đeo ống biết mật danh của ta, — hắn nói với Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có hỏi từ đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không kịp. Hắn đang giữ người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha nhìn Kashiwa dưới mảnh vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta sẽ hỏi khi hắn đủ tỉnh. Ngươi về bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câu đó đang thành khẩu hiệu của cả làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì ngươi cho chúng ta nhiều cơ hội dùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren định đáp, nhưng cơn ho đến trước. Khăn tay lần này đỏ rõ ràng hơn tối qua. Vũ đứng sau hắn, không cho hắn quay lại kho. Cô không chạm vai bị thương. Chỉ đứng ở lối đi, một người đủ để chặn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đi."
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "order": 6,
+      "heading": "VI. Rửa tay",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Họ đưa Morita Jun và Kashiwa về Konoha trên hai cáng phủ vải. Cáng của người công nhân bị thương đi trước, Aya đi cùng để trả lời các câu hỏi của y nhẫn. Không ai bắt cô kể lại chuyện trong kho ngay khi vừa thấy cổng làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vợ Morita có người của đơn vị tới báo. Con gái ba tuổi của anh ôm một cái dép của cha, hỏi vì sao chiếc còn lại không về. Người báo tin không biết trả lời. Họ thường dạy ninja cách nhận tín hiệu trong bóng tối, ít ai dạy họ trả lời câu đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con trai Kashiwa chín tuổi. Khi thấy mẹ ôm chiếc áo làm việc đẫm máu của cha, cậu đứng thẳng như người lớn, rồi hỏi liệu cha mình có làm xong chiếc cầu không. Câu hỏi ấy đi theo Ren đến tận phòng mổ, dù hắn không có mặt khi cậu nói. Thạch kể lại, giọng bình thường đến mức khó nghe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ được khâu gân tay phải. Y nhẫn nói cô có thể cầm vũ khí lại nếu tập phục hồi nghiêm túc, nhưng không hứa thời điểm. Miêu bị căng lại cơ ở cánh tay trái, phải nghỉ thêm. Người công nhân thứ nhất qua cơn sốc; phẫu thuật giữ được chân, chưa biết bàn chân có còn cảm giác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nằm trên giường cạnh cửa sổ. Vai phải được khâu. Phổi bị tổn thương tái phát, bác sĩ cấm mọi nhiệm vụ chiến đấu cho đến khi kiểm tra hình ảnh và hô hấp lần nữa. Không có con số bảy ngày để hắn đếm ngược lần này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cần ký biên bản tử trận, — hắn nói khi Nha bước vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã ký phần tiếp nhận. Phần của ngươi chờ được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta muốn tên trên đó đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Morita Jun. Kashiwa. Ta đã kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhắm mắt một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ở phòng bên. Tay còn nguyên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không giống trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha đặt ba mảnh mặt nạ cáo được thu ở cửa xe lên bàn. Vết nứt cũ đã vỡ toác bởi vụ nổ; một góc mặt cáo chỉ còn vân đỏ và cạnh sứ sắc. Không thể đeo lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người mang bản đồ khai rằng hắn được trả để lấy sơ đồ, — Nha nói. — Chưa khai ai trả. Kẻ đeo ống bạc nói có người mô tả một đội trưởng mặt nạ hồ ly đang dưỡng thương. Chưa biết nguồn. Bộ phận an ninh sẽ xử lý."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng hỏi ta nghi ai. Ta có một danh sách dài những kẻ không thích ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha cầm hồ sơ ra cửa. Ở ngưỡng, ông dừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi đã chọn Kashiwa thay vì giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giấy vẫn lấy được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta biết. Ta nói về thời điểm ngươi chưa biết nó sẽ lấy được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không trả lời. Kashiwa đã chết sau lựa chọn ấy. Nếu hắn chọn giấy, Kashiwa cũng có thể chết sớm hơn. Không có phép tính nào trả lại người đàn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm xuống, Thạch tới thay băng. Ren bảo hắn đem một chậu nước. Hắn rửa tay trái rất lâu. Máu ở kẽ móng tay đã khô từ lúc trong kho; nước làm nó mềm ra, chảy thành những sợi đỏ nhạt. Ở ngón trỏ có một mảnh nhỏ kẹt dưới móng. Hắn dùng đầu vải cọ đến đau, rồi ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó là máu của ai? — Thạch hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch đặt băng sạch xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài không cần biết hết mọi giọt máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn mặt nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta là người ký tên ở cuối lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ký tên không khiến ngài có thêm tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đã nói câu ấy nhiều lần trong tuần này. Chưa lần nào nghe giống một câu trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài cửa sổ, công nhân tiếp tục thay dầm cầu. Tiếng búa đi qua sân bệnh viện, từng nhịp đều. Cầu sẽ mở lại. Đường tiếp tế sẽ có bản đồ mới. Người ta sẽ kể đội Hồ bắt sống bốn kẻ và lấy được sơ đồ, một chiến dịch thắng lợi trên giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ có thể phải tập cầm kiếm từ đầu. Kashiwa sẽ không bao giờ về nhà. Con trai anh sẽ đi qua cây cầu cha mình không kịp sửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren úp bàn tay xuống nước lần cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Màu đỏ dưới móng đã hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cảm giác nó còn đó."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 19 — Máu dưới móng tay."
+}
