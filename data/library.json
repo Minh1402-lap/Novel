@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 23). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–22 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 24). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–23 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–22",
+      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–23",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 22,
-      "nextChapter": 23,
-      "verifiedFullTextRange": "12–22",
+      "latestVerifiedChapter": 23,
+      "nextChapter": 24,
+      "verifiedFullTextRange": "12–23",
       "summaryOnlyRange": "01–11",
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 22).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 23).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -65,7 +65,8 @@
             "ch-019",
             "ch-020",
             "ch-021",
-            "ch-022"
+            "ch-022",
+            "ch-023"
           ]
         }
       ],
@@ -289,6 +290,16 @@
           "sectionCount": 1,
           "wordCount": 6395,
           "dataPath": "data/chapters/ch-022.json"
+        },
+        {
+          "id": "ch-023",
+          "number": 23,
+          "title": "Khi người bệnh mở mắt",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 5555,
+          "dataPath": "data/chapters/ch-023.json"
         }
       ]
     }

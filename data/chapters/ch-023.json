@@ -1,0 +1,498 @@
+{
+  "id": "ch-023",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 23,
+  "title": "Khi người bệnh mở mắt",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 5555,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch23-hokage-tsunade.png",
+          "alt": "Senju Tsunade trong trang phục Hokage Đệ Ngũ",
+          "caption": "Senju Tsunade nhậm chức Hokage Đệ Ngũ trước quảng trường Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "#### I. Cổng nam lúc hoàng hôn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ rưỡi chiều, dãy tường thành đất nện phía nam Konoha hiện ra sau rặng thông thưa, những mảng vữa mới trát còn loang màu sáng hơn hẳn phần tường cũ sạm nắng gió."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ đoạn đường đất cách cổng nam chừng nửa dặm, đội Hồ thu hẹp đội hình lại theo đúng quy trình hộ tống vào nội địa. Miêu từ phía trước lùi về giữ cánh trái, Thạch đi chếch phía sau Shizune năm bước, còn Vũ giữ khoảng cách ở đuôi đoàn, bàn tay trái đặt hờ gần chuôi tantō bên hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía trước, Naruto cuối cùng cũng chịu hạ hai túi hành lý to sụ xuống đất để thở dốc một hơi dài, mặt mũi lấm lem bụi đỏ nhưng mắt sáng rỡ khi nhìn thấy hai cánh cổng gỗ lớn của Konoha đang mở rộng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Về tới nhà rồi! — Naruto hét lên, giơ cả hai tay lên trời rồi quay sang nhìn Tsunade. — Bà già thấy chưa, cháu đã bảo đi đường này nhanh hơn đường vòng phía tây mà!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Im mồm đi nhóc, chân ngắn mà cứ đòi chạy trước làm ta suýt phải đi nhặt hành lý rơi dọc đường, — Tsunade đáp lại, tay vén lại lọn tóc vàng bên thái dương. Dù giọng bà vẫn giữ vẻ cằn nhằn quen thuộc, ánh mắt màu nâu hổ phách khi ngước nhìn lên khuôn mặt Đệ Nhất và Đệ Nhị trên vách tượng đá bốn đời Hokage phía xa lại trầm xuống rất nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cổng nam, tổ gác chính quy gồm bốn chūnin lập tức đứng nghiêm chào khi nhận ra Jiraiya cùng tấm thẻ lệnh trên tay Ren. Đứng đợi sẵn dưới mái hiên trạm gác là Ebisu cùng hai ninja liên lạc của Văn phòng Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chào mừng Jiraiya-sama và Tsunade-sama trở về làng, — Ebisu bước tới cúi đầu kính cẩn, ánh mắt liếc nhanh sang hàng ngũ bốn người đeo mặt nạ sứ trắng đứng phía sau. — Hội đồng và các trưởng lão đang chờ hai vị tại tòa nhà hành chính để hoàn tất thủ tục bàn giao khẩn cấp. Tuy nhiên, bác sĩ trưởng bệnh viện cũng đã gửi tin nhắn nếu Tsunade-sama thu xếp được thời gian, hai ca nặng ở tầng hai vẫn đang chờ ngài kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủ tục giấy tờ để sau, — Tsunade gạt phắt, bước thẳng qua cổng làng không dừng lại một giây. — Shizune, mang Tonton về ký túc xá trước, rồi qua thẳng bệnh viện gặp tôi ở tầng hai. Jiraiya, ông đi giải thích với mấy lão già trong hội đồng giùm tôi đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này, sao lúc nào việc khó cũng đẩy sang cho ta thế?! — Jiraiya kêu lên một tiếng rồi nhún vai cười bất lực, quay sang vẫy tay với Naruto. — Đi theo ta nào nhóc, hay cậu muốn chạy thẳng ra quán Ichiraku trước?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto còn chưa kịp trả lời thì đã sực nhớ ra điều gì đó, quay phắt đầu lại tìm bốn bóng áo choàng xám của đội Hồ — nhưng bên cạnh cổng nam lúc này chỉ còn lại gió chiều thổi qua bãi đất trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ủa? Chú Ren với mấy người Ám Bộ đâu rồi? — Naruto ngơ ngác hỏi, ngó quanh dãy tường thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ làm xong phần việc của mình rồi, — Jiraiya đáp gọn, giọng bớt hẳn vẻ đùa cợt. — Ám Bộ không đứng đợi ở cổng làng để nhận lời cảm ơn đâu, Naruto. Đi thôi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mái ngói dãy nhà kho cách cổng nam hai trăm thước, đội Hồ không dừng lại nhìn theo đám đông đang tụ tập ở trục đường chính."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tách tuyến ở đây, — Ren nói khẽ qua lớp mặt nạ sứ trắng, mắt lướt qua khu chợ tạm phía tây đã bắt đầu lên đèn dầu. — Thạch với Vũ quay về phòng y tế kiểm tra lại nẹp ngón cái. Miêu theo ta lên sở chỉ huy nộp chứng vật thu được ở trạm Nam Môn cho Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nửa tiếng sau, trong phòng tác chiến số hai ở sở chỉ huy Phân bộ Tác chiến đặc biệt, Nha trải lá bùa nổ màu xám nhạt, tờ giấy vẽ phác hình dáng Jiraiya và Tsunade cùng mảnh vải nhỏ có thêu ký hiệu chỉ xám mà Ren đã kịp cắt lưu lại từ cổ áo tên tù binh trước khi bàn giao cho trạm Nam Môn lên mặt bàn gỗ dưới ánh đèn vàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng đứng ở đầu bàn bên kia, khoanh tay trước ngực, nhìn chằm chằm vào mẫu ký hiệu chỉ xám sờn rách."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội áp giải của sở chỉ huy đã nhận hai tên đó từ trạm Nam Môn lúc hai giờ chiều và chuyển thẳng về khu giam giữ của Cục Tình báo, — Ưng nói, giọng trầm và đều. — Nhưng trước khi kịp đưa vào phòng thẩm vấn chính thức, một tên đã cắn vỡ phần lợi dưới bên phải — nơi gã giấu thêm một miếng bùa độc cực nhỏ thay cho viên thủy tinh các ngươi đã tháo. Tên còn lại hiện đang bị phong tỏa chakra và canh giữ nghiêm ngặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khựng lại một nhịp. — Một tên tự sát trước khi tới nơi? Bọn chúng chỉ là ninja lưu vong đánh thuê, sao phải giữ bí mật đến mức tự kết liễu bằng bùa độc thứ hai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có những hợp đồng giết người trả giá bằng mạng sống nếu để lộ người thuê, — Nha đáp lạnh, đẩy một tập giấy mỏng khác sang phía Ren. — Đêm qua, Đội Giải mã và Phản gián xác nhận dấu vết của Hagiwara mất hẳn tại một bến đò cũ bên bờ sông Thảo Quốc — đúng tuyến đường các thương nhân muối hay qua lại. Còn về mã thẻ *04-82* dùng ở tầng hai bệnh viện, tổ đối chiếu nhân sự hậu cần vừa phát hiện một chi tiết khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn xuống tập giấy trên bàn. — Chi tiết gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải chỉ có một mình Hagiwara giữ chìa khóa kho thẻ biệt phái cũ, — Nha hạ giọng xuống thấp hơn. — Đêm xảy ra vụ thay ca giả ở bệnh viện, chữ ký bàn giao ca trực ở văn phòng hậu cần trung tâm là chữ ký của **Satō**, tổ trưởng văn thư cùng ca trực với Hagiwara, hiện vẫn đang làm việc bình thường tại làng. Đội Phản gián đang giữ bí mật theo dõi Satō, chưa bắt giữ ngay để tránh đánh động đầu mối phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu đứng cạnh Ren khẽ hít vào một hơi. — Nghĩa là ngay trong văn phòng hậu cần vẫn còn người đang làm việc cho kẻ đứng sau đường dây Thảo Quốc?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa có chứng cứ kết tội trực tiếp, — Ưng ngắt lời ngay, ánh mắt sắc lạnh sau lớp mặt nạ chỉ huy. — Đó là phần việc của Đội Phản gián. Các ngươi không được phép tự ý tới gần khu hành chính hậu cần hay tiếp xúc với bất kỳ nhân sự nào ở đó. Việc của đội Hồ bây giờ là nộp báo cáo hoàn thành nhiệm vụ hộ tống, nghỉ phục hồi cuối tuần và chuẩn bị lịch trực lễ nhậm chức sắp tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật đầu, cất chiếc mặt nạ sứ trắng vào túi hông. — Rõ. Nếu Cục Tình báo có kết quả đối chiếu về ký hiệu chỉ xám trên cổ áo tù binh Nam Môn, xin báo cho tôi biết phạm vi nguy hiểm nếu liên quan tới tuyến tuần tra phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bộ phận chỉ huy sẽ thông báo đúng thẩm quyền, — Ưng gật đầu ngắn gọn. — Tan họp đi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### II. Ngọn đèn ở tầng hai"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám giờ tối cùng ngày, mùi thuốc sát trùng ở bệnh viện Konoha vẫn nồng như mọi đêm, nhưng bầu không khí ở sảnh tầng một lại khác hẳn những ngày trước. Vài y nhẫn trẻ đi lại vội vã hơn bình thường, trên tay ôm thêm các khay dụng cụ châm cứu và bình truyền dịch mới pha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi trên chiếc ghế dài ở góc hành lang tầng ba để Thạch kiểm tra lại vết sẹo vai phải và nghe nhịp phổi bằng ống nghe lạnh ngắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiếng ran ẩm ở thùy dưới biến mất rồi, — Thạch nói, thu ống nghe lại với vẻ nhẹ nhõm hiếm hoi. — Nhịp thở sâu ổn định, cơ vai không bị tụ máu dù anh đi bộ đường đèo cả ngày hôm qua lẫn hôm nay. Nhưng vẫn phải giữ đúng lệnh của bác sĩ trưởng khoa: chưa được dồn Phong chakra mạnh vào tay phải thêm chín ngày nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta nhớ rồi, — Ren cài lại khuy áo khoác xám, nhìn sang bên cạnh thấy Vũ đang dùng tay trái xoay nhẹ cây bút chì để tập viết ghi chú vào sổ trực. — Cổ tay cô thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đỡ nhức nhiều khi bỏ được cái nẹp cứng kia ra, — Vũ đáp, đặt bút xuống mặt giấy. — Nhưng thanh nẹp ngón cái này vướng víu quá, cầm đũa còn rơi lên rơi xuống chứ đừng nói tới cầm tantō."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch đứng dậy dọn khay bông gạc. — Ít nhất cô không còn tự ý tháo nẹp lúc nửa đêm nữa là tốt rồi. À, đội trưởng, trước khi về sở chỉ huy nghỉ, anh có muốn ghé tầng hầm gặp Hayato một lát không? Hôm nay cậu ta nhờ y tá nhắn lại có quyển sổ trực cũ cần trả, mà dưới tầng hai lúc nãy tôi đi ngang thấy đông người lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hơi nhíu mày. — Tsunade-sama đang ở tầng hai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng, — Thạch gật đầu. — Ngài ấy đi cùng Shizune, Jiraiya-sama và Naruto vào phòng của Hatake Kakashi-sama trước. Còn cô bé tóc hồng đội 7 thì đang ngồi chờ sẵn ở phòng Uchiha Sasuke cuối hành lang. Hai chốt gác Ám Bộ ở đầu hành lang đang giữ vòng ngoài cho họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng dậy, cầm chiếc áo khoác dài khoác lên vai. — Để ta xuống tầng hầm chỗ Hayato rồi ghé qua đầu cầu thang tầng hai xem tình hình trực chốt một chút. Hai người về phòng nghỉ trước đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Ren bước xuống cầu thang bộ nối giữa tầng ba và tầng hai, ánh đèn hành lang hắt ra sáng rõ hơn hẳn mọi hôm. Cách cửa phòng bệnh của Kakashi chừng mười thước, hai Ám Bộ mang mặt nạ chim ưng và mặt nạ sói đang đứng gác nghiêm ngặt, ngăn không cho bệnh nhân hay người nhà các khoa khác tiến vào khu vực điều trị đặc biệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng dựa lưng vào bức tường đối diện cửa phòng bệnh là Jiraiya. Ông khoanh tay, ánh mắt bình tĩnh nhìn về phía cánh cửa gỗ đóng kín. Cách đó vài bước, Naruto ngồi xổm dưới đất, hai tay ôm đầu gối, mắt không rời khỏi khe cửa sáng đèn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi nhận ra tiếng bước chân nhẹ nhưng đều của Ren từ đầu cầu thang đi tới, người Ám Bộ mặt nạ chim ưng hơi nghiêng đầu chào khẽ theo đúng lễ nghi nội bộ dành cho đội trưởng phân bộ. Ren gật đầu đáp lại, đứng dừng ở mép cầu thang đúng ranh giới quy định để không làm phiền khu vực điều trị."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chừng mười lăm phút sau, cánh cửa gỗ phòng bệnh của Kakashi mới bật mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade bước ra trước tiên, trán bà lấm tấm mồ hôi, sắc mặt hơi tái đi một chút sau khi dồn lượng lớn chakra y liệu tinh vi để ổn định tổn thương thần kinh. Đi sát ngay sau bà là Shizune đang ôm khay khăn trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế nào rồi? — Jiraiya đứng thẳng dậy ngay lập tức, giọng hạ xuống thấp hơn hẳn vẻ cợt nhả ban ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổn thương tinh thần do ảo thuật cấp cao không thể xóa sạch trong một đêm như vết thương ngoài da, nhưng hệ thần kinh và dòng chakra quanh vùng đầu đã ổn định lại rồi, — Tsunade đáp, giọng dứt khoát và mệt mỏi rõ rệt. — Hắn sẽ tỉnh lại trong vòng vài phút tới. Để Shizune ở lại theo dõi nhịp tim, tôi sang phòng thằng nhóc Uchiha luôn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuyệt quá!! — Naruto bật dậy như lò xo, định lao theo Tsunade nhưng bị Jiraiya túm ngay cổ áo kéo lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để bà ấy làm việc đi nhóc, vào đó ồn ào chỉ làm vướng tay bác sĩ thôi, — Jiraiya nhắc, rồi quay sang nhìn thấy Ren đang đứng ở đầu cầu thang. Ông nhếch môi cười nhẹ: — Đội trưởng Hồ chưa về nghỉ à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước lại hai bước, cúi đầu chào Tsunade và Jiraiya theo đúng lễ nghi cấp bậc. Tsunade dừng chân một nhịp, đôi mắt sắc bén của bà quét nhanh qua dáng đứng của Ren — lúc này không đeo mặt nạ, chỉ mặc chiếc áo khoác dài tối màu của đội trưởng Ám Bộ khi không làm nhiệm vụ trực tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi là tên đội trưởng đón đường ban chiều? — Tsunade hỏi thẳng, ánh mắt dừng lại ở bả vai phải của Ren. — Mới tháo đai từ hôm qua mà tối đã chạy lăng xăng ở bệnh viện rồi à? Đám Ám Bộ các ngươi đứa nào cũng coi thường đơn thuốc như nhau cả."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi xuống kiểm tra bàn giao ca trực ở tầng hầm, thưa Tsunade-sama, — Ren đáp bình tĩnh, không biện minh. — Phổi phải của tôi đã rút hết dịch theo phim chụp trước khi xuất phát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade hừ nhẹ một tiếng trong cổ họng, nhưng ánh mắt bà dịu xuống nửa phần. — Ít ra còn biết giữ cho vai không bị kéo lệch. Nhớ lời bác sĩ điều trị của ngươi mà làm, đừng để tới lượt ta phải mổ lại cái khớp vai đó vì tội cố quá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nói rồi bà quay người bước nhanh về phía cuối hành lang, nơi phòng bệnh của Uchiha Sasuke đang có thêm một người Ám Bộ đứng gác cửa và bóng Haruno Sakura ngồi co gối trên ghế chờ bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, từ bên trong phòng bệnh vừa mở cửa hé, một giọng nói vừa quen thuộc vừa khô khàn sau nhiều ngày bất tỉnh vang lên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ...Naruto? Em ồn ào quá đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả Naruto lẫn Jiraiya đều quay phắt lại. Qua khe cửa gỗ mở rộng thêm một gang tay, Hatake Kakashi đã chống tay ngồi dậy được một nửa trên giường bệnh, băng trán kéo lệch che mắt trái, mái tóc bạc rối bù và gương mặt vẫn còn tái nhợt — nhưng con mắt phải duy nhất còn lại đã mở tỉnh táo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy Kakashi!! — Naruto hét toáng lên, lao thẳng vào phòng bất chấp cái lắc đầu ngao ngán của Shizune."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya bật cười sảng khoái rồi bước vào theo. Ren không bước vào phòng; hắn chỉ đứng yên ở hành lang thêm vài giây, nhìn thấy Kakashi khẽ ngẩng đầu qua vai Naruto, ánh mắt hai người chạm nhau trong khoảnh khắc ngắn ngủi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khẽ nheo con mắt phải lại một chút, nhận ra gương mặt quen thuộc của người từng đứng chung hàng ngũ Ám Bộ nhiều năm trước. Anh ta không gọi to, chỉ hơi gật đầu một cái rất nhẹ từ trên giường bệnh — cái gật đầu của một cựu đội trưởng Ám Bộ gửi cho người đồng nghiệp vẫn đang gánh phần việc giữ cửa làng trong những ngày vắng mặt mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật đầu đáp lễ lại. Trước khi quay xuống cầu thang bộ, hắn liếc nhìn về phía cuối hành lang vừa khép cửa phòng Sasuke: từ bên trong vọng ra tiếng khóc vỡ òa của Sakura khi thằng bé nhà Uchiha mở mắt, nhưng qua khung kính mờ trên cánh cửa gỗ, bóng dáng ngồi trên giường bệnh của Sasuke lại bất động quá lâu, không hề giơ tay lên đáp lại cái ôm của đồng đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những người chủ lực của tuyến đầu đã tỉnh lại. Nhưng nhìn dáng ngồi cứng đờ sau khung kính kia, Ren biết rõ có những vết nứt bên trong con người không phải cứ dùng chakra y liệu màu xanh lục là khâu kín lại được."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### III. Đêm dưới kho lưu trữ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới tầng bán hầm sát dãy nhà giặt ủi, ngọn đèn dầu trên bàn làm việc của Kurosawa Hayato vẫn còn sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Ren gõ cửa bước vào, Hayato đang dùng tay trái xếp lại ba tập sổ bìa xanh lên giá sắt sát tường. Nửa mặt trái của cậu ta đã tháo gần hết băng gạc, chỉ còn một miếng dán bảo vệ nhỏ gần thái dương, để lộ vết sẹo bỏng hồng nhạt kéo xuống quai hàm từ đêm Tứ Tử Viêm Trận."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng! — Hayato vội đặt tập sổ xuống, đứng thẳng người chào. — Tôi nghe y tá bảo chiều nay ngài đã về làng nên cố nán lại thêm một chút chờ ngài ghé qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn cậu đã đợi, — Ren bước tới cạnh bàn gỗ, nhìn thấy trên mặt bàn có một phong bì nhỏ dán kín bằng sáp đỏ của bộ phận lưu trữ. — Thạch bảo cậu có sổ cần trả?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải sổ trực bệnh viện, — Hayato hạ giọng xuống, đẩy chiếc phong bì sang phía Ren. — Chiều qua, khi dọn lại ngăn lưu trữ chứng từ xuất kho của tháng trước, tôi tìm thấy một bản kê khai bị kẹp nhầm vào tập hóa đơn giặt ủi. Nó không thuộc hồ sơ mật của Cục Tình báo nên tôi không vi phạm lệnh cấm của ngài, nhưng tôi thấy tên người ký nhận hơi lạ nên giữ lại chờ ngài về xem trước khi nộp lên hành chính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cầm chiếc phong bì lên bằng tay trái, bóc lớp sáp niêm phong. Bên trong là một tờ giấy mỏng ghi danh sách cấp phát giấy viết và mực in cho các tổ văn thư hậu cần hồi đầu tuần trước. Ở dòng cuối cùng, mục *Giấy thông hành và giấy vẽ bản đồ khổ nhỏ* ghi số lượng xuất kho vượt quá định mức thông thường năm mươi tờ, người ký nhận là **Satō**, tổ trưởng văn thư cùng ca trực với Hagiwara."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khựng lại hai giây. Đúng cái tên **Satō** mà Nha vừa nhắc tới trong cuộc họp ở phòng tác chiến hơn ba tiếng trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu giữ bản gốc này ở đây à? — Ren hỏi, mắt không rời dòng chữ ký trên giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng, chưa chuyển qua hành chính bệnh viện vì bị kẹp nhầm từ hôm qua, — Hayato đáp thật thà. — Có vấn đề gì với tờ giấy này sao, đội trưởng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gấp tờ giấy lại cẩn thận, đặt vào lại phong bì rồi rút bút chì trên bàn của Hayato, viết một dòng mã ngắn của sở chỉ huy Ám Bộ lên góc phải bì thư."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây không phải việc của tầng hầm bệnh viện, Kurosawa, — Ren nói bình tĩnh, giữ giọng đủ nhẹ để không làm người trẻ này căng thẳng quá mức. — Cậu đã làm đúng khi giữ riêng lại. Giờ cậu ghi số ngăn kệ tìm thấy tờ giấy này vào một mảnh giấy rời, kẹp chung vào đây rồi sáng mai mang thẳng lên giao cho Nha ở sở chỉ huy. Tuyệt đối không giữ bản sao và không nhắc tới cái tên Satō với bất kỳ ai ở bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayato gật đầu dứt khoát. — Rõ, đội trưởng. Còn tay phải của ngài... tháo đai rồi có ổn không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ dùng để làm việc nhẹ, — Ren đáp ngắn, cất cây bút chì xuống bàn. — Về nghỉ đi, tầng hầm ẩm, ngồi quá giờ dễ đau khớp lại đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rời khỏi bệnh viện lúc chín giờ rưỡi tối, Ren đi bộ thẳng về sở chỉ huy Phân bộ Tác chiến đặc biệt. Hắn không đợi tới sáng mai mà vào thẳng phòng trực đêm của bộ phận chỉ huy, giao tận tay chiếc phong bì từ Hayato cho Nha trước khi về phòng nghỉ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha chỉ mất mười giây để đọc lướt tờ phiếu xuất kho, rồi ánh mắt ông tối sầm lại dưới ánh đèn bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khổ giấy vẽ bản đồ loại nhỏ của văn phòng hậu cần trung tâm, — Nha nói khẽ, như tự xác nhận với chính mình. — Ta sẽ chuyển ngay tờ này sang cho Đội Giải mã đối chiếu chất liệu giấy với tờ tranh phác Jiraiya-sama và Tsunade-sama mà các ngươi thu được ở Nam Môn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng ở mép bàn, không hỏi thêm câu nào ngoài phạm vi quyền hạn. — Nếu tờ giấy ở Nam Môn đúng là cắt ra từ lô giấy này, nghĩa là đường dây ở Thảo Quốc không chỉ mua thông tin lịch tuần tra cũ, mà còn có tay trong trực tiếp chuyển tài liệu mới ra biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng vậy, — Nha cất chiếc phong bì vào hộp khóa sắt. — Và việc của ngươi đêm nay là về ngủ đủ sáu tiếng trước khi Đội Phản gián làm phần việc của họ. Đi nghỉ đi, Hồ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### IV. Lời khai từ phòng thẩm vấn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáng hôm sau, bầu trời Konoha quang đãng hiếm thấy kể từ sau tang lễ Đệ Tam. Dưới sân chợ tạm và dọc các trục đường chính, người dân bắt đầu dựng lại thêm vài sạp hàng gỗ mới; tiếng rao bán cá khô và rau củ vang lên sớm hơn thường lệ khi tin đồn về việc một trong Tam Nin huyền thoại đã trở về chữa khỏi cho Kakashi lan khắp làng chỉ sau một đêm. Dù vậy, vẫn còn những khoảng đất trống giăng dây thừng chưa kịp dọn hết ngói vỡ, và nhiều quầy hàng chỉ có người già hoặc phụ nữ đứng bán thay cho những người chưa trở về sau cuộc xâm lược."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười giờ sáng, tại phòng họp nhỏ bên cánh bắc sở chỉ huy Ám Bộ, bầu không khí lại trái ngược hoàn toàn với sự ồn ào bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài Ren, Vũ, Nha và Ưng, có thêm một sĩ quan cao cấp của Cục Tình báo mang mặt nạ gốm màu xám tro ngồi ở đầu bàn bên phải. Trước mặt họ là một tập hồ sơ mới đóng dấu tuyệt mật cùng hai mảnh giấy đặt song song dưới kính lúp: một mảnh là tờ phiếu xuất kho do Hayato tìm thấy, mảnh còn lại là tờ giấy vẽ phác hai vị Tam Nin thu được ở trạm Nam Môn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kết quả kiểm định chất liệu giấy và vết cắt mép đã có sáng nay, — viên sĩ quan Cục Tình báo mở lời, giọng khô khốc không cảm xúc. — Tờ tranh phác thu được từ tù binh Nam Môn được cắt ra từ chính tập giấy vẽ khổ nhỏ của văn phòng hậu cần trung tâm Konoha, trùng khớp cả về độ dày sợi giấy lẫn vết xước dao cắt của máy xén bàn số hai tại kho văn thư."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ khẽ siết nhẹ bàn tay trái trên mặt bàn. — Nghĩa là Satō chính là người cung cấp giấy vẽ và thông tin cho nhóm đánh thuê phía nam?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không đơn giản như vậy, — viên sĩ quan đáp ngay. — Ba giờ sáng nay, Đội Phản gián đã tiến hành bắt giữ khẩn cấp tổ trưởng văn thư Satō tại nhà riêng để đối chất cùng tên tù binh còn sống từ Nam Môn. Kết quả: Satō thực sự có ký nhận lô giấy đó theo yêu cầu miệng của Hagiwara trước khi Hagiwara bỏ trốn, nhưng chính Satō hoàn toàn không biết mặt tên tù binh Nam Môn, và không hề có dấu hiệu tiếp xúc với thương nhân Thảo Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhíu mày. — Nếu Satō không tiếp xúc với người ngoài, vậy ai là kẻ mang tờ giấy vẽ đó từ văn phòng hậu cần ra tận biên giới phía nam sau khi Hagiwara đã trốn lên hướng bắc?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó chính là điều tên tù binh còn sống đã khai ra sau bốn tiếng thẩm vấn đêm qua, — viên sĩ quan Cục Tình báo lật sang trang hồ sơ thứ hai. — Gã và đồng bọn được thuê tại một quán trọ nhỏ thuộc thị trấn biên giới phía nam bởi một người đàn ông mặc áo choàng xám không rõ mặt — nhưng người đó trả tiền cọc bằng bạc ròng và đưa cho chúng tờ giấy vẽ phác kèm một lá thư niêm phong từ Konoha. Về ký hiệu chỉ xám thêu trên cổ áo trong, Đội Giải mã xác nhận đó là dấu hiệu nhận diện cũ của một nhóm lính đánh thuê giải tán từ sau Đại chiến Ninja lần thứ ba, thường nhận hợp đồng bảo vệ hàng lậu qua biên giới Thảo Quốc và Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một kẻ trung gian có thể đi xuyên từ hậu cần Konoha ra tận biên giới phía nam, lại nắm được cả thời điểm Jiraiya-sama và Tsunade-sama trở về làng để thuê người đặt bùa nổ phá cầu treo, — Ren phân tích chậm rãi. — Kẻ đó không thể là một văn thư quèn như Hagiwara."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tất nhiên không phải, — Ưng lên tiếng, kết thúc phần trình bày của Cục Tình báo. — Nhưng từ giờ trở đi, toàn bộ hồ sơ điều tra đường dây này sẽ do Cục Tình báo phối hợp trực tiếp với văn phòng Hokage mới tiếp quản. Đội Hồ đã hoàn thành xuất sắc việc chặn đứng vụ phá cầu ở Nam Môn và thu hồi chứng vật sạch sẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Viên sĩ quan Cục Tình báo thu lại hai mảnh giấy mẫu vào cặp da, cúi chào Ưng và Nha rồi rời khỏi phòng họp. Cánh cửa vừa khép lại, Ưng quay sang nhìn Ren và Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tin vừa báo từ tòa nhà hành chính: hội đồng trưởng lão và các jōnin chủ chốt đã hoàn tất thủ tục đề cử, — Ưng nói, giọng dịu xuống đôi chút so với thường ngày. — Ngày mai, Senju Tsunade-sama sẽ chính thức làm lễ nhậm chức Hokage Đệ Ngũ trước toàn làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ngẩng đầu lên. — Vậy công việc của đội Hồ từ ngày mai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong buổi lễ nhậm chức ngày mai, toàn bộ các phân đội Ám Bộ sẽ tăng cường trực gác vòng ngoài khu vực tòa nhà Hokage và vách đá tượng đài để đề phòng kẻ xấu lợi dụng lúc dân làng tập trung đông, — Nha phổ biến tiếp, đẩy qua mặt bàn một bản phân công vị trí màu xanh nhạt. — Đội Hồ được phân công giữ điểm cao mái nhà phía đông quảng trường. Miêu và Vũ phụ trách quan sát, cảm nhận; Thạch giữ vị trí dự bị gần trạm y tế dã chiến; còn Ren chỉ huy trực tiếp tại điểm cao, chưa tham gia tác chiến tầm gần cho tới khi hết đợt kiêng mười ngày của bác sĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận lấy tờ phân công vị trí bằng tay trái. — Rõ. Sau buổi lễ nhậm chức thì sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sau buổi lễ, Tsunade-sama sẽ rà soát lại toàn bộ hồ sơ nhân sự và các vụ án tồn đọng từ sau cuộc xâm lược, bao gồm cả lỗ hổng bảo mật ở bộ phận hậu cần, — Ưng đáp, mắt nhìn thẳng vào Ren qua khe mặt nạ. — Chuẩn bị tinh thần đi, Hồ. Tám ngày nữa khi hết hạn kiêng của ngươi và tay Vũ tháo hẳn nẹp ngón cái, đội các ngươi sẽ quay lại đúng nhịp làm việc thực thụ của Phân bộ Tác chiến đặc biệt."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### V. Dưới bóng tượng đài đá"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trưa ngày hôm sau, nắng trưa đầu hạ trải vàng rực rỡ khắp quảng trường trung tâm Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trên mái ngói của tòa nhà hành chính cũ nằm ở rìa phía đông quảng trường, Ren đứng khuất sau ống khói gạch xám, trên mặt đeo chiếc mặt nạ sứ trắng tiêu chuẩn mới, áo choàng xám sẫm khẽ bay trong gió trưa. Cách hắn vài bước chân bên trái là Vũ, giữ nguyên tư thế đứng thẳng, tầm cảm nhận chakra phủ rộng khắp nửa quảng trường phía dưới. Ở góc mái đối diện, Miêu ngồi thu mình sau mép ngói để quan sát các lối vào từ hướng chợ tây, còn Thạch trực sẵn dưới chân thang gỗ phía sau tòa nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía dưới quảng trường, hàng nghìn dân làng, học sinh Học viện và các ninja chính quy từ genin tới jōnin đang đứng chật kín khoảng sân lát đá. Tiếng bàn tán râm ran bỗng chốc lắng xuống khi trên ban công cao của tòa nhà Hokage, Jiraiya và hai vị cố vấn bước ra, nhường vị trí trung tâm cho một người phụ nữ tóc vàng mặc bộ kimono xám khoác ngoài chiếc áo haori xanh lá quen thuộc, đầu đội chiếc nón rộng vành trắng đỏ có chữ \"Hỏa\" màu đỏ thẫm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ hôm nay, ta sẽ tiếp nhận trọng trách Hokage Đệ Ngũ của làng Lá! — Giọng nói vang và dứt khoát của Tsunade dội qua hệ thống khuếch đại chakra, truyền đi khắp quảng trường. — Bất kỳ kẻ nào dám đặt chân vào ngôi làng này với ý đồ làm hại người dân Konoha, ta sẽ không nương tay!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng reo hò bùng lên như sóng vỡ bờ từ phía dưới sân lát đá. Naruto đứng ở hàng đầu gần chân bậc thềm nhảy cẫng lên vẫy tay rối rít; cách đó vài hàng, Konohamaru ban đầu còn đứng khoanh tay ngước nhìn lên ban công với vẻ hơi bướng bỉnh, nhưng trước tiếng vỗ tay không ngớt của Iruka, Moegi và Udon bên cạnh, thằng bé cuối cùng cũng chịu buông tay xuống vỗ theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc tiếng hoan hô dưới quảng trường lên cao nhất, giọng Miêu vang lên gọn và lạnh qua bộ đàm nội bộ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng, góc hẻm phía sau dãy nhà kho hướng tây quảng trường có một bóng người mặc áo vải nâu không đứng xem lễ, đang rút một ống nhìn nhỏ hướng thẳng lên nóc tòa nhà Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lập tức xoay người nhìn theo hướng tay chỉ của Miêu. Vũ cũng đã quay mặt sang, hai ngón tay trái đặt lên thái dương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chakra mức thường dân hoặc hạ nhẫn yếu, — Vũ báo nhanh. — Không có dấu hiệu mang bùa nổ hay vũ khí tầm xa. Chỉ có một mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Miêu, vòng xuống áp sát từ lối cầu thang sau, giữ miệng hắn lại đừng để gây náo động, — Ren ra lệnh dứt khoát, không rời vị trí chỉ huy. — Kiểm tra giấy thông hành và xem hắn là thợ ảnh dạo hay kẻ dò la."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — Miêu trượt biến mất sau mép ngói như một cái bóng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy hai phút sau, tiếng Miêu truyền về qua tai nghe rất gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã kiểm tra xong. Một tên cò tin thuê từ thị trấn trạm dừng phía nam, định vẽ lại sơ đồ bố trí chốt gác trên mái tòa nhà hành chính lúc mọi người mải nhìn lễ nhậm chức. Tôi đã thu ống nhìn, tước cuộn giấy nháp và giao cho tổ tuần tra vòng ngoài dưới chân hẻm dẫn về trạm xét hỏi kín. Không ai ở quảng trường hay biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm tốt lắm, — Ren đáp ngắn. — Quay về vị trí quan sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu trở lại góc mái đối diện chỉ trong vài nhịp thở, ngồi xuống tư thế cũ như chưa từng rời đi. Phía dưới quảng trường, Tsunade vừa dứt bài phát biểu ngắn và quay vào trong cùng Jiraiya giữa tiếng vỗ tay vang dội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn xuống khoảng sân lát đá đang dần tản người. Bảy ngày nữa, vết khâu và phổi phải của hắn sẽ hết hạn kiêng Phong độn, còn Vũ cũng đủ điều kiện tháo thanh nẹp ngón cái để bước vào giai đoạn tập hồi phục tiếp theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khi nghĩ tới tờ giấy vẽ khổ nhỏ xuất ra từ kho hậu cần làng và bóng áo choàng xám bí ẩn vẫn đang lọt lưới ở ngoài biên giới phía nam, Ren biết rõ lá cờ Hỏa Quốc đang tung bay trên mái nhà kia chưa thể che hết được khoảng tối phía sau lưng nó. Konoha đã có Hokage Đệ Ngũ để giữ mặt tiền — còn công việc dọn sạch những kẻ giấu mặt trong các con hẻm phía sau vẫn là phần việc của những người mang mặt nạ trắng không tên."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 23 — Khi người bệnh mở mắt."
+}
