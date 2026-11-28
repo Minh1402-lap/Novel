@@ -1,0 +1,681 @@
+{
+  "id": "ch-020",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 20,
+  "title": "Những mảnh sứ không ghép lại",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 5371,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Giấy cấm bay",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch20-broken-mask.jpg",
+          "alt": "Ba mảnh mặt nạ cáo sứ trắng vân đỏ nằm trên bàn gỗ phòng bệnh viện bên tờ giấy y tế",
+          "caption": "Ba mảnh mặt nạ cáo nứt bên cạnh tờ giấy cấm nhiệm vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi sáng ở tầng ba bệnh viện Konoha bắt đầu bằng tiếng xe đẩy dụng cụ lăn qua khe gạch vỡ mà thợ hồ chưa kịp trát lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurose Ren thức dậy trước khi tiếng bánh xe tới cửa phòng. Không phải vì kỷ luật Ám Bộ, mà vì mỗi lần trở mình sang phải, đường khâu ở vai kéo căng như ai kẹp một đầu dây thép vào xương đòn rồi giật nhẹ. Phổi phải bên dưới vẫn còn cảm giác nặng, thứ nặng ẩm của một căn phòng đóng kín sau mưa, hít sâu quá nửa hơi là ngực tự động hãm lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên chiếc bàn gỗ nhỏ cạnh giường, ba mảnh mặt nạ cáo vẫn nằm nguyên chỗ Nha đặt tối qua. Góc gốm trắng vẽ vân đỏ sứt một đường chéo, để lộ phần đất nung xám bên trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch bước vào lúc sáu giờ mười lăm, tay cầm khay nhôm và một tờ giấy mới gấp tư. Hắn mặc thường phục y nhẫn thay cho bộ đồ tác chiến đêm qua, nhưng quầng thâm dưới mắt vẫn còn nguyên màu chì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài lại nằm nghiêng phải, — Thạch nói, đặt khay xuống cạnh ba mảnh sứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta ngủ quên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngủ quên không làm chỉ khâu tự giãn ra đâu, đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch mở băng vai. Vết đâm của kunai không chạm khớp, nhưng sâu gần hai đốt ngón tay. Hắn lau sát trùng bằng động tác nhanh, đều, không thừa lực. Ren nhìn ra ngoài cửa sổ. Từ góc này thấy được một đoạn giàn giáo bằng tre dựng dọc tường phía bắc bệnh viện, nơi hai công nhân đang buộc lại dây néo. Không có ai mặc áo bảo hộ giống Kashiwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ sao rồi? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang tập co duỗi bốn ngón còn lại bên phòng kế. Ngón cái phải bất động ít nhất hai tuần. Bác sĩ trưởng khoa ngoại nói nếu gân liền tốt, cô ấy có thể cầm lại kunai bằng tay thuận sau sáu tuần. Nếu kéo căng sớm, đứt lại thì bỏ hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn cô ấy nói gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô ấy hỏi bác sĩ rằng tay trái mất bao lâu để ném trúng mục tiêu ở khoảng cách mười thước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ nhếch môi, rồi dừng lại ngay vì cơ ngực giật nhẹ. — Nghe giống Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không giống phần vui đâu, — Thạch dán miếng gạc mới lên vai hắn, miết mép băng cho phẳng. — Sáng nay có người muốn gặp ngài. Không phải cấp trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người Ám Bộ bị bỏng ở mái khán đài ngày chung kết. Cậu ta tỉnh từ mấy hôm trước, nhưng khoa bỏng mới cho phép đi lại ngoài hành lang sáng nay. Tên là Kurosawa Hayato, phân đội kết giới vòng ngoài cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren im lặng một nhịp. Ngày hôm ấy trên mái đấu trường, lửa tím của Tứ Tử Viêm Trận nuốt trọn cánh tay và một bên mặt người lính chạm vào mép kết giới. Hắn và Thạch đã kéo cậu ta ra ngoài bằng Tứ Trụ Hộ Giới, đốt cháy mất cuộn thuật thức và đổi lấy vết rách đầu tiên ở phổi phải này. Lúc đưa lên cáng, ống thở của cậu ta còn khò khè mùi thịt cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta chưa mặc áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu ta không lên để ngắm ngài mặc giáp, — Thạch thu dọn khay nhôm, rút tờ giấy gấp tư đặt xuống cạnh chậu nước sạch. — Trước khi gặp ai, đọc cái này trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cầm tờ giấy bằng tay trái. Giấy chứng nhận y tế có dấu đỏ của bệnh viện và chữ ký phụ lục của bộ phận chỉ huy: *Kurose Ren — Cấm mọi nhiệm vụ tác chiến trực tiếp, cấm vận hành thuật cấp A trở lên, cấm di chuyển cường độ cao cho đến khi có kết quả chụp phổi và đánh giá hô hấp mới. Thời hạn: Chưa xác định.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "— \"Chưa xác định\", — Ren đọc thành tiếng. — Nghe như bản án treo cổ nhưng không ghi ngày đá ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác sĩ nói nếu ngài ho ra máu thêm một lần nữa trước khi vết thương cũ đóng sẹo, phổi phải sẽ để lại xơ vĩnh viễn. Lúc đó thì không phải \"chưa xác định\" nữa, mà là bàn giấy cả đời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi dọa ta giỏi hơn Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không dọa, tôi giữ mạng cho đội trưởng để khỏi phải viết thêm biên bản, — Thạch đẩy cửa bước ra, trước khi khép lại còn nói thêm một câu: — Miêu vừa ghé cổng gửi túi táo, bảo còn phải chạy qua trạm gác gần cổng nên không lên. Cậu ta dặn nếu ngài trốn viện lần nữa, lần sau cậu ta bắn tên vào bắp chân cho khỏi đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cửa khép lại. Ren đặt tờ giấy xuống đè lên góc bàn, ngay cạnh ba mảnh mặt nạ vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài hành lang có tiếng bước chân chậm, một nhịp nặng hơn nhịp còn lại, đi cùng tiếng gõ nhẹ của thanh nạng gỗ trên nền đá."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Người sống từ mái khán đài",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kurosawa Hayato trẻ hơn Ren nghĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi tháo bỏ lớp mặt nạ và băng gạc dày đặc của tuần đầu tiên, cậu ta chỉ khoảng hai mươi hai hoặc hai mươi ba tuổi. Nửa mặt trái và cổ vẫn quấn băng gạc thấm thuốc mỡ vàng nhạt, phần da lộ ra quanh gò má đỏ ửng và căng bóng kiểu da non mới kéo. Cánh tay phải treo trước ngực bằng đai vải trắng, các ngón tay lộ ra ở đầu băng sưng nhẹ và hơi co quắp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu ta đứng ở ngưỡng cửa, không mang mặt nạ, nhưng theo thói quen vẫn cúi đầu đúng góc chào cấp trên trong Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vào đi, — Ren nói, cố giữ giọng đều để khỏi bật ho. Tai trái hắn vẫn ù nhẹ như có lớp bông mỏng nhét bên trong; khi Hayato nói, hắn hơi nghiêng đầu sang phải để nghe cho rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayato bước vào, ngồi xuống chiếc ghế đẩu cạnh giường. Cậu ta đặt thanh nạng dựa vào thành ghế, nhìn thoáng qua ba mảnh sứ trên bàn rồi nhìn xuống hai bàn tay mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy thuốc bảo ngài cũng mới về từ nhiệm vụ đêm qua, — Hayato nói, giọng khàn và hơi nghẹt vì tổn thương đường thở cũ chưa hết hẳn. — Tôi không biết nên mang gì. Mẹ tôi gửi ít bánh gạo từ khu đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu ta đặt gói giấy buộc dây gai lên mép bàn, tránh chỗ mảnh mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn, — Ren đáp. — Cổ họng cậu sao rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói lâu thì rát. Đêm nằm ngửa khó thở hơn nằm nghiêng. Nhưng sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó là phần quan trọng nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayato lắc đầu chậm. — Không phải chỉ thế. Tôi nhớ lúc đó trên mái khán đài. Tôi chạm vào vách lửa tím, thấy tay mình bốc khói trước khi kịp rút lại. Sau đó tôi không thấy gì nữa, chỉ nghe tiếng vải cháy và mùi đất ướt. Người y nhẫn đi cùng ngài nói nếu ngài không dựng kết giới chắn mảnh ngói và hơi nóng để cậu ta luồn vào đặt ống thở, tôi đã ngạt trước khi xuống tới cầu thang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch làm phần khó nhất. Ta chỉ giữ cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hỏi người trực ở bộ phận chỉ huy, họ không cho biết tên thật của ngài. Chỉ nói là đội Hồ. Hôm nay thấy người đội ngài khiêng cáng về cùng tầng, tôi mới xin phép bác sĩ sang đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn gói bánh gạo trên bàn. Cậu ta còn trẻ, trẻ hơn Miêu vài tuổi, và vừa đi qua ranh giới mà nhiều người trong làng không quay lại được. Ở tuổi này, người ta hay nghĩ việc còn thở sau một trận đánh là món nợ phải trả cho bằng được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu còn muốn quay lại Ám Bộ không? — Ren hỏi thẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayato khựng lại nửa giây. Cậu ta nhìn bàn tay phải đang treo trước ngực. Các ngón tay khẽ động, nhưng chỉ nhích được vài ly rồi run lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi muốn, — cậu ta đáp, không lớn nhưng chắc. — Nhưng tay phải không kết ấn nhanh được nữa. Bộ phận nhân sự bảo nếu sau ba tháng phục hồi không đạt chuẩn tốc độ, tôi sẽ chuyển sang đội mã hóa hoặc gác cổng kho lưu trữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kho lưu trữ ấm hơn mái khán đài. Và ít khi bốc cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayato bật ra một tiếng cười khàn, rồi nhăn mặt ôm ngực ho hai tiếng. — Nghe giống lời an ủi của bác sĩ trưởng khoa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải an ủi. Là sự thật, — Ren tựa lưng vào gối, cảm nhận vết khâu ở vai kéo căng. — Ta ba mươi tư tuổi. Hai mươi lăm năm làm ninja, mười bốn năm trong Ám Bộ. Nếu ai đó đưa cho ta một cái ghế trong kho lưu trữ có mái che và không phải ký tên vào giấy báo tử của người khác, có khi ta cũng cân nhắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng ngài không nhận, — Hayato nhìn xuống vết băng mới trên vai Ren và ba mảnh mặt nạ vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không đáp câu đó. Có những việc người ta không làm không phải vì cao thượng, mà vì không biết cách đặt chân xuống khỏi guồng quay đã chạy mười bốn năm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu không nợ đội Hồ cái gì cả, Kurosawa, — Ren nói chậm rãi. — Nhiệm vụ hôm đó là giữ tuyến sơ tán và cứu người trong phạm vi có thể. Cậu là đồng đội. Nếu đổi lại là người khác ở mép kết giới, chúng ta cũng làm vậy. Đừng biến một lần thoát chết thành gánh nặng đi theo cậu sang phòng mã hóa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayato im lặng khá lâu. Qua cửa sổ, tiếng búa từ phía cầu gỗ lại vang lên đều đặn, khô khốc giữa nắng sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hiểu, — cậu ta nói cuối cùng, đứng dậy cầm lấy nạng. — Nhưng nếu sau này ngài cần người đọc hồ sơ cũ hoặc chuyển tin ở tầng dưới, cứ gọi tên tôi. Ở đó tôi vẫn làm được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được. Ta nhớ rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Hayato đi khuất ngoài hành lang, Ren mở gói giấy buộc dây gai. Bên trong là bốn chiếc bánh gạo nướng còn hơi ấm, có mùi lá ngải nhẹ. Hắn bẻ một nửa, ăn chậm từng miếng nhỏ. Cổ họng khô rát, nhưng vị mặn của muối và lá ngải làm đầu óc tỉnh táo hơn thứ cháo trắng bệnh viện phát lúc sáng."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Hai chiếc bàn ở phòng bên",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười giờ trưa, Ren tự mặc áo thường phục màu xám sẫm, chỉ xỏ tay trái vào ống tay, còn tay phải choàng qua vai như một tấm áo khoác hờ để tránh chạm vào vết khâu. Hắn đi bộ sang phòng bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đang ngồi trên mép giường, lưng thẳng tắp như đang ngồi trong phòng họp của Ưng. Bàn tay phải của cô bọc trong một khối băng dày có nẹp nhựa cứng giữ ngón cái chếch ra ngoài. Trên đùi cô đặt một quả bóng cao su nhỏ dùng để tập bóp cho bốn ngón còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch bảo ngài phải nằm im đến trưa, — Vũ nói ngay khi thấy bóng hắn ở cửa, mắt thậm chí không rời khỏi quả bóng cao su."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đi có năm bước. Có giấy phép hẳn hoi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giấy phép đi vệ sinh không bao gồm việc đi tuần hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren kéo chiếc ghế nhựa ngồi xuống đối diện cô. Sắc mặt Vũ nhợt hơn bình thường vì mất máu và thiếu ngủ, nhưng đôi mắt vẫn tỉnh táo đến mức khó chịu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tay thế nào? — hắn hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đỡ tê rồi. Đau thì vẫn đau. Y nhẫn nói nếu ta cố dùng lực bóp trước mười bốn ngày, mũi khâu gân sẽ bục. — Cô siết bốn ngón tay quanh quả bóng cao su, bóp chậm một nhịp rồi thả ra. — Nghe chán chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cầm được đũa bằng tay trái chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáng nay ta làm đổ nửa bát súp lên ga giường. Y tá nhìn ta như nhìn một đứa genin mới tốt nghiệp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ cười. Tiếng cười làm ngực hắn nhói một cái, hắn phải đưa tay trái lên ấn nhẹ vào xương ức. Vũ lập tức dừng động tác bóp bóng, nheo mắt nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại đau?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không đáng kể."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài nói \"không đáng kể\" trước khi ho ra máu ở kho gỗ đêm qua, — giọng Vũ hạ xuống một tông, lạnh và gọn. — Đừng làm vậy trước mặt ta nữa. Sau đêm qua, ta không chắc lần sau mình còn đủ nhanh để đứng chắn cửa cho ngài đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí trong phòng chùng xuống trong vài giây. Ngoài sân, một nhóm genin chạy ngang qua vừa cười vừa gọi nhau đi khiêng gạch. Tiếng trẻ con giữa buổi sáng khiến căn phòng bệnh viện trông giống một hòn đảo tách khỏi thời gian."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đêm qua nếu không có cô giữ cánh cửa bên và kéo thằng bé công nhân ra, cả tổ đó không ai sống về tới cổng làng, — Ren nói. — Không phải chuyện nhanh hay chậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta mất Kashiwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Chúng ta mất Kashiwa, — Ren không né câu đó. — Và mất Morita Jun trước khi tới nơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nhìn xuống khối băng trắng trên tay phải mình. — Nếu tay ta không bị rạch khi giữ thằng đeo ống bạc, lúc nó lao sang góc kho, ta đã ném kunai kịp trước khi nó rút dao cứa cổ Kashiwa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu ta không mất một giây vì tai trái ù đặc, ta cũng đã cắt cổ tay nó trước khi nó kịp rút dao, — Ren đáp đều. — Chữ \"nếu\" không khâu lại được gân tay của cô, Vũ. Cũng không trả lại phổi cho ta. Nó chỉ làm người còn sống tự cắn vào đuôi mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ngẩng lên nhìn hắn. Cô im lặng một lát rồi bóp quả bóng cao su thêm một nhịp nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài sang đây không phải để giảng đạo đức cho ta. Có chuyện gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nha sắp qua. Ông ấy vừa gửi tin nhắn giấy qua y tá trực: thẩm vấn sơ bộ bốn tù binh có chút đầu mối về kẻ thuê và nguồn lộ mật danh của ta. Ta muốn cô nghe cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đang bị treo giò."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng đang bị treo giò, — Ren tựa khuỷu tay trái lên đầu gối. — Hai kẻ bị treo giò nghe tin cùng lúc thì đỡ tốn công ông ấy kể hai lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy năm phút sau, tiếng gõ cửa vang lên. Nha bước vào, theo sau là một người mặc đồng phục Cục Tình báo nhưng không phải nhóm quen mặt ở phân bộ. Người này cao, gầy, ôm một tập hồ sơ bìa nâu dày cộp và đứng lùi nửa bước sau vai Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây là Sakamoto thuộc tổ đối chiếu hậu cần và an ninh nội bộ, — Nha giới thiệu ngắn gọn. — Cậu ấy không thuộc đội thẩm vấn. Cậu ấy tới để hỏi về lịch điều động của các ngươi ba ngày trước."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Đường rò từ mặt giấy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sakamoto mở tập hồ sơ bìa nâu, rút ra hai tờ giấy sao lục có đóng dấu kiểm soát của bộ phận chỉ huy. Giọng anh ta đều và phẳng, kiểu giọng của những người đọc danh sách sai phạm nhiều hơn nhìn mặt người thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đêm qua, bốn tù binh khai nhận chúng là ninja lưu vong cấp thấp từng nhận việc lẻ ở biên giới Hỏa Quốc – Thảo Quốc, — Sakamoto nói. — Người thuê chúng trả tiền trước một nửa qua điểm giao dịch ở thị trấn trạm dừng phía bắc, không lộ mặt, dùng tên giả. Mục tiêu chính là lấy bản vẽ tuyến tiếp tế tạm thời mà tổ khảo sát của Morita Jun mang theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn việc chúng biết ta đang dưỡng thương và mang mặt nạ cáo nứt? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakamoto lật sang tờ giấy thứ hai. Trên đó có một bảng kê gồm bảy cái tên, bên cạnh mỗi tên là giờ ký nhận bản sao lệnh điều động."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ đeo ống bạc khai người môi giới đưa cho chúng một ghi chú nhận dạng ngắn: *Nếu gặp Ám Bộ Konoha phản ứng nhanh, lưu ý một đội trưởng mang mặt nạ hồ ly có vết nứt bên má trái, mới bị thương phổi và vừa được phép di chuyển nhẹ.* — Sakamoto dừng lại một nhịp. — Chúng tôi đã kiểm tra chuỗi phê duyệt lệnh điều động của đội Hồ trong năm ngày qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ngồi thẳng hơn một chút. — Trong năm ngày qua, lệnh điều động của đội chúng tôi chỉ đi qua bộ phận chỉ huy của Ưng, văn phòng y tế bệnh viện và tổ phát vật tư."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng, — Nha tiếp lời, ánh mắt ông chuyển từ tờ giấy sang Ren. — Danh sách người ký nhận bản ghi chú y tế của ngươi gồm: bác sĩ trưởng khoa, một thư ký hành chính bệnh viện, Thạch với tư cách y nhẫn đi kèm, ta, Ưng, và hai nhân viên trực ca tại kho vật tư khi ngươi làm thủ tục nhận cuộn dự phòng thay thế... nhưng bản đó không ghi mặt nạ nứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nheo mắt. — Mặt nạ nứt là thứ chỉ người từng thấy ta trong tuần qua mới biết. Hoặc người đọc biên bản kiểm kê trang bị hỏng sau ngày chung kết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakamoto gật đầu. — Biên bản kiểm kê trang bị hỏng sau cuộc xâm lược được lưu ở hai nơi: kho trang bị phân bộ Ám Bộ và bộ phận hậu cần trung tâm để làm thủ tục cấp mới. Nhưng kho trang bị phân bộ chưa từng cấp mặt nạ mới cho ngươi vì ngươi chưa nộp cái cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy còn bộ phận hậu cần trung tâm? — Vũ hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có ba nhân viên hành chính tiếp xúc với hồ sơ bồi hoàn thiệt hại và danh sách thương tật nhẹ sau ngày chung kết, — Sakamoto đáp. — Sáng nay chúng tôi đã kiểm tra. Một người trong số đó — một chūnin văn thư tên Hagiwara, làm việc tăng ca từ sau tang lễ — đã xin nghỉ phép đột xuất lúc năm giờ sáng nay để về quê thăm mẹ ốm ở phía tây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có ai xác nhận mẹ anh ta ốm không? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi đã cử người tới trạm kiểm soát phía tây kiểm tra giấy thông hành. Không có tên Hagiwara đi qua cửa tây trong sáng nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả căn phòng lặng đi một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn xuống bàn tay trái của mình. Đêm qua dưới móng tay hắn là máu khô của người công nhân và kẻ địch. Bây giờ, mùi mực giấy hành chính lại nồng lên ngay giữa phòng bệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khoan kết luận vội, — Nha lên tiếng trước khi Vũ kịp mở miệng. — Hagiwara có thể bỏ trốn vì dính líu đến đường dây bán tin, cũng có thể bị bịt miệng hoặc bị đe dọa. Cục Tình báo đã phát lệnh tìm người kín, không đánh động rộng. Việc này không thuộc thẩm quyền xử lý của đội Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài cho tôi biết chuyện này không phải chỉ để nghe cho vui, — Ren nhìn Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Thứ nhất, từ hôm nay, lịch trực và tình trạng y tế của đội Hồ sẽ được tách khỏi bảng tổng hợp hậu cần chung, chuyển sang mã niêm phong riêng do ta trực tiếp giữ. Thứ hai... — Nha rút từ túi áo trong ra một hộp gỗ mỏng, đặt lên chiếc bàn nhỏ giữa giường Vũ và ghế Ren. — Mặt nạ cũ của ngươi vỡ rồi. Đây là chiếc mới, không vân đặc biệt, chỉ có đường vẽ tiêu chuẩn của phân bộ. Ngươi không đeo khi chưa có lệnh xuất quân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren mở nắp hộp. Bên trong là một chiếc mặt nạ sứ trắng còn mới nguyên, mùi sơn mài chưa bay hết, hai lỗ mắt cắt gọn và sắc, không có vết nứt nào. Chiếc mặt nạ cũ đã theo hắn qua trận Rừng Tử Vong, qua ngày chung kết dưới chân Tứ Tử Viêm Trận, qua đêm ở quán trọ và vỡ làm ba ở cửa xe kho gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khi nào có tin về Hagiwara, cho tôi biết kết quả thẩm vấn, — Ren nói, đóng nắp hộp gỗ lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong phạm vi được phép, — Nha đáp gọn. — Còn một việc nữa. Hội đồng lâm thời và các trưởng lão vừa họp sáng nay về tiến độ sửa tường bắc và tuyến tiếp tế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nhíu mày. — Chưa tìm được Tsunade-sama sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Jiraiya-sama vẫn đang trên đường, chưa có tin xác nhận ngày trở về, — Nha nói, giọng không lên xuống. — Trong lúc làng chưa có Hokage chính thức, áp lực từ phía các trưởng lão đang tăng lên. Họ yêu cầu Ám Bộ tăng cường tuần tra vòng ngoài để bù vào phần lực lượng chūnin đang phải dồn đi sửa tường và hộ tống đoàn hàng. Ưng đã gạt bớt một nửa yêu cầu vì quân số phân bộ vừa hao hụt và nhiều người đang dưỡng thương. Nhưng..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha nhìn thẳng vào Ren:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong vòng ít nhất hai tuần tới, đội Hồ không thể ra trận. Thay vì để bộ phận nhân sự tách lẻ Thạch và Miêu sang các đội khác chắp vá, Ưng đồng ý giữ nguyên biên chế đội Hồ với một điều kiện: ngươi nhận tạm phần việc rà soát an ninh tuyến tiếp tế trên bản đồ và thẩm định quy trình hộ tống công trình tại sở chỉ huy phân bộ, cho đến khi tay Vũ và phổi của ngươi đủ chuẩn kiểm tra lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói cách khác là ngồi bàn giấy vẽ lại tuyến đường để không thêm tổ công trình nào bị úp sọt như đêm qua, — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phải. Có làm không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn sang Vũ. Cô gật đầu rất khẽ, ánh mắt lạnh nhưng đồng tình. Nếu họ không nhận việc giữ nguyên biên chế trên giấy, Thạch sẽ bị đẩy đi tăng cường trạm y tế tuyến ngoài, Miêu sẽ bị ghép vào đội trinh sát khác, còn Ren và Vũ nằm lại bệnh viện như hai mảnh ghép thừa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm, — Ren đáp. — Nhưng ta cần bản đồ hiện trạng thực tế của đội công trình, không phải bản vẽ đẹp từ văn phòng hành chính. Và cho Miêu làm chân chạy kiểm tra thực địa nhẹ ở các trạm gác gần cổng làng, vừa khớp lệnh nghỉ tay của cậu ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã duyệt, — Nha gật đầu, ra hiệu cho Sakamoto thu hồ sơ. — Bắt đầu từ chiều mai, sau khi bác sĩ đổi thuốc cho ngươi. Sáng nay thì nằm yên ở phòng đi."
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Mái nhà không có ngói mới",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chiều hôm đó, Konoha có một cơn gió bắc sớm, thổi qua những giàn giáo tre làm bụi vôi bay lất phất xuống sân bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng bốn giờ, Miêu cuối cùng cũng ló mặt lên tầng ba, tay trái vẫn quấn băng treo nhẹ ở thắt lưng, tay phải xách một túi giấy lớn đựng cam và hai cuốn sổ ghi chép dày cộp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không mang táo nữa vì sợ đội trưởng ném ra cửa sổ, — Miêu nói, đặt túi cam lên bàn giữa ba mảnh mặt nạ cũ và chiếc hộp gỗ mới. Cậu ta liếc qua cái hộp gỗ, huýt sáo khẽ một tiếng. — Hàng mới nhanh thế. Đeo thử chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa, — Ren đang ngồi trên mép giường, trước mặt trải hai bản đồ tuyến đường phía bắc mà Nha vừa cho người chuyển sang trước giờ. — Tay cậu thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Y nhẫn bảo căng cơ nhẹ do kéo cung lúc cơ chưa hồi, nghỉ năm ngày đừng nâng nặng là ổn. Chiều nay tôi đi một vòng dọc đoạn tường từ cổng bắc sang trạm gác số bốn rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu mở cuốn sổ ghi chép, chỉ tay vào mấy dòng chữ viết vội bằng bút chì:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thợ sửa tường làm việc hai ca, nhưng giữa giờ đổi ca lúc sáu giờ tối có khoảng mười lăm phút trống người ở đoạn chân tường gần rừng thông. Hai chūnin gác ở tháp canh số bốn phải chia mắt nhìn cả phía ngoài lẫn chỗ vật liệu tập kết vì tuần trước mới mất hai cuộn dây thép. Đêm tối mà có kẻ luồn theo mương thoát nước cũ thì từ tháp canh nhìn xuống rất khó thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cầm bút chì tay trái, đánh dấu một khoanh tròn nhỏ lên bản đồ ngay vị trí mương thoát nước. Chữ viết bằng tay trái của hắn hơi nguệch ngoạc, nét to và cứng, nhưng vẫn đọc rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch đâu? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang dưới tầng một kiểm tra lại chân cho anh công nhân bị thương đêm qua, — Miêu bóc một quả cam, chia làm hai nửa rồi đặt một nửa lên khăn giấy trước mặt Ren. — Nghe bảo mạch máu nối tốt, chân ấm lại rồi, nhưng dây thần kinh vẫn chưa có cảm giác. Anh ta hỏi Thạch bao giờ đi lại được để còn quay lại đội cầu. Thạch không dám hứa, chỉ bảo cứ tập xoa bóp và co duỗi thụ động mỗi ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn nửa quả cam trên khăn giấy. Cái vị trí người ngồi nhìn bản đồ nó khác hẳn khi đứng giữa kho gỗ. Ở ngoài hiện trường, mọi thứ đo bằng từng nhịp thở và khoảng cách một bước chân. Ở đây, mọi thứ đo bằng khoảng trống mười lăm phút khi đổi ca và hai cuộn dây thép bị mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngày mai cậu đi kiểm tra tiếp ba trạm gác từ cổng đông xuống bờ kênh, — Ren dặn. — Đừng trèo mái cao, cứ đi đường dưới, hỏi thẳng lính gác xem ca đêm họ thiếu đèn hay thiếu người. Viết vào sổ, tối đưa ta và Vũ xem."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ. À, lúc đi ngang khu chợ tạm gần cổng tây, tôi thấy thằng nhóc cháu Đệ Tam... Konohamaru ấy. Nó với hai đứa bạn đang đẩy một xe gỗ vụn giúp đội sửa quán mì. Thấy tôi mặc thường phục đội Ám Bộ không đeo mặt nạ, nó chạy lại hỏi có thấy ngài đâu không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngẩng lên khỏi bản đồ. — Nó hỏi ta?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ. Nó bảo hôm trước ngài hứa với nó chuyện gì đó về việc làm cho đúng bổn phận. Nó hỏi ngài có còn bận lắm không, hôm nào rảnh qua coi tụi nó tự dọn sân tập ở trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren im lặng vài giây. Hắn nhớ buổi chiều sau tang lễ Hokage Đệ Tam, khi thằng bé ngồi trước bức tường đá khắc tên người chết, mặt lấm lem tro bụi mà vẫn cố cắn răng không khóc trước mặt người lạ. Lúc ấy hắn nói với nó rằng người ở lại phải làm phần việc của mình cho sạch sẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu trả lời thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi bảo đội trưởng đang bận kiểm tra mấy cây cầu, xong việc sẽ ghé, — Miêu cười nhẹ, nhét tay phải vào túi quần. — Tôi có nói dối đâu. Chiều nay ngài chẳng đang ôm bản đồ cầu đường còn gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần sau đừng hứa thay ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không hứa ngày nào, — Miêu đứng dậy, vỗ nhẹ vai trái không bị thương của Ren rồi bước ra cửa. — Tối tôi dặn nhà bếp đừng cho hành vào cháo của ngài nữa. Sáng nay Thạch bảo ngài ăn cháo mà mặt nhăn như nhai bùn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Miêu đi khỏi, căn phòng lại trở về với tiếng gió và tiếng búa xa xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không ăn nửa quả cam ngay. Hắn đứng dậy, đi chậm sang bên cửa sổ. Từ tầng ba nhìn xuống, khu vực gần cổng làng vẫn còn những khoảng mái nhà chưa có ngói mới, tạm che bằng bạt xám buộc dây thừng. Ở góc sân bệnh viện, một nhóm phụ nữ đang xếp lại những chồng băng gạc trắng phơi nắng chiều trước khi sương xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở làng này, sau mỗi trận đánh lớn, người ta không có thời gian đứng nhìn vết thương quá lâu. Mái nhà thủng thì che bạt. Tường vỡ thì dựng giàn tre. Người chỉ huy gãy tay hay hỏng phổi thì chuyển sang cầm bút chì đánh dấu chỗ hở trên bản đồ."
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "order": 6,
+      "heading": "VI. Phần việc còn lại",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tám giờ tối, Thạch quay lại phòng mang theo hai khay cơm và hồ sơ kiểm tra cuối ngày của bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh công nhân giữ được chân rồi, — Thạch nói ngay khi đặt khay xuống, giọng nhẹ hơn buổi sáng một chút. — Tối nay ngón chân cái của anh ta nhúc nhích nhẹ khi tôi châm kim thử phản xạ. Chậm, nhưng là có đường nối lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt, — Ren gật đầu. — Còn Vũ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã chịu ăn hết bát cơm bằng tay trái, dù làm rơi hai miếng cá xuống bàn. Cô ấy bảo ngày mai muốn sang đây cùng ngài rà lại bảng phân ca tuần tra cho Ưng duyệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi xuống ghế, nhìn hai chiếc khay trên bàn. Một phần cơm trắng, cá nướng, canh rong biển, không có hành. Thạch vẫn nhớ mấy thứ vụn vặt đó từ hồi cả đội còn nằm ở trạm gác biên giới Mưa Quốc bốn năm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch này, — Ren gọi khi y nhẫn đang kiểm tra lại băng vai cho hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dạ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba mảnh mặt nạ cũ trên bàn... lát nữa ngươi giúp ta cất vào đáy hộc tủ. Đừng vứt đi, cũng đừng để trên mặt bàn nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch nhìn qua ba mảnh gốm nứt nằm cạnh chiếc hộp gỗ mới. Hắn không hỏi lý do, chỉ lấy một tờ giấy báo cũ bọc từng mảnh lại cẩn thận, đặt gọn xuống ngăn kéo dưới cùng rồi đẩy khép lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài định bao giờ đeo chiếc mới? — Thạch hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khi nào bác sĩ tháo chữ \"chưa xác định\" khỏi tờ giấy kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy thì còn lâu đấy. Phổi phải của ngài không nghe lời như cấp dưới đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm xuống hẳn. Tiếng búa ngoài công trường cầu gỗ đã tắt, nhường chỗ cho tiếng côn trùng rả rích từ phía rừng thông ngoài tường làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren mở cuốn sổ bìa đen nhỏ của mình bằng tay trái. Dưới dòng chữ *\"Đêm kho gỗ Kuro: giữ được Aya và một công nhân; mất Morita Jun và Kashiwa; thu hồi sơ đồ; bốn tù binh\"* viết vội từ sáng sớm, hắn viết thêm một dòng mới bên dưới, nét chữ tay trái chậm nhưng thẳng hàng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Kurosawa Hayato — còn sống. Chuyển phòng mã hóa nếu tay không hồi.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Vũ — tập tay. Miêu — nghỉ năm ngày.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Tuyến bắc — rà lại ca đổi gác sáu giờ tối.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn khép cuốn sổ lại, đặt lên trên hộp gỗ đựng chiếc mặt nạ trắng mới tinh chưa một vết xước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài kia, Konoha vẫn còn tối ở những khu chưa kéo lại đường dây đèn sau cuộc xâm lược. Nhưng ở các trạm gác, ngọn đèn dầu đã bắt đầu được thắp lên từng chấm nhỏ dọc theo bờ tường đang vá dở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuộc chiến tiếp theo chưa gõ cửa. Việc của những người ở lại đêm nay là giữ cho cánh cửa không bị hở trước khi trời sáng."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 20 — Những mảnh sứ không ghép lại."
+}
