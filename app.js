@@ -437,6 +437,23 @@ function renderReader(chData, story) {
         div.setAttribute("aria-hidden", "true");
         div.textContent = "• • •";
         secEl.appendChild(div);
+      } else if (block.type === "image" && block.src) {
+        const fig = document.createElement("figure");
+        fig.className = "reader-figure";
+        fig.dataset.blockKey = `${secIdx}-${blkIdx}`;
+
+        const img = document.createElement("img");
+        img.src = block.src;
+        img.alt = block.alt || "";
+        img.loading = "lazy";
+        fig.appendChild(img);
+
+        if (block.caption) {
+          const cap = document.createElement("figcaption");
+          cap.textContent = block.caption;
+          fig.appendChild(cap);
+        }
+        secEl.appendChild(fig);
       } else {
         const p = document.createElement("p");
         p.className = "reader-paragraph";

@@ -790,6 +790,28 @@ body {
   user-select: none;
 }
 
+.reader-figure {
+  margin: 2em 0;
+  text-align: center;
+}
+
+.reader-figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  display: block;
+  margin: 0 auto;
+}
+
+.reader-figure figcaption {
+  margin-top: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
 .reader-footer {
   margin-top: 44px;
   padding-top: 24px;
