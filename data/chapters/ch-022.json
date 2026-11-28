@@ -1,0 +1,594 @@
+{
+  "id": "ch-022",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 22,
+  "title": "Đường về cửa nam",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6395,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch22-tsunade.png",
+          "alt": "Senju Tsunade trong chiếc áo haori xanh lục trên đường trở về Konoha",
+          "caption": "Người đàn bà mặc áo haori xanh trên đường trở về cửa nam Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "#### I. Bốn ngày chờ phim chụp"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáng thứ hai sau khi bàn giao tuyến tuần tra cho Shibata, mưa phùn đổ xuống Konoha từ lúc năm giờ sáng, làm lớp vữa mới trát trên bức tường phía bắc sẫm màu lại và bốc lên thứ mùi vôi ướt lạnh lẽo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng tác chiến số hai ở sở chỉ huy Phân bộ Tác chiến đặc biệt, tiếng bút chì sột soạt trên bản đồ giấy nghe rõ hơn cả tiếng mưa ngoài hành lang. Ren ngồi bên mép bàn gỗ, khuỷu tay phải vẫn gác gọn trong đai vải xám, tay trái kẹp chiếc thước gỗ để căn lại khoảng cách giữa các tháp canh từ cổng đông sang cầu đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỗ khúc cua dưới chân tháp số ba, tầm nhìn từ chòi gác bị tán cây thông che mất gần một phần ba khi trời mưa, — Ren nói, ngón trỏ trái gõ vào dấu khoanh mực đỏ. — Nếu có người lội men theo bờ kè đá lúc nửa đêm, lính gác trên cao sẽ không thấy được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đứng ở đầu bàn đối diện, tay phải vẫn bọc trong khối nẹp cứng treo trước ngực. Cô cúi xuống nhìn tờ bản vẽ phụ, dùng tay trái lật trang biên bản khảo sát mà đội tuần tra gửi lên hồi bảy giờ sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Shibata định rút tạm hai chūnin từ tổ hộ tống đoàn thợ mộc sang gác bãi bồi dưới chân kè vào ca đêm, — Vũ đáp, giọng hơi khàn vì đêm qua cô thức khuya tập viết báo cáo bằng tay trái. — Nhưng làm vậy ban ngày đoàn thợ mộc đi rừng phía đông sẽ mỏng người. Tôi đã sửa lại thành một người gác cố định ở bãi bồi, người còn lại đi tuần lưu động nối giữa tháp số ba và cầu đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt chiếc thước gỗ xuống bàn. — Hợp lý hơn. Để xem Shibata có khớp được lịch đổi ca không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài cửa phòng, tiếng bước chân đều đặn dừng lại rồi gõ hai tiếng ngắn. Shibata bước vào, áo giáp nhẹ còn lấm tấm nước mưa trên vai, đặt tập danh sách phân ca ba ngày tới xuống cạnh bản đồ. Anh ta xem nhanh nét sửa bằng bút chì của Vũ rồi gật đầu chấp thuận ngay, trước khi hạ giọng thêm một chuyện:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— À, đội trưởng Ren... hôm qua có một tên lái buôn muối từ hướng Thảo Quốc xin vào cổng bắc, giấy thông hành đủ cả. Nhưng lúc lính gác hỏi đường sá, gã lại hỏi bâng quơ xem bệnh viện Konoha đã sửa xong cánh nhà phía nam chưa, nghe đồn dạo này nhiều thương binh nặng lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí trong phòng tác chiến khựng lại một nhịp. Vũ đặt bút xuống mặt bàn, ánh mắt sắc lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các anh giữ người đó lại không? — Vũ hỏi ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không đủ cơ sở giữ, — Shibata lắc đầu. — Gã không mang vũ khí, không dò tên người, chỉ giống dân buôn hóng chuyện chiến sự. Tôi đã cho một chūnin đi kèm theo dõi, thấy gã đổ muối cho hai quán ăn gần khu chợ tây rồi quay ra cổng trước bốn giờ chiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gõ nhẹ đầu ngón tay trái lên mép bàn. Lại thêm một lái buôn muối từ Thảo Quốc — trùng khớp với hướng mẩu giấy cháy dở mà Cục Tình báo báo về hôm qua, dù theo lệnh của Ưng, đội Hồ không được tự ý mở rộng điều tra chéo sang đầu mối đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh làm đúng rồi, — Ren nói bình tĩnh. — Ghi lại tên trên giấy thông hành, giờ ra vào và tên hai quán ăn kia vào phụ lục báo cáo tuần gửi sang bộ phận chỉ huy. Đừng làm căng quá khiến dân buôn thật sợ mà né đường tiếp tế, nhưng cứ giữ thói quen ghi nhận mọi câu hỏi hướng về bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shibata gật đầu ghi chú vào sổ tay rồi chào ra về. Cánh cửa vừa khép lại, Vũ khẽ liếc nhìn Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại là thương nhân muối từ Thảo Quốc, — Vũ nói khẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cứ đẩy lên bàn Nha và Đội Phản gián, — Ren khép tập hồ sơ lại. — Việc của chúng ta hôm nay là giữ cái phổi của ta không tràn dịch trước ngày chụp phim, và giữ cho gân ngón cái của cô đừng đứt chỉ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba ngày tiếp theo trôi qua giữa những cơn mưa đầu mùa ngắt quãng và tiếng búa gỗ lách cách vang lên từ khắp các khu nhà tạm trong làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi sáng, Ren ngồi ở sở chỉ huy ký duyệt phương án an ninh cùng Shibata; buổi chiều, hắn về phòng bệnh tập thở sâu theo bài phục hồi chức năng của Thạch. Ở hành lang tầng hai phía dưới, hai chốt gác Ám Bộ vẫn thay ca đều đặn trước phòng bệnh của Hatake Kakashi và Uchiha Sasuke. Mỗi lần đi ngang cầu thang, Ren chỉ liếc qua ánh đèn vàng hắt ra từ khe cửa khép hờ rồi đi thẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khi đó, Miêu gần như trở thành đôi chân của cả đội. Cô chạy đi chạy lại giữa trạm gác bờ kênh, kho hậu cần và bệnh viện để nắm tình hình đường sá, đồng thời giữ liên lạc với nhóm thợ sửa cầu. Tay trái của Miêu đã đỡ đau hẳn sau mấy ngày chườm thuốc của Thạch, dù cô vẫn bị cấm mang vác nặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến sáng ngày thứ tư, bầu trời Konoha cuối cùng cũng hửng nắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám giờ sáng, trong phòng chụp phim tầng một bệnh viện, bác sĩ trưởng khoa đặt tấm phim đen trắng lên bảng đèn sáng. Ren ngồi trên ghế gỗ bên cạnh, cởi trần nửa thân trên để Thạch cắt bỏ lớp băng cố định quanh bả vai phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vết tụ dịch ở thùy dưới phổi phải đã rút gần hết, đường khâu cơ vai liền tốt, — bác sĩ trưởng khoa chỉ đầu bút vào khoảng xám mờ rất nhỏ còn sót lại trên phim. — Anh được phép tháo đai treo vai từ hôm nay. Nhưng tôi ghi rõ hai điều kiện gửi chỉ huy Ưng: tuyệt đối không dồn chakra Phong quá ngưỡng vào tay phải trong ít nhất mười ngày tới; và nếu chạy đường dài hoặc giao chiến khiến ngực phải nhói đau hay ho ra máu, anh phải bàn giao quyền chỉ huy tại chỗ cho đội phó ngay lập tức."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hiểu, — Ren đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi cánh tay phải được thả tự do khỏi chiếc đai vải xám sau nhiều ngày treo cứng, khớp vai Ren khẽ kêu một tiếng nhỏ, nặng trĩu và hơi tê dại như chưa quen lại với trọng lực. Hắn thử co duỗi năm ngón tay, cảm nhận rõ độ căng ở bả vai nhưng không còn cơn đau buốt xé xuống lồng ngực như đêm ở kho gỗ Kuro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch dán một miếng cao thuốc mỏng lên vết sẹo vai rồi kiểm tra độ rung cơ ở cổ tay Ren. — Đừng vội xoay cả vòng vai. Hôm nay chỉ đánh tay nhẹ cho thông máu thôi. Mà trước khi họp trưa ở sở chỉ huy, anh định đi đâu mà mang theo cả áo khoác thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren mặc lại chiếc áo dài tay tối màu của đội trưởng Ám Bộ, cài hàng cúc áo bằng cả hai tay dù tay phải vẫn hơi chậm. — Ta có hẹn ở sân tập Học viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch khựng tay lại một giây rồi nhún vai. — Đừng chạy bộ tới đó là được. Đi bộ mất mười phút thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước khi rời bệnh viện làm thủ tục xuất viện, Ren quay về phòng bệnh tầng ba thu dọn đồ đạc cá nhân. Hắn cầm chiếc hộp gỗ đựng chiếc mặt nạ sứ trắng tiêu chuẩn mới cùng gói giấy báo bọc ba mảnh mặt nạ cáo vỡ vân đỏ dưới ngăn kéo, mang theo về cất trong tủ cá nhân ở phòng nghỉ đội tại sở chỉ huy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### II. Khoảng sân đầy đá xếp thẳng hàng"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chín giờ rưỡi sáng, nắng mới trải vàng trên dãy hành lang gỗ của Học viện Ninja, nơi một phần mái ngói phía tây vẫn đang lợp tạm bằng những tấm tôn xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Ren bước qua cổng sân tập, tiếng trẻ con tranh luận vọng lại từ góc tường phía đông. Hơn chục đứa trẻ đang xúm quanh một bãi gạch vỡ cũ; ở chính giữa, Konohamaru chống hai tay lên hông, mặt lấm lem vệt bụi trắng, đang ra sức chỉ trỏ với Moegi và Udon."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải xếp kiểu đó! — Konohamaru nói to, chỉ tay vào hàng đá kê dọc chân tường. — Xếp cao quá ba lớp là nó đổ xuống chân người đi qua bây giờ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng lúc nãy cậu bảo xếp gọn sát tường để chừa chỗ tập ném shuriken mà! — Moegi cãi lại, tay vẫn ôm hai nửa viên gạch nứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thì xếp dài ra chứ đừng chất cao lên! — Udon chỉnh lại cặp kính tròn đang tụt xuống, giọng cố giữ bình tĩnh. — Thầy Ebisu bảo trưa nay kiểm tra xong mới cho nghỉ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng dưới bóng cây đại thụ gần cổng thêm vài giây. Từ bậc thềm lớp học bên trái, Umino Iruka bước ra khỏi phòng giáo vụ với chồng giáo trình mới in trên tay, nhìn thấy Ren liền bước xuống chào:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chào anh, đội trưởng Kurose."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật đầu đáp lễ. — Chào thầy Iruka. Lớp học bên dãy tây sửa xong chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tạm đủ chỗ ngồi cho hai khối nhỏ rồi, — Iruka đứng ngang hàng với Ren nhìn ra góc sân, dưới mắt vẫn còn quầng thâm nhẹ của những đêm thức soạn lại danh sách học sinh. — Thằng bé nhà Sarutobi với mấy đứa bạn dạo này ngày nào cũng chạy qua dọn phụ trước giờ học. Không có chúng nó, chắc tôi và Ebisu còn mất cả tuần nữa mới dọn xong đống ngói vỡ kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka liếc nhanh xuống cánh tay phải đã bỏ đai treo của Ren, hỏi khẽ: — Anh khỏe hẳn chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ để đi lại bình thường rồi, — Ren đáp. — Tôi có hẹn với thằng bé qua xem chỗ sân nó dọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, Konohamaru ngẩng đầu lên và nhìn thấy Ren đứng cạnh Iruka. Đứa trẻ khựng lại nửa giây, rồi hét toáng lên một tiếng khiến cả Moegi lẫn Udon quay phắt lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh Ám Bộ! Anh tháo đai tay thật rồi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Konohamaru chạy vội tới, suýt vấp vào cuộn dây thừng nằm dưới chân trước khi kịp phanh lại cách Ren hai bước chân. Nó nhìn chằm chằm vào hai cánh tay thả lỏng tự nhiên của Ren, vẻ mặt rạng rỡ hẳn lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy chưa, em đã bảo với thầy Ebisu là anh không thất hứa đâu mà! — Konohamaru quay sang nói với Moegi và Udon đang chạy theo sau, rồi hất hàm chỉ về phía góc tường phía đông. — Anh lại xem đi! Bọn em xếp hết đống gạch vỡ từ cổng vào tới sát gốc cây rồi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đi cùng ba đứa trẻ sang góc sân. Dọc theo chân tường đá dài hơn hai chục bước chân, hàng trăm mảnh ngói vỡ và gạch nứt thực sự được xếp thành hai hàng ngay ngắn, tuy chỗ cao chỗ thấp hơi lệch nhau một chút vì sức trẻ con làm, nhưng khoảng sân đất nện ở giữa đã sạch bóng đá nhọn, đủ rộng để một lớp học đứng tập đội hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm tốt đấy, — Ren nói thật lòng, cúi xuống dùng mũi chân kiểm tra độ chắc của hàng gạch đầu tiên. — Nhưng đoạn cuối góc tường xếp hơi cao. Lấy bớt lớp trên cùng rải sang mép trái để tránh gió mạnh làm đổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng! Để bọn em sửa ngay! — Konohamaru gật đầu lia lịa. Đợi Moegi và Udon quay lại chỉnh hàng gạch, nó mới hạ giọng xuống một chút, ngẩng lên nhìn Ren: — Anh... sắp phải đi làm nhiệm vụ xa nữa à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn gương mặt lấm bụi của cháu trai cố Hokage Đệ Tam, đáp ngắn gọn: — Có một chuyến công tác vài ngày. Xong việc ta sẽ về."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy anh nhớ cẩn thận nhé, — Konohamaru nắm chặt hai bàn tay bên hông. — Thầy Ebisu bảo dạo này làng đang chờ... một người rất giỏi về làm Hokage mới. Chắc khi nào người đó về, anh sẽ đỡ phải đi trực đêm nhiều hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ đặt bàn tay trái lên đỉnh đầu rối bù của thằng bé một nhịp ngắn rồi thu tay về. — Lo học ném shuriken cho trúng bia đi, đừng để thầy Iruka nhắc nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em ném trúng bảy trên mười cái rồi đấy! — Konohamaru cãi lại ngay với vẻ tự hào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chào Iruka từ xa rồi rời khỏi cổng Học viện. Nắng trưa đã lên cao, hắt bóng hắn dài trên con đường đất dẫn ngược về sở chỉ huy Ám Bộ. Cánh vai phải sau hơn hai mươi phút đi bộ vẫn giữ được nhịp ổn định, không nhói đau."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### III. Lệnh xuất phát hướng nam"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giờ chiều, phòng tác chiến số hai đông đủ cả đội Hồ cùng Ưng và Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mặt bàn gỗ dài, tấm bản đồ cỡ lớn đã được thay mới: thay cho sơ đồ các trạm gác quanh Konoha là bản đồ địa hình khu vực biên giới phía nam Hỏa Quốc, kéo dài từ cửa ngõ đèo Đá Đỏ qua trạm dừng Nam Môn về tới trục đường chính dẫn vào làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ngồi ở bên trái Ren. Buổi trưa, Thạch đã cắt chỉ ngoài vết thương tay phải cho cô và tháo khối nẹp nhựa cồng kềnh, thay bằng một dải băng cố định gân mềm màu xám tro kết hợp cùng một thanh nẹp nhỏ giữ riêng ngón cái chếch ra ngoài theo đúng chỉ định bất động hai tuần. Các ngón tay còn lại của cô đã cử động nhẹ được, nhưng vẫn chưa thể cầm kunai hay đánh cận chiến bằng tay thuận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha đứng ở đầu bàn, dùng que chỉ gỗ vạch một đường thẳng dọc theo tuyến đường cái phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây là lộ trình dự kiến của phái đoàn từ hướng nam trở về, — Nha mở đầu, giọng trầm và dứt khoát. — Sáng nay trạm liên lạc Nam Môn đã xác nhận tín hiệu mật của Jiraiya-sama. Đi cùng ngài ấy không chỉ có Uzumaki Naruto, mà còn có Senju Tsunade-sama và một ninja y liệu đi kèm tên Shizune. Dự kiến chiều mai họ sẽ vượt qua cửa ải đèo Đá Đỏ để vào sâu trong địa phận Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nghe thấy cái tên Senju Tsunade được xác nhận chính thức, cả Thạch và Miêu đều khẽ liếc nhìn nhau. Khoảng trống quyền lực kéo dài suốt mấy tuần qua tại Konoha sắp khép lại — và những người đang nằm bất động ở tầng hai bệnh viện cuối cùng cũng có hy vọng được cứu chữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại sao phải điều Ám Bộ ra tận biên giới đón? — Miêu hỏi, tay phải đặt trên mặt bàn. — Có Jiraiya-sama đi cùng thì đám cướp đường hay ninja lưu vong bình thường nào dám chạm vào đoàn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải vì sợ đám cướp đường, — Ưng đáp, đặt một tập lệnh đóng dấu đỏ lên giữa bàn. — Vài ngày trước khi lên đường về làng, Jiraiya-sama và Tsunade-sama đã đụng độ trực tiếp với Orochimaru cùng thuộc hạ của hắn. Dù hai bên đã tách nhau ra sau trận chiến, không ai đảm bảo tàn dư Âm Ẩn hoặc các nhóm săn tiền thưởng nhận hợp đồng từ thế lực ngoài không bám theo đường về để thăm dò tình trạng sức khỏe của hai người họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cúi nhìn phần địa hình hẻm núi quanh đèo Đá Đỏ trên bản đồ. — Chưa kể nội bộ làng vừa có vụ Hagiwara bỏ trốn. Nếu tin tức về cuộc chuyển giao quyền lực ở Konoha bị rò rỉ ra ngoài biên giới, tuyến đường cái phía nam chính là chỗ dễ bị đặt bẫy nhất để trì hoãn ngày Tsunade-sama về tới làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chính xác, — Ưng gật đầu. — Nhiệm vụ của đội Hồ lần này là **bảo vệ vòng ngoài và hộ tống bí mật**. Các ngươi xuất phát ngay chiều nay, đi đường rừng tới trạm gác Nam Môn trước nửa đêm, rà soát đoạn đường đèo hai mươi dặm tính từ biên giới vào và đón đoàn ở điểm hẹn cách đèo năm dặm về phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nhíu mày kiểm tra tờ phụ lục phân công trên tay. — Khi gặp Jiraiya-sama tại điểm hẹn, chúng tôi vẫn đeo mặt nạ và báo cáo những gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng Hồ chịu trách nhiệm trình tín hiệu lệnh của sở chỉ huy để xác nhận danh tính và bàn giao tình hình an ninh đường về, — Nha giải thích rõ. — Tuyệt đối không tự ý tiết lộ chi tiết vụ rò rỉ Hagiwara hay mã thẻ *04-82*, trừ phi Jiraiya-sama hỏi thẳng về tình hình an ninh bệnh viện — lúc đó chỉ báo mức độ đã siết chặt chốt gác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ghi nhớ từng giới hạn thông tin, rồi quay sang Ưng xác nhận thẳng giới hạn thực địa của đội:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vai phải tôi mới tháo đai sáng nay, chưa thể dùng Phong độn cường độ cao; tay phải Vũ vẫn đang cố định gân ngón cái. Nếu đụng phải đối thủ tầm trung trở lên, đội tôi không đủ sức đánh trực diện kéo dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã nhận đủ hồ sơ y tế của hai ngươi, — Ưng đáp ngay. — Lệnh của đội Hồ là **trinh sát đường, phát hiện sớm và gỡ bẫy vòng ngoài**, không phải lao vào đánh thay cho một trong Tam Nin. Tại trạm Nam Môn có sẵn bốn chūnin chính quy giữ trạm; khi cần giữ đường rút hoặc phong tỏa chốt, ngươi có quyền điều động họ theo thẻ lệnh khẩn cấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha đẩy qua mặt bàn hai hộp gỗ nhỏ chứa lựu đạn khói cay, pháo hiệu tầm trung và một cuộn phong ấn mới niêm phong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây là cuộn *Tứ Trụ Hộ Giới* dự phòng thứ hai do Arai mới vẽ bổ sung riêng cho chuyến đi đường dài, đề phòng tình huống bất trắc ở biên giới, — Nha nói. — Arai nhắn ngươi giữ cho cẩn thận, đừng đốt thêm cuộn nào nữa trừ phi cả đội bị dồn vào chân tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cất cuộn phong ấn mới vào túi trang bị. — Nhắn lại với ông ấy là tôi vẫn nhớ nợ một bữa ăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một điểm cuối cùng, — giọng Ưng hạ xuống thấp hơn trước khi giải tán cuộc họp. — Mặt nạ cáo cũ của ngươi đã vỡ, lần này ngươi mang mặt nạ trắng tiêu chuẩn mới của phân bộ. Nhớ rõ: đội Hồ là tai mắt của Konoha ở cửa nam, không phải đội đi tìm cái chết anh hùng. Gặp biến cố vượt quá khả năng xử lý thì bắn pháo hiệu và kéo lui về vị trí của Jiraiya-sama. Rõ chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — Cả bốn người đồng thanh đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba giờ chiều, tại phòng nghỉ riêng của đội, Ren đeo thử chiếc mặt nạ sứ trắng mới — chỉ có đường vẽ tiêu chuẩn mảnh của phân bộ, không có hoa văn cáo đỏ. Lớp sứ lạnh áp vào gò má với mùi sơn mới hơi hăng thay cho mùi khói cũ đã theo hắn nhiều năm. Ngoài hành lang, Vũ đã khoác sẵn áo choàng xám sẫm với bao tantō chuyển sang hông trái; Thạch kiểm tra túi thuốc và ống kim châm, còn Miêu đứng chờ sẵn với hai cuộn dây thép mỏng giắt bên hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trông ngài với cái mặt nạ mới này cứ như lính mới vừa tốt nghiệp ấy, — Miêu nhún vai trêu nhẹ khi Ren bước ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đỡ phải nghe mấy thằng lính đánh thuê ngoài biên giới gọi đúng tên mặt nạ nứt là được, — Ren đáp tỉnh bơ, rảo bước ra cầu thang sau. — Đi thôi. Chúng ta có tám tiếng để tới trạm Nam Môn trước nửa đêm."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### IV. Đêm ở trạm gác Nam Môn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gần mười một giờ đêm, đội Hồ đặt chân lên đoạn đường mòn chạy men theo sườn đồi phía tây thung lũng dẫn tới trạm gác Nam Môn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Càng tiến sát biên giới phía nam, địa hình càng nhiều đá đỏ và rừng thông thưa, gió đêm thổi qua các hẻm núi rít lên từng hồi khô khốc. Nhờ chạy theo tốc độ giữ sức mà Ren đặt ra từ đầu — cứ hai tiếng nghỉ năm phút để kiểm tra nhịp thở và cơ vai — cả bốn người tới điểm cao quan sát trạm gác mà không ai bị quá tải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ dừng lại trên một mỏm đá khuất gió, hai ngón tay trái đặt nhẹ lên thái dương để mở rộng tầm cảm nhận chakra trong bán kính nửa dặm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong trạm Nam Môn có bốn luồng chakra ổn định, đúng quân số chính quy, — Vũ báo cáo khẽ. — Nhưng cách trạm khoảng bốn trăm thước về phía nam, dọc theo mép suối cạn dẫn lên đèo Đá Đỏ, có hai điểm sáng chakra rất yếu đang di chuyển tách hai bên sườn đường mòn, cách nhau chừng năm chục thước. Họ ém chakra khá kỹ và đi vòng tránh tầm đèn bão của trạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nheo mắt nhìn xuống vùng bóng tối dưới thung lũng. Trạm Nam Môn chỉ là một tòa nhà gác gỗ đá dựng sát cây cầu treo bắc qua khe suối cạn, phía trên hiên treo một ngọn đèn bão hắt ánh sáng vàng đục xuống khoảng sân đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người của Jiraiya-sama nếu tới trước sẽ vào thẳng trạm trình lệnh bài liên lạc, không nằm rình ngoài suối cạn lúc nửa đêm, — Ren nhận xét ngay. — Thạch, cậu giữ vị trí trên sườn dốc này với Vũ. Nếu có đồng bọn nấp xa hơn, báo ngay bằng bộ đàm. Miêu theo tôi vòng xuống trạm gặp trưởng trạm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả đội tách ra không một tiếng động. Ren và Miêu trượt nhanh xuống con dốc đất đỏ phía sau tòa nhà gác, gõ mật hiệu ba nhịp lên cánh cửa gỗ hậu. Khi nhìn thấy mặt nạ Ám Bộ và tấm thẻ lệnh niêm phong trên tay Ren, trưởng trạm — một chūnin trung niên tên Haruki có vết sẹo dài chạy dọc cằm trái — lập tức kéo hai người vào gian trực tối om."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Hồ? — Haruki hạ giọng cực nhỏ, tay chỉ ngay ra tấm bản đồ dán trên vách gỗ. — Chiều nay khoảng năm giờ, một thợ săn địa phương báo thấy dấu chân giày ninja mới hằn trên bùn dưới chân đèo Đá Đỏ hướng vào nội địa. Tôi cử người ra xem lúc sập tối thì chỉ nhặt được một đoạn dây cước mảnh bị cắt dở vướng trên cành thông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu liếc nhìn Ren, khẽ gật đầu. — Khớp với hai bóng người mà Vũ vừa bắt được ở suối cạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ đây lên đèo Đá Đỏ chỉ có một lối qua cây cầu treo này, — Ren bước tới khe cửa sổ nhỏ nhìn ra nhịp cầu gỗ bắc ngang khe suối. — Đặt bẫy dưới gầm cầu hoặc cài người quan sát ngay cổ chai này là vị trí đẹp nhất để chặn đoàn người về ngày mai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ấn nhẹ vào tai nghe liên lạc bên tai phải — phía tai vẫn nghe rõ nhất của hắn. — Vũ, hai điểm đó giờ ở đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng Vũ vang lên gọn và rõ qua thiết bị truyền tin:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một tên vừa bò sát xuống dưới trụ cầu phía nam. Tên còn lại vẫn nấp trong bụi lau bên bờ đối diện để cảnh giới. Không thấy thêm người thứ ba trong vòng tám trăm thước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng chỉ có hai tên, — Ren quay sang dặn Haruki. — Anh giữ ba người của trạm ở yên bên trong, tắt ngọn đèn bão ngoài hiên đi như thể tới giờ nghỉ, nhưng chuẩn bị sẵn cung tên nhắm ra đầu cầu. Đừng bắn khi chưa có lệnh. Miêu, đi với ta bắt sống ít nhất một tên. Nhớ lời Ưng: đánh gọn, không để nổ lớn đánh động cả vùng đèo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu gật đầu, rút hai sợi dây thép mảnh quấn sẵn quanh găng tay phải. — Rõ, đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một phút sau, ngọn đèn bão trước hiên trạm Nam Môn phụt tắt, trả lại khoảng sân và cây cầu treo cho ánh trăng mờ đục qua kẽ mây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren và Miêu men theo bờ đá khuất sáng áp sát xuống lòng suối cạn. Từ góc quan sát bên mạn bắc, Ren nhìn thấy lờ mờ một bóng đen đang ngồi xổm sát trụ cầu gỗ phía nam, còn đối diện bên kia bờ suối là một bóng khác ẩn mình trong bụi lau cao quá đầu người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ra hiệu tay hai nhịp. Ngay lập tức, một làn sương mỏng lạnh lẽo theo thủy khí đọng dưới đáy suối cạn bốc lên nhanh chóng từ phía Miêu, tràn ngang qua bãi sỏi bên bờ đối diện để cắt đứt tầm nhìn giữa hai tên địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai?! — Tiếng quát ngắn hoảng hốt vang lên từ bụi lau bên kia suối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bóng người trong bụi lau bật dậy định lao ra khỏi màn sương thì bước chân đột ngột khựng lại vì vướng dây thép căng thấp của Miêu. Ren không nhìn sang bên đó mà dồn toàn bộ sự chú ý vào mục tiêu ngay trước mặt: tên dưới trụ cầu phía nam vừa nghe tiếng động đã giật mình xoay người lại, tay phải giơ thẳng hai ngón định kết ấn vào lá bùa màu xám nhạt vừa dán lên cột gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc ngón tay gã vừa chạm vào nhau, Ren thấy mắt tên kia đột ngột mở trừng, cơ thể cứng đờ lại nửa giây rồi vùng vẫy vô định như đang bị thứ gì vô hình quấn chặt lấy cổ tay — dấu hiệu ảo thuật của Vũ vừa kịp chụp xuống từ trên sườn dốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nửa giây đó là quá đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ mép cầu gỗ phía trên, Ren lao xuống, chủ động tiếp đất bằng mũi chân và cuộn nhẹ vai trái để tránh dội lực vào phổi phải. Mũi chân trái hắn đá văng cổ tay phải của tên kia trước khi ngón tay gã kịp truyền chakra vào lá bùa nổ, khiến tờ bùa rơi xuống nền sỏi khô vô hại. Tên ninja áo sẫm định vung tay trái móc dao găm, nhưng Ren đã xoay người khóa chặt bả vai hắn bằng một đòn khống chế bằng tay trái, ghì mặt gã xuống nền đá lạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng động đậy, — giọng Ren lạnh và đều sau lớp mặt nạ trắng. — Thạch, xuống kiểm tra thuốc độc trong răng hàm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch và Vũ trượt nhanh từ trên dốc xuống. Thạch quỳ xuống bóp mạnh hai bên quai hàm tên bị Ren khống chế, lấy ra một viên thủy tinh nhỏ giấu sau răng hàm rồi bóp nát xuống đất. Ở bờ bên kia, Miêu cũng vừa vác tên cảnh giới đã ngất lịm ném gọn lên bãi sỏi, hoàn tất việc tước vũ khí và tháo viên thuốc độc dự phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cả hai tên đều không đeo băng trán làng nào, — Miêu kiểm tra túi đồ của chúng bằng tay phải, lôi ra cuộn dây cước, bốn lá bùa nổ loại chậm và một tờ giấy vẽ phác sơ sài hình dáng hai người: một người đàn ông tóc trắng dài và một phụ nữ mặc áo khoác xanh lá. — Vũ khí phổ thông nhưng kỹ thuật ém chakra bài bản, chắc chắn là ninja lưu vong được thuê làm việc bẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dùng tay trái nhặt lá bùa nổ chưa kích hoạt cất vào hộp sắt cách ly. Khi lật cổ áo trong của tên bị khống chế dưới đất, hắn chú ý thấy một ký hiệu nhỏ thêu bằng chỉ xám đã sờn — không phải dấu hiệu của Âm Ẩn, cũng không giống ký hiệu hai gạch chéo vẽ bằng bút chì trong hồ sơ của Hagiwara."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đưa cả hai vào gian sau trạm Nam Môn khóa riêng, — Ren ra lệnh cho Haruki lúc này vừa dẫn lính gác ra tiếp ứng. — Giữ người tới sáng chờ đội áp giải của sở chỉ huy tới nhận về Cục Tình báo thẩm vấn. Nếu chúng tỉnh lại, không ai được phép tiếp cận hay hỏi chuyện ngoài kíp trực chính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Haruki gật đầu chắc nịch, cùng hai lính gác kéo hai tù binh vào phòng giam tạm của trạm. Thạch đứng lại cạnh Ren bên bờ suối cạn, liếc nhìn vai phải của đội trưởng dưới ánh trăng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lúc nhảy từ trên cầu xuống vai có bị giật không? — Thạch hỏi khẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không, ta tiếp đất bằng chân và khóa người bằng tay trái, — Ren đáp, kiểm tra nhanh nhịp thở của mình. — Phổi cũng ổn. Vũ, cô chia ca với Miêu rà soát dọc hai bên đường lên đèo từ giờ tới sáng. Ta không tin kẻ thuê hai tên này lại chỉ thả mỗi một tốp nhỏ ở gầm cầu."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### V. Người đàn bà mặc áo haori xanh"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả đêm còn lại trôi qua không có thêm kẻ lạ nào xuất hiện trên sườn đèo Đá Đỏ, nhưng không ai trong đội Hồ chợp mắt sâu. Họ chia ca rà soát toàn bộ hai mươi dặm đường đá từ cầu treo lên tới điểm hẹn, gỡ thêm hai sợi dây báo động thô sơ do bọn tù binh giăng sẵn ở đoạn đường cua hẹp rồi xóa sạch dấu vết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáu giờ rưỡi sáng, sương mù trên đỉnh đèo tan dần dưới ánh nắng sớm hắt từ phía đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách trạm Nam Môn năm dặm về phía bắc, tại bãi đất trống cạnh con suối lớn nơi tuyến đường cái mở rộng thành hai nhánh, đội Hồ đứng chờ ở rìa rừng thông. Bốn người giữ nguyên trang phục tác chiến với áo choàng xám và mặt nạ sứ trắng; Ren đứng hơi chếch lên phía trước nửa bước, tay trái đặt hờ bên hông, mắt nhìn thẳng vào khúc quanh đường đất đỏ dẫn từ trên đèo xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bảy giờ kém mười lăm, tiếng guốc gỗ lộc cộc rất đều vang lên từ phía sau khúc quanh, cùng lúc bốn bóng người — cộng thêm một con lợn nhỏ màu hồng — lần lượt bước ra dưới ánh nắng buổi sớm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đi đầu là Jiraiya với mái tóc trắng dài dựng đứng, chiếc băng trán có chữ \"Du\" nổi bật và đôi guốc gỗ quen thuộc. Bên cạnh ông là Uzumaki Naruto mặc bộ đồ cam lấm bụi đường dài, vai đeo ba lô to sụ và tay xách lỉnh kỉnh túi hành lý. Đi sau họ vài bước là Shizune trong bộ kimono tối màu tiện di chuyển đang ôm chặt con lợn Tonton trên tay, còn người đi cuối cùng — khoác trên vai chiếc áo haori màu xanh lục nhạt với chữ \"Cược\" sau lưng, mái tóc vàng buộc lỏng hai bên — chính là Senju Tsunade."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bà già kia bắt cháu xách lắm đồ thế, nặng muốn chết đi được! — Naruto vừa bước ra khỏi khúc quanh vừa càu nhàu với Jiraiya."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Im miệng đi nhóc, thanh niên mười hai tuổi mà mới đi bộ hai ngày đã kêu rên thế thì sau này làm Hokage kiểu gì? — Jiraiya đáp lại bằng giọng trầm đầy vẻ cợt nhả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi câu nói vừa dứt, bước chân của Jiraiya khựng lại một nhịp rất nhẹ. Ông không rút vũ khí, chỉ nhếch khóe môi một chút rồi hất cằm về phía rìa rừng thông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chào buổi sáng, mấy người bạn trẻ của Ám Bộ, — Jiraiya nói lớn, ánh mắt đã quét qua từng người trong đội Hồ chỉ trong tích tắc. — Đứng hóng gió ở đây lâu chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước ra khỏi bóng cây thông, giữ khoảng cách an toàn năm bước chân để không tạo cảm giác đe dọa trực diện, đồng thời đưa tay trái rút tấm thẻ lệnh niêm phong của sở chỉ huy Ám Bộ giơ ngang tầm mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chào Jiraiya-sama, Tsunade-sama, — giọng Ren bình tĩnh và rõ ràng sau lớp mặt nạ sứ trắng. — Tôi là đội trưởng Hồ thuộc Phân bộ Tác chiến đặc biệt Ám Bộ Konoha. Theo lệnh của bộ phận chỉ huy, đội chúng tôi nhận nhiệm vụ bảo vệ vòng ngoài và hộ tống phái đoàn từ điểm hẹn này về tới cổng nam Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade dừng bước, đôi mắt màu nâu hổ phách nhìn lướt từ tấm thẻ lệnh trên tay Ren sang dáng đứng hơi giữ kẽ ở bả vai phải của hắn, rồi liếc sang thanh nẹp nhỏ cố định ngón cái trên cổ tay phải của Vũ phía sau. Với con mắt của một huyền thoại y nhẫn, bà chỉ mất hai giây để nhận ra đội hộ tống này mới vừa bước ra khỏi một đợt điều trị vết thương chưa lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ám Bộ Konoha dạo này thiếu người đến mức phải điều cả người vừa tháo băng vai đi đón đường à? — Tsunade hỏi thẳng, giọng không có ý châm chọc mà giống một nhận xét nghề nghiệp lạnh lùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shizune đứng cạnh hơi giật mình nhìn sang Ren, còn Naruto thì tròn mắt ngó chằm chằm vào chiếc mặt nạ trắng trên mặt hắn, rồi bỗng reo toáng lên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ủa, chú Ren! Đội trưởng Hồ đúng không?! Mấy hôm trước ở quán trọ thị trấn suối nóng cháu thấy chú đeo mặt nạ cáo nứt có vệt đỏ cơ mà, sao hôm nay mặt nạ của chú trắng bóc thế kia?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí nghiêm trang vừa dựng lên trong nửa phút lập tức bị câu hỏi của Naruto làm trật nhịp. Miêu đứng phía sau khẽ quay mặt đi nửa tấc để giấu tiếng hừ mũi, còn Vũ thì giữ nguyên tư thế đứng thẳng như tượng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thu tấm thẻ lệnh vào lại trong túi áo, đáp thản nhiên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chiếc cũ vỡ hẳn rồi, Naruto. Còn trả lời câu hỏi của Tsunade-sama: lực lượng chính quy đang dồn người giữ tường thành và đường tiếp tế phía bắc sau cuộc xâm lược, nên đội chúng tôi phụ trách đoạn đường này. Không có gì vượt quá khả năng xử lý cả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya bật cười khẽ, vỗ vai Naruto một cái. — Thấy chưa, người ta làm việc kín kẽ thế đấy. Mà nói mới nhớ, đội trưởng Hồ, đoạn đường từ đây về trạm Nam Môn có sạch sẽ không? Đêm qua lúc nghỉ trên đỉnh đèo Đá Đỏ, cóc trinh sát của ta có ngửi thấy mùi bùa nổ cũ đâu đó quanh khe suối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đêm qua có hai ninja lưu vong định đặt bùa nổ phá trụ cầu treo ở trạm Nam Môn, — Ren báo cáo ngắn gọn. — Đội tôi đã bắt sống cả hai, gỡ toàn bộ bùa và giữ tại trạm chờ Cục Tình báo tới lấy lời khai. Tuyến đường từ đây về tới cổng nam đã được rà soát sạch trước bình minh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade hơi nhướng mày một chút. Bà nhìn kỹ lại bốn người mặc mặt nạ trước mặt — một đội trưởng mới lành phổi, một nữ đội phó nẹp ngón cái tay phải, hai người còn lại giữ vị trí cảnh giới chặt chẽ — rồi khẽ gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm gọn lắm, — Tsunade nói ngắn, xoay cổ tay chỉnh lại mép áo haori xanh. — Vậy thì dẫn đường đi. Ở Konoha vẫn còn hai người đang chờ tôi mở mắt đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng, — Ren quay người lại, ra hiệu cho đội hình mở cánh bọc hai bên sườn đường, rồi dặn khẽ qua bộ đàm nội bộ khi cả đoàn bắt đầu di chuyển về hướng Nam Môn: — Thạch đi sát bên phải, cách Shizune-san năm bước. Miêu đi trước mở đường qua cầu treo. Vũ giữ khoảng cách đuôi đoàn. Giữ tốc độ theo nhịp đi bộ của đoàn, không ép tốc độ hành quân kiểu Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — cả ba người đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi đoàn người đi ngang qua cây cầu treo gỗ ở trạm Nam Môn, Naruto ngó nghiêng xuống gầm cầu đầy tò mò, còn Haruki và lính gác của trạm đứng nghiêm chào từ trên tháp gỗ. Ở phía sau, Jiraiya đi sóng đôi với Tsunade, thỉnh thoảng lại liếc nhìn bóng lưng thẳng tắp nhưng hơi nghiêng nhẹ sang trái để giảm tải cho vai phải của Ren đang bước đi ở phía trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không ngoái đầu lại nhìn gian giam phía sau trạm gác, nơi hai tên lính đánh thuê mang ký hiệu chỉ xám lạ đang chờ người của Cục Tình báo tới giải đi. Phái đoàn của Tsunade đã qua cầu an toàn và sắp trở về Konoha, nhưng việc ai đó nắm được thời điểm chuyển giao quyền lực để cài người chặn ngay cổ chai cửa nam — ngay sau vụ rò rỉ hồ sơ nội bộ ở phía bắc — nhắc hắn rằng cuộc chiến ngầm bên trong ngôi làng này vẫn chưa hề khép lại."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 22 — Đường về cửa nam."
+}
