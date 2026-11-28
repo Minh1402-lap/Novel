@@ -1,0 +1,786 @@
+{
+  "id": "ch-026",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 26,
+  "title": "Kim gió trong hành lang tối",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 5487,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-29"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch26-ren-portrait.jpg",
+          "alt": "Chân dung Kurose Ren (mật danh Hồ), đội trưởng Ám Bộ Konoha",
+          "caption": "Kurose Ren (mật danh Hồ) — Đội trưởng Phân bộ Tác chiến đặc biệt Ám Bộ Konoha."
+        },
+        {
+          "type": "image",
+          "src": "assets/images/ch26-rooftop.png",
+          "alt": "Cuộc đụng độ Rasengan và Chidori giữa Naruto và Sasuke trên sân thượng bệnh viện",
+          "caption": "Cuộc đụng độ trên sân thượng bệnh viện: Rasengan và Chidori."
+        },
+        {
+          "type": "image",
+          "src": "assets/images/ch26-champhong.jpg",
+          "alt": "Ren thi triển Phong Độn: Châm Phong trong hành lang tối bệnh viện",
+          "caption": "Phong Độn: Châm Phong (Kim Gió) — tia gió nén xuyên qua làn khói cay."
+        },
+        {
+          "type": "paragraph",
+          "text": "#### I. Bài thở dưới tay Đệ Ngũ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bảy giờ sáng, phòng phục hồi chức năng ở tầng hai bệnh viện Konoha vẫn còn mùi vôi mới trát sau đợt sửa chữa hậu chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi xếp bằng trên tấm chiếu cói giữa phòng, lưng thẳng, cởi áo ngoài. Cẳng tay trái quấn băng mới đặt trên đùi, vết khâu đã khô nhưng còn căng mỗi khi nắm tay. Trước mặt hắn, Shizune quỳ một gối, hai bàn tay tỏa ánh chakra xanh lục mờ áp nhẹ lên hai bên mạn sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hít vào bằng mũi trong bốn nhịp, — Shizune nói chậm rãi. — Giữ hai nhịp. Thở ra bằng miệng trong sáu nhịp. Đừng ép ngực phải phồng lên trước, để bụng dưới nhận hơi trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren làm theo. Nhịp thứ nhất trơn tru. Đến nhịp thứ ba, thùy dưới phổi phải lại kéo lên một sợi đau mảnh như chỉ khâu bị giật. Hắn nhíu mày, nhưng không dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy chưa, — Shizune nói, mắt vẫn dán vào dòng chakra dưới lòng bàn tay mình. — Anh quen thở bằng ngực trên. Ninja cận chiến nào cũng vậy, chạy nhanh, đánh nhanh, hít ngắn. Phổi lành thì không sao. Phổi đã rách hai lần thì mỗi lần hít ngắn là một lần ép mô sẹo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cửa phòng mở ra. Tsunade bước vào, tay cầm một tập hồ sơ y bạ dày, áo haori xanh vắt hờ trên vai. Bà không chào hỏi, đi thẳng tới đứng trước mặt Ren và nhìn hắn thở thêm ba lượt nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng, — Tsunade nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren mở mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi kiểm soát chakra tốt, — Tsunade nói thẳng, ném tập hồ sơ xuống chiếc bàn thấp bên cạnh. — Ta đọc hồ sơ rồi. Mười bốn năm Ám Bộ, dẫn chakra Phong vào lưỡi kiếm chính xác tới mức ít jōnin làm được, tự xây được một thuật cấp A. Nhưng trữ lượng thì chỉ ở mức một jōnin bình thường. Ngươi biết vì sao không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì xuất thân dân thường, không có dòng máu gia tộc, — Ren đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sai một nửa, — Tsunade hừ nhẹ. — Dòng máu cho người ta vạch xuất phát. Còn cái bể chứa thì lớn lên theo thứ ngươi bắt cơ thể làm mỗi ngày. Ngươi dành mười bốn năm học cách tiêu chakra sao cho tiết kiệm nhất, chưa từng dành một năm để học cách chứa nhiều hơn. Thêm cái phổi hỏng, mỗi lần dồn sức là hơi thở đứt trước khi chakra cạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà cúi xuống, ngón trỏ gõ nhẹ vào giữa ngực Ren, ngay dưới xương ức."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chakra là hỗn hợp của năng lượng thể chất và năng lượng tinh thần. Năng lượng thể chất đi qua hơi thở. Hơi thở ngắn thì phần thể chất luôn thiếu, chakra luyện ra loãng và nhanh cạn. Hai tuần tới, ngươi không được chạy, không được đánh, không được ra khỏi làng. Nhưng ngươi được thở. Mỗi ngày ba buổi, mỗi buổi một giờ, dưới tay Shizune. Thở cho tới khi bụng dưới làm việc thay ngực. Sau đó, ta sẽ cho ngươi luyện dồn chakra theo nhịp thở dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren im lặng vài giây. — Có tác dụng thật không, thưa Hokage-sama?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải phép màu, — Tsunade đáp, không chút vòng vo. — Hai tuần không biến ngươi thành Jiraiya. Nhưng làm đúng trong ba tháng, ngươi sẽ đánh lâu hơn hiện tại ít nhất một phần ba trước khi cạn. Làm đúng trong một năm, cái bể của ngươi sẽ không còn là bể của jōnin bình thường nữa. Còn nếu ngươi lén chạy đi đánh nhau giữa chừng, — bà nheo mắt, — ta sẽ biết. Và lúc đó ta không khâu nữa đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shizune bật cười khẽ rồi vội che miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cúi đầu. — Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade quay đi được hai bước thì dừng lại, liếc về phía chiếc ba lô vải đặt cạnh cửa. Một góc cuốn sổ bìa đen lòi ra ngoài, kẹp theo một mẩu bút chì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn nữa, — bà nói mà không quay đầu lại. — Ta nghe Nha nói ngươi đốt hai cuộn kết giới của Arai trong vòng chưa đầy hai tháng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng, — Ren đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một đội trưởng Ám Bộ mà lá bài cứu mạng nằm trong một tờ giấy người khác vẽ hộ thì sớm muộn cũng có ngày giấy ướt, — Tsunade nói, giọng không gắt nhưng lạnh. — Thứ ngươi mang theo được mọi lúc là tay, chân, hơi thở và đầu óc. Nghĩ cho kỹ đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa khép lại sau lưng bà."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười giờ, buổi thở thứ nhất kết thúc. Ren ngồi tựa tường, mồ hôi rịn ướt chân tóc dù không hề cử động mạnh. Hắn rút cuốn sổ đen ra, lật tới trang trống và bắt đầu viết bằng tay phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ gõ cửa bước vào lúc hắn viết xong dòng thứ ba. Cổ tay trái của cô vẫn quấn băng hỗ trợ, tay phải xách một hộp cơm gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch dặn mang lên, — Vũ nói, đặt hộp cơm xuống bàn thấp rồi liếc qua trang sổ. — Đang viết di chúc à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang tính xem nếu không có cuộn giấy thì ta còn lại cái gì, — Ren đáp, xoay cuốn sổ cho cô xem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên trang giấy là ba dòng chữ ngắn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Liên Không Nhận: ba đường gió, mạnh nhưng ngốn chakra. Không dùng được trong phòng hẹp, không dùng được khi phổi đau.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Tantō dẫn Phong: tốt ở cự ly gần. Không có tantō thì sao?*"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Cần một thứ rẻ, nhanh, đủ sát thương để chặn người trong ba bước chân mà không cần kết ấn dài.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đọc xong, ngẩng lên. — Anh muốn thu nhỏ Liên Không Nhận lại?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không thu nhỏ, — Ren lắc đầu. — Liên Không Nhận là chém rộng, đẩy gió ra thành lưỡi. Ta muốn làm ngược lại: nén gió vào một điểm. Không cắt, mà xuyên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn giơ tay phải lên, khép ngón trỏ và ngón giữa thành hình mũi kiếm. Một luồng chakra Phong cực mỏng chạy dọc hai đầu ngón tay. Không khí quanh đó khẽ rung, kéo theo một âm rít nhỏ như tiếng muỗi bay qua tai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren búng ngón tay về phía chiếc gối vải đặt ở góc phòng, cách bốn bước chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có gì xảy ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nhướn mày. Ren nhìn chiếc gối, rồi nhìn đầu ngón tay mình, khẽ nén bụng dưới thở ra một hơi dài theo nhịp vừa tập."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gió tản trước khi tới nơi, — hắn nói. — Nén thì được, giữ hình thì chưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thử lại, — Vũ nói, kéo ghế ngồi xuống. — Tôi nhìn dòng chakra cho anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần thứ hai, gió tản sau ba bước. Lần thứ ba, chiếc gối khẽ lõm một chấm nhỏ ở bề mặt rồi phồng lại. Lần thứ tư, Ren bắt đầu thấy nhói ở ngực, Vũ lập tức đặt tay lên vai hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ rồi, — Vũ nói. — Anh vừa phá luật thở của Shizune ba lần trong mười phút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren buông tay xuống, nhìn chấm lõm mờ trên gối vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn xa, — hắn nói. — Nhưng có đường đi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### II. Hai luồng chakra trên mái nhà"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gần trưa, khi Ren đang ăn nốt hộp cơm của Thạch thì cả tầng hai bỗng rung lên một nhịp ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải tiếng nổ. Là một luồng chakra bùng lên từ trên đầu, đậm đặc và hỗn loạn đến mức ngay cả người có khả năng cảm nhận yếu như Ren cũng thấy gáy mình lạnh đi. Ngay sau đó là luồng thứ hai, sắc và chói như tiếng chim hót rít lên giữa trưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đứng bật dậy, hai ngón tay trái chạm thái dương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trên sân thượng, — cô nói nhanh. — Hai luồng. Một luồng là Naruto, tôi nhận ra cái kiểu chakra cứ trào ra như lũ ấy từ hồi ở Nam Môn. Luồng còn lại đi cạnh đó... mang đặc tính lạnh và sắc của tộc Uchiha. Là Uchiha Sasuke."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt hộp cơm xuống. — Đánh nhau?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải tập luyện, — Vũ nói, giọng căng lại. — Cả hai đang dồn chakra vào tay. Rất nhiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đã ra tới hành lang. Ở đầu cầu thang dẫn lên sân thượng, hai Ám Bộ trực chốt tầng hai đang nhìn nhau, một người đã rút kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không được lên, — Ren nói ngắn khi đi ngang họ. Người mặt nạ chim ưng quay sang, nhận ra mặt hắn, khựng tay lại. — Giữ cầu thang. Không cho bệnh nhân hay người nhà nào đi lên. Nếu có đá, ngói hay mảnh vỡ rơi xuống sân, dồn người dưới sân vào trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn hai đứa nhóc trên kia thì sao, đội trưởng? — người Ám Bộ mặt nạ chim ưng hỏi theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta xem trước, — Ren đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn leo lên cầu thang bằng bước đều, không chạy, giữ nhịp thở từ bụng dưới để ngực phải không bị ép. Tới chiếu nghỉ cuối, cánh cửa sắt dẫn ra sân thượng mở toang, gió trưa thổi tạt vào mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qua khung cửa, Ren nhìn thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uzumaki Naruto đứng ở một đầu sân thượng, trong lòng bàn tay phải xoáy tròn một quả cầu chakra xanh dày đặc như được nén từ cả một cơn lốc. Ở đầu kia, Uchiha Sasuke cúi thấp người, tay phải nắm cổ tay trái, trong lòng bàn tay trái là một khối sét trắng xanh rít lên chói tai. Đôi mắt Sasuke đỏ rực, ba dấu phẩy đen xoay chậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa hai đứa, Haruno Sakura đang lao ra, hai tay dang rộng, gào tên cả hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước một bước về phía trước. Hắn biết mình không đủ nhanh. Ở khoảng cách ấy, kể cả khi phổi phải còn lành lặn hoàn toàn, dùng hết tốc lực cũng chỉ kịp chạm tới giữa sân khi hai khối chakra đã va nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng hắn chưa cần chạm tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vệt xám lướt ngang qua sân thượng nhanh hơn mắt hắn theo kịp. Hatake Kakashi xuất hiện ngay chính giữa, mỗi tay túm chặt một cổ tay — tay phải giữ cổ tay phải của Naruto, tay trái giữ cổ tay trái của Sasuke — rồi xoay người quăng cả hai sang hai bên. Quả cầu xanh của Naruto đánh lệch vào bồn nước bên trái. Khối sét của Sasuke xé ngang bồn nước bên phải. Kakashi đáp xuống, lưng quay về phía Sakura vẫn đang đứng chết trân giữa sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng lại ở bậc cửa, hít sâu giữ ổn định nhịp tim."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không quay đầu lại, nhưng giọng anh ta vang vừa đủ để người đứng ở cửa nghe thấy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây là chuyện của đội ta, Hồ. Để ta lo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ giữ cầu thang, — Ren đáp. — Dưới sân có bệnh nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khẽ gật đầu, rồi bắt đầu nói chuyện với hai đứa học trò bằng cái giọng uể oải thường lệ, như thể mình vừa chẳng phải người chặn đứng hai đòn có thể khoét thủng ngực người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không bước vào sân thượng. Hắn đứng thêm vài giây ở bậc cửa, đủ lâu để nhìn thấy hai thứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thứ nhất, bồn nước bên trái chỉ bị thủng một lỗ tròn méo phía trước, nước phun ra thành tia. Còn bồn nước bên phải — chỗ khối sét của Sasuke đi qua — mặt sau đã bị xé toác một mảng lớn, lởm chởm như bị cào bằng móng vuốt. Sasuke liếc qua cái bồn đó trước khi rời đi, không phải bằng ánh mắt của người thắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thứ hai, khi Sasuke nhảy khỏi sân thượng, nó không nhìn Naruto, cũng không nhìn Sakura. Nó liếc thẳng về phía Ren đang đứng ở bậc cửa — cái nhìn lạnh lẽo, khép kín và đầy đề phòng của một đứa trẻ không muốn bất kỳ ninja nào của làng đứng quan sát sự yếu kém hay cơn giận của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi quay xuống cầu thang, Ren nghe thấy phía sau lưng tiếng ai đó đáp nhẹ xuống sân thượng. Một giọng đàn ông trầm, cợt nhả, nhưng không cười:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thằng nhóc Uchiha đó đang đi xa dần rồi, Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận ra giọng Jiraiya. Hắn không quay lại. Đây không phải câu chuyện của hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở chiếu nghỉ tầng hai, Vũ đứng chờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế nào? — cô hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kakashi chặn rồi, — Ren nói. — Nhưng ghi vào sổ trực: trưa nay, Uchiha Sasuke dùng thuật sát thương với đồng đội trong khuôn viên bệnh viện. Báo lên Ưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ngập ngừng một nhịp. — Báo để làm gì? Kakashi sẽ tự xử lý học trò mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải để phạt nó, — Ren nói, mắt nhìn xuống sân bệnh viện nơi vài y tá vẫn đang ngước lên nhìn mái nhà. — Để nếu có chuyện gì xảy ra với thằng bé đó trong vài tuần tới, sẽ không ai có thể nói Ám Bộ không thấy trước."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### III. Kẻ mặc áo y tá"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ đêm, Konoha chìm trong cơn mưa lất phất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Theo kế hoạch ban đầu của Morino Ibiki, chiến dịch vây bắt bảy cái tên trong sổ giao dịch bến đò Thảo Quốc đáng lẽ diễn ra từ đêm qua, nhưng Cục Tình báo đã lùi lại đúng hai mươi bốn giờ để xác minh nốt đầu mối liên lạc mới lộ ở cổng tây trước khi cất lưới đồng loạt trong đêm nay. Không pháo hiệu, không gõ cửa ầm ĩ. Từng người sẽ biến mất khỏi giường ngủ, khỏi trạm gác, khỏi bàn văn thư trước khi trời sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren biết lịch đó vì Ưng đã báo trước cho các phân đội trong làng giữ trạng thái sẵn sàng. Hắn không được tham gia. Hắn nằm trên giường bệnh ở phòng số chín tầng hai — cách chỗ ngoặt hành lang bên phải chừng hai mươi bước chân là phòng số mười, nơi sĩ quan Phản gián Kōda Shin, người duy nhất sống sót của tổ áp giải ở hẻm đá Vách Đen, đang nằm với chân phải bó bột treo cao và bả vai phải quấn băng dày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước cửa phòng số mười, một Ám Bộ chính quy mang mặt nạ lửng trực chốt. Ở đầu hành lang phía cầu thang bên kia chỗ ngoặt, một Ám Bộ khác đứng gác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không ngủ được. Hắn nằm ngửa, hai tay đặt trên bụng, cảm nhận hơi thở đi chậm xuống bụng dưới theo từng nhịp dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ hai mươi, cửa phòng số chín khẽ mở. Vũ lách vào, không bật đèn. Cô không phải bệnh nhân nội trú, chỉ mượn tạm phòng trống số mười một bên cạnh để tiện trông chừng hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh chưa ngủ, — cô nói, giọng gần như thì thầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô cũng vậy, — Ren khẽ nghiêng đầu nhìn về phía cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đêm nay bắt người, ai trong phân bộ ngủ được thì người đó không có lương tâm, — Vũ ngồi xuống chiếc ghế sát cửa, tay trái băng vẫn để trên đùi. — Tôi nằm bên kia mà cảm nhận vẫn để mở. Đếm từng luồng chakra đi qua hành lang chán quá nên sang đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ cười. — Đếm được bao nhiêu rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mười bốn lượt y tá, hai lượt bác sĩ trực, bốn lượt đổi ca Ám Bộ, — Vũ đáp ngay. — Và một lượt vừa rồi lạ lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren mở mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Y tá đẩy xe thuốc vừa đi qua đầu hành lang, — Vũ nói chậm lại, hai ngón tay trái chạm lên thái dương. — Bề ngoài chakra rất nhỏ, đúng mức người làm hậu cần. Nhưng phía dưới có một lớp khác. Như có ai đó trùm một cái chăn mỏng lên một bếp lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biến thân thuật, — Ren nói, đã ngồi dậy. — Hoặc ém chakra rất giỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cả hai, — Vũ đứng lên. — Đang đi vòng qua chỗ ngoặt về phía phòng số mười. Còn Ám Bộ gác đầu cầu thang... luồng chakra của cậu ta vừa yếu hẳn đi, như trúng thuốc mê khí nhẹ lúc xe thuốc đi ngang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren xuống giường, chân trần chạm nền gỗ lạnh. Trên người hắn chỉ có bộ áo bệnh nhân màu xám nhạt; thanh tantō đã được Thạch gửi về cất ở tủ cá nhân tại sở chỉ huy từ lúc nhập viện. Hắn bước nhanh tới chiếc ba lô vải cạnh cửa, rút hai thanh kunai dự phòng giấu trong ngăn phụ — một thanh cầm ở tay phải, một thanh giắt vào thắt lưng áo bệnh nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cho Ám Bộ mặt nạ lửng trước cửa phòng mười, — Ren nói nhỏ. — Bằng tín hiệu tay, không phát tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ hé cửa. Qua chỗ ngoặt hành lang mờ ánh đèn dầu, một bóng người mặc áo y tá trắng đang đẩy chiếc xe thuốc nhỏ dừng lại trước phòng số mười. Ám Bộ mặt nạ lửng bước lên chắn cửa, giơ tay ra hiệu kiểm tra thẻ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y tá đưa thẻ ra bằng tay trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tay phải của \"cô ta\" lướt qua dưới khay thuốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thấy ánh thép chớp lên dưới đèn dầu chỉ trong một phần tư giây. Người Ám Bộ mặt nạ lửng gập người lại, một cây senbon dài găm thẳng vào hõm cổ ngay dưới mép mặt nạ. Anh ta không kịp kêu, chỉ đổ sập xuống sàn như một bao cát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi! — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ lao ra trước, hai tay kết ấn nhanh ngang ngực. Cả hành lang dưới mắt kẻ đội lốt y tá bỗng dài ra gấp đôi, các cánh cửa trôi lệch khỏi vị trí cũ. Kẻ kia khựng lại nửa nhịp, rồi lắc đầu mạnh, cắn vào môi dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kurenai dạy cách giải hay tự học? — kẻ đó cười khẩy, giọng đàn ông khàn khàn thoát ra từ cái miệng của một cô y tá trẻ. Ảo thuật tan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nửa nhịp ấy đủ để Ren băng qua đoạn hành lang từ phòng chín tới chỗ ngoặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không chạy hết tốc lực. Hắn lướt sát chân tường, bước ngắn, đều. Khi còn cách kẻ đội lốt y tá bốn bước, gã đã rút ra một nắm senbon từ tay áo, phóng thẳng vào mặt hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghiêng đầu né hai cây. Cây thứ ba hắn gạt bằng thanh kunai tay phải. Cây thứ tư sượt qua má trái, để lại một vệt rát nóng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ kia không đánh tiếp. Gã quay lưng, đạp tung cánh cửa phòng số mười, đồng thời vung tay trái ném một quả cầu khói cay nhỏ xuống ngay ngưỡng cửa để chặn lối vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōda Shin đang nằm trên giường, mắt mở trừng. Chân phải bó bột treo trên giá, bả vai phải quấn băng, nhưng anh ta đã kịp với tay trái lấy chiếc bình nước thủy tinh trên tủ đầu giường làm vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chặn góc trái! — Vũ hét lên từ phía sau, ném hai thanh kunai xuyên qua làn khói cay ép kẻ địch phải lùi nửa bước khỏi giường Kōda Shin, rồi lập tức cúi xuống kéo người Ám Bộ mặt nạ lửng vào góc tường khuất mảnh vỡ và dùng tay phải ép giữ vết thương ở cổ anh ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ đội lốt y tá gầm lên, né hai thanh kunai của Vũ rồi giơ một cây senbon tẩm độc lên nhắm thẳng xuống họng Kōda Shin, trong khi tay trái rút sẵn một thanh đoản đao ngắn quay ngược lại đề phòng Ren lao vào từ phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không còn đủ thời gian áp sát qua làn khói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn dừng lại ở ngưỡng cửa, khép ngón trỏ và ngón giữa tay phải. Không kết ấn. Không thời gian. Hắn nén gấp một hơi xuống bụng dưới — khác hẳn nhịp thở chậm của Shizune, khiến cơ hoành và ngực phải lập tức nhói lên một cái sắc lẹm — rồi đẩy toàn bộ luồng chakra Phong mỏng nhất lên hai đầu ngón tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn búng ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tia gió nén sắc mảnh rít khẽ xuyên thẳng qua làn khói cay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cây senbon trong tay kẻ đội lốt y tá rơi xuống sàn. Gã hét lên, ôm cổ tay phải. Giữa cổ tay, ngay chỗ gân, có một lỗ nhỏ bằng đầu đũa, máu bắt đầu rỉ ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng tên sát thủ phản ứng cực nhanh: gã lập tức chuyển thanh đoản đao từ tay trái sang giữ ngang ngực, lao ngược ra ngưỡng cửa đâm thẳng vào sườn phải của Ren hòng mở đường máu thoát thân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nín cơn đau nhói ở ngực, vung thanh kunai tay phải gạt chệch lưỡi đoản đao, nhưng lực đẩy từ tay trái của địch vẫn làm cả hai va mạnh vào khung cửa gỗ. Lớp biến thân của gã rạn ra như vỏ trứng, để lộ một gã đàn ông gầy, mặt xương xẩu, cổ áo trong không có ký hiệu chỉ xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ám Bộ mà dùng trò vặt, — gã rít lên, tay trái thò vào ngực áo kéo phăng lá bùa nổ đã gài sẵn, áp thẳng vào ngực mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hiểu ngay. Gã không định trốn. Gã định nổ tung cả phòng số mười cùng Kōda Shin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lá bùa bắt đầu cháy từ mép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren buông thanh kunai tay phải rơi xuống sàn, lập tức dùng cả hai tay chộp lấy cổ áo và đai thắt lưng của gã sát thủ — đường khâu ở cẳng tay trái căng rách lên đau điếng, ngực phải như muốn xé toạc khi hắn xoay hông dồn trọng tâm xuống chân trái, kéo gã theo một vòng cung ngắn và hất thẳng qua khung cửa sổ phòng số mười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kính vỡ. Gã đàn ông văng ra ngoài màn mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lá bùa nổ giữa không trung, cách bức tường bệnh viện năm thước."
+        },
+        {
+          "type": "paragraph",
+          "text": "*ẦM!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sóng nổ tạt ngược vào trong phòng, hất tung mảnh kính và nước mưa lên mặt Ren. Hắn quỳ một gối xuống, lấy lưng che giường bệnh. Một mảnh kính cắt qua bắp tay phải, nóng rát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ còn tiếng mưa và tiếng Kōda Shin thở dốc trên giường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi yên tại chỗ, không đứng dậy vội. Hắn đặt tay lên ngực phải, ép mình quay về nhịp thở chậm: bốn nhịp vào, hai nhịp giữ, sáu nhịp ra. Đau, nhưng không có vị tanh. Không ho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài hành lang, Vũ vẫn giữ chặt tay trên vết thương cổ của người Ám Bộ mặt nạ lửng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn mạch! — Vũ hét. — Senbon trúng sát động mạch nhưng chưa xuyên. Gọi y nhẫn trực ngay!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai y nhẫn trực ca đêm từ đầu dãy hành lang bên kia chạy tới cùng lúc với Thạch — người vừa từ phòng Miêu ở cuối dãy chạy sang trong bộ đồ ngủ, tay vẫn cầm túi kim. Phía đầu cầu thang, một y nhẫn khác cũng đang chạy tới đánh thức người Ám Bộ bị thuốc mê khí làm choáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch nhìn cảnh tượng trong phòng số mười một giây, nhìn Ren đang quỳ giữa đống kính vỡ, rồi nhìn thẳng vào ngực hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ho ra máu không? — Thạch hỏi, giọng khàn đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không, — Ren đáp. — Chỉ đứt da ở bắp tay phải với má trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch thở ra một hơi dài đến mức gần như là tiếng rên. Rồi cậu ta quay sang người Ám Bộ mặt nạ lửng, quỳ xuống, bắt đầu làm việc."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### IV. Người thứ bảy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai giờ sáng, mưa ngừng hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng trực đêm của bệnh viện, không khí đông đặc hơn cả lúc ở trạm gác bắc. Tsunade ngồi trên chiếc ghế gỗ duy nhất, mặc áo ngủ khoác vội haori xanh bên ngoài. Morino Ibiki đứng tựa tường, áo khoác đen còn ướt nước mưa. Ưng đứng cạnh cửa sổ. Ren ngồi trên giường trực, bắp tay phải và má trái mới được Shizune khâu và dán băng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xác gã đội lốt y tá dưới sân bệnh viện, — Ibiki nói, giọng đều đều. — Không ký hiệu chỉ xám. Không băng trán. Trên người không giấy tờ. Nhưng trong bao da buộc ở giáp hông bên dưới thắt lưng có một thứ còn nguyên vẹn sau vụ nổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ta đặt lên bàn một tấm thẻ ra vào bằng gỗ, mép cháy xém. Ren nhìn thấy dấu khắc ở góc: thẻ thông hành tạm của cổng tây Konoha, cấp cho thương nhân vào làng trong ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thẻ do trạm cổng tây cấp chiều qua, — Ibiki nói tiếp. — Người ký cấp là chūnin trực cổng Okada Ryū. Okada là cái tên thứ bảy trong sổ giao dịch bến đò."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt được chưa? — Tsunade hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Năm người đã nằm dưới hầm Cục Tình báo trước nửa đêm, — Ibiki đáp. — Người thứ sáu bị bắt lúc một giờ kém mười. Riêng người thứ bảy, Okada, đội Phản gián tìm thấy lúc một giờ sáng — treo cổ trong kho dụng cụ sau trạm cổng tây ngay giữa lúc chúng ta đang thu lưới. Thòng lọng thắt kiểu nút hai vòng của dân chèo đò sông Thảo Quốc. Okada là con trai thợ rèn, sinh ra và lớn lên ở Konoha, chưa từng ra khỏi Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng trực im phăng phắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn bị bịt miệng, — Ưng nói khẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngay trong làng, — Ibiki gật đầu. — Cùng một đêm Cục Tình báo ra quân. Nghĩa là kẻ mặc áo choàng xám biết lịch bắt giữ của chúng ta, hoặc ít nhất có người canh Okada và hành động ngay khi thấy năm người đầu tiên biến mất. Và nghĩa là hắn có người ngay trong làng đủ khả năng giết một chūnin mà không ai nghe tiếng, đồng thời cấp được thẻ ra vào cho sát thủ lọt thẳng vào bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade không đập bàn lần này. Bà chỉ ngồi im, hai bàn tay đan vào nhau, mắt nhìn tấm thẻ gỗ cháy xém."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gã đội lốt y tá đến để giết Kōda Shin, — bà nói chậm rãi. — Vì Kōda là người trực tiếp bắt và khai thác tên liên lạc ở bến đò Thảo Quốc trước khi tên đó chết trong hang, đồng thời nắm toàn bộ đầu mối thu giữ cuốn sổ giao dịch. Bên kia đang dọn dẹp tất cả những ai từng chạm vào đường dây này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà ngẩng lên, nhìn thẳng vào Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kể lại ta nghe, — Tsunade nói. — Ngươi chặn gã đó thế nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren kể. Ngắn gọn, không thêm bớt. Ảo thuật của Vũ. Senbon. Ngón tay. Cú ném qua cửa sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi hắn nói tới đoạn búng ngón tay, Ibiki khẽ nhướn một bên mày sẹo. Ưng quay hẳn người lại từ cửa sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuật gì? — Ưng hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa có tên, — Ren đáp. — Sáng nay tôi mới thử lần đầu. Bốn lần trước đều tản trước khi tới đích. Lần thứ năm ở hành lang là lần đầu nó giữ được hình. Một luồng gió nén cực mỏng, xuyên chứ không cắt. Tốn ít hơn Liên Không Nhận khoảng mười lần. Tầm xa hiệu quả hiện giờ chỉ khoảng bốn bước. Sát thương đủ để xuyên gân cổ tay, không đủ để xuyên giáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không kết ấn? — Ibiki hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không kết ấn, — Ren xác nhận. — Nhưng phải có một nhịp thở nén xuống bụng dưới trước khi bắn. Nếu phổi đang đau, hoặc nhịp thở đã đứt, thì không bắn được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade nhìn hắn thêm vài giây, rồi bất ngờ bật cười. Không phải tiếng cười vui vẻ, mà là thứ âm thanh khô khốc của một người vừa thấy một con ngựa cứng đầu tự tìm đúng đường về chuồng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta bảo ngươi thở, ngươi lại lấy hơi thở ra làm vũ khí, — bà nói. — Được. Ngươi không ho ra máu. Ngươi không dùng thuật cấp A. Ngươi không đỡ đòn bằng ngực. Ta không có lý do gì để rút ngươi khỏi biên chế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà đứng dậy, kéo haori xanh lên vai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe đây, — Tsunade nói, giọng quay về sắc lạnh. — Lệnh hai tuần vẫn giữ nguyên: không ra khỏi làng, không chiến đấu chủ động. Nhưng từ sáng mai, buổi thở thứ ba trong ngày chuyển sang sân tập sau bệnh viện. Shizune giám sát. Ngươi được phép luyện cái thuật vừa rồi với điều kiện mỗi buổi không quá hai mươi lần, và dừng ngay khi Shizune bảo dừng. Ngoài ra, ngươi được phép luyện Thổ độn tầm gần không cần dồn sức ngực. Cái gì không cần ngươi chạy hay nhảy thì luyện cho bằng hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cúi đầu. — Cảm ơn Hokage-sama."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cảm ơn, — Tsunade đã quay đi. — Ta chỉ không muốn lần tới có một tên nào đó lẻn vào bệnh viện của ta mà người duy nhất đứng giữa hắn với bệnh nhân lại không có gì trong tay ngoài hai cây kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà ra khỏi phòng. Ibiki đi theo, ngang qua Ren thì dừng lại nửa bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gió xuyên gân, — Ibiki nói nhỏ, giọng trầm khàn. — Nếu sau này ngươi muốn thử độ chính xác trên người còn sống, cứ ghé hầm ta. Ở đó có nhiều kẻ không cần cổ tay nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ta đi mất trước khi Ren kịp quyết định đó là lời đùa hay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng là người cuối cùng rời phòng. Anh ta dừng lại ở ngưỡng cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai tuần, — Ưng nói. — Sau hai tuần, đội Hồ sẽ ra biên giới. Không phải để hộ tống, không phải để đón ai. Để săn. Đến lúc đó, ta cần ngươi có nhiều hơn một cây kim gió."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — Ren đáp."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### V. Ba trang sổ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ sáng, Ren ngồi một mình trong phòng số chín. Cửa sổ phòng bên đã được đóng ván tạm. Ngoài hành lang, hai Ám Bộ mới thay ca gác trước phòng số mười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn mở cuốn sổ bìa đen, lật sang trang mới, viết bằng tay phải. Bắp tay khâu băng hơi căng mỗi khi kéo bút, nhưng không đau tới mức phải dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Độn: Châm Phong (Kim Gió). Đã thực chiến lần đầu ở hành lang. Điểm yếu: tầm còn quá ngắn, phải nén hơi gấp nên dễ dội đau vào ngực phải. Mục tiêu sau ba tháng: đẩy tầm lên mười bước, bắn liên tiếp ba tia trong một nhịp thở mà không làm rách mô phổi.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn dừng lại, nghĩ, rồi viết tiếp hai phác thảo mới ngay bên dưới:"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Độn: Phong Ảnh Bộ. Đẩy chakra Phong xuống lòng bàn chân, tạo một luồng gió nén bật người đi một quãng ngắn. Thay cho chạy nước rút trong ba–năm bước. Ý tưởng: giảm số lần phải hít ngắn khi áp sát. Rủi ro: tiếp đất sai sẽ dội vào phổi. Chưa thử.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Thổ Độn: Nham Giáp Thủ. Kéo một lớp đá mỏng từ mặt đất bám lên cẳng tay làm giáp đỡ đòn. Lấy đá từ đất, không lấy từ chakra trong người, để tiết kiệm. Mục đích: đỡ những thứ như đại đao của Gaijin bằng tay mà không phải đỡ bằng ngực. Cần đất. Trong nhà, trên gỗ thì vô dụng. Chưa thử.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đọc lại trang viết. Ba thuật. Một cái đã dùng được, hai cái mới chỉ là chữ. Không cái nào cần tới một cuộn giấy người khác vẽ hộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn khép sổ lại, đặt bút chì lên trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài cửa sổ phòng số chín, nhìn chéo qua khoảng sân tối giữa hai dãy nhà về phía cánh đông bệnh viện, trời bắt đầu xám nhạt. Trên tầng hai dãy nhà đối diện, cửa sổ phòng của Uchiha Sasuke vẫn mở. Một bóng người nhỏ ngồi trên bậu cửa, hai chân thả xuống khoảng không, lưng quay về phía căn phòng, mặt hướng về phía bắc — nơi rừng rậm Hỏa Quốc trải dài tới tận biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thằng bé không ngủ. Nó chỉ ngồi đó, bất động, nhìn về phía bắc như thể đang đợi một thứ gì đó hiện ra từ đường chân trời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn bóng lưng ấy thêm một lúc lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi hắn mở lại cuốn sổ, lật sang trang trắng cuối cùng, viết thêm một dòng ngắn, không thuộc về bất cứ thuật nào:"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Uchiha Sasuke. Theo dõi.*"
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 26 — Kim gió trong hành lang tối."
+}

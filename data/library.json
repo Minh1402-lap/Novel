@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 26). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–25 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 27). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–26 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–25",
+      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–26",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 25,
-      "nextChapter": 26,
-      "verifiedFullTextRange": "12–25",
+      "latestVerifiedChapter": 26,
+      "nextChapter": 27,
+      "verifiedFullTextRange": "12–26",
       "summaryOnlyRange": "01–11",
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 25).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 26).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -68,7 +68,8 @@
             "ch-022",
             "ch-023",
             "ch-024",
-            "ch-025"
+            "ch-025",
+            "ch-026"
           ]
         }
       ],
@@ -290,7 +291,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 6395,
+          "wordCount": 6601,
           "dataPath": "data/chapters/ch-022.json"
         },
         {
@@ -322,6 +323,16 @@
           "sectionCount": 1,
           "wordCount": 4795,
           "dataPath": "data/chapters/ch-025.json"
+        },
+        {
+          "id": "ch-026",
+          "number": 26,
+          "title": "Kim gió trong hành lang tối",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 5487,
+          "dataPath": "data/chapters/ch-026.json"
         }
       ]
     }
