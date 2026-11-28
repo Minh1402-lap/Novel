@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 21). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–20 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 22). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–21 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–20",
+      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–21",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 20,
-      "nextChapter": 21,
-      "verifiedFullTextRange": "12–20",
+      "latestVerifiedChapter": 21,
+      "nextChapter": 22,
+      "verifiedFullTextRange": "12–21",
       "summaryOnlyRange": "01–11",
       "tags": [
         "Naruto",
@@ -56,14 +56,15 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 20).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 21).",
           "chapterIds": [
             "ch-015",
             "ch-016",
             "ch-017",
             "ch-018",
             "ch-019",
-            "ch-020"
+            "ch-020",
+            "ch-021"
           ]
         }
       ],
@@ -267,6 +268,16 @@
           "sectionCount": 6,
           "wordCount": 5371,
           "dataPath": "data/chapters/ch-020.json"
+        },
+        {
+          "id": "ch-021",
+          "number": 21,
+          "title": "Dấu mực trên bản sao",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 5738,
+          "dataPath": "data/chapters/ch-021.json"
         }
       ]
     }
