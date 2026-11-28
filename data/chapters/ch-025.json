@@ -1,0 +1,418 @@
+{
+  "id": "ch-025",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 25,
+  "title": "Túi mật mã đẫm máu",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 4795,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch25-ibiki.png",
+          "alt": "Morino Ibiki, Đội trưởng Đội Tra tấn và Thẩm vấn Cục Tình báo Konoha",
+          "caption": "Morino Ibiki — Đội trưởng Đội Tra tấn và Thẩm vấn tại cuộc họp mở túi mật mã."
+        },
+        {
+          "type": "paragraph",
+          "text": "#### I. Đêm không yên ở trạm gác bắc"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mưa đêm đổ xuống trạm gác bắc như trút nước, gõ lộp bộp lên mái ngói rêu và làm mặt sân đất biến thành một bãi bùn nhão nhoẹt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong gian phòng y tế dã chiến chật hẹp phía sau trạm, mùi máu tanh hòa lẫn với mùi cồn sát trùng và mùi bùn ướt tạo thành một thứ không khí đặc quánh đến nghẹt thở. Miêu nằm trên chiếc giường gỗ hẹp, bắp đùi trái đã được hai y nhẫn của trạm rửa sạch vết móc sắt và nẹp cố định lại bằng thanh gỗ thẳng; sắc mặt cô vẫn trắng bệch dưới ánh đèn dầu, nhưng nhịp thở đã bớt run rẩy hơn lúc ở khe rừng thông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở giường bên cạnh, viên sĩ quan trẻ của Đội Phản gián vừa qua cơn nguy kịch sau khi được truyền dịch, cố định xương chân phải gãy và quấn băng dày quanh vết đâm sâu ở bả vai phải. Cánh tay trái của anh ta vẫn bám chặt lấy mép ga giường như phản xạ vô thức của kẻ vừa thoát khỏi hốc hang đầy khói bùa nổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi trên chiếc ghế gỗ sát cửa ra vào, cẳng tay trái quấn băng dày vẫn rỉ ra một vệt đỏ nhạt mới. Hắn không tháo chiếc mặt nạ sứ trắng dính vệt máu khô, chỉ hé nhẹ phần cằm để uống một ngụm nước ấm do Thạch đưa tới. Mỗi lần nuốt xuống, lồng ngực bên phải lại nhói lên một nhịp âm ỉ — di chứng từ cú va đập mạnh vào vách đá sau khi bị chuôi đại đao đánh trúng mạn sườn trái ở hẻm đá Vách Đen, nhắc nhở hắn rằng cơn chấn động bên trong còn nguy hiểm hơn nhiều so với vết rách ngoài da ở cẳng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn chūnin của trạm đang giữ chốt vòng ngoài, nhưng đường rừng từ đây về Konoha dài gần sáu dặm, — Vũ đứng cạnh khe cửa sổ, mắt nhìn ra màn mưa tối đen bên ngoài hàng rào gỗ. Cổ tay trái của cô lúc này cũng đã được Thạch quấn một dải băng vải hỗ trợ vì sưng tấy sau chặng đường rút lui quá tải. — Với tình trạng hiện tại của anh và Miêu, cộng thêm hai cáng thương binh nặng, nếu đi bộ xuyên đêm về làng mà gặp phục kích lần nữa thì cả trạm cũng không giữ nổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng tự ý di chuyển lúc này, — Thạch nói dứt khoát, tay thu dọn ống kim tiêm rỗng. — Vết khâu cẳng tay trái của đội trưởng mà bục chỉ giữa đường mưa là nhiễm trùng ngay. Còn Miêu nếu bị xóc mạnh trên cáng, độc tố còn sót lại trong cơ đùi sẽ chạy tiếp lên hạch bạch huyết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, viên sĩ quan Phản gián trên giường bỗng khẽ rên lên một tiếng. Thực chất anh ta đã lơ mơ tỉnh lại từ mấy phút trước nhưng chưa đủ sức lên tiếng; giờ nghe loáng thoáng chuyện khiêng cáng xuyên đêm về làng, mí mắt anh ta giật mạnh rồi mở hẳn ra. Ánh mắt anh ta quét quanh căn phòng xa lạ trong hai giây trước khi dừng lại ở tấm băng trán Konoha trên đầu Thạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Túi... túi mật mã... — Giọng anh ta khàn đặc, gần như chỉ là tiếng rít qua kẽ răng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn nguyên niêm phong, — Thạch bước tới ấn nhẹ vai trái anh ta xuống giường, chỉ vào chiếc túi da sẫm màu đặt trên bàn gỗ ngay tầm mắt. — Anh nằm yên đi, đừng cử động vết thương ở vai phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Viên sĩ quan Phản gián nhìn thấy chiếc túi da còn nguyên dấu sáp đỏ liền thở hắt ra một hơi, nhưng ngay sau đó sắc mặt anh ta lại căng cứng lên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe này... tên tù binh Thảo Quốc trước khi chết trong hang... hắn đã khai một câu... bọn đánh thuê đó không chỉ có một tốp ở hẻm đá Vách Đen..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lập tức đứng dậy bước sát lại đầu giường, bỏ qua cơn nhói ở lồng ngực. — Hắn khai gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên thủ lĩnh mặt sẹo có hai tên trinh sát tốc độ cao... luôn đi trước khóa các trạm chuyển tiếp... — Viên sĩ quan nuốt khan, cố giữ hơi thở không đứt quãng. — Quy luật của chúng là khóa chặt các cầu đá và điểm cổ chai trên đường về Konoha nếu thấy có người rút sớm... Nếu các anh tự khiêng cáng ra đường rừng đêm nay... chúng sẽ cắt cổ cả đoàn ở những đoạn đường hẹp..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lời cảnh báo vừa dứt, bên ngoài hàng rào gỗ phía bắc trạm gác bất ngờ vang lên một tiếng \"phập\" khô khốc, theo sau là tiếng kêu tắc nghẹn của người lính gác chūnin trên chòi canh số hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngọn đèn bão trên chòi canh số hai đột ngột phụt tắt."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### II. Cái bẫy trong màn mưa"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tắt hết đèn trong phòng! — Vũ nói nhanh nhưng cực kỳ dứt khoát, lập tức thực hiện quyền chỉ huy tại chỗ. — Thạch giữ yên hai thương binh ở góc tường đá khuất cửa sổ. Hai y nhẫn rút dao mổ phòng thân, đứng sát lưng Thạch. Đội trưởng, anh giữ cửa hậu được không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được, — Ren đáp gọn, rút thanh tantō bằng tay phải, mũi chân lùi sát vào góc tối bên trái khung cửa gỗ. — Nhưng đừng để chúng áp sát vào gian y tế. Chúng nhắm vào túi mật mã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ ấn nhẹ hai ngón tay trái còn hơi đau lên thái dương, nhắm mắt tập trung cảm nhận trong màn mưa dày đặc đang dội xuống mái ngói. Chỉ hai giây sau, giọng cô hạ xuống lạnh băng khi nói trực tiếp với Ren và Thạch ở ngay trong phòng, đồng thời ấn nút tai nghe báo ngắn cho ba chūnin ở cổng trước:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai luồng chakra di chuyển rất nhanh, đang bám theo mép hàng rào gỗ phía tây để vòng ra sau trạm! Ba chūnin ngoài cổng vừa bị chặn chân bởi hai quả bom khói mù đánh lạc hướng. Bọn chúng định thọc thẳng vào phòng y tế từ cửa hậu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không kịp chờ viện binh từ Konoha đâu, — Ren nói nhanh, ánh mắt sau khe mặt nạ khóa chặt vào khe cửa hậu đang rung nhẹ dưới sức gió. — Cô giữ góc cửa sổ bên phải, dùng ảo thuật làm chậm bước đầu tiên của chúng ngay khi chúng chạm mép hiên. Ta khóa góc trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cẳng tay trái anh đang khâu đấy! — Vũ nhắc gắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một tay phải cầm tantō là đủ cho khoảng cách ba bước chân, — Ren đáp tỉnh bơ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy mười giây sau, tiếng ngói vỡ lách tách vang lên ngay trên mái hiên cửa hậu. Hai bóng người mặc áo giáp da sẫm màu trùm áo mưa đen lao xuống như hai con dơi, không thèm phá khóa mà dùng kunai bọc chakra Phong chém thẳng một đường xé toạc bản lề cánh cửa gỗ hậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Rầm!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa gỗ đổ ập vào trong. Tên đi đầu vừa định lao qua ngưỡng cửa thì bước chân đột ngột khựng lại nửa giây — dưới ánh chớp lóe lên ngoài trời mưa, nền gỗ ẩm ướt trong phòng bỗng hóa thành một mạng lưới dây thép chằng chịt trong ảo giác của Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ nửa giây khựng lại đó là quá đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ góc tối bên trái, Ren lao ra như một mũi tên, thanh tantō trên tay phải vung ngang một đường sắc lạnh không kèm tiếng gió lớn để tránh hao sức. Tên đi đầu kịp ngả người ra sau né được nhát chém vào cổ họng, nhưng mũi thép vẫn rạch toạc lớp áo mưa và xé sâu qua bả vai trái của gã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên thứ hai từ phía sau lập tức rút liền ba thanh shuriken tẩm độc phóng thẳng qua khe vai đồng đội nhắm vào vị trí Vũ đang đứng cạnh cửa sổ, đồng thời ném kèm một quả bùa nổ khói mù xuống giữa phòng để chia cắt tầm nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Bụp!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Làn khói xám đặc quánh bùng lên ngập gian phòng y tế. Vũ lách người né hai thanh shuriken, tay trái đang quấn băng vung bao tantō bằng gỗ cứng gạt phăng thanh thứ ba văng cắm phập vào xà nhà — cú va chạm khiến cổ tay trái của cô đau nhói lên một nhịp. Không chút do dự, Vũ rút nhanh một quả bom chớp sáng từ túi hông, gõ nhẹ hai nhịp báo hiệu ám hiệu cho Ren và Thạch trước khi ném thẳng ra giữa ngưỡng cửa hậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Chói!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận được ám hiệu liền nhắm chặt mắt lại nửa giây trước khi ánh sáng trắng lóa bùng lên giữa màn đêm. Cả hai tên đánh thuê bên ngoài ngưỡng cửa đều giơ tay che mắt theo phản xạ. Không bỏ lỡ khoảnh khắc đó, Ren mở mắt lao tới, đạp mạnh chân vào bệ cửa dùng đầu gối phải thúc thẳng vào chấn thủy tên bị thương ở vai khiến gã văng ngược ra ngoài hiên mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên thứ hai dù mắt còn lóa nhưng phản xạ cận chiến cực nhanh, vung ngay thanh dao găm thường trên tay chém ngang vào mặt Ren để mở đường lùi. Ren xoay cổ tay phải dùng sống tantō đập mạnh gạt văng lưỡi dao găm — *keng!* một tiếng thép va chạm chát chúa vang lên dưới mái hiên — rồi thuận đà lật mũi thép rạch ngang cổ tay cầm vũ khí của địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơn chấn động từ cú va chạm dội ngược lên bả vai phải khiến Ren nhăn mặt sau lớp mặt nạ, cổ họng hắn lại trào lên vị tanh quen thuộc. Cùng lúc đó, Thạch từ góc tối bên trong phóng vọt ra hai mũi kim bạc cắm thẳng vào bắp đùi tên bị văng ra ngoài hiên, khiến gã tê liệt ngã vật xuống vũng bùn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đánh thuê thứ hai ôm cổ tay rỉ máu thấy đồng bọn gục ngay trước mắt liền không dám ham chiến. Gã ném một quả bom khói cay xuống khoảng sân bùn, bật ngược lên mái ngói trạm gác rồi biến mất vào màn mưa rừng phía bắc trước khi ba chūnin ở cổng trước kịp chạy vòng qua màn khói tiếp ứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng dưới mái hiên mưa thêm năm giây để chắc chắn không còn luồng chakra nào nấp quanh hàng rào, rồi mới tra tantō vào vỏ và nhổ xuống vũng bùn một ngụm nước bọt lẫn máu đỏ. Băng vải ở cẳng tay trái của hắn lúc này thấm đẫm máu vì cú vặn người vừa rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai tên trinh sát tốc độ cao mà sĩ quan Phản gián vừa nhắc tới, — Vũ bước ra cửa hậu, giữ tay trái sát sườn để đỡ nhức rồi cúi xuống kiểm tra cổ áo trong của tên đánh thuê đang bất tỉnh dưới vũng bùn: đúng một ký hiệu chỉ xám đã sờn. — Tên chạy thoát chắc chắn sẽ báo cho thủ lĩnh mặt sẹo rằng trạm bắc đã có Ám Bộ giữ chốt. Chúng sẽ không dám đánh trực diện vào trạm nữa, nhưng đường về Konoha đêm nay vẫn bị khóa chặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch, trói tên này lại và kiểm tra thuốc độc trong răng lẫn lợi như lần trước, — Ren dựa lưng vào khung cửa gỗ, cố điều hòa lại nhịp thở đang gấp gáp. — Vũ, bắn pháo hiệu khẩn cấp đỏ của Phân bộ Tác chiến đặc biệt lên bầu trời hướng nam. Gọi đội tiếp ứng của sở chỉ huy ra đón tại đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười phút sau, khi cơn mưa ngớt dần, ba chūnin sống sót của trạm gác bắc lặng lẽ khiêng thi thể người đồng đội trực chòi canh số hai từ chân tháp gỗ vào đặt tạm dưới mái hiên bên hông trạm, phủ lên một tấm vải bạt xám. Không ai nói câu nào; một chūnin trẻ tuổi ngồi sụp xuống bậc thềm gỗ, hai bàn tay run rẩy lau vệt bùn trên tấm băng trán Konoha của người đã khuất. Những người giữ trạm đã mất một đồng đội chỉ trong một đêm, và đến sáng mai vẫn phải tiếp tục đứng chốt ở chính chòi canh đó."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### III. Đón người lúc rạng đông"
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm giờ sáng, màn sương xám đặc quánh phủ kín các ngọn thông quanh trạm gác bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ con đường mòn hướng nam dẫn về Konoha, sáu bóng người mặc áo choàng Ám Bộ di chuyển với tốc độ cực cao lướt qua các tán cây và đáp xuống khoảng sân bùn trước cổng trạm gác. Đi đầu là Nha với chiếc mặt nạ gốm sẫm màu quen thuộc, theo sau là **Đội Báo** — một tiểu đội bốn người khác thuộc Phân bộ Tác chiến đặc biệt cùng một y nhẫn cấp cao do đích thân sở chỉ huy điều động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi cánh cửa trạm gác mở ra, Nha chỉ cần liếc nhanh qua tình trạng của bốn người đội Hồ là đủ hiểu trận đánh ở hẻm đá Vách Đen lẫn đêm qua khốc liệt tới mức nào: Ren ngồi tựa tường với lớp băng cẳng tay trái thấm máu và hơi thở khò khè khe khẽ; Miêu nằm trên cáng với đùi trái nẹp gỗ; Vũ tay trái quấn băng sưng đỏ; chỉ có Thạch là còn đứng vững nhưng quầng mắt thâm đen vì thức trắng suốt đêm canh độc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Túi mật mã và tên tù binh mới bắt đêm qua ở đâu? — Nha hỏi thẳng, không mất thời gian xã giao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch bước tới giao tận tay Nha chiếc túi da còn nguyên dấu sáp niêm phong, rồi chỉ sang gian phòng khóa kín bên cạnh nơi hai lính gác đang canh chừng tên trinh sát đánh thuê bị trói cứng và bịt miệng bằng thanh gỗ ngang để chống cắn lưỡi tự sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sĩ quan Phản gián đã qua cơn nguy kịch, — Thạch báo cáo ngắn gọn. — Nhưng Miêu cần được đưa về bệnh viện giải độc triệt để trong sáng nay, còn đội trưởng Ren đã ho ra máu sau trận hẻm đá và vừa tái đau ngực đêm qua nên phải kiểm tra lại phổi phải ngay lập tức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha gật đầu dứt khoát, quay sang ra hiệu cho đội trưởng Báo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Báo chia hai mũi hộ tống toàn bộ thương binh, cáng của Miêu và sĩ quan Phản gián về thẳng cổng tây Konoha theo đường rừng phía tây để tránh các điểm phục kích ở trục đường chính. Ren đi cùng đoàn về bệnh viện kiểm tra trước, tới đầu giờ chiều mới lên văn phòng Hokage báo cáo sau khi Cục Tình báo thẩm vấn xong tên tù binh này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tiếng rưỡi sau, đoàn người đi xuyên qua con đường rừng phía tây đầy sương mù, vượt qua hai đoạn khe suối cạn trong trạng thái cảnh giới cao độ nhưng không chạm trán thêm phục kích nào — đúng như Vũ dự đoán, sau khi mất một trinh sát tại trạm bắc, nhóm của kẻ mặt sẹo đã chủ động rút lui tránh đối đầu trực diện với Đội Báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi đoàn vừa vào tới cổng tây Konoha dưới ánh nắng nhạt đầu ngày, Miêu và viên sĩ quan Phản gián được chuyển thẳng vào phòng cấp cứu tầng một, còn Ren bị Thạch ép ngồi xuống băng ghế phòng điều trị đặc biệt tầng hai ngay lập tức để chờ kiểm tra — nhưng người bước vào phòng lần này không chỉ có bác sĩ trưởng khoa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa gỗ bật mở. Senju Tsunade bước vào trong chiếc áo haori xanh lá quen thuộc, theo sau là Shizune ôm một khay dụng cụ y tế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mới hết hạn kiêng được một ngày, ta đã dặn đừng để tới lượt ta phải xử lý lại cái phổi đó rồi cơ mà? — Tsunade dừng lại trước mặt Ren, đôi mắt nâu hổ phách quét một lượt từ lớp băng thấm máu ở cẳng tay trái lên tới lồng ngực đang phập phồng nặng nhọc của hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren định đứng dậy chào theo lễ nghi nhưng bị Tsunade giơ một tay ấn thẳng vai trái xuống ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngồi yên đó, tên ngốc này, — Tsunade nói thẳng, không chút khách sáo, hai bàn tay lập tức tỏa ra luồng chakra y liệu màu xanh lục nhạt của *Chưởng Tiên Thuật* (*Shōsen Jutsu*) áp thẳng lên ngực phải của Ren. — Cởi áo ngoài ra. Để ta xem bên trong đã rách tới mức nào rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shizune nhanh nhẹn cắt bỏ lớp áo khoác rách bả vai trái do mảnh đá văng ở hẻm đá Vách Đen. Dưới vầng sáng xanh lục, Tsunade nhắm mắt tập trung cao độ để vi phẫu dò tìm từng nhánh phế quản và mạch máu nhỏ sát màng phổi. Không gian trong phòng im phăng phắc, chỉ có tiếng chakra y liệu rì rầm rất khẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi ánh sáng xanh tắt hẳn, Tsunade thu tay về, lau tay vào chiếc khăn trắng rồi nhìn thẳng vào mặt Ren — lúc này đã tháo mặt nạ sứ đặt trên bàn bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi mạng lớn đấy, Kurose Ren, — Tsunade nói, giọng trầm hẳn xuống. — Cú va đập lưng vào vách đá sau khi trúng chuôi đại đao làm rách nhẹ một nhánh phế quản nhỏ ở thùy dưới phổi phải, cộng thêm việc ngươi ép chakra giữ kết giới quá ngưỡng khiến mô sẹo cũ bị xung huyết. May mà ngươi biết dừng và bàn giao chỉ huy cho đội phó kịp lúc trên đường rút. Ta vừa khâu lại điểm rách rồi, tạm thời không bị xơ phổi vĩnh viễn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thở ra một hơi nhẹ nhõm hiếm hoi, nhưng câu nói tiếp theo của Tsunade lập tức kéo bầu không khí trở lại lạnh ngắt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng nghe cho rõ đây: phổi phải của ngươi không còn là phổi của một thằng nhóc mười tám tuổi nữa. Từ hôm nay, cấm vận động mạnh và cấm ra khỏi làng ít nhất **hai tuần**. Nếu còn thêm một lần bị đánh dập ngực hoặc ép thuật cấp A tới mức ho ra máu nữa, ta sẽ đích thân ký lệnh rút ngươi khỏi biên chế tác chiến tiền tuyến vĩnh viễn. Hiểu rõ chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa Hokage-sama, — Ren cúi đầu đáp gọn, không một lời cãi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade hừ nhẹ một tiếng, quay sang gật đầu với Thạch và Shizune để xử lý vết rách cẳng tay trái cho Ren rồi bước nhanh sang phòng bên cạnh để kiểm tra vết thương nhiễm độc đùi trái cho Miêu."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### IV. Cuốn sổ trong túi da"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều hôm đó lúc ba giờ, tại văn phòng Hokage trên tầng cao nhất tòa nhà hành chính, bầu không khí nặng nề hơn hẳn ngoài phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên chiếc bàn gỗ rộng lớn của Hokage Đệ Ngũ, chiếc túi mật mã đẫm máu từ hẻm đá Vách Đen đã được mở khóa niêm phong. Bên trong là ba tập sổ tay bọc vải dầu chống nước cùng hàng chục tờ phiếu đối chiếu đóng dấu của văn phòng hậu cần Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng quanh bàn gồm có Tsunade, Shizune, chỉ huy phân bộ Ưng, Nha, Ren — cẳng tay trái đã được thay băng gọn gàng treo trước ngực để tránh tụ máu — và một người đàn ông cao lớn mặc áo khoác dài đen, đầu quấn băng trán Konoha kiểu khăn trùm kín, chỉ để lộ khuôn mặt lạnh lẽo với hai đường sẹo dài đối xứng: **Morino Ibiki**, đội trưởng Đội Tra tấn và Thẩm vấn thuộc Cục Tình báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên trinh sát đánh thuê mà đội Hồ bắt sống đêm qua ở trạm bắc đã khai ra manh mối quan trọng sau ba tiếng dưới hầm thẩm vấn, — Ibiki cất giọng trầm khàn, đặt một tờ biên bản vừa ký lên bàn. — Nhóm đánh thuê này hoạt động ở biên giới Thảo Quốc dưới trướng một cựu jōnin lưu vong tên **Gaijin** — chính là tên thủ lĩnh mặt sẹo mang đại đao mà đội Hồ đụng độ ở hẻm đá Vách Đen. Tên tù binh xác nhận chính một kẻ trung gian mặc áo choàng xám đã trực tiếp tới quán trọ biên giới trả bạc ròng thuê nhóm Gaijin chặn giết tổ Phản gián."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hơi nheo mắt. — Chúng tôi đã làm gãy sườn trái và chém rách tay gã Gaijin đó, nhưng gã vẫn trốn thoát được về hướng bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gã sẽ không dám quay lại sát biên giới Hỏa Quốc trong vài tuần tới đâu, — Ibiki đáp lạnh, rồi gõ ngón tay lên ba tập sổ tay bọc vải dầu. — Thứ đáng giá hơn nằm trong túi mật mã này. Tổ Phản gián trước khi bị phục kích đã thu được sổ ghi chép giao dịch tại bến đò sông Thảo Quốc. Trong đó không chỉ có tên Hagiwara, mà còn có danh sách **bảy nhân sự cấp thấp** thuộc bộ phận hậu cần, kho quân nhu và trạm kiểm soát cổng làng đã nhận tiền hoặc bị ép nợ từ sòng bạc biên giới để tuồn lịch tuần tra và giấy vẽ khổ nhỏ ra ngoài — đồng thời trùng khớp với nhóm đầu mối nội bộ đang bị rà soát trong vụ mã thẻ biệt phái *04-82* ở bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade cầm tập sổ lên, đôi mắt nâu hổ phách lướt nhanh qua từng dòng chữ viết tay dày đặc, sắc mặt bà càng lúc càng tối lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bảy người ở ngay trong làng? — Shizune thốt lên khẽ, không giấu được vẻ bàng hoàng. — Sau cuộc xâm lược, ai cũng thiếu thốn, nhưng sao lại có tới bảy người bán đứng đồng đội mình?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chính vì hậu chiến thiếu thốn nên sòng bạc biên giới mới dễ giăng bẫy, — Ibiki đáp tỉnh bơ, giọng không chút cảm thương. — Nợ nần chồng chất, gia đình mất nhà cửa sau trận đánh kỳ thi Chūnin, rồi có kẻ dúi vào tay vài lạng bạc chỉ để đổi lấy một bản sao lịch đổi ca cũ. Đến khi chúng nhận ra mình đang tiếp tay giết người của Konoha thì đã muộn rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Rắc!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay phải của Tsunade siết mạnh lên mép bàn gỗ làm mặt bàn nứt toác thành một vệt dài nửa thước. Shizune giật mình lùi lại nửa bước, còn Ibiki không hề bất ngờ trước cơn giận của Đệ Ngũ, chỉ khẽ nhếch khóe miệng đầy sẹo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vừa mới trải qua một cuộc xâm lược mất quá nửa lực lượng tinh nhuệ, giờ ngay trong hậu phương lại mọc ra một ổ chuột bán thông tin cho kẻ ngoài, — Tsunade gằn giọng, ánh mắt sắc lạnh quét qua cả Ibiki lẫn Ưng. — Ibiki, từ chiều nay Cục Tình báo toàn quyền phong tỏa và bắt giữ kín cả bảy cái tên trong danh sách này. Không được để lọt một ai ra khỏi cổng làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Phản gián đã rải người theo dõi cả bảy mục tiêu từ một tiếng trước, thưa Hokage-sama, — Ibiki gật đầu dứt khoát. — Chỉ cần chờ lệnh là hốt gọn trong đêm nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng bắt bảy con chuột nhắt đó không được làm đánh động con rắn lớn bên ngoài, — Ưng lên tiếng, giọng điềm tĩnh nhưng đầy tính toán. — Nếu cả bảy người biến mất cùng một đêm, tên mặc áo choàng xám ở Thảo Quốc sẽ lập tức cắt đứt liên lạc và đổi chỗ ẩn náu. Tôi đề nghị Cục Tình báo tạm giữ kín tin bắt giữ, đồng thời để Phân bộ Tác chiến đặc biệt tiếp nhận hồ sơ truy lùng tên mặc áo choàng xám và tàn dư nhóm Gaijin ngoài biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade im lặng hai giây cân nhắc giữa hai phương án, rồi gật đầu dứt khoát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm theo phương án phối hợp đó. Ibiki lo dọn sạch nội bộ trong im lặng; Ưng phụ trách tuyến truy quét bên ngoài biên giới. Nhưng riêng đội Hồ... — Tsunade dừng lại một nhịp, nhìn thẳng vào vết băng trắng trên cẳng tay trái của Ren — ...trong hai tuần tới, cả đội trưởng lẫn Miêu đều phải nằm im tại làng dưỡng thương cho đủ hạn. Không ai được phép bước chân ra khỏi cổng làng khi chưa có chữ ký của ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa Hokage-sama, — Ưng cúi đầu nhận lệnh, rồi liếc sang Ren. — Tôi sẽ tạm giao tuyến tuần tra và truy vết vòng ngoài phía bắc cho Đội Báo đảm nhiệm trong thời gian đội Hồ hồi sức."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### V. Khoảng lặng sau cơn bão"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều muộn, Ren quay trở lại tầng hai bệnh viện Konoha sau cuộc họp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong phòng hồi sức số bốn, Miêu đã tỉnh táo hơn nhiều sau khi được Tsunade trực tiếp rút sạch phần độc tố còn sót lại trong cơ đùi trái. Thạch đang ngồi bên mép giường kiểm tra lại đường băng mới, còn Vũ đứng tựa lưng vào thành cửa sổ nhìn xuống khoảng sân bệnh viện đã lên đèn vàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác sĩ nói sao về chân của Miêu? — Ren hỏi, đứng dừng ở ngưỡng cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Độc tố thần kinh đã được Hokage-sama lọc sạch rồi, — Thạch đáp, giọng nhẹ nhõm hơn hẳn đêm qua. — Nhưng vết rách cơ đùi khá sâu, phải mất khoảng mười ngày mới tập đi lại bình thường được. Ít nhất lần này cả hai người bị thương nặng nhất đều nằm cùng tầng hai, tôi không phải chạy qua lại giữa khu thương binh tầng một và tầng ba như tuần trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu khẽ nhếch môi cười yếu ớt trên giường bệnh. — Nghe nói đội trưởng vừa bị Đệ Ngũ mắng cho một trận vì tội cố quá à? Lần sau anh đừng có liều mạng lấy lưng che đá lở với đỡ đại đao hộ người khác nữa, trông mặt nạ trắng dính máu của đội trưởng lúc ở rừng thông thảm hại lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần sau ta sẽ để cô tự đỡ thanh đại đao đó bằng cái đùi trái này nhé, — Ren đáp tỉnh bơ, kéo ghế ngồi xuống cạnh giường bệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí trong phòng lắng xuống một nhịp. Vũ quay lại từ cửa sổ, đặt lên bàn nhỏ bên cạnh Ren một tập hồ sơ mỏng mới đóng dấu đỏ của sở chỉ huy Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ huy Ưng vừa gửi xuống, — Vũ nói khẽ, bàn tay phải xoay nhẹ tập hồ sơ còn tay trái quấn băng vẫn đặt hờ trên mặt bàn. — Đội Báo sẽ thay chúng ta giữ tuyến truy vết vòng ngoài phía bắc trong khi Cục Tình báo dọn sạch bảy kẻ rò rỉ đêm nay. Còn hai tuần dưỡng thương của chúng ta... sẽ không hoàn toàn ngồi chơi đâu. Tsunade-sama cho phép đội Hồ giữ quyền tiếp cận hồ sơ thẩm vấn tên trinh sát đánh thuê để nghiên cứu đường đi của kẻ mặc áo choàng xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cầm tập hồ sơ lên bằng tay phải, lật nhẹ trang bìa còn thơm mùi mực mới. Cảm giác hơi bất lực khi phải ngồi lại hậu phương nhìn Đội Báo thay mặt mình ra trận không hề dễ chịu, nhất là khi lời cảnh báo của Hokage Đệ Ngũ về nguy cơ bị rút khỏi tiền tuyến vĩnh viễn vẫn còn văng vẳng bên tai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhìn xuống vết băng trên cẳng tay trái của mình, rồi nhìn sang thanh nẹp gỗ trên chân Miêu và dải băng cổ tay trái của Vũ. Cuộc phục kích ở hẻm đá Vách Đen suýt chút nữa đã cướp đi mạng sống của cả đội, nhưng đổi lại, họ đã lôi được toàn bộ đường dây bán tin trong bóng tối Konoha ra ánh sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tuần nữa, khi những vết rách này kịp liền lại, đội Hồ sẽ không còn phải ngồi chờ kẻ địch gõ cửa trạm gác nữa — lần tới, chính họ sẽ là những người đi săn ngoài biên giới."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 25 — Túi mật mã đẫm máu."
+}
