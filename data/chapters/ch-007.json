@@ -1,0 +1,543 @@
+{
+  "id": "ch-007",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 7,
+  "title": "Bài học đầu tiên của Ám Bộ",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 5182,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-30"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Mười một cái bóng dưới mái tôn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sân tập số mười bốn của Phân bộ Tác chiến đặc biệt nằm khuất sau ba lớp tường đất cao và một dải rừng tuyết tùng rậm rạp, nơi ánh nắng ban trưa cũng phải chẻ nhỏ qua tán lá trước khi chạm được xuống mặt đất nện cứng. Không có khán đài, không có bảng điểm, chỉ có một dãy bàn gỗ thấp đặt dưới mái hiên tôn rỉ sét, nơi ba giám khảo mặc giáp xám ngồi lặng lẽ phía sau những chiếc mặt nạ trắng không biểu cảm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi ở mép phải dãy bàn. Vết sẹo cũ dưới lớp giáp vai vẫn hơi nhói mỗi khi hắn đổi tư thế, nhắc nhớ về trận đánh với Kamei và cuộc rút lui của Genzō mấy tháng trước trong chiến dịch Đoạn Nha. Hắn không còn là tân binh mới bước chân vào Ám Bộ nữa, nhưng cũng chưa phải đội trưởng. Danh nghĩa hiện tại của hắn vẫn là đội phó đội Nha — người đứng ngay dưới Nha và trên Vũ cùng Thạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước mặt họ, mười một ứng viên đứng thành một hàng ngang thẳng tắp. Tất cả đều là chūnin hoặc jōnin trẻ được các phân đội trưởng tiến cử, tuổi đời phần lớn từ mười sáu đến hai mươi hai. Chỉ riêng ở đầu hàng bên trái, đứng lọt thỏm giữa hai thanh niên cao lớn hơn mình cả một cái đầu, là một cậu bé gầy gò mặc áo đen cổ cao, trên trán buộc dải băng bảo vệ Konoha còn mới nguyên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uchiha Itachi. Mười một tuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lật nhẹ trang hồ sơ đặt trên đầu gối, không ngẩng lên ngay. Trong tờ giấy mỏng chỉ ghi vài dòng ngắn ngủi: tốt nghiệp Học viện sớm, thức tỉnh Sharingan sớm, vừa lên chūnin không lâu, được tiến cử thẳng vào diện dự bị Ám Bộ. Những con số sạch sẽ đến mức khiến người đọc cảm thấy lạnh lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bài kiểm tra thứ ba không tính thời gian hoàn thành cá nhân, — giám khảo ngồi giữa, một cựu đội trưởng thuộc bộ phận Huấn luyện, cất giọng đều đều. — Mười một người chia thành ba tổ. Tổ một bốn người, tổ hai bốn người, tổ ba ba người. Nhiệm vụ: đưa con tin giả định từ kho gỗ phía bắc xuyên qua khu rừng sương mù về điểm tập kết phía nam trong vòng hai mươi phút. Các đội cản đường là thành viên chính thức của Phân bộ. Có thể dùng vũ khí thật, cấm gây tử thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vài ứng viên khẽ nuốt nước bọt. Không ai lên tiếng hỏi thêm. Trong Ám Bộ, việc hỏi những câu thừa thãi đồng nghĩa với việc tự đánh trượt mình ngay từ vạch xuất phát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khép tập hồ sơ lại, đứng dậy bước xuống bậc thềm gỗ. Hắn đi chậm dọc theo hàng mười một người, ánh mắt sau lớp mặt nạ cáo dừng lại một nhịp trước từng khuôn mặt, rồi dừng hẳn trước tổ ba — nơi Itachi đứng cùng một chūnin chuyên cảm nhận tên Kōta và một kunoichi dùng y thuật sơ cấp tên Rina."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên của các cậu hôm nay không dùng để gọi nhau trong rừng, — Ren nói, giọng không cao nhưng đủ rõ để át tiếng gió lùa qua mái tôn. — Số một, số hai, số ba. Nếu con tin bị bắt, nhiệm vụ thất bại. Nếu một thành viên trong tổ bị loại khỏi vòng chiến mà hai người còn lại bỏ mặc để tự chạy về đích, cả tổ bị đánh trượt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rina khẽ nhíu mày, còn Kōta thì liếc nhanh sang cậu bé mười một tuổi đứng bên cạnh. Sự chênh lệch về tuổi tác và kinh nghiệm giữa họ lộ ra rõ rệt ngay từ ánh mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi không nhìn sang hai người đồng đội. Đôi mắt đen nhánh của cậu bé hướng thẳng vào chiếc mặt nạ trắng của Ren, giọng nói nhỏ nhưng bình tĩnh đến lạ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu đối phương dồn lực cắt đường rút, việc giữ một người bị thương sẽ khiến cả tổ mất cơ hội đưa mục tiêu về đích. Quy tắc Ám Bộ chẳng phải ưu tiên hoàn thành nhiệm vụ sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí quanh mái hiên bỗng chùng xuống nửa nhịp. Vài ứng viên ở tổ một và tổ hai khẽ liếc sang, chờ xem vị giám khảo trẻ tuổi sẽ phản ứng thế nào trước câu hỏi thẳng thừng của thiên tài nhà Uchiha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không trả lời ngay. Hắn nhìn cậu bé mười một tuổi trước mặt — đôi mắt quá già dặn so với khuôn mặt còn chưa hết nét trẻ con — rồi nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhiệm vụ là đưa mục tiêu về đích. Nhưng cậu không phải là người duy nhất giữ mạng cho mục tiêu đó. Một đội ba người được lập ra vì một người không thể vừa mở đường, vừa bọc hậu, vừa gánh người bị thương. Nếu cậu bỏ lại đồng đội chỉ vì tính toán thấy phần trăm sống sót của riêng cậu cao hơn, thì lần sau, sẽ chẳng có ai đứng sau lưng chắn một thanh kunai cho cậu khi cậu cạn chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi im lặng hai giây, rồi khẽ cúi đầu một góc nhỏ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hiểu rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt, — Ren quay người bước trở lại bậc thềm. — Bắt đầu."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Khu rừng không có đường thẳng",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai mươi phút trong khu rừng sương mù diễn ra nhanh và tàn nhẫn hơn những gì phần lớn ứng viên tưởng tượng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không ngồi yên ở bàn chấm điểm. Theo phân công của phân bộ, hắn đeo mặt nạ, trực tiếp theo sát trên các cành cây cao để quan sát cách ba tổ xử lý áp lực khi tầm nhìn bị sương nhân tạo cắt xuống chưa đầy năm bước chân, và tiếng bước chân bị nhiễu bởi những lá bùa tạo vang treo rải rác trên thân cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổ một sập bẫy ngay ở phút thứ bảy. Hai thành viên lao theo bóng giả của đội cản đường, bỏ lại người giữ con tin phía sau. Chỉ mất bốn giây, một thành viên Ám Bộ chính thức đã áp sát từ góc mù, kề lưỡi kunai bọc vải trắng vào cổ con tin. Tiếng còi báo loại vang lên khô khốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổ hai trụ được lâu hơn, nhưng đến phút thứ mười bốn, khi bị ép vào khe đá hẹp, nội bộ bắt đầu cãi vã nhỏ vì bất đồng hướng rút. Kẻ muốn đánh thẳng, kẻ muốn vòng qua suối. Sự chậm trễ nửa nhịp đủ để đội cản đường thả bom khói cay và tách rời đội hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ còn tổ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trên nhánh tuyết tùng cao cách mặt đất chừng bốn trượng, Ren nheo mắt nhìn xuống lớp sương trắng đục bên dưới. Tốc độ di chuyển của Itachi nhanh đến mức gần như không tạo ra tiếng xào xạc trên lá khô. Cậu bé mười một tuổi liên tục đón đầu các góc phục kích bằng những cú ném shuriken tính toán độ nảy cực kỳ chính xác, ép hai người chặn đường của Phân bộ phải lùi lại nửa bước mỗi khi định áp sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng vấn đề hiện ra ngay ở phút thứ mười sáu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong một pha va chạm ở bãi đất lở, Kōta — người đi đầu dò bẫy — đạp phải dây cước kích hoạt một luồng Phong độn tầm thấp. Dù không gây sát thương nặng, cổ chân trái của cậu ta bị trật mạnh, ngã khuỵu xuống rễ cây. Cùng lúc đó, hai bóng áo xám của đội cản đường ập tới từ hai phía sườn dốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nín thở một nhịp, chờ xem cậu bé nhà Uchiha sẽ làm gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi không chạy thẳng về đích. Cậu bé xoay người ngược lại ngay lập tức, tung ba thanh kunai gắn dây cước mảnh tạo thành một tam giác chắn ngang khoảng trống giữa Kōta và kẻ truy kích gần nhất, rồi dùng tốc độ áp sát đánh bật thanh đoản kiếm của tên Ám Bộ thứ hai bằng một cú gạt tay gọn lỏn. Chỉ mất bốn giây, cậu bé mở được một khoảng trống đủ rộng để Rina lao tới kéo Kōta đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tuy nhiên, trong bốn giây đó, Rina không hiểu ý Itachi muốn rút sang trái hay lùi về hốc đá phía sau. Cô gái khựng lại mất một nhịp thở quý giá, khiến Kōta suýt bị mũi kunai bọc vải của người thứ ba chạm vào vai. Itachi phải dùng ảo thuật nhẹ đánh lệch tầm nhìn của đối phương thêm một lần nữa mới kéo được cả hai lẫn con tin thoát ra khỏi vòng vây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi tổ ba về tới điểm tập kết phía nam ở phút thứ mười chín năm mươi hai giây, cả Kōta lẫn Rina đều thở dốc đến mức không đứng thẳng nổi. Riêng Itachi chỉ hơi lấm bụi trên gấu áo đen, hơi thở gần như không loạn nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều muộn, sau khi buổi sát hạch kết thúc và danh sách trúng tuyển tạm thời được niêm phong gửi lên bộ phận chỉ huy, Ren đứng dựa lưng vào cột gỗ ngoài hành lang khu tập luyện, tháo mặt nạ ra hít một hơi không khí lạnh của buổi chiều tà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu đánh giá thằng bé nhà tôi thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giọng nói nhẹ vang lên từ phía mái ngói bên cạnh. Ren không giật mình, chỉ liếc mắt lên. Uchiha Shisui đang ngồi vắt vẻo trên gờ tường đá thấp, hai tay đút trong túi áo, chiếc bao kiếm ngắn quen thuộc vắt ngang sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quá nhanh, quá sạch, và quá tự tin vào mắt mình, — Ren đáp thẳng, không vòng vo. — Nó không bỏ đồng đội, nhưng nó chiến đấu như thể hai người kia là hai món hành lý phải kéo theo, chứ không phải hai cánh tay cùng giữ đội hình. Ở sân tập thì không sao. Ra chiến trường thật gặp đối thủ ngang cơ, sự tách rời đó sẽ giết cả ba người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shisui khẽ cười, nhảy từ trên gờ tường xuống đứng đối diện Ren. Ánh mắt anh ta không mang vẻ kiêu ngạo thường thấy ở những gia tộc lớn, chỉ có sự tỉnh táo của một người đã trải qua không ít máu lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu vẫn giữ nguyên kiểu nhìn người thực dụng đó nhỉ, Ren, — Shisui nói, giọng trầm xuống một chút. — Trong nhóm giám khảo hôm nay, chắc chỉ có cậu dám chấm điểm phối hợp của Itachi thấp hơn điểm kỹ thuật cá nhân. Mà nói thật, hồi mới nghe danh cậu sau chiến dịch biên giới, tôi cũng từng nghĩ nếu đấu tay đôi, chắc cậu chẳng trụ nổi quá ba phút trước mấy đứa có huyết kế. Nhưng càng đi chung với các đội thực chiến, tôi càng thấy rõ: cậu là loại ninja chiến trường cực kỳ nguy hiểm, dù không phải người mạnh nhất trong đấu tập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhún nhẹ vai, tra lại chiếc mặt nạ trắng vào thắt lưng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đấu tập có trọng tài và giới hạn. Ngoài kia không có. Thằng bé Itachi nếu biết hạ cái đầu xuống nhìn ngang tầm mắt đồng đội, vài năm nữa nó sẽ đi rất xa. Chỉ sợ người ta cứ khen nó thiên tài mãi, đến lúc nó quên mất cách dựa vào người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shisui im lặng vài giây, ánh mắt thoáng nhìn về phía dãy nhà gỗ nơi mấy ứng viên trúng tuyển đang thu dọn đồ đạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ nhắc nó, — Shisui nói khẽ. — Dù sao, bài học đầu tiên của Ám Bộ cũng không nên chỉ là cách giết người nhanh hơn."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Lệnh khẩn AN-048",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ba ngày sau buổi sát hạch, đội Nha không còn thời gian ngồi bên sân tập nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mưa phùn lất phất phủ xuống khu rừng biên giới phía tây nam Hỏa Quốc, giáp ranh vùng đệm dẫn sang Thảo Quốc. Bên trong một trạm gác bỏ hoang bằng gỗ mục nằm khuất dưới tán cổ thụ, bốn bóng người mặc giáp Ám Bộ đứng vây quanh tấm bản đồ trải rộng trên mặt thùng gỗ ẩm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha — đội trưởng — gõ nhẹ đầu ngón tay lên một chấm đỏ khoanh tròn gần hẻm núi Khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lệnh AN-048, — Nha nói, giọng qua lớp mặt nạ trầm và dứt khoát. — Mục tiêu: Mizuhara Sōji, cựu jōnin Thảo Ẩn, phản bội làng từ hai năm trước, chuyên sử dụng Lôi độn tầm trung và tốc độ cao. Hắn vừa cắt đuôi hai trinh sát biên giới của Thảo Ẩn và lọt vào hành lang rừng phía tây của ta từ tối qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Ô ở đâu? — Ren hỏi, mắt vẫn dán vào các đường đồng mức quanh hẻm núi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Ô thuộc bộ phận Truy bắt và Thu hồi đã khóa hai cửa đèo phía bắc và phía đông từ canh ba, — Nha đáp. — Nhiệm vụ của chúng ta là ép hắn xuống khe đá phía nam, phối hợp với đội Ô bắt sống. Cục Tình báo cần lời khai của Sōji, không lấy xác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ khẽ gật đầu, hai ngón tay đưa lên chạm nhẹ thái dương:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ đây tới khe đá phía nam mất khoảng hai khắc hành quân. Nếu Sōji đang bị thương nhẹ hoặc thiếu tiếp tế sau khi vượt biên giới, hắn sẽ tìm chỗ có nước ngọt và vách đá che lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch, chuẩn bị sẵn thuốc giải tê và kim cố định mạch chakra, — Nha ra lệnh. — Lôi độn của Thảo Ẩn thường đi kèm xung điện làm co cứng cơ. Nếu giao tranh tầm gần, không được để hắn kéo dài quá ba mươi giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — Thạch vỗ nhẹ vào túi y cụ bên hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội Nha rời trạm gác lúc trời vừa sẩm tối. Họ di chuyển theo đội hình tam giác lệch: Vũ đi trước nửa dặm dẫn hướng cảm nhận, Nha và Ren giữ trục giữa, Thạch bọc hậu cùng bộ đồ phong ấn dự phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nửa canh giờ sau, khi mùi khói ẩm rất nhạt lẫn trong hơi sương lạnh vừa lọt vào tầm ngửi, Vũ đột ngột giơ tay ra hiệu dừng lại. Cả đội lập tức tản vào các tán cây cao, nín thở quan sát xuống lòng khe đá hẹp bên dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở góc khuất bên dưới một phiến đá nhô ra, một gã đàn ông mặc áo choàng xám rách nát đang ngồi bó gối bên vũng nước đọng, tay trái quấn băng vải thấm máu đen, bên hông đeo một thanh đoản kiếm có chuôi bọc đồng. Dù đang nghỉ, vai gã vẫn hơi gồng lên theo bản năng của kẻ đang bị truy nã."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng là Mizuhara Sōji, — Nha hạ giọng cực nhỏ qua tai nghe nội bộ. — Đội Ô đã vào vị trí chặn cửa khe bên kia chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trong làn sương phía bên kia hẻm đá, hai tiếng chim cú kêu ngắn vang lên đúng nhịp mật mã. Đội Ô đã khóa chặt đường rút phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khóa lưới, — Nha ra lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ kết ấn đầu tiên. Không có tiếng động lớn, chỉ có một luồng ảo thuật thính giác cực mảnh hòa vào tiếng nước chảy róc rách dưới khe đá, khiến hướng phát ra âm thanh xung quanh bị bẻ lệch đi vài thước. Sōji lập tức ngẩng phắt đầu lên, tay phải chụp lấy chuôi đoản kiếm, ánh mắt quét nhầm về phía vách đá bên trái — nơi không có ai đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc đó, hai bóng áo xám của đội Ô lao xuống từ cửa khe phía bắc, tung lưới thép gắn bùa khóa chakra hòng chụp gọn lấy mục tiêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lũ chó săn Konoha! — Sōji gầm lên, phản ứng nhanh hơn hẳn một kẻ đang bị thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã không né lưới thép mà đạp mạnh chân xuống vũng nước, toàn thân bùng lên một lớp ánh sáng xanh lè chói mắt. Luồng Lôi độn theo mặt nước ẩm lan tỏa cực nhanh, đánh bật hai sợi dây lưới thép của đội Ô ra ngoài và hất văng một thành viên đội Ô đập lưng vào vách đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cẩn thận dòng dẫn qua nước! — Nha quát gọn, lập tức phóng ba thanh kunai gắn bùa nổ tầm thấp xuống sườn đá đối diện để ép Sōji phải nhảy ngược về phía nam — đúng hướng Ren đang phục sẵn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sōji mắc bẫy. Gã bật người lộn ngược ra sau để tránh mảnh đá văng, hai chân vừa chạm vào dải đất khô phía nam thì mặt đất dưới gót chân gã bỗng trồi lên một gờ đá nhọn hoắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đã đợi sẵn dưới lớp lá mục từ ba nhịp thở trước. Hắn không dùng sức mạnh áp đảo Sōji, mà dùng **Thổ Độn: Khởi Nham** tầm cực hẹp để phá trụ đứng của tên phản nhẫn ngay lúc gã vừa tiếp đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mất thăng bằng nửa giây, Sōji vung tay phải chém ngang một đường Lôi độn đặc quánh hòng xé toạc không gian trước mặt. Ren không đỡ trực diện bằng thép thường — hắn xoay cổ tay, dồn luồng **chakra Phong** mỏng nhưng sắc lẹm chạy dọc lưỡi tantō, chém thẳng vào điểm yếu trên cổ tay cầm kiếm của đối phương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phong khắc Lôi. Tiếng *xẹt* khô khốc vang lên khi luồng điện xanh bị lớp gió sắc cắt lìa ngay tại chỗ. Thanh đoản kiếm rơi xuống đất. Chưa kịp để Sōji kết ấn bằng tay trái, Nha đã áp sát từ phía sau, dùng khuỷu tay đánh mạnh vào huyệt sau gáy kết hợp với hai lá bùa phong ấn của đội Ô dán thẳng lên vai gã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sōji khuỵu hai gối xuống đất, miệng trào ra một ngụm máu bầm, ánh mắt đầy căm tức nhưng không thể động đậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt được rồi, — một thành viên đội Ô bước tới, rút dây trói chuyên dụng khóa chặt hai tay tên phản nhẫn. — Cảm ơn đội Nha. Giao lại cho chúng tôi..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Câu nói còn chưa dứt, gã cựu jōnin Thảo Ẩn đột nhiên giật nảy người dữ dội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ dưới lớp cổ áo rách bên phải của Sōji, một vòng ký tự đen kịt bỗng nhiên bùng sáng, ăn sâu vào da thịt như những vết bỏng axit. Mạch chakra trong cơ thể gã lập tức đảo chiều dữ dội, tĩnh mạch trên cổ và thái dương nổi vồng lên xanh tím, máu tươi trào ra cả khóe mắt lẫn tai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mẹ kiếp! Thuật tự hủy cài sẵn! — Đội trưởng đội Ô biến sắc, lùi lại nửa bước theo phản xạ. — Nó sắp nổ mạch!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải thuật tự sát thông thường! — Thạch hét lên từ phía sau, lao thẳng tới trước khi ai kịp cản. — Có kẻ cài ấn phản phệ từ bên ngoài kích hoạt khi chakra bị khóa! Tránh ra!"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Giành lại một cái miệng sống",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nếu Mizuhara Sōji chết ngay tại hẻm đá này, toàn bộ công sức vây bắt của hai đội Ám Bộ suốt hai ngày qua sẽ đổ sông đổ bể."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch quỳ sụp xuống bên cạnh thân hình đang co giật liên hồi của Sōji. Cậu không đeo găng tay dày mà dùng tay trần xé toạc vạt áo vai phải của tên phản nhẫn, để lộ một dấu ấn mực đen chằng chịt đang co rút liên tục, hút cạn chakra từ tim và phổi nạn nhân để đốt cháy hệ kinh mạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội phó! Đè chặt hai vai hắn xuống! — Thạch quát nhanh, tay trái rút phăng ba ống kim bạc dài, tay phải tụ luồng **Chưởng Tiên Thuật** xanh dịu nhưng tập trung cao độ. — Vũ, giữ đầu hắn thẳng, không để hắn cắn lưỡi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lập tức quỳ xuống bên trái, hai tay ghì chặt lấy phần vai đang giãy giụa mạnh đến mức tưởng như sắp trật khớp của Sōji. Vũ lao tới giữ chặt hàm dưới của tên phản nhẫn, ngăn không cho gã nghiến răng tự cắn nát lưỡi trong cơn đau đớn tột cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuật thức này ăn theo dòng khóa chakra của lá bùa vừa dán! — Thạch nhận ra ngay bản chất vấn đề chỉ sau hai giây dò mạch. Cậu liếc sang người đội Ô: — Bóc ngay lá bùa trên vai trái hắn ra! Càng ép khóa, ấn phản phệ càng siết mạnh hơn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thành viên đội Ô khựng lại nửa giây:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng nếu tháo bùa khóa, hắn sẽ dùng Lôi độn phản công..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chịu trách nhiệm! Bóc ngay! — Nha ra lệnh dứt khoát, tay đặt sẵn lên chuôi kiếm để sẵn sàng chặt đứt tay Sōji nếu gã dám kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lá bùa vừa được giật ra, áp lực kinh mạch trong cơ thể Sōji giãn ra trong một phần ba giây quý giá. Không bỏ lỡ khoảnh khắc đó, Thạch cắm liên tiếp năm cây kim bạc dọc theo các huyệt đạo quanh xương ức và bả vai phải của tên phản nhẫn, đồng thời vẽ nhanh một vòng mực phong ấn đè thẳng lên dấu ấn đen đang rỉ máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Ấn Thuật: Chỉ Mạch.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một luồng ánh sáng nhạt lóe lên từ đầu ngón tay Thạch. Những đường gân tím đen trên cổ Sōji giật mạnh thêm hai cái rồi từ từ xẹp xuống. Nhịp tim loạn xạ dưới lòng bàn tay Thạch chậm dần lại, chuyển sang nhịp đập yếu ớt nhưng đều đặn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hẻm đá im phăng phắc trong năm nhịp thở, chỉ còn tiếng mưa rơi lộp bộp trên phiến đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch thở hắt ra một hơi dài, mồ hôi ướt đẫm trán sau lớp mặt nạ. Cậu rút tay về, lau vết máu trên ngón tay vào vạt áo khoác ngoài rồi đứng dậy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ được mạng. Nhưng kinh mạch bên phải bị đốt rách gần hết rồi, ít nhất một tuần nữa hắn cũng không tụ nổi một tia Lôi độn nào đâu. Không cần dán bùa khóa nặng nữa, chỉ cần còng tay thường và truyền dịch ổn định thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng đội Ô nhìn Thạch một lượt từ đầu đến chân, giọng hạ xuống hẳn vẻ kính nể:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Nha có một y nhẫn đáng giá thật đấy. Nếu chậm thêm hai giây, cái xác này đến Cục Tình báo cũng chẳng moi được chữ nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng dậy, phủi nhẹ bụi đất trên đầu gối, ánh mắt liếc xuống dấu ấn mực đen vừa bị phong ấn tạm trên vai Sōji. Thứ thuật thức tàn nhẫn này không giống phong ấn tự hủy thông thường của Thảo Ẩn. Kẻ cài nó vào người Sōji không hề coi gã là đồng đội, mà chỉ coi gã như một món hàng nếu không giữ được thì phải tiêu hủy sạch sẽ cả cái xác lẫn thông tin bên trong."
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Cái tên trên tờ ảnh cũ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai giờ sau, tại trạm giam tạm thời dưới tầng hầm của một tiền đồn biên giới, Mizuhara Sōji tỉnh lại trên chiếc ghế sắt lạnh ngắt. Hai cổ tay gã bị khóa chặt vào tay vịn, cổ áo vẫn còn vết băng trắng thấm thuốc sát trùng của Thạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng chỉ có đội trưởng đội Ô, một thẩm vấn viên dự bị đi cùng, Nha và Ren đứng lùi ở góc khuất phía sau ánh đèn dầu. Theo quy định phân cấp của Ám Bộ, đội Nha vốn không có quyền trực tiếp tham gia thẩm vấn sâu, nhưng vì Thạch vừa cứu sống đối tượng và vụ việc có liên quan tới tuyến đầu mối trước đó, Nha được phép giữ một chân quan sát tại chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ nào cài ấn phản phệ lên vai ngươi? — Đội trưởng đội Ô hỏi thẳng, không mất công dạo đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sōji cười khẩy một tiếng khàn đặc, nhổ một ngụm nước bọt lẫn máu xuống sàn đá:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cứ tưởng bọn mày giỏi lắm. Bắt được tao thì sao? Không có tao, chúng nó cũng tìm người khác đi chuyển hàng thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hàng gì? — Thẩm vấn viên bước lên nửa bước, đặt xấp ảnh đối chiếu lên mặt bàn gỗ giữa phòng. — Ngươi không chỉ buôn tin quân sự. Từ đầu tháng tới giờ, ba đội trinh sát mất tích ở vùng đệm đều không tìm thấy xác. Ngươi bán cho ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đồng tử của Sōji co lại rất khẽ. Gã im lặng vài giây, cảm nhận cơn đau buốt từ bả vai phải vẫn đang bị kim bạc của Thạch kìm lại, rồi hạ giọng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tao chỉ là người giữ trạm trung chuyển và dọn đường ở rìa Thảo Quốc. Tao không biết tên thật của người mua. Chúng trả bằng vàng ròng và cuộn giấy nhẫn thuật hiếm, yêu cầu duy nhất là **thi thể ninja nguyên vẹn** — đặc biệt là những kẻ có dấu hiệu huyết kế lạ hoặc biến đổi cơ thể sau chiến tranh. Cấm để hư hại nội tạng hay đầu lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng trong góc tối khẽ nheo mắt. *Thi thể ninja nguyên vẹn* — cụm từ này khớp một cách lạnh người với vụ án Takeda và những mẫu vật sinh học kỳ quái mà đội Nha từng chạm phải mấy tháng trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thẩm vấn viên rút từ trong tập hồ sơ ra một bức ảnh chụp chân dung hơi mờ, đặt tách biệt ngay trước mặt Sōji."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người này thì sao? Ngươi biết hắn chứ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận ra ngay tấm ảnh đó từ góc đứng của mình: hồ sơ mật danh **Bạch Hạc** — một trong những đầu mối mất tích bí ẩn nằm trong chuỗi điều tra nội bộ mà đội Nha từng đụng phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sōji nheo mắt nhìn bức ảnh hồi lâu. Gương mặt hốc hác của gã thoáng hiện lên vẻ ngạc nhiên thật sự, rồi chuyển thành cái lắc đầu khô khốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết. Ta từng nhận diện khuôn mặt này qua một đơn hàng trung chuyển ở vùng đệm phía bắc mấy tháng trước. Nhưng tao không giết hắn. Lúc đó người trực tiếp áp giải không phải người của tao, sau đó xác hay người sống về tay ai, tao không rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ áp giải thuộc làng nào? — Đội trưởng đội Ô truy tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có băng trán, cũng không dùng khẩu âm Thảo Ẩn hay Nham Ẩn, — Sōji tựa đầu ra sau ghế, nhắm mắt lại như đã nói hết những gì cần nói. — Chúng chỉ giao dịch qua người trung gian rồi biến mất trong đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi thẩm vấn kết thúc ngay sau đó khi Sōji bắt đầu sốt cao do dư chấn phản phệ. Khi bước ra khỏi tầng hầm ẩm thấp trở lại hành lang gỗ của tiền đồn, Nha nhận một phong thư niêm phong sáp đen từ người đưa tin của bộ phận Chỉ huy vừa tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha bẻ sáp, đọc nhanh vài dòng rồi gấp lại đốt cháy ngay trên ngọn nến hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lệnh của Ưng, — Nha nói nhỏ với đội phó, Vũ và Thạch khi cả đội tập hợp trong phòng trực kín. — Toàn bộ lời khai của Sōji và hồ sơ liên quan tới Bạch Hạc được chuyển thẳng về Cục Tình báo trung ương. Đội Nha **tạm rút khỏi tuyến điều tra Takeda** và các vụ mất tích sinh học từ hôm nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khựng lại nửa nhịp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rút hẳn? Chúng ta vừa mới nối được đầu mối từ vụ Takeda sang thị trường xác người của Sōji..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó chính là lý do chúng ta phải rút, — Nha ngắt lời, giọng bình tĩnh nhưng không cho phép tranh cãi. — Phân bộ Tác chiến đặc biệt là nắm đấm thực thi, không phải đơn vị điều tra hồ sơ mật. Cậu không có quyền xem toàn bộ hồ sơ của Cục Tình báo đâu, đội phó. Biết quá nhiều về một đường dây chưa xác định nguồn gốc chỉ khiến cậu phân tâm trong nhiệm vụ mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren im lặng. Hắn hiểu quy tắc vận hành của Konoha: mỗi bánh răng chỉ được phép quay đúng rãnh của nó. Nhưng cái cảm giác một sợi dây xích vừa mới nắm được đầu mối lại bị cắt ngang ngay trước mắt vẫn khiến lòng hắn nặng trĩu."
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "order": 6,
+      "heading": "VI. Những cái tên trên bảng phân công",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai ngày sau, đội Nha trở về Konoha vào một buổi sáng trời quang hiếm hoi. Sau khi nộp báo cáo hoàn thành AN-048, cả đội được nghỉ ngơi hai ngày trước khi nhận lịch trực mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều hôm đó, Ren ghé qua phòng hồ sơ phân công của Phân bộ để nộp lại bản tổng kết chấm điểm của khóa ứng viên Ám Bộ vừa rồi. Trên bàn trực của sĩ quan quản lý nhân sự, một tờ danh sách điều động tân binh mới đóng dấu đỏ vừa được xếp lên đầu xấp tài liệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt Ren lướt qua những mật danh mới được cấp phát, rồi dừng lại ở một dòng ngắn gọn gần cuối trang:"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Tân binh mã số dự bị — Uchiha Itachi: Phân bổ tạm thời vào đơn vị cơ động thuộc chỉ huy Hatake Kakashi (cùng thành viên Tenzo).*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng nhìn dòng chữ đó vài giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi — người mà ngay cả khi đấu tập Ren vẫn chưa từng thắng nổi một trận sòng phẳng. Tenzo — cậu thanh niên trầm lặng ít hồ sơ, nghe nói mới được điều thẳng từ tuyến bảo mật của Hokage Đệ Tam sang. Và giờ thêm Uchiha Itachi, cậu bé mười một tuổi từng hỏi hắn câu hỏi lạnh lùng về việc bỏ lại đồng đội dưới mái tôn sân tập số mười bốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tổ đội toàn những cái tên không dễ đoán định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quay người bước ra khỏi phòng hồ sơ tối, đẩy cánh cửa gỗ nặng nề để ánh nắng chiều hắt thẳng lên vai áo. Hắn không có huyết kế giới hạn như Itachi, không có con mắt hay danh tiếng như Kakashi, cũng chẳng có hậu thuẫn đặc biệt nào. Thứ duy nhất giữ hắn đứng vững ở vị trí đội phó đội Nha suốt ngần ấy năm là những bài học trả giá bằng máu ngoài chiến trường, và những người đồng đội sẵn sàng giữ lưng cho nhau như Vũ, Thạch và Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài kia, tiếng chuông báo đổi ca chiều của làng Lá vừa ngân lên chậm rãi. Bài học đầu tiên của Ám Bộ đối với một đứa trẻ thiên tài vừa mới bắt đầu — còn với Ren, cuộc chiến giữ cho đồng đội mình sống sót trở về vẫn chưa từng dừng lại một ngày nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "HỎA ẢNH: NHỮNG KẺ KHÔNG CÓ TÊN"
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 7."
+}

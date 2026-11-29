@@ -1,0 +1,476 @@
+{
+  "id": "ch-011",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 11,
+  "title": "Một thế hệ mới",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 4969,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-30"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Những vết mực cũ và chiếc mặt nạ mới",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gần bốn năm trôi qua kể từ đêm đỏ máu ở khu gia tộc Uchiha, Konoha bước vào một mùa xuân khác hẳn — ít tiếng chuông báo động hơn, nhưng những vết nứt ngầm bên dưới bề mặt hòa bình vẫn chưa từng khép lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong ngăn kéo khóa kín của bàn làm việc tại phòng chỉ huy đội Hồ, Ren vẫn giữ một bản sao biên bản kỷ luật cũ đã ngả màu ở mép giấy. Đó là kết quả của cuộc điều tra kéo dài hai tháng sau sự cố quán rượu năm hắn ba mươi tuổi: bộ phận Phản gián xác nhận không có mục tiêu chiến lược, tọa độ hành quân hay nội dung cụ thể nào bị rò rỉ, nhưng việc Ren xác nhận sự tồn tại của một nhiệm vụ cấp S trước nhân sự không có thẩm quyền vẫn bị khép vào lỗi vi phạm bảo mật. Bản án dành cho hắn là **khiển trách bằng văn bản**, lưu vĩnh viễn trong hồ sơ khi xét thăng chức; còn Hasegawa bị đình chỉ công tác và kỷ luật nội bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tờ giấy đó từng nằm yên như một vết sẹo hành chính suốt nhiều năm. Hai năm trước, khi Nha được điều chuyển lên bộ phận Chỉ huy, Ren giữ quyền chỉ huy tạm thời đội Nha trong gần một năm đầy biến động. Phải đến gần một năm trở lại đây — qua nhiều đợt đánh giá thực chiến và đề xuất trực tiếp của Ưng — Ren mới chính thức được bổ nhiệm làm đội trưởng ở tuổi ba mươi bốn, đổi tên đơn vị từ Nha sang **đội Hồ**."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ cấu bốn người hiện tại đã vận hành trơn tru qua hơn mười nhiệm vụ biên giới: Vũ, ba mươi hai tuổi, giữ vị trí đội phó phụ trách cảm nhận và ảo thuật; Thạch, ba mươi tuổi, lo y liệu và phong ấn; và Miêu, nữ jōnin hai mươi lăm tuổi chuyên Thủy độn và trinh sát, là thành viên mới nhất được bổ sung để hoàn thiện đội hình cơ động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều hôm nay, trong phòng họp nhỏ của Phân bộ Tác chiến đặc biệt, Ren đặt phong thư niêm phong sáp đỏ mang dấu ấn trực tiếp của Hokage Đệ Tam xuống mặt bàn gỗ trước mặt ba người đồng đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhiệm vụ mới, cấp A, xuất phát lúc rạng sáng mai, — Ren nói, giọng điềm tĩnh. — Mục tiêu: hộ tống **Matsuda Iori**, ba mươi chín tuổi, nguyên viên chức hành chính của Thảo Quốc đã bí mật cung cấp thông tin tuyến tiếp vận cho Konoha suốt hai năm qua, tới điểm hẹn sau Ba Quốc để trao đổi lấy một nữ nhân viên tình báo kỳ cựu của làng ta đang bị Thảo Ẩn giam giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ liếc nhanh qua tập hồ sơ mỏng kèm theo, nhíu mày:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thảo Ẩn đã biết Matsuda là người tuồn tin cho Konoha?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết rồi, — Ren đáp gọn. — Vì thế mọi phương án giải cứu cô nhân viên tình báo kia bằng đột kích đều đã bị bác bỏ do Thảo Ẩn giăng bẫy quá dày. Lệnh của Hokage Đệ Tam là hoàn tất cuộc trao đổi trong ba ngày tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu quay về Thảo Quốc, Matsuda chắc chắn chết, — Thạch nói khẽ, tay đặt lên xấp giấy phong ấn. — Có phương án nào rút ông ta ngược lại sau khi trao đổi không, đội trưởng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không, — Ren khép hồ sơ lại. — Không có bất kỳ phương án giải cứu khả thi nào được xác nhận. Việc của chúng ta là giữ cho Matsuda còn sống nguyên vẹn tới đúng vạch trao đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng giữ tù nhân bảo mật phía bắc làng tối hôm đó, Ren gặp Matsuda lần đầu tiên. Người đàn ông ba mươi chín tuổi gầy rộc, hai bên thái dương đã bạc trắng, đôi tay run nhẹ không kiểm soát khi nhìn thấy bốn chiếc mặt nạ sứ trắng bước vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi bán cả đường tiếp tế lương thực của quê hương mình để đổi lấy lời hứa bảo vệ của các anh, — Matsuda thì thầm, giọng khàn đặc như cọ vào giấy nhám. — Giờ Thảo Ẩn biết tôi ở đây, các anh lại dùng tôi như một món hàng để đổi người về. Một kẻ phản bội như tôi bước qua ranh giới... sẽ sống được mấy ngày?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng im dưới lớp mặt nạ cáo trắng, không nói một lời an ủi giả tạo nào:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lệnh của Hokage Đệ Tam không thay đổi, Matsuda-san. Sáng mai chúng tôi sẽ đưa ông đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matsuda bật cười một tiếng khô khốc, rồi gục đầu xuống hai đầu gối run rẩy. Không ai trong đội Hồ nói thêm câu nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rạng sáng hôm sau, đội Hồ rời cổng nam Konoha dưới màn sương mỏng. Matsuda bị khóa cổ tay bằng xích sắt nhẹ nối vào cổ tay trái của Thạch để vừa giữ khoảng cách kiểm soát vừa tiện theo dõi nhịp tim. Suốt ngày đầu tiên đi qua vùng đồng bằng Hỏa Quốc, người đàn ông ba mươi chín tuổi hầu như không nói một lời nào, bước chân nặng trĩu như người đang tự đi về phía pháp trường của chính mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông ta không ăn trưa, — Thạch báo cáo khẽ với Ren khi cả đội dừng lại bên bờ suối cạn lấy nước lúc quá ngọ. — Huyết áp tụt nhẹ, tinh thần đang rơi vào trạng thái buông xuôi. Nếu để ông ta giữ suy nghĩ tự kết liễu, rất dễ xảy ra sự cố trước khi tới Ba Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để mắt tới từng cử động tay của ông ta, — Ren nói, mắt vẫn quét qua dải đồi phía trước. — Không để lại bất kỳ mảnh kim loại hay vật sắc nhọn nào trong tầm với. Từ ngày mai khi qua ranh giới Ba Quốc, Vũ mở tầm cảm nhận liên tục, Miêu đi trước nửa dặm dọn đường. Thảo Ẩn không ngu đến mức để yên cho một nhân chứng sống biết quá nhiều thứ như Matsuda bước qua cầu bình yên đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hiểu rồi, đội trưởng, — Miêu gật đầu, tay kiểm tra lại nút buộc hai ống cuộn Thủy độn bên hông."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Trạm nghỉ sau Ba Quốc",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chiều ngày thứ hai của chuyến đi, đội Hồ đưa Matsuda vượt qua dãy đồi đá sau khu vực Ba Quốc, dừng chân tại một trạm nghỉ gỗ hai tầng nằm ven đường mòn thương lái để bổ sung nước sạch và tránh cơn mưa dông bất chợt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trạm nghỉ khá vắng khách vì trời sắp tối, chỉ có tiếng củi cháy lách tách trong bếp lò ở tầng trệt. Ren để Vũ và Thạch canh giữ hai lối cầu thang trên tầng hai, còn mình và Miêu đưa Matsuda vào căn phòng kín ở góc cuối hành lang. Sau khi kiểm tra chốt cửa sổ và dặn Miêu không rời mắt khỏi người đàn ông đang suy sụp tinh thần, Ren bước xuống tầng trệt để kiểm tra cửa sau và nhận phần cơm nóng từ chủ quán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi hắn vừa quay lưng chuẩn bị bước lên cầu thang gỗ, cánh cửa chính của trạm nghỉ bật mở *rầm* một tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ôi dào, ướt như chuột lột hết cả rồi! Thầy Kakashi, lần sau đừng chọn đường rừng nữa được không?! — giọng một cậu nhóc tóc vàng chói lói vang lên ồn ào ngay cửa ra vào, át cả tiếng mưa rơi ngoài hiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bước vào đầu tiên là Uzumaki Naruto trong bộ đồ thể thao màu cam sẫm nước mưa, trên trán buộc dải băng bảo vệ Konoha còn mới nguyên. Theo sau là một cô bé tóc hồng đang vắt nước khỏi gấu váy, một cậu bé tóc đen lạnh lùng mặt không cảm xúc, và đi cuối cùng là Hatake Kakashi với quyển sách bìa cam quen thuộc nhét gọn trong túi áo giáp jōnin xanh lục."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội 7 mới. Những đứa trẻ vừa tốt nghiệp Học viện chưa lâu, dưới sự dẫn dắt của người từng rời Ám Bộ bốn năm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lập tức kéo nhẹ vành mũ chiếc **áo choàng trắng ngà** che sâu hơn xuống trán, quay người bước chậm lên bậc thang để tránh đụng mặt trực tiếp. Lúc này cả đội Hồ đang mặc trang bị Ám Bộ làm nhiệm vụ tuyệt mật ngoài biên giới, mọi giao lưu không cần thiết với hạ nhẫn đều bị nghiêm cấm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng Naruto không bao giờ đi theo quy tắc thông thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi mắt xanh của cậu nhóc đột ngột dừng lại trên bóng lưng mặc giáp Ám Bộ đang bước lên cầu thang gỗ. Khi Ren khẽ nói một câu dặn chủ quán đóng chặt chốt cửa sổ tầng trệt trước khi trời sập tối, Naruto bỗng khựng phắt người lại, chỉ thẳng tay tới:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khoan đã! Cái giọng đó... chú jōnin hay đứng ở cổng Học viện! Sao chú lại mặc đồ trắng đeo mặt nạ giống mấy người bí mật thế kia?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả tầng trệt lập tức im phăng phắc trong hai giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Haruno Sakura tròn mắt quay sang nhìn Naruto rồi nhìn người đeo mặt nạ đứng trên cầu thang. Uchiha Sasuke hơi nheo mắt lại, ánh nhìn sắc bén lướt nhanh qua chiếc mặt nạ cáo trắng rồi dừng lại ở thanh tantō ngang hông Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng bước trên bậc thang thứ tư, không quay hẳn người lại mà nghiêng đầu nhìn thẳng xuống cậu nhóc tóc vàng. Giọng hắn qua lớp mặt nạ sứ trắng trầm xuống lạnh lẽo và sắc như dao cắt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câm miệng lại ngay, hạ nhẫn. Ở đây là trạm nghỉ biên giới, không phải sân trường Học viện để cậu chỉ trỏ gọi bừa người đang làm nhiệm vụ. Thêm một lời thừa thãi nữa, tôi sẽ yêu cầu đội trưởng của cậu lập biên bản kỷ luật ngay khi về làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto giật mình lùi lại nửa bước, vẻ mặt ngơ ngác trước thái độ lạnh băng khác hẳn ngày thường của người đàn ông kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khẽ thở dài một tiếng rất nhỏ sau lớp mặt nạ vải, bước lên đặt tay lên đầu Naruto ấn nhẹ xuống:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xin lỗi vì sự thiếu kỷ luật của học trò tôi. Naruto, im lặng và ngồi xuống bàn góc kia ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng Naruto vẫn chưa kịp mở miệng phân bua thêm câu nào thì từ phía bức tường gỗ bên trái trạm nghỉ, một tiếng gỗ vỡ chói tai bất ngờ nổ tung!"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Kết giới giữa làn mưa đá",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ba mũi lao sắt bọc bùa nổ lao xuyên qua vách gỗ ẩm, ghim thẳng vào giữa sàn nhà tầng trệt ngay chỗ Ren vừa đứng cách đó hai giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nằm xuống! — Kakashi hét lớn, tay phải rút kunai vung một nhát đánh văng hai mũi lao lao về phía Sakura, tay trái túm cổ áo Naruto kéo giật lùi vào sau quầy gỗ dày. Sasuke lập tức bật người lộn ra góc tường, rút shuriken vào tư thế phòng thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "*ẦM!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sóng nổ làm rung chuyển cả khung nhà gỗ hai tầng. Khói bụi và mảnh gỗ vụn bay mù mịt. Từ trong màn mưa ngoài sân, ít nhất sáu bóng người mặc áo choàng sẫm không băng trán lao vút vào qua lỗ thủng bức tường — một nhóm sát thủ đánh thuê được Thảo Ẩn hoặc phe thứ ba thuê ngầm để diệt khẩu Matsuda Iori trước giờ trao đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn tên đang lao lên cầu thang! Chúng nhắm vào con tin! — Ren quát gọn qua tai nghe liên lạc, phóng ngược lên tầng hai nhanh như một mũi tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên tầng hai, Vũ đã kịp tung ảo thuật thính giác bẻ lệch cảm nhận phương hướng của hai tên đi đầu ngay ở hành lang hẹp, còn Thạch dùng dây thép khóa chặt cổ tay tên thứ ba ném thẳng xuống khoảng sân trống bên dưới qua lan can gỗ bị nổ toác. Tuy nhiên, từ phía mái ngói bên ngoài, hai tên có vóc dáng to lớn bất ngờ giáng mạnh xuống, hai tay kết ấn liên hoàn trước khi Ren kịp áp sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Thổ Độn: Thổ Long Đạn!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Thổ Độn: Nham Trụ Phá!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai luồng đất đá nén cứng như thép bắn xối xả vào căn phòng góc cuối hành lang — nơi Miêu đang che chắn cho Matsuda Iori. Sức công phá của đòn Thổ độn tầm gần đủ sức nghiền nát cả vách gỗ lẫn người đứng bên trong chỉ trong một nhịp thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu chỉ kịp kết ấn dựng một màn Thủy bích mỏng, nhưng lượng nước mang theo trong ống cuộn không đủ dày để cản trọn hai đòn Thổ độn cấp trung trở lên cùng lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lao qua ngưỡng cửa phòng đúng khoảnh khắc lớp đất đá đầu tiên sắp ập xuống đầu Miêu và Matsuda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không thể mở Liên Không Nhận trong căn phòng chật hẹp có con tin, cũng không kịp rút kiếm đánh tan cả hai khối đá lớn đang lao tới từ hai góc khác nhau. Tay trái Ren thọc thẳng vào túi giáp ngực, rút ra **bốn lá cuộn thuật thức đã chuẩn bị sẵn** trong nhiều năm học cùng Arai, ném bung ra bốn góc sàn gỗ quanh vị trí của Miêu và Matsuda rồi dồn mạnh luồng chakra vào lòng bàn tay phải ép xuống mặt sàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Kết Giới Thuật: Tứ Trụ Hộ Giới!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn cột sáng mờ hình vuông lập tức dựng thẳng lên từ bốn lá cuộn, đan chéo thành một lồng bảo hộ bán trong suốt bao bọc trọn vẹn Miêu và Matsuda ở bên trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "*RẦM! RẦM!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai đòn Thổ độn giáng thẳng vào vách kết giới. Mặt đất dưới chân Ren rung lên dữ dội. Từng đường nứt nhỏ lan dọc theo bốn cột sáng khiến lượng chakra trong cơ thể Ren bị rút hụt đi một mảng lớn ngay tức khắc — loại kết giới cấp A này vốn tiêu hao tỷ lệ thuận theo sát thương hứng chịu, chỉ cần thêm hai đòn nặng nữa là mạch dẫn sẽ đứt gãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Miêu, giữ thấp trọng tâm! — Ren nghiến chặt răng gằn giọng, giữ nguyên ấn tay trái duy trì vách kết giới trong khi tay phải rút phăng tantō bọc chakra Phong mỏng để tự vệ trước đợt tấn công kế tiếp từ hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên dùng Thổ độn thấy đòn đánh bị chặn đứng liền rút đoản đao lao thẳng vào lưng Ren hòng phá người duy trì kết giới. Nhưng ngay khoảnh khắc lưỡi đao chỉ còn cách vai Ren nửa thước, một thanh kunai bọc Lôi độn yếu từ cầu thang bay tới đánh lệch mũi thép của hắn, theo sau là bóng Kakashi xuất hiện gọn lỏn ở khung cửa vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mải nhìn vào trong phòng quá đấy, — Kakashi nói bình thản, hai bàn tay đã khống chế gọn cổ tay tên địch bên trái bằng một thế khóa khớp chuẩn xác, đồng thời đá văng tên còn lại xuyên qua cửa sổ gỗ ra ngoài sân mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không bỏ lỡ nửa nhịp trống. Hắn thu hồi kết giới ngay khi áp lực Thổ độn vừa dứt, lướt nhanh bằng Phong Ảnh Bộ áp sát tên còn lại vừa rơi xuống mái hiên, dùng chuôi tantō đánh ngất gã tại chỗ trước khi gã kịp cắn ống độc tự sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở tầng trệt, sau khi ném tên địch xuống sân, Thạch và Vũ cũng nhảy thẳng từ tầng hai xuống phối hợp cùng Naruto, Sasuke và Sakura khóa nốt hai tên đánh lạc hướng phía dưới. Chỉ sau hơn ba phút giằng co trong khói bụi và mưa lạnh, toàn bộ sáu kẻ tập kích đều bị hạ gục hoặc vô hiệu hóa hoàn toàn, không một tên nào kịp phát tín hiệu rút lui."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong căn phòng tầng hai, Ren từ từ đứng thẳng người dậy, hơi thở nặng nề hơn thường lệ vì lượng chakra vừa tiêu hao đột ngột. Dưới chân hắn, bốn lá cuộn thuật thức của *Tứ Trụ Hộ Giới* đã cháy sém rách nát hoàn toàn — không thể tái sử dụng được nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu bước ra khỏi vùng kết giới, khẽ gật đầu cảm ơn đội trưởng một cái rồi lập tức kiểm tra lại tình trạng của Matsuda đang run rẩy trong góc phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở ngoài hành lang, Kakashi đứng tựa vào khung cửa vỡ, ánh mắt một bên liếc nhìn bốn mảnh giấy cuộn cháy đen dưới chân Ren, rồi lại nhìn sang ba học trò của mình đang đứng gác ở đầu cầu thang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kỹ thuật kết giới khá đấy, — Kakashi nhận xét nhẹ tênh. — Nhưng tốn kém quá nhỉ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ dùng để giữ mạng cho hàng là được, — Ren cúi xuống nhặt bốn mảnh cuộn hỏng nhét vào túi để tiêu hủy sau, không để lộ một lời thừa nào về mối quan hệ cũ trước mặt Đội 7."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Cái giá của người sống sót",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Đội Hồ không ở lại trạm nghỉ đổ nát lâu hơn mức cần thiết. Sau khi bàn giao sáu tên tập kích cho tổ tuần tra biên giới đi cùng tuyến hỗ trợ phía sau, họ nhanh chóng thu dọn dấu vết. Vì tuyến đường từ Ba Quốc tới điểm trao đổi bên kia đèo có dấu hiệu bị phục kích, Kakashi nhận lệnh hộ tống vòng ngoài mở rộng cho Đội 7 đi song song trên triền núi cao cách lộ trình của đội Hồ nửa dặm cho tới tận rìa thung lũng biên giới trước khi hai đội tách hẳn đường về làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều muộn ngày thứ ba, đội Hồ đưa Matsuda tới gần rìa thung lũng sương mù sát biên giới Thảo Quốc để chờ giờ hẹn trao đổi vào canh ba đêm nay. Từ một gờ đá cao khuất gió phía nam, Đội 7 dừng chân nghỉ lấy sức trước khi quay đầu trở về Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khi chỉ còn cách điểm tập kết chờ đêm chưa đầy nửa dặm, Matsuda Iori đột ngột dừng bước bên rìa một khe đá cạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không đợi ai kịp phản ứng, người đàn ông ba mươi chín tuổi bất ngờ rút một mảnh sành sắc nhọn mà ông ta giấu lén trong tay áo từ trạm nghỉ đổ nát ban đêm, đưa thẳng lên cổ họng mình!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*CẠCH!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng kim loại va chạm khô khốc vang lên. Miêu ở gần nhất đã vung vỏ dao gạt lệch tay ông ta đi một tấc, nhưng cổ tay Matsuda vẫn rỉ ra một vệt máu dài, còn Ren đã lao tới khóa chặt hai khuỷu tay ông ta ra sau lưng trong nháy mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Buông tôi ra! — Matsuda gào lên tuyệt vọng, hai chân giãy giụa đạp tung lá khô dưới đất. — Thà tôi chết sạch sẽ ở đây còn hơn bị giao sống cho lũ Thảo Ẩn! Các người biết thừa chúng sẽ làm gì với kẻ phản bội mà!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren giữ chặt vai Matsuda bằng lực tay không lay chuyển, mặc cho người đàn ông kia gào khóc đến khàn đặc cả cổ họng. Thạch bước tới nhanh chóng quấn một vòng băng cầm máu quanh cổ tay ông ta, đồng thời dán thêm một lá bùa an thần nhẹ lên sau gáy để ông ta không thể tự cắn lưỡi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông phải còn sống để bước qua ranh giới, — Ren nói, giọng qua lớp mặt nạ cáo lạnh đến mức tàn nhẫn. — Một cái xác không đổi được người của Konoha về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên triền dốc cao phía sau rặng thông cách đó một quãng — nơi Đội 7 vừa dừng lại theo lệnh giữ khoảng cách của Kakashi trước khi tách hẳn đường về — Uzumaki Naruto đứng chết trân nhìn toàn bộ cảnh tượng dưới khe đá qua ống nhòm trinh sát của thầy giáo mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu nhóc tóc vàng từng nghĩ người đàn ông có giọng nói quen thuộc ở cổng Học viện kia là một tiền bối tử tế. Nhưng ngay lúc này, trước mắt cậu, chính người đó đang lạnh lùng ghì chặt một ông chú trung niên đang khóc lóc xin được chết, ép ông ta bước tiếp tới chỗ chết chắc chắn ở bên kia thung lũng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi bóng chiều tắt hẳn và đội Hồ áp giải Matsuda tiến sâu xuống lòng thung lũng để đợi giờ hẹn canh ba, Kakashi thu ống nhòm lại, ra hiệu cho Đội 7 quay đầu rút thẳng về hướng Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Suốt nửa canh giờ đầu trên đường về, Naruto vẫn cúi gằm mặt bước đi, hai bàn tay nắm chặt đến mức trắng bệch các đốt ngón tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy Kakashi... — Naruto cất giọng khàn khàn, không còn chút ồn ào nào thường ngày. — Chú jōnin đó... trước đây chú ấy rất tử tế với em. Tại sao bây giờ chú ấy lại làm chuyện tàn nhẫn như vậy? Ông chú kia có làm gì sai đâu..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura và Sasuke cũng im lặng ngoái nhìn thầy giáo của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi dừng bước dưới tán cây phong rụng lá, đút hai tay vào túi quần, nhìn theo con đường mòn trống trải phía trước rồi mới chậm rãi lên tiếng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe cho kỹ đây, Naruto. Thế giới nhẫn giả không chia làm hai phe trắng đen rõ ràng như trong sách ở Học viện đâu. Có những nhiệm vụ bắt buộc phải đánh đổi một mạng người để giữ lấy nhiều mạng người khác. Và hãy nhớ lấy điều này: **người đối xử tốt với em không có nghĩa mọi việc họ làm đều đúng** — cũng như người làm những việc tàn nhẫn không phải lúc nào cũng là kẻ xấu. Đó là cái giá của việc đeo băng trán trên đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto mím chặt môi không đáp, nhưng ánh mắt xanh của cậu nhóc tối sầm lại một nhịp — lần đầu tiên chạm tay vào bóng tối thật sự của thế giới mà cậu sắp bước vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khi đó, đúng canh ba đêm ấy dưới lòng thung lũng sương mù, cuộc trao đổi diễn ra trong im lặng tuyệt đối bên bờ suối cạn biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai bên giữ khoảng cách năm mươi bước chân giữa màn sương trắng đục lạnh buốt xương. Phía bên kia dòng suối cạn là bốn ninja mặc áo choàng xám của Thảo Ẩn, dẫn theo một người phụ nữ mặc đồ tù nhân rách rưới, tóc bết đất, gầy rộc nhưng ánh mắt vẫn còn tỉnh táo đến lạ. Phía bên này, Vũ và Miêu đứng giữ hai cánh, Thạch cầm cuộn bùa phong ấn phòng bị bất trắc, còn Ren trực tiếp bước lên giữ lấy cổ tay Matsuda Iori."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kiểm tra người trước, — tên chỉ huy phía Thảo Ẩn cất giọng khàn đục qua lớp khăn che mặt, ra hiệu cho người phụ nữ Konoha bước tới giữa dòng suối nông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật đầu một cái gọn lỏn. Hắn để Thạch bước lên nửa bước xác nhận mật mã nhận diện bằng ký hiệu ngón tay với nữ nhân viên tình báo Konoha. Khi cô ta đáp đúng ba nhịp ký hiệu quy ước của Cục Tình báo và xác nhận không mang ấn theo dõi trên người, Ren mới tự tay đẩy nhẹ Matsuda Iori bước về phía trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matsuda không ngoái đầu lại lấy một lần. Đôi vai gã còng xuống như một cái bóng không còn hồn, hai chân bước lảo đảo trên lớp sỏi ướt qua vạch ranh giới giữa dòng suối nông. Khi hai người đi lướt qua nhau ở chính giữa khe đá, nữ nhân viên tình báo Konoha khẽ rùng mình nhưng vẫn giữ bước đều tiến thẳng về phía sau lưng Vũ và Miêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc cô ta vừa bước an toàn vào đội hình đội Hồ, tên chỉ huy Thảo Ẩn lập tức vung tay khóa chặt cổ tay Matsuda bằng còng sắt nặng, rồi cả nhóm quay lưng biến mất vào màn sương đặc quánh phía bắc — để lại số phận chưa từng được xác nhận phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rút thẳng về hướng nam, không dừng lại nghỉ dọc đường, — Ren ra lệnh ngay lập tức, mắt không rời màn sương nơi Matsuda vừa biến mất. — Nhiệm vụ hoàn tất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội Hồ nhanh chóng thu đội hình, đưa nữ nhân viên tình báo rời khỏi thung lũng biên giới trước khi bình minh ló dạng. Khi ra tới dải rừng thông thuộc vùng đệm Hỏa Quốc an toàn, Thạch mới dừng lại ba phút để tháo khóa tay tạm và kiểm tra mạch cho người phụ nữ vừa được giải cứu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô ta bị tiêm thuốc ức chế chakra liều cao suốt hai tuần, nhưng nội tạng không bị tổn thương nặng, — Thạch báo cáo nhỏ với Ren. — Chỉ cần truyền dịch và nghỉ ngơi ở bệnh viện Konoha vài ngày là hồi phục hoàn toàn để viết báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nữ nhân viên tình báo ngồi tựa lưng vào gốc thông, nhận lấy bình nước từ tay Vũ, khẽ gật đầu cảm ơn bốn người đeo mặt nạ sứ trắng. Cô không hỏi tên họ, cũng chẳng nhắc tới người đàn ông vừa bước qua vạch ranh giới thay thế chỗ mình ở thung lũng sương mù. Trong giới tình báo, im lặng trước những cuộc đánh đổi là cách duy nhất để tiếp tục sống sót qua ngày hôm sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Về làng thôi, — Ren nói gọn, quay mặt nhìn về phía mặt trời vừa ló rạng sau rặng núi phía đông."
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Trước kỳ thi mới",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai ngày sau khi trở về Konoha và bàn giao nữ nhân viên tình báo cho Cục Tình báo trung ương, Ren dành trọn buổi chiều trong phòng kho kết giới của Arai để kiểm tra lại toàn bộ tài liệu kỹ thuật sau trận trạm nghỉ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Arai — chuyên gia kết giới kỳ cựu với mái tóc hoa râm và đôi kính dày cộp — cầm bốn mảnh cuộn cháy sém của *Tứ Trụ Hộ Giới* lên soi dưới ánh đèn dầu, rồi ném thẳng vào sọt rác gỗ với một tiếng *cạch* chán nản."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu học thuật này của tôi suốt nhiều năm trời, cuối cùng vẫn để tiêu hao phung phí đến mức cháy rụi cả bốn lá cuộn chỉ vì hai đòn Thổ độn hạng trung sao, Ren? — Arai đẩy gọng kính, giọng phê bình không chút nể nang. — Cậu dồn chakra vào cột trụ quá muộn nửa nhịp, khiến phản lực dội ngược thẳng vào giấy dẫn. Nếu đối thủ hôm đó là cấp jōnin tinh nhuệ hoặc có hỏa lực liên hoàn, cả cái lồng đó sụp xuống đè chết cả hai người bên trong rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nhận lỗi, Arai-san, — Ren cúi đầu bình thản. — Không gian lúc đó quá hẹp, tôi mở kết giới trong trạng thái đang di chuyển."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần sau thì tính trước khoảng cách rồi hãy ném cuộn, — Arai thở dài, mở ngăn tủ lấy ra một xấp giấy trắng mới tinh đặt xuống bàn. — Vẽ lại từ đầu đi. Và nhớ: kết giới không phải bức tường gạch cứ đứng im chịu đòn là xong. Nếu có ngày cậu phải đứng giữa trận địa không có sẵn cuộn giấy, cậu định lấy gì giữ mạng cho đồng đội mình?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Câu hỏi của Arai khiến Ren khựng lại một nhịp trước khi cúi đầu nhận xấp giấy mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rời khỏi phòng của Arai lúc trời đã sập tối, Ren ghé qua khu hành chính của Phủ Hokage để nhận lịch trực tuần mới cho đội Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi hắn vừa bước lên hành lang tầng hai, cánh cửa phòng họp hội đồng vừa mở ra. Các vị jōnin dẫn đội genin mới tốt nghiệp — trong đó có Kakashi, Asuma và Kurenai — vừa bước ra ngoài sau buổi đề cử thí sinh cho kỳ thi tuyển chọn **Chūnin** liên quốc gia sắp tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khẽ gật đầu chào Ren khi lướt ngang qua hành lang, không nói thêm lời nào về vụ trao đổi con tin bên ngoài Ba Quốc. Hai người giờ đứng ở hai nửa khác nhau của Konoha — một người dẫn dắt thế hệ mới bước ra ánh sáng, một người tiếp tục giữ lấy phần bóng tối phía sau lưng họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước tới bảng thông báo nội bộ dành cho lực lượng phản ứng nhanh, rút tờ lệnh triệu tập đóng dấu đỏ gửi đích danh cho chỉ huy đội Hồ xuống đọc nhanh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Thông báo họp an ninh khẩn cấp tại Phủ Hokage vào sáng mai. Thành phần: Bộ phận Chỉ huy, Cục Tình báo và các đội trưởng phản ứng nhanh ANBU. Nội dung: rà soát nguy cơ xâm nhập trước thềm kỳ thi Chūnin.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gấp gọn tờ lệnh, nhét vào túi giáp ngực rồi bước ra ngoài màn đêm lất phất gió xuân. Ánh đèn lồng dọc con phố chính phía trước phủ Hokage vẫn sáng trưng như chưa từng có những cuộc trao đổi máu lạnh nào diễn ra bên ngoài biên giới. Một thế hệ mới đang chuẩn bị bước lên võ đài của kỳ thi Chūnin dưới ánh sáng ban ngày — còn với đội Hồ, chuỗi ngày bình yên ngắn ngủi vừa chính thức khép lại để nhường chỗ cho những cơn bão ngầm mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "HỎA ẢNH: NHỮNG KẺ KHÔNG CÓ TÊN"
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 11."
+}

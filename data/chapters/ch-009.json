@@ -1,0 +1,2452 @@
+{
+  "id": "ch-009",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 9,
+  "title": "Đừng chạm vào mặt nạ của ta",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 4878,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-11-30"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Một buổi ngoại khóa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay, các em sẽ được quan sát một buổi huấn luyện của các ninja cấp cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka đứng trước lớp, cố gắng nói lớn hơn tiếng ồn của đám học viên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto lập tức nhảy dựng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— CÓ HOKAGE KHÔNG THẦY?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy có ai mạnh hơn Hokage không?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— NGỒI XUỐNG!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke chống cằm, nhìn ra ngoài cửa sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura đang chỉnh lại mái tóc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru ngáp dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiba thì tranh cãi với Naruto xem ai sẽ trở thành chūnin trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối với Iruka, đưa ba mươi đứa trẻ ra khỏi học viện đôi khi còn đáng sợ hơn một nhiệm vụ cấp B."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sân huấn luyện phía đông Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Might Guy đang đứng giữa sân, hai tay chống hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh là Sarutobi Asuma và Yūhi Kurenai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba người được phân công hỗ trợ chương trình ngoại khóa nhằm giới thiệu cho học viên những chuyên môn khác nhau của ninja trưởng thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "— TUỔI TRẺ CHÍNH LÀ NGỌN LỬA KHÔNG BAO GIỜ TẮT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy giơ ngón cái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàm răng lóe sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto nhìn hắn đầy ngưỡng mộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru lặng lẽ lùi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma lấy điếu thuốc khỏi miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Guy, chúng ta mới bắt đầu được hai phút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— CHÍNH VÌ THẾ MÀ CHÚNG TA PHẢI TẬN DỤNG TỪNG GIÂY!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai thở dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong lúc ba người đang chuẩn bị, một ninja mặc áo khoác jōnin xuất hiện từ phía khu rừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn mang theo một túi giấy đựng bánh, trên lưng đeo thanh đoản đao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto lập tức nhận ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ÔNG CHÚ REN!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhìn đám trẻ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhìn Guy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi nhìn sang Iruka."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xin lỗi, tôi đi nhầm vào trại cải tạo trẻ vị thành niên à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka cười gượng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây là buổi ngoại khóa của học viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chia buồn với thầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma nhận ra người vừa đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kurose? Lâu rồi không gặp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ồ, con trai ông chủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma cau mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng gọi tôi như thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được rồi, thiếu gia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái đó còn tệ hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lấy một chiếc bánh ra ăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy bước đến, vỗ mạnh vào vai hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— REN! CHÚNG TA ĐÃ KHÔNG THI ĐẤU SUỐT BỐN THÁNG!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren suýt nghẹn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mày nhớ cả thời gian à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ĐƯƠNG NHIÊN!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kiếm người yêu đi. Tao xin mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đám học viên nhìn bốn người trưởng thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiba ghé tai Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông chú của cậu là ai vậy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto khoanh tay, vẻ mặt đắc ý."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Jōnin đấy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một jōnin mà cậu chưa từng nghe cha hoặc anh trai nhắc đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khuôn mặt bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trang phục bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thái độ cũng chẳng có chút gì giống một ninja nổi tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thậm chí người đó còn đang đứng tranh cãi với Asuma về giá bánh đậu đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke nhanh chóng mất hứng thú."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cho đến khi Guy lên tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— REN! HÃY BIỂU DIỄN KIẾM THUẬT CHO NHỮNG MẦM NON CỦA KONOHA!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— CHỈ MỘT LẦN THÔI!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi trả tiền bánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt túi giấy xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các em học viên thân mến, hôm nay chú sẽ giới thiệu cho các em về kiếm thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai đưa tay lên trán."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu đúng là hết thuốc chữa."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Một nhát kiếm",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Guy lấy sáu cọc gỗ dùng trong huấn luyện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mỗi cọc được quấn một lớp dây thừng dày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận lấy thanh kiếm tập từ Iruka."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn kiểm tra lưỡi kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kim loại bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có đặc tính dẫn chakra đặc biệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thể thuật, kiếm thuật hay nhẫn thuật đều có một điểm chung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước đến trước cọc gỗ đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu không kiểm soát được sức mạnh, các cháu sẽ lãng phí rất nhiều năng lượng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vung kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một nhát chém bình thường để lại vết cắt nông trên lớp dây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto chớp mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ thế thôi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước đến cọc gỗ thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, một lớp chakra Phong thuộc tính rất mỏng bao quanh lưỡi kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không hét tên nhẫn thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không tạo ra luồng gió lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ vung kiếm một lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần trên của cọc gỗ từ từ trượt xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rơi xuống đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt cắt gần như phẳng lì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả đám trẻ im bặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma rời điếu thuốc khỏi môi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh là một ninja sử dụng Phong thuộc tính thông qua vũ khí, vì vậy hiểu rất rõ những gì mình vừa nhìn thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu kiểm soát chakra tốt hơn trước rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đưa thanh kiếm cho Iruka."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mấy tháng gần đây có luyện thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma cầm lấy thanh kiếm, quan sát lưỡi kim loại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải vũ khí dẫn chakra chuyên dụng mà vẫn duy trì được lớp Phong thuộc tính ổn định như vậy..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhìn Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khá đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn. Tiền bánh đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma bật cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke đứng giữa đám học viên, nhìn chằm chằm vào cọc gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu không nhìn thấy một nhẫn thuật hào nhoáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ nhìn thấy một người trưởng thành thực hiện một động tác hết sức đơn giản, tạo ra kết quả mà bản thân cậu hoàn toàn không thể làm được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Neji, thuộc lớp học viên lớn hơn đang tham gia buổi ngoại khóa, cũng đứng cách đó không xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu kích hoạt Byakugan trong chốc lát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi hơi cau mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lượng chakra mà người đàn ông vừa sử dụng không lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng nó tập trung rất chính xác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Neji tắt Byakugan."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thật tinh vi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tenten nghe thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu nhìn thấy gì à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cách ông ấy sử dụng chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lee đứng bên cạnh, hai mắt sáng rực."
+        },
+        {
+          "type": "paragraph",
+          "text": "— VẬY ĐÓ CHÍNH LÀ SỨC MẠNH CỦA SỰ RÈN LUYỆN SAO?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy lập tức ôm lấy vai Lee."
+        },
+        {
+          "type": "paragraph",
+          "text": "— CHÍNH XÁC!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người bắt đầu nói về tuổi trẻ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quay sang Asuma."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mày trả thêm tiền cho tao đi. Tao vừa vô tình kích hoạt một thứ rất đáng sợ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi biểu diễn kết thúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto chạy đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú Ren! Dạy cháu cái vừa rồi đi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại sao?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chỉ vào thanh kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì cháu còn chưa được phép cầm thứ này chạy lung tung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke bước tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phải mất bao lâu mới có thể làm được như vậy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tùy người. Trước hết phải biết thuộc tính chakra của mình, sau đó học biến hóa tính chất và cách dẫn truyền chakra qua vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một năm có đủ không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể. Cũng có thể ba năm, năm năm hoặc lâu hơn. Ta không biết cháu có phù hợp với kỹ thuật này hay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke không hỏi thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhặt túi bánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng nóng vội. Cái gì học sai từ đầu thì sau này sửa rất mệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vẫy tay với Asuma."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền bánh ghi nợ nhé, thiếu gia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— BIẾN ĐI!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vui vẻ rời sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto nhìn theo hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông chú đó thật sự mạnh nhỉ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke không trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu vẫn đang nhìn mặt cắt trên cọc gỗ."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Những người không có hồ sơ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ba ngày sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Văn phòng Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đặt một cuộn giấy trước mặt Nha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren, Vũ và Thạch đứng phía sau đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cục Tình báo đã xác định được một địa điểm có liên quan đến những vụ mất tích trong thời gian gần đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha mở bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Địa điểm nằm trong Hỏa Quốc, cách Konoha khoảng hai ngày di chuyển."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen tiếp tục:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một đơn vị jōnin thông thường đang thực hiện nhiệm vụ hộ tống tại khu vực lân cận. Họ không biết nội dung cuộc điều tra này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có cần thông báo cho họ không? — Nha hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ khi nhiệm vụ của hai bên giao nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đưa thêm một văn bản."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đối tượng cần thu hồi là một người từng làm việc trong hệ thống y tế quân đội. Tên hiện tại chưa được xác minh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn bức ảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người đàn ông lớn tuổi, tóc bạc, đeo kính tròn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bức ảnh được chụp từ xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Năng lực ninja?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa xác định."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lực lượng bảo vệ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ít nhất bốn người. Có khả năng nhiều hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn cả đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các ngươi được phép tiếp cận cơ sở và bắt giữ những đối tượng liên quan. Nhưng nếu phát hiện tài liệu nghiên cứu, không được tự ý kiểm tra bằng chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuộc hạ hiểu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tình hình có thể phức tạp hơn dự kiến. Ta đã yêu cầu một đơn vị hỗ trợ sẵn sàng điều động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn người cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuân lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi họ chuẩn bị rời đi, Hiruzen lên tiếng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thuộc hạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta nghe nói ngươi đang tìm hiểu thêm về phong ấn thuật?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng. Chủ yếu là kiến thức nền tảng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiến triển thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thành thật đáp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuộc hạ bắt đầu hiểu vì sao những người nghiên cứu phong ấn thường có tính tình khó chịu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen bật cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng. Đọc sách của họ ba tiếng, thuộc hạ cũng muốn đánh người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kiên nhẫn một chút. Không phải mọi nhẫn thuật đều có thể học bằng cách lặp lại động tác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuộc hạ sẽ cố gắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren rời khỏi văn phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bàn của Hokage, bên dưới bản đồ nhiệm vụ, là một đề xuất đào tạo chuyên môn do Ưng gửi lên từ tháng trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen kéo nó ra, tiếp tục đọc."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Khách hàng khó tính",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Một đoàn xe ngựa đang di chuyển trên con đường xuyên qua khu rừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sarutobi Asuma đi phía trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai phụ trách quan sát hai bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mitarashi Anko ngồi trên chiếc xe cuối cùng, ăn dango."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đây là một nhiệm vụ hộ tống cấp B."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khách hàng là một thương nhân giàu có chuyên kinh doanh dược phẩm. Trong thời gian gần đây, hắn nhận được nhiều lời đe dọa nên yêu cầu Konoha cử ninja bảo vệ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn bao lâu nữa? — người thương nhân hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma đáp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu không gặp trở ngại, chiều mai sẽ đến nơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không thể nhanh hơn sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông muốn chúng tôi khiêng cả xe chạy à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thương nhân im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai mỉm cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mọi thứ diễn ra bình thường cho đến khi đoàn xe đến một đoạn đường gần bờ sông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma đột nhiên giơ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhìn những dấu vết trên nền đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có dấu hiệu giao chiến gần đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai lập tức cảnh giác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko nhảy khỏi xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng động lớn vang lên trong rừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau đó, một ninja mặc áo choàng xám lao ra, trên người có nhiều vết thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhìn thấy đoàn xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ninja Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma rút vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia không dừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn lao thẳng về phía chiếc xe chở thương nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai lập tức sử dụng ảo thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chuyển động của đối phương chậm lại, nhưng chỉ trong chốc lát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn giải trừ thuật thức rồi tiếp tục tiến lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko nhảy xuống trước mặt hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này, đồ khốn. Muốn đi đâu thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người giao thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ninja sử dụng Lôi độn, ép Anko phải lùi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma tiến lên hỗ trợ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng trước khi anh kịp tiếp cận, một bóng người từ trong rừng xuất hiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Áo đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giáp bạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt nạ cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thanh tantō được rút khỏi vỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ninja áo xám lập tức quay người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại là mày?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiếc mặt nạ cáo nghiêng sang bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tao cũng có cảm giác tương tự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối phương vung tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một luồng Lôi độn lao tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mang mặt nạ cáo kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phong độn: Liệt Phong Chưởng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai nhẫn thuật va chạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Luồng sét bị suy yếu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn tiến lên ngay khi đối phương thay đổi tư thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng kim loại vang lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ khí của tên ninja áo xám rơi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn cố sử dụng Thuấn Thân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất dưới chân đột nhiên biến dạng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chuyển động bị gián đoạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ninja còn chưa kịp đứng vững thì Kurenai đã sử dụng một ảo thuật khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mang mặt nạ cáo tận dụng khoảnh khắc ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuộc giao chiến kết thúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ninja áo xám nằm bất động trên mặt đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma nhìn người vừa xuất hiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ám Bộ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mang mặt nạ cáo không trả lời trực tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhìn đoàn xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người bị thương không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Đây là đối tượng thuộc một nhiệm vụ đặc biệt. Đề nghị các anh tiếp tục nhiệm vụ của mình sau khi khu vực được xác nhận an toàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko bước đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chờ đã. Anh là ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn quay sang cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một người đang làm việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhiệm vụ gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không thuộc phạm vi được cung cấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khó chịu thật đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko cau mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cái giọng điệu ấy khiến cô cảm thấy vô cùng quen thuộc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng trước khi cô kịp hỏi thêm, hai thành viên Ám Bộ khác đã xuất hiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người tiếp nhận tù binh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người còn lại trao đổi ngắn với Asuma về tình trạng an toàn của tuyến đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy một phút sau, cả ba biến mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thương nhân thò đầu ra khỏi xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuyện... chuyện gì vừa xảy ra vậy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma cất vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không liên quan đến nhiệm vụ của ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ là Ám Bộ sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông không cần quan tâm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko vẫn nhìn về hướng chiếc mặt nạ cáo vừa rời đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này, Asuma."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh có thấy cái thằng vừa rồi nói chuyện rất giống một người không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma châm thuốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có lẽ cô nên bớt quan tâm đến những chuyện không thuộc nhiệm vụ của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko nheo mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cả anh cũng trở nên khó chịu rồi đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai bật cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đoàn xe tiếp tục di chuyển."
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Người chết và người sống",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sau khi đưa tù binh ra khỏi tuyến đường, Ren giao hắn cho Thạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có dấu hiệu thuật thức tự hủy không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa phát hiện. Nhưng cần đưa về cơ sở chuyên trách mới có thể kết luận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ quan sát khu rừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng đã xác định vị trí mục tiêu chính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ sở nghiên cứu nằm bên dưới một nhà kho cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi đội Nha tiến vào, phần lớn tài liệu đã bị tiêu hủy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai ninja bảo vệ cơ sở tử trận trong cuộc giao chiến đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người bị bắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người cuối cùng chính là kẻ đã chạy ra con đường mà đội Asuma đang sử dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha đứng trước một cánh cửa kim loại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có bốn nguồn chakra bên trong. Rất yếu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch kiểm tra thuật thức trên cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải kết giới phòng thủ. Có vẻ là phong ấn duy trì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau khi xác nhận có thể mở cửa an toàn, họ tiến vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong là bốn chiếc giường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba người nằm trên đó không còn dấu hiệu sinh tồn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thứ tư vẫn đang thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bước đến gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là một người đàn ông khoảng ba mươi tuổi. Trên cánh tay có nhiều dấu vết phẫu thuật. Hệ thống chakra suy yếu nghiêm trọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch lập tức tiến hành cấp cứu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha kiểm tra khu vực xung quanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ tiếp tục cảm nhận những nguồn chakra khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn khuôn mặt người nằm trên giường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không nhận ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có băng trán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có giấy tờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có gì cho biết người đó từng là ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khi Thạch lật nhẹ cánh tay trái của bệnh nhân để kiểm tra, Ren nhìn thấy một hình xăm đã bị phá hỏng một phần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hình xăm Ám Bộ Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta thấy rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha lập tức yêu cầu nâng mức bảo mật của việc tiếp nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn thi thể và bệnh nhân được xác minh sơ bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong số những người đã chết, hai người có dấu hiệu từng là ninja. Người còn lại chưa xác định được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch ngẩng đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người này cần đưa về ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có cứu được không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy đừng phí thời gian nói chuyện với ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tại căn phòng cuối cùng của cơ sở, một chiếc ghế gỗ nằm giữa những tài liệu bị đốt cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông tóc bạc trong ảnh đã biến mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha nhận được thông báo từ đơn vị hỗ trợ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phát hiện mục tiêu trên các tuyến đường được giám sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn những chiếc lọ vỡ nằm dưới chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại muộn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha không đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người đứng trong căn phòng một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau đó đội trưởng ra lệnh thu hồi những gì còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhiệm vụ vẫn chưa kết thúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ít nhất họ đã tìm được một người còn sống."
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "order": 6,
+      "heading": "VI. Người mà Konoha đã chôn cất",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bệnh viện quân sự Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khu vực điều trị đặc biệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamanaka Inoichi đứng sau lớp kính, nhìn người đàn ông vừa được đưa về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một nhân viên tình báo đặt tập hồ sơ trước mặt ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã xác minh dấu vết chakra và đặc điểm nhận dạng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Là ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cựu thành viên Phân bộ Tình báo thực địa. Mật danh Mãnh. Ba mươi hai tuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi mở hồ sơ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bức ảnh bên trong được chụp cách đây bốn năm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông trong ảnh có gương mặt khỏe mạnh, tóc đen, ánh mắt sắc bén."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác hoàn toàn với người đang nằm trên giường bệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tình trạng hồ sơ hiện tại?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhân viên tình báo im lặng một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tử trận. Hai năm bảy tháng trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã xác nhận thi thể chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo ghi nhận thi thể không thể thu hồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn người bệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai năm bảy tháng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai biết trong khoảng thời gian ấy hắn đã trải qua những gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gia đình có thể đã nhận được giấy báo tử."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đồng đội có thể đã đến viếng bia tưởng niệm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Còn bản thân hắn vẫn tồn tại ở một nơi nào đó, bên dưới một cơ sở nghiên cứu mà Konoha không hề biết đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kiểm tra tình trạng gia đình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không thông báo cho họ trước khi chúng ta xác định được khả năng sống sót của bệnh nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi tiếp tục đọc báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những người đã chết tại cơ sở được thu hồi để xác minh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các tài liệu còn sót lại được chuyển đến bộ phận nghiên cứu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuộc điều tra giờ đây không còn đơn thuần là những hồ sơ bị đánh cắp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có người đang thu thập ninja."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả người chết lẫn người sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và trong số đó có những người từng phục vụ Ám Bộ Konoha."
+        }
+      ]
+    },
+    {
+      "id": "sec-7",
+      "order": 7,
+      "heading": "VII. Một khoảnh khắc ở cổng làng",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai ngày sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi cùng Itachi và Tenzo trở về sau nhiệm vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tại cổng Konoha, họ gặp Ren đang nói chuyện với một ninja thuộc lực lượng cảnh vệ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hôm nay hắn mặc đồng phục jōnin, không mang mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền bối — Itachi cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn ba người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Về rồi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tenzo nhìn thanh tantō mới sau lưng Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền bối đổi vũ khí rồi sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái cũ mang đi bảo dưỡng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần này có đắt không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn Tenzo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi càng ngày càng biết cách làm tổn thương người khác đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi bật cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn người chuẩn bị rời đi thì một tiếng hét vang lên gần cổng làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một con ngựa đột nhiên hoảng loạn, kéo chiếc xe chở hàng lao về phía nhóm người đang đi bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đánh xe cố gắng kiểm soát nhưng không thành công."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi lập tức di chuyển về phía những người đi đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tenzo kéo hai dân thường ra khỏi khu vực nguy hiểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi sử dụng Thuấn Thân, đưa một đứa trẻ ra khỏi đường xe chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn chiếc xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không rút kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổ độn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất trước bánh xe thay đổi hình dạng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đoạn đường nhỏ nhô lên rồi thoải xuống, làm giảm tốc độ của chiếc xe mà không khiến nó lật nhào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren xuất hiện cạnh con ngựa, giữ lấy dây cương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bình tĩnh nào, thằng ngu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con ngựa vẫn giãy giụa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tao biết. Cuộc sống khó khăn. Nhưng đừng trút giận lên người khác chứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lúc sau, người đánh xe lấy lại được quyền kiểm soát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai bị thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàng hóa cũng không bị hư hại đáng kể."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren phủi tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đánh xe vội vàng cúi đầu cảm ơn cả bốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở gần đó, một số học viên vừa tan học đứng nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong đó có Naruto, Sasuke và Hinata."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto giơ nắm tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— CHÚ REN! NGẦU QUÁ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm bài tập chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto lập tức bỏ tay xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế thì cút về làm bài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi bật cười thành tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke chạy đến bên Itachi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh hai!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi xoa đầu em trai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Về nhà thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke nhìn Ren, sau đó nhìn phần mặt đất vừa được thay đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh cũng làm được như vậy sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi suy nghĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh có thể ngăn chiếc xe bằng cách khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cách nào mạnh hơn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Itachi nhìn em."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không quan trọng. Quan trọng là không ai bị thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe thấy, khẽ gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ít nhất thằng nhóc này không học được toàn những thứ vớ vẩn từ hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi mọi người đã tản đi, Kakashi nhìn phần mặt đường bị biến dạng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền bối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh định sửa cái này thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn quay sang ninja cảnh vệ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia đang cầm sổ ghi chép."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Jōnin Kurose, chúng tôi cần xác nhận người sử dụng nhẫn thuật làm thay đổi công trình công cộng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren từ từ nhắm mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mẹ kiếp."
+        }
+      ]
+    },
+    {
+      "id": "sec-8",
+      "order": 8,
+      "heading": "VIII. Quyền được học hỏi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Một tuần sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận được lệnh triệu tập từ văn phòng Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn xuất hiện trong đồng phục Ám Bộ, quỳ một gối trước bàn làm việc của Hiruzen."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hokage đại nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đứng lên đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren làm theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đưa cho hắn một bản đánh giá có chữ ký của Ưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong vài tháng qua, ngươi đã hoàn thành nhiều nhiệm vụ và tham gia hỗ trợ huấn luyện nhân sự mới. Phân bộ Tác chiến đặc biệt cũng đề xuất bổ sung chương trình đào tạo chuyên môn cho ngươi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận lấy văn bản."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đọc kỹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải lệnh thăng chức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải thông báo tăng lương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Là quyền tiếp cận một số tài liệu nhẫn thuật thuộc kho lưu trữ hạn chế của Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hokage đại nhân?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có nền tảng Phong độn và Thổ độn tốt. Khả năng kiểm soát chakra cũng phù hợp với một số chương trình đào tạo nâng cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không nói gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuy nhiên, quyền tiếp cận tài liệu không đồng nghĩa với quyền tự ý thực hành mọi thuật thức bên trong. Những kỹ thuật có nguy cơ cao phải được người phụ trách chuyên môn phê chuẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuộc hạ hiểu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi có thể thảo luận với người quản lý kho lưu trữ về hướng đào tạo phù hợp. Không cần lựa chọn ngay lập tức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn dấu xác nhận của Hokage trên văn bản."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn biết giá trị của thứ mình đang cầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhẫn thuật không phải thứ mà một ninja có thể tùy ý đến thư viện rồi lấy về học."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đặc biệt là những kỹ thuật từng được phát triển bằng nguồn lực quân sự của làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một số cần người hướng dẫn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một số yêu cầu điều kiện thể chất hoặc đặc tính chakra nhất định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một số khác bị hạn chế vì những tai nạn xảy ra trong quá trình nghiên cứu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay cả jōnin cũng không mặc nhiên có quyền tiếp cận tất cả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm tạ Hokage đại nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen mỉm cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hiếm khi nghe ngươi nói một câu nghiêm túc như vậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuộc hạ luôn rất nghiêm túc trong công việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế à? Ta vừa nhận được một biên bản về việc ngươi làm hư hại mặt đường tại cổng làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cứng người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hokage đại nhân, chuyện đó có thể giải thích được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen bật cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chi phí sửa chữa đã được bộ phận hành chính tiếp nhận. Ngươi không cần thanh toán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lập tức cúi đầu sâu hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hokage đại nhân anh minh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lui đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuân lệnh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn bước ra khỏi văn phòng với tâm trạng tốt hiếm thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn cánh cửa vừa đóng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau đó mở bản đánh giá của Ưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cuối trang có một dòng nhận xét."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Kurose Ren có khả năng kiểm soát chakra và kinh nghiệm thực chiến phù hợp để tiếp tục đào tạo chuyên sâu. Đề nghị ưu tiên chất lượng kỹ thuật thay vì số lượng nhẫn thuật.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen ký xác nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "**VĂN PHÒNG HOKAGE**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giấy phép đào tạo chuyên môn — Lưu hành hạn chế"
+        },
+        {
+          "type": "paragraph",
+          "text": "#### KUROSE REN — HỒ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phân bộ Tác chiến đặc biệt · Tiểu đội Nha"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cấp bậc"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Jōnin**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chức vụ"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Đội phó**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thẩm quyền phê chuẩn"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Hokage Đệ Tam**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trạng thái"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đã phê chuẩn"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Phạm vi quyền hạn**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếp cận tài liệu nhẫn thuật nâng cao được chỉ định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đăng ký huấn luyện với nhân sự chuyên môn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sử dụng cơ sở nghiên cứu và huấn luyện theo quy định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không bao gồm quyền tiếp cận tự do cấm thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Quyền nghiên cứu không cấu thành chứng nhận thành thạo nhẫn thuật. Việc sử dụng trong nhiệm vụ phải trải qua đánh giá riêng.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Sarutobi Hiruzen*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hokage Đệ Tam"
+        }
+      ]
+    },
+    {
+      "id": "sec-9",
+      "order": 9,
+      "heading": "IX. Một người đàn ông rất bình thường",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Buổi tối, tại Ichiraku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gọi một bát mì lớn, thêm thịt, thêm trứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto ngồi bên cạnh, đang kể chuyện hôm nay Sasuke đạt điểm cao hơn mình trong bài kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe được một nửa thì ngắt lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế cháu học bài chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu không thích học lý thuyết!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ. Chú cũng không thích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto ngạc nhiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế sao chú trở thành jōnin được?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gắp một miếng thịt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì có nhiều thứ dù không thích vẫn phải làm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto suy nghĩ một lát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trở thành jōnin khó lắm à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trở thành Hokage còn khó hơn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế chú có muốn trở thành Hokage không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren suýt phun mì ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đéo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teuchi quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ren!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xin lỗi ông chủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto bật cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại sao chứ? Hokage mạnh nhất làng, ai cũng kính trọng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn về phía tòa nhà Hokage ở cuối con phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đèn trong văn phòng tầng trên vẫn còn sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu thấy ông ấy tan làm lúc mấy giờ chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đấy. Ngày nào cũng phải ngồi xử lý giấy tờ đến nửa đêm. Có tiền cũng chẳng có thời gian tiêu. Ngu mới làm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto đập tay xuống bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— CHÁU VẪN SẼ TRỞ THÀNH HOKAGE!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rồi, rồi. Cố lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt tiền lên quầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trả luôn phần mì của Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ăn xong về nhà học bài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú lại mời cháu à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đầu tư dài hạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Là gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sau này hiểu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn rời quán, hai tay đút túi áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong túi bên trái là giấy phép có chữ ký của Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong túi bên phải là một danh sách tài liệu cần nghiên cứu mà Arai vừa đưa cho hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đi ngang qua học viện, nhìn những cửa sổ đã tắt đèn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai mươi năm trước, hắn cũng từng là một đứa trẻ ngồi trong những căn phòng ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không đứng đầu lớp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không sở hữu huyết kế giới hạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không được một gia tộc lớn cung cấp bí thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ là con trai của một người thợ sửa mái nhà và một người bán rau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai mươi năm sau, hắn vẫn chẳng phải người mạnh nhất Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ít nhất, hắn đã đi xa hơn rất nhiều so với những gì bản thân từng tưởng tượng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lấy danh sách tài liệu ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhìn số lượng sách cần đọc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nụ cười trên mặt lập tức biến mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mười bảy quyển?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đứng giữa đường, nhìn tờ giấy bằng ánh mắt tuyệt vọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đệt mẹ, ông Arai. Ông định đào tạo ninja hay đào tạo tiến sĩ thế?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người qua đường quay đầu nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gấp giấy lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xin lỗi. Chuyện gia đình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn tiếp tục đi về nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngày mai vẫn phải dậy sớm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vẫn phải luyện kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vẫn phải đọc sách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và nếu không có chuyện bất ngờ xảy ra, vẫn phải đi làm."
+        },
+        {
+          "type": "paragraph",
+          "text": "### NGUYÊN VĂN CHƯƠNG 10"
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 9."
+}
