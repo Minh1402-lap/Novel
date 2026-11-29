@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 30). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–29 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 31). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–30 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–29",
+      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–30",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 29,
-      "nextChapter": 30,
-      "verifiedFullTextRange": "12–29",
+      "latestVerifiedChapter": 30,
+      "nextChapter": 31,
+      "verifiedFullTextRange": "12–30",
       "summaryOnlyRange": "01–11",
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 29).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 30).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -72,7 +72,8 @@
             "ch-026",
             "ch-027",
             "ch-028",
-            "ch-029"
+            "ch-029",
+            "ch-030"
           ]
         }
       ],
@@ -366,6 +367,16 @@
           "sectionCount": 5,
           "wordCount": 7549,
           "dataPath": "data/chapters/ch-029.json"
+        },
+        {
+          "id": "ch-030",
+          "number": 30,
+          "title": "Khoảng lặng dưới vách đá",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 3632,
+          "dataPath": "data/chapters/ch-030.json"
         }
       ]
     }

@@ -2,6 +2,7 @@ import argparse
 import json
 import os
 import re
+import shutil
 import subprocess
 from datetime import date
 
@@ -49,8 +50,9 @@ def assign_arc(ch_num: int) -> str:
 
 
 def fetch_archive_text() -> list[str]:
+    gdocs_bin = shutil.which("gdocs") or "gdocs"
     proc = subprocess.run(
-        ["gdocs", "readonly", "read", DOC_ID, "--tab", "t.0", "--comments=false"],
+        [gdocs_bin, "readonly", "read", DOC_ID, "--tab", "t.0", "--comments=false"],
         capture_output=True,
         text=True,
         encoding="utf-8",
