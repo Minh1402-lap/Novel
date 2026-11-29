@@ -5,7 +5,7 @@
   "title": "Máu dưới móng tay",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6413,
+  "wordCount": 6974,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -35,43 +35,47 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi nghe thấy không? — Ren nói, hất cằm về phía tờ giấy. — Bà ấy nói “người chỉ huy còn tỉnh táo nhất”. Ta vẫn có cơ hội."
+          "text": "— Ngươi nghe thấy không? — Ren nói, hất cằm về phía tờ giấy, giọng khô khốc đầy vẻ bất mãn. — Bà ấy bảo “người chỉ huy còn tỉnh táo nhất”. Nghĩa là ta vẫn còn cửa lách luật."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đã ghi tên Vũ vào sổ y tế, — Thạch đáp."
+          "text": "— Tôi đã ghi tên Vũ vào mục đầu tiên trong sổ y tế rồi, — Thạch đáp tỉnh bơ, đóng nắp bút."
         },
         {
           "type": "paragraph",
-          "text": "— Một hệ thống thiếu công bằng, — Ren lẩm bẩm."
+          "text": "— Đéo hiểu ta trả lương phụ cấp cho ngươi để làm y nhẫn hay để làm nội gián cho bệnh viện nữa, — Ren lẩm bẩm, ném cho cậu đồng đội một cái lườm sắc lẻm."
         },
         {
           "type": "paragraph",
-          "text": "Bác sĩ ký. Bà giữ bút trong tay khi Ren định lấy tờ giấy."
+          "text": "Bác sĩ ký xoẹt một nét. Bà vẫn giữ chặt cây bút trong tay khi Ren vừa thò tay định giật tờ giấy."
         },
         {
           "type": "paragraph",
-          "text": "— Những người đánh nhau nhiều năm có thói quen coi giới hạn là lời xúc phạm. Đây là mô phổi của anh. Nó không quan tâm anh thấy bị xúc phạm hay không."
+          "text": "— Những người đánh nhau nhiều năm có thói quen coi giới hạn cơ thể là lời xúc phạm, — bà nói thẳng thừng, mắt không chớp. — Đây là mô phổi của anh, Kurose. Nó đéo quan tâm anh có thấy bị xúc phạm hay không đâu, nó chỉ biết rách nếu anh cố quá thôi."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhận giấy."
+          "text": "Ren thu tay lại nửa tấc, nhún vai đón lấy tờ giấy khi bà buông tay."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi sẽ cố nhớ, — Ren nói."
+          "text": "— Tôi sẽ cố nhớ kỹ từng chữ của bác sĩ, — Ren nói, cố giữ bộ mặt vô tội nhất có thể."
         },
         {
           "type": "paragraph",
-          "text": "— Anh từng nói câu đó, — bác sĩ nhắc lại, giọng không nhúc nhích."
+          "text": "— Anh cũng nói đúng câu đó hồi tuần trước rồi, — bà nhắc lại, giọng không nhúc nhích lấy một phân."
         },
         {
           "type": "paragraph",
-          "text": "— Lần này có người ghi lại, — Ren đáp."
+          "text": "— Lần này có thằng Thạch làm chứng, tôi mà quên thì nó tự tay chọc kim vào mông tôi ngay, — Ren đáp tỉnh rụi."
         },
         {
           "type": "paragraph",
-          "text": "Bà không cười."
+          "text": "Bác sĩ hừ nhẹ một tiếng, thu dọn tập bệnh án: — Nếu còn định cãi cọ nữa thì tôi ký thêm giấy chuyển sang khoa thần kinh kiểm tra đầu óc luôn thể."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngậm miệng ngay lập tức, ngoan ngoãn nhét tờ giấy vào túi áo rồi quay gót đi ra cửa trước khi bà đổi ý thật."
         },
         {
           "type": "paragraph",
@@ -194,15 +198,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đã nhắc ngài sửa mặt nạ, — Vũ nói qua ống truyền âm."
+          "text": "— Tôi đã nhắc ngài sửa mặt nạ từ chiều rồi đấy, — Vũ nói khẽ qua ống truyền âm."
         },
         {
           "type": "paragraph",
-          "text": "— Ta bảo ngươi đi đúng đường, — Ren đáp khẽ."
+          "text": "— Mặt nạ nứt nhìn cho có kinh nghiệm trận mạc, chứ trắng bóng như mới ra lò bọn chó ngoài biên giới lại tưởng lính mới không thèm nể, — Ren đáp khẽ, mắt vẫn dán vào mép mái kho. — Mà ta bảo ngươi đi đúng đường cơ mà, sao cứ soi cái mặt ta mãi thế?"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đang đi đúng, — Vũ gạt gọn."
+          "text": "— Tôi đang đi đúng, — Vũ gạt gọn, giọng lạnh tanh. — Chỉ sợ mảnh sứ rơi thẳng vào mắt khiến ngài chém trượt sang đồng đội thôi."
         },
         {
           "type": "paragraph",
@@ -473,15 +477,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nếu ngài ho máu, tôi rút ngài, — Vũ cảnh báo thẳng."
+          "text": "— Nếu ngài ho ra máu, tôi lập tức rút ngài khỏi trận, — Vũ cảnh báo thẳng, giọng không có lấy một khe hở thương lượng."
         },
         {
           "type": "paragraph",
-          "text": "— Cứ thử, — Ren gạt đi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren tắt ống truyền âm trước khi cô kịp đáp lại câu châm chọc. Hắn biết cô sẽ thực hiện lệnh y tế thật, không quan tâm hắn nói thế nào."
+          "text": "— Đéo đến lượt cô phải khiêng ta về đâu, lo giữ cho cái tay rách của cô đừng rớt kunai trước đi, — Ren gạt phắt rồi tắt luôn ống truyền âm trước khi cô kịp đáp lại câu cà khịa. Hắn biết tỏng cô sẽ thực hiện lệnh y tế thật chứ chẳng buồn cãi tay đôi với mình."
         }
       ]
     },
@@ -560,15 +560,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tai ngươi hỏng."
+          "text": "— Tai ngươi hỏng rồi, — gã cười khẩy, hạ ống bạc xuống nửa tấc."
         },
         {
           "type": "paragraph",
-          "text": "— Một bên, — Ren đáp. — Bên còn lại nghe đủ để biết ngươi thổi dở."
+          "text": "— Hỏng có một bên thôi, thằng chó, — Ren đáp tỉnh rụi. — Tai phải của ta vẫn thừa sức nghe ra cái ống đồng rác rưởi của ngươi thổi còn dở hơn còi gọi vịt."
         },
         {
           "type": "paragraph",
-          "text": "Lời cà khịa làm đối phương đổi nhịp một phần. Chỉ một phần. Miêu bắn qua lỗ mái. Mũi tên có móc ghim vào tấm bạt phủ máy tời; cô giật dây. Tấm bạt sập xuống chắn chiếc đèn mà không chạm bấc. Gian sau tối sầm, chỉ còn một vệt sáng mỏng dưới mép vải."
+          "text": "Lời cà khịa xấc xược làm đối phương khựng nhịp một phần. Chỉ một phần thôi, nhưng quá đủ. Miêu bắn vút qua lỗ mái. Mũi tên có móc ghim vào tấm bạt phủ máy tời; cô giật mạnh dây. Tấm bạt sập xuống chắn chiếc đèn mà không chạm bấc. Gian sau tối sầm, chỉ còn một vệt sáng mỏng dưới mép vải."
         },
         {
           "type": "paragraph",
@@ -636,11 +636,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Tên kia gầm lên, hất đầu vào cằm Ren."
+          "text": "Tên kia gầm lên, hất ngược đỉnh đầu đập thẳng vào cằm Ren."
         },
         {
           "type": "paragraph",
-          "text": "Ánh sáng vỡ thành những mảnh trắng. Ren lùi đụng cột. Phổi phải co chặt đến mức hắn phải há miệng mới lấy được một chút không khí. Hắn không thể giữ Phong trên tantō nữa. Lưỡi thép trở lại bình thường."
+          "text": "— Mẹ kiếp, sọ thằng chó này đúc bằng đá à...! — Ren chửi khẽ giữa tiếng răng va vào nhau lách cách. Ánh sáng trước mắt vỡ thành những mảnh trắng xóa. Hắn lùi đụng cột gỗ, lá phổi phải co chặt đến mức phải há miệng mới kéo nổi một chút không khí. Hắn không thể giữ Phong trên tantō nữa; lưỡi thép trở lại bình thường."
         },
         {
           "type": "paragraph",
@@ -752,19 +752,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đã đổ người xuống sau đống gỗ. Một mảnh sứ cắm vào má. Lửa liếm dọc tay áo phải. Hắn lăn trên đất ẩm, đập tắt trước khi chạm giáp. Không còn khí trong phổi để chửi."
+          "text": "Ren đã kịp đổ người xuống sau đống gỗ. Một mảnh sứ cắm phập vào má. Ngọn lửa liếm dọc tay áo phải. Hắn lăn vội trên nền đất ẩm dập lửa trước khi chạm giáp, vừa kịp phun một ngụm bụi đất kèm tiếng rít khàn đặc:"
         },
         {
           "type": "paragraph",
-          "text": "Gã kia cũng bị sức nổ hất lùi. Giấy trong tay cháy mất mép ngoài, phần giữa vẫn còn. Hắn bò dậy, giơ kunai đâm xuống nơi Ren đang chống khuỷu."
+          "text": "— Mẹ kiếp thằng chó... cháy mẹ cả cái mặt nạ rồi!"
         },
         {
           "type": "paragraph",
-          "text": "Ren giữ cổ tay hắn bằng tay trái. Đòn đâm chậm đi, không dừng. Thép xuyên qua lớp giáp ở vai, trượt vào thịt sát xương. Máu nóng tràn xuống ngực. Ren không cảm thấy đau ngay. Hắn cảm thấy sức nặng của bàn tay kia đè lên mình và bùn lạnh dưới gáy."
+          "text": "Gã kia cũng bị sức nổ hất lùi lại. Giấy trong tay cháy sém mất mép ngoài, phần giữa vẫn còn. Gã bò dậy, giơ kunai đâm thẳng xuống nơi Ren đang chống khuỷu."
         },
         {
           "type": "paragraph",
-          "text": "Hắn quật hông, ép đầu gối vào sườn gã, dùng chuôi tantō đập vào thái dương. Một. Hai. Đến lần thứ ba, gã không còn giữ được kunai."
+          "text": "Ren chụp cứng lấy cổ tay cầm dao của gã bằng tay trái. Đòn đâm chậm đi nhưng không dừng hẳn; mũi thép xuyên qua lớp giáp vai, trượt vào thịt sát xương. Máu nóng tràn xuống ngực. Ren không thấy đau ngay, chỉ thấy sức nặng của thằng chó này đè lên người mình và bùn lạnh dưới gáy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mồm thì đòi đàm phán mà tay bấm bùa nhanh thế, con chó? — Ren gầm khẽ, quật mạnh hông lật ngửa đối thủ, ép đầu gối vào mạng sườn gã rồi dùng chuôi tantō nện thẳng xuống thái dương. Một. Hai. Đến phát thứ ba, các ngón tay gã mới giật thõng ra, buông rơi thanh kunai xuống bùn."
         },
         {
           "type": "paragraph",
@@ -947,43 +951,43 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch gỡ lớp giáp vai của Ren. Máu đọng bên trong thành một vũng nhỏ, chảy ra khi tấm kim loại được nhấc lên. Vết đâm không chạm động mạch lớn, nhưng sâu đến mức đầu ngón tay Thạch không thể kiểm tra đáy mà không khiến Ren nghiến răng."
+          "text": "Thạch gỡ lớp giáp vai của Ren. Máu đọng bên trong thành một vũng nhỏ, chảy xuống sàn gỗ khi tấm kim loại được nhấc lên. Vết đâm không chạm động mạch lớn, nhưng sâu đến mức đầu ngón tay Thạch vừa chạm vào thăm dò đã khiến cả cơ vai Ren giật bắn lên."
         },
         {
           "type": "paragraph",
-          "text": "— Đừng sờ vào đáy, — Ren nói."
+          "text": "— Đéo mẹ, Thạch! — Ren nghiến chặt răng rít qua kẽ hàm. — Ngươi đang kiểm tra vết thương hay định thò tay móc phổi ta ra phơi đấy?!"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi phải biết có mảnh thép ở đó không, — Thạch bình tĩnh đáp."
+          "text": "— Tôi phải biết bên trong có găm mảnh giáp vỡ nào không, — Thạch bình tĩnh đáp, mắt thậm chí không chớp."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi có thể nói trước khi thò cả bàn tay vào người ta, — Ren nghiến răng."
+          "text": "— Thế ngươi không biết mở mồm báo trước một câu trước khi thọc tay vào thịt sống người ta à?! — Ren gằn giọng, gân cổ nổi hẳn lên."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đang dùng một ngón, — Thạch không đổi sắc mặt."
+          "text": "— Tôi chỉ dùng đúng một ngón thôi, đội trưởng, — Thạch trả lời tỉnh rụi, vẫn xoay nhẹ đầu ngón tay dò đáy vết đâm."
         },
         {
           "type": "paragraph",
-          "text": "— Một ngón rất mất dạy, — Ren rít qua kẽ răng."
+          "text": "— Một ngón của ngươi mất dạy ngang cả một tiểu đội tra tấn của Cục Tình báo đấy, thằng chó! — Ren chửi thẳng mặt, mồ hôi lạnh rịn đầy trán."
         },
         {
           "type": "paragraph",
-          "text": "Thạch luồn nhíp vào. Một mảnh kim loại nhỏ từ lớp giáp vỡ chạm khay, tiếng leng keng rất nhẹ. Hắn rửa vết thương, băng ép. Khi Ren ho, vết ở vai lại rịn đỏ."
+          "text": "— Cảm ơn lời khen. Tôi học cách kiên nhẫn đó từ lúc ngài tự chui đầu vào bùa nổ, — Thạch đáp không đổi sắc mặt, tiện tay luồn nhíp vào gắp ra một mảnh kim loại nhỏ từ lớp giáp vỡ thả xuống khay *leng keng*. Hắn rửa sạch vết thương rồi băng ép lại. Khi Ren ho sặc một tiếng, vết băng ở vai lại rịn đỏ."
         },
         {
           "type": "paragraph",
-          "text": "— Bệnh viện, — Thạch nói. — Không tranh luận."
+          "text": "— Bệnh viện, — Thạch chốt gọn. — Không tranh luận."
         },
         {
           "type": "paragraph",
-          "text": "— Vũ vừa nói rồi, — Ren đáp."
+          "text": "— Vũ vừa phán câu đó xong rồi, — Ren nhăn mặt đáp."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi nói để ngài biết có hai phiếu, — Thạch nhấn mạnh, đóng nắp hộp băng gạc."
+          "text": "— Tôi nói thêm để ngài biết mình đã gom đủ hai phiếu ép buộc rồi, — Thạch nhấn mạnh, đóng cái *cạch* nắp hộp băng gạc."
         },
         {
           "type": "paragraph",

@@ -5,7 +5,7 @@
   "title": "Người chết không cần tên",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 9966,
+  "wordCount": 9935,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -103,7 +103,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Chức vụ hiện tại: đội phó một tiểu đội thuộc **Phân bộ Tác chiến đặc biệt** của Ám Bộ Konoha — nhánh lực lượng phản ứng nhanh chuyên đảm nhiệm đột kích, bảo vệ mục tiêu trọng yếu và tác chiến bí mật ngoài biên giới, vận hành theo chuỗi chỉ huy trực tiếp từ Hokage qua Tổng chỉ huy toàn Ám Bộ và Chỉ huy Phân bộ xuống từng tiểu đội bốn người."
+          "text": "Chức vụ hiện tại: đội phó một tiểu đội bốn người thuộc Phân bộ Tác chiến đặc biệt — nhánh phản ứng nhanh của Ám Bộ Konoha chuyên đột kích và tác chiến bí mật, nhận lệnh từ Hokage qua Tổng chỉ huy toàn Ám Bộ và Chỉ huy Phân bộ."
         },
         {
           "type": "paragraph",
@@ -131,7 +131,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không, — Ren nhún vai, phủi vài mảnh vụn đậu đỏ trên ngón tay. — Hắn còn nợ tôi tám trăm ryō."
+          "text": "— Không, — Ren nhún vai, phủi vài mảnh vụn đậu đỏ trên ngón tay. — Thằng chả còn nợ tôi tám trăm ryō tiền cược."
         },
         {
           "type": "paragraph",
@@ -139,11 +139,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— ..."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Người chết đúng là biết cách quỵt nợ, — Ren kết luận thản nhiên."
+          "text": "— Chết kiểu này thì đòi vào mắt. Người chết đúng là biết cách quỵt nợ, — Ren kết luận thản nhiên."
         },
         {
           "type": "paragraph",
@@ -178,11 +174,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Khi Ren đến phòng họp, ba thành viên còn lại đã có mặt."
-        },
-        {
-          "type": "paragraph",
-          "text": "Theo cơ cấu tiểu đội tiêu chuẩn của Phân bộ Tác chiến đặc biệt, bốn người trong một đội được bố trí theo các vai trò chuyên biệt để bù đắp cho nhau trên chiến trường:"
+          "text": "Khi Ren đến phòng họp, ba thành viên còn lại đã có mặt. Cả bốn chia đúng bốn mảng để gánh nhau sống sót:"
         },
         {
           "type": "paragraph",
@@ -190,11 +182,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Đội phó, mật danh Hồ — tức Ren — phụ trách trinh sát tiền tiêu, cận chiến bằng tantō hoặc kiếm thuật kết hợp Phong độn và Thổ độn cơ bản."
+          "text": "Đội phó, mật danh Hồ — tức Ren — phụ trách trinh sát tiền tiêu và cận chiến bằng tantō hoặc kiếm thuật kết hợp Phong, Thổ độn."
         },
         {
           "type": "paragraph",
-          "text": "Vũ, nữ ninja hai mươi sáu tuổi, phụ trách cảm nhận chakra, ảo thuật hỗ trợ và phân tích tình báo chiến trường."
+          "text": "Vũ, nữ ninja hai mươi sáu tuổi, phụ trách cảm nhận chakra, ảo thuật hỗ trợ và phân tích tin chiến trường."
         },
         {
           "type": "paragraph",
@@ -402,7 +394,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi nghĩ Hokage đại nhân muốn chúng ta trở về, — giọng Ren qua lớp mặt nạ sứ hơi trầm và kín hơn hẳn."
+          "text": "— Tôi nghĩ Hokage đại nhân muốn chúng ta vác nguyên xác về, — giọng Ren qua lớp mặt nạ sứ hơi trầm và kín hơn hẳn."
         },
         {
           "type": "paragraph",
@@ -418,7 +410,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hoàn thành nhiệm vụ rồi trở về, — Ren đáp nhẹ. — Hai việc đó đâu có mâu thuẫn."
+          "text": "— Thì làm xong nhiệm vụ rồi vác xác về, — Ren đáp nhẹ. — Hai việc đó đâu có đánh nhau."
         },
         {
           "type": "paragraph",
@@ -545,7 +537,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hoặc vẫn luôn ở đây, — Ren cuộn tờ báo cáo trả lại cho đội trưởng. — Tôi không thích những nơi sạch sẽ thế này."
+          "text": "— Hoặc vẫn luôn nằm chờ ở đây, — Ren cuộn tờ báo cáo trả lại cho đội trưởng. — Tôi ghét mấy chỗ sạch sẽ kiểu này."
         },
         {
           "type": "paragraph",
@@ -605,7 +597,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đó là lý do trong cơ cấu Ám Bộ luôn có **Bộ phận Truy bắt và Thu hồi** — những đội Oinin như Đội Ô — chuyên truy sát phản nhẫn, thu hồi hoặc tiêu hủy thi thể để bảo mật huyết kế và nhẫn thuật của làng."
+          "text": "Đó là lý do Ám Bộ luôn có Bộ phận Truy bắt và Thu hồi — những đội Oinin như Đội Ô chuyên truy sát phản nhẫn và thu hồi hoặc tiêu hủy thi thể để giữ bí mật làng."
         },
         {
           "type": "paragraph",
@@ -1032,7 +1024,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đội trưởng, tôi xin phép đưa ra một nhận xét, — hắn nói gọn qua mặt nạ cáo."
+          "text": "— Đội trưởng, tôi xin phép góp một nhận xét chuyên môn, — hắn nói gọn qua mặt nạ cáo."
         },
         {
           "type": "paragraph",
@@ -1044,7 +1036,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chúng ta gặp phải một đám rất khó chịu đấy."
+          "text": "— Chúng ta vớ phải một đám chó săn rất khó chịu rồi đấy."
         },
         {
           "type": "paragraph",
@@ -1123,7 +1115,7 @@
         },
         {
           "type": "paragraph",
-          "text": "*Chết tiệt. Tay phải của tên này khỏe thật.*"
+          "text": "*Mẹ kiếp. Tay phải của thằng chó này khỏe thật.*"
         },
         {
           "type": "paragraph",
@@ -1547,11 +1539,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đau thật đấy... — hắn lẩm bẩm qua kẽ răng."
+          "text": "— Đau chết mẹ... — hắn rít qua kẽ răng, tay ôm lấy bắp đùi phải."
         },
         {
           "type": "paragraph",
-          "text": "Nha chạy tới bên cạnh."
+          "text": "Nha chạy tới bên cạnh, mắt vẫn quét tán rừng."
         },
         {
           "type": "paragraph",
@@ -1559,11 +1551,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren thử nhấc chân phải lên, nhăn mặt dưới lớp mặt nạ."
+          "text": "Ren thử nhấc chân phải lên, nhăn mặt dưới lớp mặt nạ cáo."
         },
         {
           "type": "paragraph",
-          "text": "— Được, nếu đội trưởng không yêu cầu tôi chạy."
+          "text": "— Đứng thì được, miễn là đội trưởng đừng bắt tôi chạy ma-ra-tông."
         },
         {
           "type": "paragraph",
@@ -1599,19 +1591,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tốt. Ít nhất lần này không phải mang về toàn người chết."
+          "text": "— Tốt. Ít nhất lần này không phải vác về toàn xác chết."
         },
         {
           "type": "paragraph",
-          "text": "Thạch quay sang quát gọn, giọng nghiêm nghị đúng kiểu một bác sĩ đang mất kiên nhẫn:"
+          "text": "Thạch quay phắt sang quát gọn, giọng nghiêm nghị đúng kiểu một bác sĩ đang mất kiên nhẫn:"
         },
         {
           "type": "paragraph",
-          "text": "— Lúc này mà đội phó còn đùa được sao? Nằm yên đó để tôi cầm máu!"
+          "text": "— Lúc này mà đội phó còn nhe răng đùa được sao? Nằm im đấy để tôi cầm máu!"
         },
         {
           "type": "paragraph",
-          "text": "— Yên tâm, tôi cũng có chạy nổi đâu, — Ren đáp nhẹ, ngả đầu xuống lớp lá ẩm."
+          "text": "— Yên tâm, tao có chạy nổi đéo đâu, — Ren lầm bầm, ngả đầu xuống lớp lá ẩm."
         }
       ]
     },
@@ -1622,7 +1614,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Đội hỗ trợ gồm bốn ninja Konoha từ lực lượng tuần tra biên phòng — đơn vị cảnh giới chính quy chịu trách nhiệm giữ các trạm gác và tuyến đường vành đai quanh biên giới Hỏa Quốc — do một chūnin địa phương chỉ huy."
+          "text": "Đội hỗ trợ gồm bốn ninja thuộc lực lượng tuần tra biên phòng — đơn vị cảnh giới chính quy giữ tuyến vành đai Hỏa Quốc — do một chūnin địa phương chỉ huy."
         },
         {
           "type": "paragraph",
@@ -1702,7 +1694,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không có tên à? Cũng tốt, đỡ mất công làm quen, — Ren nói tiếp rồi quan sát kỹ thương tích của đối phương. — Người còn lại ở đâu?"
+          "text": "— Không có tên à? Cũng tốt, đỡ mất công chào hỏi, — Ren nói tiếp rồi quan sát kỹ thương tích của đối phương. — Người còn lại ở đâu?"
         },
         {
           "type": "paragraph",
@@ -1738,7 +1730,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi hiểu rồi."
+          "text": "— Hiểu rồi."
         },
         {
           "type": "paragraph",
@@ -1754,7 +1746,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ừ. Cũng là con người cả. Bị chém thì chảy máu, bị đâm thì chết. Ngươi xem ra cũng chẳng khá hơn tôi là bao."
+          "text": "— Ừ. Ám Bộ cũng là người chứ có phải thần thánh quái gì đâu. Bị chém thì chảy máu, bị đâm thì chết. Mà trông ngươi nằm một đống dưới đất kia cũng chẳng khá hơn tôi là bao."
         },
         {
           "type": "paragraph",
@@ -3130,7 +3122,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Người thuộc **ROOT** — tổ chức đặc nhiệm ngầm do Danzō nắm giữ, tách biệt hoàn toàn khỏi chuỗi chỉ huy Ám Bộ chính quy của Hokage — lặng lẽ biến mất vào bóng tối."
+          "text": "Người thuộc ROOT — tổ chức đặc nhiệm ngầm do Danzō nắm riêng, tách khỏi chuỗi chỉ huy của Hokage — lặng lẽ biến mất vào bóng tối."
         },
         {
           "type": "paragraph",

@@ -5,7 +5,7 @@
   "title": "Đường về cửa nam",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6635,
+  "wordCount": 6905,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -121,15 +121,31 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch dán một miếng cao thuốc mỏng lên vết sẹo vai rồi kiểm tra độ rung cơ ở cổ tay Ren. — Đừng vội xoay cả vòng vai. Hôm nay chỉ đánh tay nhẹ cho thông máu thôi. Mà trước khi họp trưa ở sở chỉ huy, anh định đi đâu mà mang theo cả áo khoác thế?"
+          "text": "Thạch dán một miếng cao thuốc mỏng lên vết sẹo vai rồi kiểm tra độ rung cơ ở cổ tay Ren. — Đừng vội xoay cả vòng vai. Hôm nay chỉ đánh tay nhẹ cho thông máu thôi. Mà trước khi họp trưa ở sở chỉ huy, ngài định đi đâu mà mang theo cả áo khoác thế?"
         },
         {
           "type": "paragraph",
-          "text": "Ren mặc lại chiếc áo dài tay tối màu của đội trưởng Ám Bộ, cài hàng cúc áo bằng cả hai tay dù tay phải vẫn hơi chậm. — Ta có hẹn ở sân tập Học viện."
+          "text": "Ren mặc lại chiếc áo dài tay tối màu của đội trưởng Ám Bộ, cài hàng cúc áo bằng cả hai tay dù tay phải vẫn hơi chậm. Hắn tặc lưỡi càu nhàu:"
         },
         {
           "type": "paragraph",
-          "text": "Thạch khựng tay lại một giây rồi nhún vai. — Đừng chạy bộ tới đó là được. Đi bộ mất mười phút thôi."
+          "text": "— Mười ngày đéo được dồn Phong chakra vào tay phải, không được chạy đường dài, đến hít thở cũng phải canh từng nhịp, — Ren nhăn mặt. — Mẹ kiếp, sắp tới ra trận chắc ta đứng chống nạnh chửi cho địch tự xấu hổ mà rút quân quá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Với cái miệng của ngài thì khả năng đó không phải bằng không đâu, đội trưởng, — Thạch đáp tỉnh bơ, thu dọn hộp thuốc. — Giờ ngài định đi đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta có hẹn ở sân tập Học viện, — Ren chỉnh lại cổ áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch khựng tay lại một giây rồi nhún vai: — Đừng chạy bộ tới đó là được. Đi bộ mất mười phút thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta trông giống thằng dở hơi đi chạy thi với đám học viên lắm à? — Ren lườm cậu y nhẫn một cái rồi quay lưng đi thẳng ra cửa."
         },
         {
           "type": "paragraph",
@@ -311,7 +327,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren cất cuộn phong ấn mới vào túi trang bị. — Nhắn lại với ông ấy là tôi vẫn nhớ nợ một bữa ăn."
+          "text": "Ren cất cuộn phong ấn mới vào túi trang bị, khẽ nhếch môi: — Nhắn lại với lão già keo kiệt đó là lần sau tôi trả hẳn cho lão hai bữa lẩu thịt, miễn là giấy của lão đừng bốc khói sớm hơn dự kiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha khẽ lắc đầu, không buồn đáp lời đùa của bạn cũ, trong khi Ưng thu gọn xấp giấy trước mặt."
         },
         {
           "type": "paragraph",
@@ -327,11 +347,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Trông ngài với cái mặt nạ mới này cứ như lính mới vừa tốt nghiệp ấy, — Miêu nhún vai trêu nhẹ khi Ren bước ra."
+          "text": "— Trông ngài với cái mặt nạ mới này cứ như lính mới vừa tốt nghiệp Học viện ấy, — Miêu nhún vai trêu nhẹ khi Ren vừa bước ra hành lang."
         },
         {
           "type": "paragraph",
-          "text": "— Đỡ phải nghe mấy thằng lính đánh thuê ngoài biên giới gọi đúng tên mặt nạ nứt là được, — Ren đáp tỉnh bơ, rảo bước ra cầu thang sau. — Đi thôi. Chúng ta có tám tiếng để tới trạm Nam Môn trước nửa đêm."
+          "text": "— Đéo có vân đỏ thì sao? — Ren đáp tỉnh bơ, chỉnh lại dây đeo kiếm dài rồi rảo bước ra cầu thang sau. — Ít ra đỡ phải nghe mấy thằng chó ngoài biên giới nhìn mặt nạ nứt rồi đọc vanh vách bệnh án của ta như đọc thực đơn quán nhậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lính mới thì ít ra còn biết nghe lời bác sĩ hơn ngài đấy, — Vũ buông một câu lạnh tanh từ phía sau, rồi đẩy tay áo lên kiểm tra nẹp ngón cái. — Đi thôi, đường tới Nam Môn không ngắn đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại thêm một đứa nữa, — Ren lẩm bẩm rồi nhảy vọt xuống sân sau. — Chúng ta có tám tiếng để tới trạm Nam Môn trước nửa đêm. Xuất phát!"
         }
       ]
     },
@@ -434,7 +462,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đừng động đậy, — giọng Ren lạnh và đều sau lớp mặt nạ trắng. — Thạch, xuống kiểm tra thuốc độc trong răng hàm."
+          "text": "— Nằm im, thằng chó, — giọng Ren lạnh và đều sau lớp mặt nạ trắng khi gót chân trái hắn ép nhẹ vào gáy gã tù binh. — Thạch, xuống kiểm tra thuốc độc trong răng hàm."
         },
         {
           "type": "paragraph",

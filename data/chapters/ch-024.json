@@ -5,7 +5,7 @@
   "title": "Hẻm đá máu",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6195,
+  "wordCount": 6636,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -41,11 +41,23 @@
         },
         {
           "type": "paragraph",
+          "text": "— Một phát là đủ tiễn một thằng về chầu tổ tiên rồi, ai rảnh đâu múa hai phát cho tốn cơm bệnh viện, — Ren đáp tỉnh bơ, tra tantō vào vỏ rồi liếc sang phía Vũ."
+        },
+        {
+          "type": "paragraph",
           "text": "Cách đó năm bước, Vũ vừa tháo bỏ thanh nẹp nhựa nhỏ cố định ngón cái tay phải. Cô thử co duỗi năm ngón tay, rồi cầm một thanh kunai lên xoay nhẹ giữa các khớp ngón. Lực nắm ở gốc ngón cái vẫn hơi sượng khi siết chặt hết cỡ, nhưng đủ để giữ vũ khí ở cự ly gần nếu kết hợp hỗ trợ bằng tay trái."
         },
         {
           "type": "paragraph",
           "text": "— Cuối cùng cũng hết cảnh cầm đũa rơi lên rơi xuống, — Vũ nói, cất kunai vào bao đùi. — Tuy nhiên lực cổ tay phải chưa đủ để đỡ trực diện đòn chém nặng đâu. Ra trận tôi vẫn ưu tiên đánh tầm trung bằng ảo thuật và khóa góc bằng tay trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ít ra cô đỡ phải nghe thằng Thạch cằn nhằn chuyện ăn súp đổ lên ga giường nữa, — Ren nhếch môi trêu nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh thử nhắc lại chữ bát súp thêm một lần nữa xem tay trái tôi có bóp nát cái tách trà của anh không, — Vũ đáp lạnh tanh, ánh mắt sắc như dao gọt."
         },
         {
           "type": "paragraph",
@@ -176,7 +188,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren vẫn nín thở để tránh hít phải dư lượng khí độc còn quẩn quanh rãnh đá, phổi phải căng tức khó chịu. Rãnh đá hẹp không đủ khoảng trống để vung thanh kiếm dài đeo sau lưng, hắn cũng không rút tantō bằng tay phải để đỡ trực diện một đòn bổ từ trên xuống đầy uy lực như vậy, mà đạp mạnh mũi chân trái vào vách đá lách sang bên nửa bước, tay trái rút sẵn một thanh kunai gạt chệch sống đao của đối thủ sang hướng đá, đồng thời dùng khuỷu tay phải thúc thẳng vào mạng sườn tên kia khi gã vừa mất đà lao qua."
+          "text": "— Chuột cái đéo gì nhà mày, thằng chó! — Ren rít khẽ qua lớp mặt nạ sứ, vẫn nín thở giữ kín phổi để tránh hít phải dư lượng khí độc còn quẩn quanh rãnh đá. Rãnh đá hẹp không đủ khoảng trống để vung thanh kiếm dài đeo sau lưng, hắn cũng không rút tantō bằng tay phải để đỡ trực diện một đòn bổ từ trên xuống đầy uy lực như vậy, mà đạp mạnh mũi chân trái vào vách đá lách sang bên nửa bước, tay trái rút sẵn một thanh kunai gạt chệch sống đao của đối thủ sang hướng đá, đồng thời dùng khuỷu tay phải thúc thẳng vào mạng sườn tên kia khi gã vừa mất đà lao qua. — Mở mắt ra xem ai mới là thằng sắp chui lỗ!"
         },
         {
           "type": "paragraph",
@@ -231,7 +243,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Gã thủ lĩnh vung thanh đại đao nện thẳng lưỡi thép xuống nền đá lòng suối để truyền một luồng chakra Thổ cực mạnh vào mặt đất. Mặt đá nứt toác thành một đường dài, hất tung hàng loạt tảng đá nặng bay thẳng lên sườn tây nơi Ren và Vũ đang đứng."
+          "text": "— Ít ra bọn tao còn đủ chân tay mà đứng đây nói chuyện, — Ren đáp lạnh băng từ sườn đá, tay đặt hờ lên chuôi tantō ngang hông. — Chứ nhìn cái mặt rách như cái thớt của mày thì chắc cũng mới bò từ nghĩa địa lên hả, thằng mặt sẹo? Thương binh cũng đủ sức xé họng loại chó hoang Thảo Quốc như mày đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã thủ lĩnh gầm gừ một tiếng đầy giận dữ, vung thanh đại đao nện thẳng lưỡi thép xuống nền đá lòng suối để truyền một luồng chakra Thổ cực mạnh vào mặt đất. Mặt đá nứt toác thành một đường dài, hất tung hàng loạt tảng đá nặng bay thẳng lên sườn tây nơi Ren và Vũ đang đứng."
         },
         {
           "type": "paragraph",
@@ -339,6 +355,10 @@
         },
         {
           "type": "paragraph",
+          "text": "Ren quệt vệt máu đỏ bên khóe môi dưới lớp mặt nạ sứ, gầm khẽ một tiếng qua hơi thở nặng nhọc: — Mẹ kiếp... thằng chó này tay nặng như búa tạ."
+        },
+        {
+          "type": "paragraph",
           "text": "Gã thủ lĩnh ôm mạng sườn đang rỉ máu ướt đẫm chiếc khăn che mặt, hơi thở rít lên khò khè trong lồng ngực, nhưng vẫn chưa gục. Thấy hai tên đàn em — tên lớp trong thứ ba và tên sườn tây — vừa vòng qua màn khói chạy tới, gã gầm lên như thú bị dồn góc:"
         },
         {
@@ -406,6 +426,10 @@
         },
         {
           "type": "paragraph",
+          "text": "— Đéo rạn được đâu! — Ren nghiến chặt hàm, phun một ngụm máu xuống sỏi dưới lớp mặt nạ. — Giữ chặt Miêu với túi tài liệu lại! Cái phổi chó đẻ này chưa cho phép tôi chết ở cái xó núi rách này!"
+        },
+        {
+          "type": "paragraph",
           "text": "Vũ quỳ sát bên cạnh Ren, đặt bàn tay trái lên vai trái hắn để truyền một chút chakra thô tiếp sức giữ cho thần kinh hắn không lả đi vì mất máu, trong khi tay phải cô nắm chặt quả pháo khói dự phòng sẵn sàng ném ngay khi kết giới hạ xuống."
         },
         {
@@ -454,7 +478,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chết tiệt...! — Ren nghiến răng chịu đau, gượng dùng bàn tay trái đang đẫm máu vơ nhanh một nắm đá sỏi ném thẳng vào mặt gã thủ lĩnh qua màn bụi để ép gã giơ tay che mắt, rồi quay người kéo Miêu vọt nốt lên đỉnh triền đá phía nam."
+          "text": "— Mẹ kiếp thằng chó đẻ!! — Ren gầm lên qua kẽ răng rỉ máu, gượng dùng bàn tay trái đang đẫm máu vơ nhanh một nắm đá sỏi ném thẳng vào mặt gã thủ lĩnh qua màn bụi để ép gã giơ tay che mắt, không quên rít thêm một câu trước khi quay lưng kéo Miêu vọt nốt lên đỉnh triền đá phía nam: — Đợi tao vá xong tay rồi quay lại cắt nốt cái tay còn lại của mày!"
         },
         {
           "type": "paragraph",
@@ -505,11 +529,23 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chờ lúc đó hãy mắng, — Ren đáp tỉnh bơ dù hơi thở vẫn nặng nề. — Ít nhất lần này cả bốn đứa còn sống về đủ để nghe cậu cằn nhằn."
+          "text": "— Kệ mẹ bà ấy. Nhốt hai tuần còn hơn nằm hòm gỗ về cổng bắc, — Ren đáp tỉnh bơ dù hơi thở vẫn nặng nề, rồi giật khẽ tay lại khi Thạch quấn băng hơi chặt. — Mà cậu siết băng nhẹ cái tay chó của cậu lại một tí được không, định bóp đứt luôn gân tay tôi thay thằng Gaijin à?"
         },
         {
           "type": "paragraph",
-          "text": "— Tên thủ lĩnh mặt sẹo kia vẫn chưa chết, — Vũ ngồi bên cạnh, tay trái cô hơi run lên từng nhịp nhẹ vì quá tải sau khi dìu người và dốc chakra suốt đường rút. — Gã ta biết rõ cách đối phó với đội hình Ám Bộ, lại có cả đòn đánh tầm rộng và kỹ thuật xích sắt ngầm. Không phải hạng ninja lưu vong đánh thuê bình thường đâu."
+          "text": "— Bóp chặt cho khỏi chảy máu chết giữa rừng. Anh thích đau một giây hay thích mất một lít máu? — Thạch hỏi lại không thèm ngẩng đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cứ siết mạnh vào, Thạch, — Vũ ngồi bên cạnh buông một câu lạnh tanh dù tay trái cô cũng hơi run lên từng nhịp nhẹ vì quá tải sau khi dìu người và dốc chakra suốt đường rút. — Cho anh ta nhớ cảm giác khi tự ý lao xuống đỡ đại đao thay người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đéo hiểu tôi là đội trưởng hay là tù nhân của cái đội này nữa, — Ren lầm bẩm, nhưng vẫn để yên cho Thạch siết nút băng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ khẽ thở ra, ánh mắt chuyển sang hướng hẻm núi phía bắc: — Tên thủ lĩnh mặt sẹo kia vẫn chưa chết. Gã ta biết rõ cách đối phó với đội hình Ám Bộ, lại có cả đòn đánh tầm rộng và kỹ thuật xích sắt ngầm. Không phải hạng ninja lưu vong đánh thuê bình thường đâu."
         },
         {
           "type": "paragraph",

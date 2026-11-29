@@ -5,7 +5,7 @@
   "title": "Túi mật mã đẫm máu",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 4767,
+  "wordCount": 5033,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -116,7 +116,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Một tay phải cầm tantō là đủ cho khoảng cách ba bước chân, — Ren đáp tỉnh bơ."
+          "text": "— Một tay phải cầm tantō là đủ xẻ thịt lũ chó săn này rồi, — Ren đáp tỉnh bơ, mắt dán chặt khe cửa hậu. — Cửa hậu hẹp thế này có cho chúng nó bò vào cũng đéo xoay nổi người đâu."
         },
         {
           "type": "paragraph",
@@ -164,7 +164,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cơn chấn động từ cú va chạm dội ngược lên bả vai phải khiến Ren nhăn mặt sau lớp mặt nạ, cổ họng hắn lại trào lên vị tanh quen thuộc. Cùng lúc đó, Thạch từ góc tối bên trong phóng vọt ra hai mũi kim bạc cắm thẳng vào bắp đùi tên bị văng ra ngoài hiên, khiến gã tê liệt ngã vật xuống vũng bùn."
+          "text": "Cơn chấn động từ cú va chạm dội ngược lên bả vai phải khiến Ren nhăn mặt sau lớp mặt nạ, cổ họng hắn lại trào lên vị tanh quen thuộc. — Đéo mẹ... lại dội vào cái vai chó này, — Ren rít khẽ qua kẽ răng. Cùng lúc đó, Thạch từ góc tối bên trong phóng vọt ra hai mũi kim bạc cắm thẳng vào bắp đùi tên bị văng ra ngoài hiên, khiến gã tê liệt ngã vật xuống vũng bùn."
         },
         {
           "type": "paragraph",
@@ -173,6 +173,10 @@
         {
           "type": "paragraph",
           "text": "Ren đứng dưới mái hiên mưa thêm năm giây để chắc chắn không còn luồng chakra nào nấp quanh hàng rào, rồi mới tra tantō vào vỏ và nhổ xuống vũng bùn một ngụm nước bọt lẫn máu đỏ. Băng vải ở cẳng tay trái của hắn lúc này thấm đẫm máu vì cú vặn người vừa rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mẹ kiếp, cả tuần nay đéo được ngủ một giấc trọn vẹn nào với lũ chuột cống này, — Ren lẩm bẩm, đưa mu bàn tay phải quệt nước mưa ngang mặt nạ."
         },
         {
           "type": "paragraph",
@@ -251,7 +255,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Shizune nhanh nhẹn cắt bỏ lớp áo khoác rách bả vai trái do mảnh đá văng ở hẻm đá Vách Đen. Dưới vầng sáng xanh lục, Tsunade nhắm mắt tập trung cao độ để vi phẫu dò tìm từng nhánh phế quản và mạch máu nhỏ sát màng phổi. Không gian trong phòng im phăng phắc, chỉ có tiếng chakra y liệu rì rầm rất khẽ."
+          "text": "Ren nhăn mặt chịu lực ấn nặng trịch của bà xuống vết bầm cũ ở xương sườn: — Tôi cũng đâu có định nhảy múa trước mặt ngài... À mà tay Hokage-sama ấn nhẹ chút được không, vết khâu vai tôi mới cắt chỉ chưa kịp quen lực cỡ đó đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn đủ sức càm ràm tức là phổi chưa thủng hẳn, — Tsunade trừng mắt đáp gọn, nhưng lực bàn tay vẫn tự động nới nhẹ nửa phần. — Ngậm miệng lại để ta khâu cái nhánh phế quản cho ngươi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shizune nhanh nhẹn cắt bỏ lớp áo khoác rách bả vai trái do mảnh đá văng ở hẻm đá Vách Đen, miệng khẽ mím lại nén một nụ cười khi thấy hiếm có ai dám trả treo ngay dưới tay Hokage Đệ Ngũ như vậy. Dưới vầng sáng xanh lục, Tsunade nhắm mắt tập trung cao độ để vi phẫu dò tìm từng nhánh phế quản và mạch máu nhỏ sát màng phổi. Không gian trong phòng im phăng phắc, chỉ có tiếng chakra y liệu rì rầm rất khẽ."
         },
         {
           "type": "paragraph",
@@ -377,19 +389,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Miêu khẽ nhếch môi cười yếu ớt trên giường bệnh. — Nghe nói đội trưởng vừa bị Đệ Ngũ mắng cho một trận vì tội cố quá à? Lần sau anh đừng có liều mạng lấy lưng che đá lở với đỡ đại đao hộ người khác nữa, trông mặt nạ trắng dính máu của đội trưởng lúc ở rừng thông thảm hại lắm."
+          "text": "Miêu khẽ nhếch môi cười yếu ớt trên giường bệnh: — Nghe nói đội trưởng vừa bị Đệ Ngũ mắng cho một trận té tát vì tội cố quá à? Lần sau anh đừng có liều mạng lấy lưng che đá lở với đỡ đại đao hộ người khác nữa, lúc đứng ở rừng thông trông cái mặt nạ trắng dính máu của anh thảm hại không chịu nổi, cứ như vừa bị gấu tát ấy."
         },
         {
           "type": "paragraph",
-          "text": "— Lần sau tôi sẽ để cô tự đỡ thanh đại đao đó bằng cái đùi trái này nhé, — Ren đáp tỉnh bơ, kéo ghế ngồi xuống cạnh giường bệnh."
+          "text": "— Lần sau tôi đẩy cô ra trước cho cô tự lấy cái đùi trái này ra đỡ thanh đại đao của thằng Gaijin nhé? — Ren đáp tỉnh bơ, kéo ghế ngồi xuống cạnh giường bệnh. — Đỡ xong rồi nằm đây mà cười cho sang."
         },
         {
           "type": "paragraph",
-          "text": "Không khí trong phòng lắng xuống một nhịp. Vũ quay lại từ cửa sổ, đặt lên bàn nhỏ bên cạnh Ren một tập hồ sơ mỏng mới đóng dấu đỏ của sở chỉ huy Ám Bộ."
+          "text": "— Nếu hai người còn định thi xem ai vào phòng mổ nhanh hơn, tôi xin phép gửi đơn chuyển sang đội gác cổng cho nhàn, — Thạch vừa thu dọn băng gạc vừa buông một câu khô khốc."
         },
         {
           "type": "paragraph",
-          "text": "— Chỉ huy Ưng vừa gửi xuống, — Vũ nói khẽ, bàn tay phải xoay nhẹ tập hồ sơ còn tay trái quấn băng vẫn đặt hờ trên mặt bàn. — Đội Báo sẽ thay chúng ta giữ tuyến truy vết vòng ngoài phía bắc trong khi Cục Tình báo dọn sạch bảy kẻ rò rỉ đêm nay. Còn hai tuần dưỡng thương của chúng ta... sẽ không hoàn toàn ngồi chơi đâu. Tsunade-sama cho phép đội Hồ giữ quyền tiếp cận hồ sơ thẩm vấn tên trinh sát đánh thuê để nghiên cứu đường đi của kẻ mặc áo choàng xám."
+          "text": "— Gác cổng cũng phải chạy đi canh hai người này trốn viện thôi, Thạch, — Vũ quay lại từ cửa sổ, đặt lên bàn nhỏ bên cạnh Ren một tập hồ sơ mỏng mới đóng dấu đỏ của sở chỉ huy Ám Bộ. Cô nói khẽ, bàn tay phải xoay nhẹ tập hồ sơ còn tay trái quấn băng vẫn đặt hờ trên mặt bàn: — Chỉ huy Ưng vừa gửi xuống. Đội Báo sẽ thay chúng ta giữ tuyến truy vết vòng ngoài phía bắc trong khi Cục Tình báo dọn sạch bảy kẻ rò rỉ đêm nay. Còn hai tuần dưỡng thương của chúng ta... sẽ không hoàn toàn ngồi chơi đâu. Tsunade-sama cho phép đội Hồ giữ quyền tiếp cận hồ sơ thẩm vấn tên trinh sát đánh thuê để nghiên cứu đường đi của kẻ mặc áo choàng xám."
         },
         {
           "type": "paragraph",

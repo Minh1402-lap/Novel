@@ -5,7 +5,7 @@
   "title": "Một thế hệ mới",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 5297,
+  "wordCount": 5835,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -41,11 +41,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Chiều hôm nay, trong phòng họp nhỏ của Phân bộ Tác chiến đặc biệt, Ren đặt phong thư niêm phong sáp đỏ mang dấu ấn trực tiếp của Hokage Đệ Tam xuống mặt bàn gỗ trước mặt ba người đồng đội. Hắn mặc bộ giáp Ám Bộ xám bạc ôm sát, tay trái quấn băng vải che vết sẹo cổ tay dài cũ, chiếc mặt nạ cáo sứ trắng đặt ngay bên cạnh tập hồ sơ."
+          "text": "Chiều hôm nay, trong phòng họp nhỏ của Phân bộ Tác chiến đặc biệt, Thạch đang cắm cúi lau bộ kim bạc, Miêu tranh thủ gặm nốt miếng cơm nắm ăn vội bên góc bàn, còn Vũ đang rà lại bảng trực tuần. Ren đẩy cửa bước vào trong bộ giáp Ám Bộ xám bạc ôm sát, tay trái quấn băng vải che vết sẹo cổ tay dài cũ, ném *bộp* phong thư niêm phong sáp đỏ mang dấu ấn trực tiếp của Hokage Đệ Tam xuống giữa mặt bàn gỗ rồi đặt chiếc mặt nạ cáo sứ trắng bên cạnh."
         },
         {
           "type": "paragraph",
-          "text": "— Nhiệm vụ mới, cấp A, xuất phát lúc rạng sáng mai, — Ren nói, giọng điềm tĩnh. — Mục tiêu: hộ tống **Matsuda Iori**, ba mươi chín tuổi, nguyên viên chức hành chính của Thảo Quốc đã bí mật cung cấp thông tin tuyến tiếp vận cho Konoha suốt hai năm qua, tới điểm hẹn sau Ba Quốc để trao đổi lấy một nữ nhân viên tình báo kỳ cựu của làng ta đang bị Thảo Ẩn giam giữ."
+          "text": "— Dẹp hết kế hoạch nghỉ cuối tuần đi nhé các con giời, — Ren nói tỉnh bơ, kéo ghế ngồi phịch xuống. — Lệnh cấp A từ Phủ Hokage vừa đóng dấu nóng hổi đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu nuốt vội miếng cơm nắm, suýt nghẹn, nhăn mặt nhìn đội trưởng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại nữa hả đội trưởng? Mới hôm qua anh còn bảo xin được cho cả đội hai ngày xả hơi bù trận biên giới tuần trước cơ mà?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xin thì tao có xin, nhưng ông già trên tháp bảo tuổi trẻ thì đừng có lười, — Ren nhún vai, đẩy tập hồ sơ mỏng sang giữa bàn khiến giọng điệu lập tức hạ xuống nghiêm túc trở lại. — Xuất phát lúc rạng sáng mai. Mục tiêu: hộ tống **Matsuda Iori**, ba mươi chín tuổi, nguyên viên chức hành chính của Thảo Quốc đã bí mật cung cấp thông tin tuyến tiếp vận cho Konoha suốt hai năm qua, tới điểm hẹn sau Ba Quốc để trao đổi lấy một nữ nhân viên tình báo kỳ cựu của làng ta đang bị Thảo Ẩn giam giữ."
         },
         {
           "type": "paragraph",
@@ -121,11 +133,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Miêu gật đầu, tay kiểm tra lại nút buộc hai ống cuộn Thủy độn bên hông rồi đáp gọn:"
+          "text": "Hắn dừng lại một nhịp, liếc xuống thắt lưng cô kunoichi trẻ rồi buông thêm một câu gọn lỏn:"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi hiểu rồi, đội trưởng."
+          "text": "— À mà Miêu, kiểm tra lại dây buộc hai ống cuộn Thủy độn cho tử tế vào, đừng để lúc chạy đánh rơi mẹ xuống suối như tháng trước rồi lại bắt tao lặn xuống vớt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu hơi đỏ mặt sau lớp mặt nạ vừa vén ngang trán, vội đưa tay kiểm tra lại nút buộc bên hông:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần đó tại cành cây mục gãy ngang chứ bộ, đội trưởng nhớ dai thế! Tôi buộc hẳn ba vòng rồi."
         }
       ]
     },
@@ -453,31 +473,47 @@
         },
         {
           "type": "paragraph",
-          "text": "Arai — chuyên gia kết giới kỳ cựu với mái tóc hoa râm và đôi kính dày cộp — cầm bốn mảnh cuộn cháy sém của *Tứ Trụ Hộ Giới* lên soi dưới ánh đèn dầu, rồi ném thẳng vào sọt rác gỗ với một tiếng *cạch* chán nản."
+          "text": "Arai — chuyên gia kết giới kỳ cựu với mái tóc hoa râm và đôi kính dày cộp — cầm bốn mảnh cuộn cháy sém của *Tứ Trụ Hộ Giới* lên soi dưới ánh đèn dầu, rồi ném thẳng vào sọt rác gỗ với một tiếng *cạch* đầy khinh khỉnh."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu học thuật này của tôi suốt nhiều năm trời, cuối cùng vẫn để tiêu hao phung phí đến mức cháy rụi cả bốn lá cuộn chỉ vì hai đòn Thổ độn hạng trung sao, Ren? — Arai đẩy gọng kính, giọng phê bình không chút nể nang. — Cậu dồn chakra vào cột trụ quá muộn nửa nhịp, khiến phản lực dội ngược thẳng vào giấy dẫn. Nếu đối thủ hôm đó là cấp jōnin tinh nhuệ hoặc có hỏa lực liên hoàn, cả cái lồng đó sụp xuống đè chết cả hai người bên trong rồi."
+          "text": "— Cậu học thuật này của tôi suốt mấy năm trời, cuối cùng vẫn đốt sạch cả bốn lá cuộn như đốt vàng mã chỉ vì hai đòn Thổ độn hạng trung sao, Ren? — Arai đẩy gọng kính, giọng phê bình không chút nể nang. — Cậu dồn chakra vào cột trụ chậm mất nửa nhịp, khiến phản lực dội ngược thẳng vào giấy dẫn. Nếu đối thủ hôm đó là cấp jōnin tinh nhuệ hoặc có hỏa lực liên hoàn, cả cái lồng đó sụp xuống đè bẹp ruột cả hai người bên trong rồi."
         },
         {
           "type": "paragraph",
-          "text": "Ren cúi đầu bình thản, chấp nhận lời phê bình không biện hộ nửa lời:"
+          "text": "Ren khoanh tay dựa mép bàn, vết tức nơi lá phổi phải sau hai ngày hành quân vẫn còn âm ỉ khiến hắn càng dễ cáu, liền bật lại ngay không chút nhún nhường:"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi nhận lỗi, Arai-san. Không gian lúc đó quá hẹp, tôi mở kết giới trong trạng thái đang di chuyển nên độ ổn định bị lệch nhịp."
+          "text": "— Này ông Arai, đứng trong phòng kín bật đèn dầu lên rồi phán thì nói mồm kiểu gì chẳng hay. Lúc đó trần nhà gỗ sắp sập thẳng lên đầu người ta, hành lang thì chật như cái hũ nút, dưới chân còn kẹt một thằng tù binh run như cầy sấy với một con bé đồng đội vừa cạn nước. Tôi vừa lao qua cửa vừa ném được bốn lá bùa không trượt góc nào đã là phúc tổ cho cái mạng già này rồi. Ông giỏi thì hôm nào ra quán trọ lúc hai thằng Nham Ẩn nó nã đất vào mặt, xem ông có căn được đúng nửa nhịp như sách giáo khoa của ông viết không?"
         },
         {
           "type": "paragraph",
-          "text": "Arai thở dài một hơi, mở ngăn tủ lấy ra một xấp giấy trắng mới tinh đặt xuống bàn:"
+          "text": "Arai đập mạnh tay xuống bàn gỗ làm mấy lọ mực nhảy tưng lên, gọng kính trễ xuống sống mũi:"
         },
         {
           "type": "paragraph",
-          "text": "— Lần sau thì tính trước khoảng cách rồi hãy ném cuộn. Vẽ lại từ đầu đi. Và nhớ: kết giới không phải bức tường gạch cứ đứng im chịu đòn là xong. Nếu có ngày cậu phải đứng giữa trận địa không có sẵn cuộn giấy, cậu định lấy gì giữ mạng cho đồng đội mình?"
+          "text": "— Đừng có lấy cái cớ thực chiến ra để bao biện cho việc kiểm soát chakra cẩu thả! Tôi mất gần hai tháng vẽ tay bốn lá cuộn chuẩn mực đó cho cậu, cậu đốt sạch sành sanh trong chưa đầy mười giây rồi còn mở mồm cãi cố! Giữ mạng cho đồng đội chứ có phải trò đánh cược may rủi đâu mà đòi khen phúc tổ!"
         },
         {
           "type": "paragraph",
-          "text": "Câu hỏi của Arai khiến Ren khựng lại một nhịp trước khi cúi đầu nhận xấp giấy mới."
+          "text": "Ren mở miệng định gắt thêm câu nữa nhưng khựng lại. Hắn biết tỏng lão già khó tính này nói không sai một chữ nào. Ren tặc lưỡi một tiếng, gãi sau gáy rồi văng tục khẽ cho đỡ bực:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mẹ kiếp... thì tôi có bảo mình làm chuẩn đâu. Lúc đó phổi phải nó thắt lại đau muốn chết, giữ được hai người kia nguyên vẹn bước ra ngoài là tốt lắm rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Arai hừ mũi một tiếng dài, ánh mắt sau cặp kính dịu xuống đôi chút dù miệng vẫn cứng. Ông mở ngăn tủ, ném phịch một xấp giấy trắng mới tinh lên mặt bàn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đau phổi thì bớt gào mồm cãi cùn lại mà lo tập điều tức cho tử tế vào. Cầm lấy, vẽ lại bốn bộ mới từ đầu đi. Và nhớ cho kỹ trong cái đầu cứng như đá của cậu, Ren: kết giới không phải bức tường gạch cứ đứng im chịu đòn là xong. Nếu có ngày cậu phải đứng giữa trận địa không có sẵn cuộn giấy vẽ trước trong túi, cậu định lấy cái quái gì ra giữ mạng cho đồng đội mình?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Câu hỏi của Arai khiến Ren khựng lại hẳn một nhịp, vẻ cợt nhả trên mặt tắt ngấm trước khi hắn cúi đầu lặng lẽ nhận xấp giấy mới."
         },
         {
           "type": "paragraph",

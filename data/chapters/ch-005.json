@@ -5,7 +5,7 @@
   "title": "Chó săn không sủa",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 8432,
+  "wordCount": 8493,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -67,7 +67,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thế thì nhớ đến dự đám tang. Đừng đi tay không là được."
+          "text": "— Thế thì nhớ đến dự đám tang. Nhớ mang phong bì dày một chút là được."
         },
         {
           "type": "paragraph",
@@ -351,7 +351,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Có tinh thần. Nhưng mặt đất không phải kẻ thù của cậu, đừng lao vào nó nhiệt tình quá."
+          "text": "— Có tinh thần. Nhưng mặt đất không phải kẻ thù của cậu, đừng nhiệt tình hôn nó như vậy."
         },
         {
           "type": "paragraph",
@@ -399,23 +399,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ ngồi trên cành cây gần đó, nhảy xuống đáp nhẹ bên cạnh rồi lên tiếng:"
+          "text": "Vũ ngồi vắt vẻo trên cành cây gần đó, nhếch mắt nhìn xuống:"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi cảm nhận được thuật Thổ độn của đội phó khá muộn."
+          "text": "— Tôi cảm nhận được thuật Thổ độn của anh hơi muộn đấy, đội phó."
         },
         {
           "type": "paragraph",
-          "text": "— Cảm ơn — Ren gật đầu tỉnh bơ."
+          "text": "— Cảm ơn quá khen — Ren gật đầu tỉnh bơ."
         },
         {
           "type": "paragraph",
-          "text": "Vũ liếc hắn một cái, giọng vẫn trầm và sắc:"
+          "text": "Vũ liếc hắn một cái, giọng vẫn trầm mà sắc:"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi không khen. Nếu anh định can thiệp địa hình ngay lúc tôi đang đọc trận địa, phải báo tín hiệu trước."
+          "text": "— Tôi không khen. Nếu anh định quậy tung nền đất lúc tôi đang đọc trận địa thì làm ơn mở mồm báo tín hiệu trước một tiếng."
         },
         {
           "type": "paragraph",
@@ -423,31 +423,43 @@
         },
         {
           "type": "paragraph",
-          "text": "— Rõ rồi, cô giáo. Lần sau tôi sẽ gửi văn bản xin phép trước khi dậm chân."
+          "text": "— Biết rồi, bà nội. Lần sau tao làm đơn xin phép đóng dấu đỏ rồi mới dám dậm chân."
         },
         {
           "type": "paragraph",
-          "text": "Ánh mắt Vũ hơi híp lại:"
+          "text": "Vũ không buồn cãi thêm, tiện tay vặt một quả thông ném thẳng vào đầu Ren."
         },
         {
           "type": "paragraph",
-          "text": "— Đừng mang thói nói nhảm đó ra thực chiến."
+          "text": "Hắn nghiêng cổ né gọn sang bên."
         },
         {
           "type": "paragraph",
-          "text": "Nha cắt ngang gọn lỏn, không để hai người cãi vặt thêm:"
+          "text": "Quả thông bay vọt qua vai, đập bốp một tiếng ngay giữa mặt Nha đang khoanh tay đứng sau."
         },
         {
           "type": "paragraph",
-          "text": "— Hai người ở lại thu dọn hết các bẫy đất vừa tạo trước khi bàn giao sân tập."
+          "text": "Không khí trên sân tập đột nhiên im phăng phắc."
         },
         {
           "type": "paragraph",
-          "text": "Ren thở hắt ra một tiếng nhỏ:"
+          "text": "Ren ngẩng đầu nhìn trời:"
         },
         {
           "type": "paragraph",
-          "text": "— Rõ, đội trưởng."
+          "text": "— Thời tiết hôm nay đẹp vãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha gỡ quả thông rơi xuống tay, gằn từng chữ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai đứa chúng mày, ở lại dọn sạch cái sân tập này cho tao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Địt mẹ... — Ren lầm bầm."
         },
         {
           "type": "paragraph",
@@ -491,11 +503,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Nhận xét của Nha: Có năng lực hướng dẫn thực chiến. Cần hạn chế sử dụng ngôn từ thiếu nghiêm túc trước nhân sự đang được tuyển chọn."
+          "text": "Nhận xét của Nha: Có năng lực hướng dẫn thực chiến. Cần hạn chế sử dụng ngôn từ thiếu chuẩn mực trước nhân sự đang được tuyển chọn."
         },
         {
           "type": "paragraph",
-          "text": "*Ghi chú viết tay của Hồ: Họ hỏi tôi chết thì sao trước.*"
+          "text": "*Ghi chú viết tay của Hồ: Chúng nó hỏi tôi chết thì sao trước.*"
         }
       ]
     },
@@ -574,7 +586,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cậu định bao cơm cho cả phân bộ à?"
+          "text": "— Mày định đóng tiền ăn cho cả phân bộ à?"
         },
         {
           "type": "paragraph",
@@ -1005,11 +1017,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ khẽ liếc nhìn Ren, giữ nguyên vẻ lạnh nhạt không đổi sắc. Thạch đứng bên cạnh chỉ hắng giọng thật khẽ rồi cúi xuống kiểm tra dây túi y cụ."
+          "text": "Vũ vội quay mặt đi chỗ khác. Thạch cúi gằm đầu, hai vai rung lên bần bật."
         },
         {
           "type": "paragraph",
-          "text": "Nha là người kết thúc cuộc họp bằng một câu gọn lỏn:"
+          "text": "Nha là người duy nhất còn giữ được vẻ nghiêm túc:"
         },
         {
           "type": "paragraph",
@@ -1044,7 +1056,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Không ai biết cô là thành viên của Đơn vị Tình báo Thực địa thuộc Cục Tình báo và Ám Bộ — những mật vụ hoạt động ngầm dài hạn dưới vỏ bọc dân thường để nắm mạng lưới địa phương và theo dõi tuyến giao dịch nhạy cảm ngoài biên viễn làng."
+          "text": "Không ai biết cô là thành viên của Đơn vị Tình báo Thực địa — những mật vụ hoạt động ngầm dài hạn dưới vỏ bọc dân thường để nắm mạng lưới địa phương và theo dõi tuyến giao dịch nhạy cảm ngoài biên viễn làng."
         },
         {
           "type": "paragraph",
@@ -1176,7 +1188,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vậy mời anh ra khỏi cửa hàng của tôi — cô đáp thẳng thừng."
+          "text": "— Vậy cút khỏi cửa hàng của tôi — cô đáp thẳng thừng."
         },
         {
           "type": "paragraph",
@@ -1184,7 +1196,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đội trưởng, tôi bắt đầu có thiện cảm với đồng nghiệp mới rồi đấy."
+          "text": "— Đội trưởng, tôi thích đồng nghiệp mới này rồi đấy."
         },
         {
           "type": "paragraph",
@@ -1419,7 +1431,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cuối cùng cũng lộ mặt rồi."
+          "text": "— Cuối cùng cũng đến lượt mấy thằng làm thuê."
         },
         {
           "type": "paragraph",
@@ -1583,7 +1595,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tên ninja nhìn Ren, gằn giọng:"
+          "text": "Tên ninja ngước nhìn chiếc mặt nạ cáo, gằn giọng:"
         },
         {
           "type": "paragraph",
@@ -1591,11 +1603,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Bỏ vũ khí xuống, úp mặt xuống sàn — Ren ép mũi đao sát thêm nửa phân, giọng trầm hẳn xuống. — Đừng ép tôi phải cắt gân tay anh."
+          "text": "— Tao bảo mày nằm xuống. Chứ có bắt mày nằm đẻ đâu mà khó khăn thế? — Ren ép mũi tantō sát thêm nửa phân xuống trước mặt đối phương."
         },
         {
           "type": "paragraph",
-          "text": "Hắn buông kunai."
+          "text": "Tên kia cứng họng, buông thõng thanh kunai."
         },
         {
           "type": "paragraph",
@@ -1723,7 +1735,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Nhưng khi người làm công bên ngoài nhìn thấy hắn bước ra, người đó lập tức quỳ xuống, hai tay đưa lên cao."
+          "text": "Nhưng khi người làm công bên ngoài nhìn thấy hắn bước ra, người đó lập tức quỳ rạp xuống, hai tay đưa lên cao."
         },
         {
           "type": "paragraph",
@@ -1731,7 +1743,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Anh làm gì vậy?"
+          "text": "— Mày làm cái quái gì vậy?"
         },
         {
           "type": "paragraph",
@@ -1743,7 +1755,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi có hỏi gì anh đâu?"
+          "text": "— Tao có hỏi gì mày đâu?"
         },
         {
           "type": "paragraph",
@@ -1751,19 +1763,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren quay sang Vũ đang đứng cạnh khung cửa."
+          "text": "Ren quay sang Vũ đang đứng cạnh khung cửa:"
         },
         {
           "type": "paragraph",
-          "text": "— Mặt nạ của tôi hôm nay đáng sợ lắm à?"
+          "text": "— Mặt nạ cáo của tao hôm nay trông ác lắm à?"
         },
         {
           "type": "paragraph",
-          "text": "Vũ liếc nhìn người ninja đang nằm bất động ngoài cửa rồi đáp tỉnh khô:"
+          "text": "Vũ liếc nhìn tên ninja đang nằm thẳng cẳng ngoài cửa rồi đáp tỉnh khô:"
         },
         {
           "type": "paragraph",
-          "text": "— Không. Chủ yếu là vì tên kia thôi."
+          "text": "— Không. Chủ yếu là tại thằng kia thôi."
         },
         {
           "type": "paragraph",
@@ -2050,7 +2062,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Sao thế? Có nhiều nhà quá đến mức không nhớ nổi sổ sách vứt ở đâu à?"
+          "text": "— Sao thế? Có nhiều nhà quá đến mức cũng đéo nhớ sổ sách vứt xó nào à?"
         },
         {
           "type": "paragraph",
@@ -2090,11 +2102,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren hạ giọng xuống lạnh lẽo:"
+          "text": "Ren bật cười khẩy sau lớp mặt nạ:"
         },
         {
           "type": "paragraph",
-          "text": "— Đừng giở trò giả ngu nữa. Hàng sinh học đánh mã mật, lính hộ tống có vũ trang, một tên buôn thuốc bình thường lấy đâu ra thứ đó?"
+          "text": "— Mẹ kiếp, lại không biết. Thế mày biết cái chó gì? Bảng chữ cái thuộc hết chưa?"
         },
         {
           "type": "paragraph",
@@ -2126,7 +2138,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren thôi nói."
+          "text": "Ren thôi cười."
         },
         {
           "type": "paragraph",
@@ -2153,7 +2165,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một đơn vị chuyên trách tiếp nhận hiện trường đến nơi. Đây là tổ kỹ thuật hậu cần và thu hồi đặc biệt trực thuộc Ám Bộ kết hợp Cục Tình báo — gồm các chuyên gia phong ấn và y nhẫn nghiên cứu chuyên sâu, phụ trách thu thập chứng cứ sinh học và xóa dấu vết tác chiến sau khi đội xung kích rút lui."
+          "text": "Một đơn vị thuộc tổ kỹ thuật hậu cần của Ám Bộ và Cục Tình báo — gồm các chuyên gia phong ấn và y nhẫn phụ trách thu thập mẫu sinh học và xóa dấu vết tác chiến — tiến vào hiện trường."
         },
         {
           "type": "paragraph",
@@ -2265,11 +2277,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Kiêu lạnh lùng kết thúc câu chuyện:"
+          "text": "Kiêu lạnh lùng buông một câu cụt ngủn:"
         },
         {
           "type": "paragraph",
-          "text": "— Vậy tránh sang một bên để chúng tôi làm việc."
+          "text": "— Vậy biến đi."
         },
         {
           "type": "paragraph",
@@ -2277,19 +2289,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Sau đó quay sang Thạch:"
+          "text": "Sau đó quay sang Thạch, hất cằm:"
         },
         {
           "type": "paragraph",
-          "text": "— Cậu có anh em thất lạc ở tổ kỹ thuật à?"
+          "text": "— Này, mày có thằng anh em thất lạc nào chui sang đội kỹ thuật đấy không?"
         },
         {
           "type": "paragraph",
-          "text": "Thạch bật cười khẽ:"
+          "text": "Thạch bật cười khẽ sau mặt nạ:"
         },
         {
           "type": "paragraph",
-          "text": "— Không đến mức đấy đâu."
+          "text": "— Đừng có vơ tôi vào chung hộ khẩu với mấy ông thần đấy, đội phó."
         },
         {
           "type": "paragraph",
@@ -2385,11 +2397,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đã nhờ rồi — Tước nói gọn rồi khép cửa."
-        },
-        {
-          "type": "paragraph",
-          "text": "Tước đóng cửa."
+          "text": "— Tôi đã nhờ rồi — Tước nói gọn rồi kéo sập cánh cửa gỗ lại."
         },
         {
           "type": "paragraph",
@@ -2429,7 +2437,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cho tôi một ít về may áo gối được không?"
+          "text": "— Cho tao một ít về may áo gối được không?"
         },
         {
           "type": "paragraph",
@@ -2548,19 +2556,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch nhìn hắn."
+          "text": "Thạch nhìn hắn:"
         },
         {
           "type": "paragraph",
-          "text": "— Bao nhiêu tiền?"
+          "text": "— Đi mất bao nhiêu tiền thế?"
         },
         {
           "type": "paragraph",
-          "text": "Ren nhắm mắt."
+          "text": "Ren nhắm tịt mắt lại:"
         },
         {
           "type": "paragraph",
-          "text": "— Đừng nhắc đến chuyện đau buồn."
+          "text": "— Câm mẹ mồm đi. Đừng nhắc đến chuyện đau buồn nữa."
         },
         {
           "type": "paragraph",
@@ -2684,7 +2692,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi có một ý kiến rất quan trọng."
+          "text": "— Đội trưởng, tao có một ý kiến rất quan trọng."
         },
         {
           "type": "paragraph",
@@ -2696,15 +2704,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Lần này không bị thương. Tôi có được thưởng không? — Ren hỏi nghiêm túc."
+          "text": "— Lần này tao không sứt mẻ miếng thịt nào, về nguyên đai nguyên kiện. Có được thưởng thêm đồng nào không? — Ren hỏi nghiêm túc."
         },
         {
           "type": "paragraph",
-          "text": "Nha nhìn hắn."
+          "text": "Nha nhìn hắn:"
         },
         {
           "type": "paragraph",
-          "text": "— Cậu muốn được thưởng vì đã không làm công việc của mình một cách ngu ngốc à?"
+          "text": "— Mày muốn được thưởng tiền vì đã không làm công việc của mình một cách ngu ngốc à?"
         },
         {
           "type": "paragraph",
@@ -2712,7 +2720,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nghe đội trưởng nói thế thì hơi khó đòi thật."
+          "text": "— Nghe mày nói thế thì đúng là hơi khó đòi thật."
         }
       ]
     },
@@ -2918,7 +2926,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cậu không có bạn à?"
+          "text": "— Mày không có bạn à?"
         },
         {
           "type": "paragraph",
@@ -2934,19 +2942,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thế sao lúc nào tôi gặp cậu cũng ngồi một mình?"
+          "text": "— Thế sao lúc đéo nào tao gặp cũng thấy mày ngồi thui thủi một mình thế?"
         },
         {
           "type": "paragraph",
-          "text": "— Vì mỗi lần thấy cậu xuất hiện, người ngồi cùng tôi đều kiếm cớ về trước — Kakashi đáp tỉnh bơ."
+          "text": "— Vì mỗi lần thấy mặt cậu chui vào, người ngồi cùng tôi đều kiếm cớ về trước — Kakashi đáp tỉnh bơ."
         },
         {
           "type": "paragraph",
-          "text": "Ren đặt tay lên ngực:"
+          "text": "Ren đặt tay lên ngực làm bộ đau đớn:"
         },
         {
           "type": "paragraph",
-          "text": "— Nói thẳng thế cũng hơi tổn thương đấy."
+          "text": "— Nói thẳng thế hơi sát thương tự trọng đấy nhé."
         },
         {
           "type": "paragraph",
@@ -2954,15 +2962,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chúc mừng cậu hoàn thành nhiệm vụ mà không phải nhập viện."
+          "text": "— Chúc mừng cậu hoàn thành nhiệm vụ mà không phải lết xác vào bệnh viện."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn anh."
+          "text": "Ren nhìn anh:"
         },
         {
           "type": "paragraph",
-          "text": "— Tin tức lan nhanh thế?"
+          "text": "— Tin tức truyền nhanh thế?"
         },
         {
           "type": "paragraph",
@@ -2978,7 +2986,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tên đó mà không làm y nhẫn thì thừa sức sang ban tuyên truyền."
+          "text": "— Địt mẹ, thằng đó không làm y nhẫn thì thừa sức sang ban tuyên truyền."
         },
         {
           "type": "paragraph",
@@ -3010,7 +3018,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không phải tăng uy lực tối đa. Tôi muốn thay đổi lượng chakra trong từng thời điểm mà không ảnh hưởng đến chuyển động của đao."
+          "text": "— Không phải tăng uy lực tối đa. Tao muốn thay đổi lượng chakra trong từng thời điểm mà không ảnh hưởng đến chuyển động của đao."
         },
         {
           "type": "paragraph",
@@ -3054,7 +3062,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ý cậu là kiếm thuật?"
+          "text": "— Ý mày là kiếm thuật?"
         },
         {
           "type": "paragraph",
@@ -3082,7 +3090,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không."
+          "text": "— Mơ đi."
         },
         {
           "type": "paragraph",
@@ -3094,7 +3102,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Muộn rồi, cậu bạn. Mực khô hết rồi — Ren cất sổ vào túi áo."
+          "text": "— Muộn rồi, thằng ngu. Tao ghi mẹ hết xuống sổ rồi — Ren cất sổ vào túi áo."
         },
         {
           "type": "paragraph",
@@ -3134,7 +3142,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Kakashi lập tức quay sang hướng khác."
+          "text": "Kakashi lập tức quay phắt sang hướng khác."
         },
         {
           "type": "paragraph",
@@ -3142,7 +3150,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Bạn cậu đấy à?"
+          "text": "— Bạn mày đấy à?"
         },
         {
           "type": "paragraph",
@@ -3158,7 +3166,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Anh ta gọi đúng tên cậu kìa."
+          "text": "— Nó vừa gào đúng tên mày kìa."
         },
         {
           "type": "paragraph",
@@ -3182,7 +3190,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chúc hai người tập luyện vui vẻ."
+          "text": "— Chúc hai đứa trăm năm hạnh phúc."
         },
         {
           "type": "paragraph",
@@ -3206,7 +3214,7 @@
         },
         {
           "type": "paragraph",
-          "text": "*Ta thấy mái nhà cháu dột nên nhờ người sửa luôn. Khi nào về thì sang ăn cơm.*"
+          "text": "*Ta thấy mái nhà mày dột nên nhờ người sửa luôn. Khi nào về thì sang ăn cơm.*"
         },
         {
           "type": "paragraph",
@@ -3250,7 +3258,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Bác định nuôi cháu béo lên rồi tính tiền công sửa mái gấp đôi à? — Ren trêu lại."
+          "text": "— Bác định nuôi cháu béo lên rồi đem bán lấy thịt à? — Ren trêu lại."
         },
         {
           "type": "paragraph",
@@ -3258,7 +3266,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Gầy như que củi thế kia, có nuôi thêm cũng chẳng bõ công!"
+          "text": "— Mày gầy như con chó đói, bán được mấy đồng!"
         },
         {
           "type": "paragraph",
