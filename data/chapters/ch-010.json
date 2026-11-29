@@ -5,7 +5,7 @@
   "title": "Những người không được tha thứ",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 4996,
+  "wordCount": 5273,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -95,7 +95,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren cúi xuống đặt mấy đồng bạc lẻ lên mặt bàn gỗ trả tiền chén vỡ, gật đầu cảm ơn Asuma một cái rồi lặng lẽ bước ra khỏi quán. Gió đêm thổi rát vết rách trên khóe môi. Hắn biết rất rõ: chuyện tối nay không chỉ là một cú đấm giữa hai đồng nghiệp. Với việc thốt ra thông tin nhiệm vụ mật trước người ngoài, bộ phận Phản gián sẽ không bỏ qua khi nhận được báo cáo trực ban."
+          "text": "Ren cúi xuống đặt mấy đồng bạc lẻ lên mặt bàn gỗ trả tiền chén vỡ, gật đầu cảm ơn Asuma một cái rồi lặng lẽ bước ra khỏi quán. Gió đêm thổi rát vết rách trên khóe môi. Hắn biết rất rõ: chuyện tối nay không chỉ là một cú đấm giữa hai đồng nghiệp. Với việc thốt ra thông tin nhiệm vụ mật trước người ngoài, **Bộ phận Phản gián & Thẩm vấn nội bộ** — đơn vị chuyên trách trong Ám Bộ phụ trách kiểm soát rò rỉ thông tin, điều tra nội gián và xử lý kỷ luật mật vụ phối hợp cùng Cục Tình báo — chắc chắn sẽ không bỏ qua khi nhận được báo cáo trực ban."
         }
       ]
     },
@@ -130,7 +130,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha nhìn xuống chân vách đá, nơi ít nhất mười hai bóng đen của địch đang men theo khe suối dồn lên, rồi nhìn thẳng vào mặt nạ của Ren:"
+          "text": "Nha nhìn xuống chân vách đá, nơi ít nhất mười hai bóng đen của địch đang men theo khe suối dồn lên, rồi nhìn thẳng vào mặt nạ cáo của Ren:"
         },
         {
           "type": "paragraph",
@@ -142,7 +142,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đó là lệnh! — Nha quát gọn, giọng không còn chút dao động."
+          "text": "Nha siết chặt chuôi đoản kiếm, giọng trầm xuống không còn chút dao động nào:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó là lệnh!"
         },
         {
           "type": "paragraph",
@@ -172,6 +176,12 @@
       "heading": "III. Mười tám tháng trong hành lang gió",
       "blocks": [
         {
+          "type": "image",
+          "src": "assets/images/ch10-lienkhongnhan.png",
+          "alt": "Minh họa Phong Độn: Liên Không Nhận — ba đường gió cắt liên tiếp bằng chakra Phong nén",
+          "caption": "Minh họa nhẫn thuật: Phong Độn: Liên Không Nhận (cấp A) — nén chakra Phong thành ba đường cắt nối tiếp trong một nhịp thở."
+        },
+        {
           "type": "paragraph",
           "text": "Những tháng sau đêm đó, Ren gần như cắt đứt toàn bộ thời gian nghỉ ngơi ở làng để vùi mình vào khu tập luyện kín phía sau tổng bộ Phân bộ."
         },
@@ -197,7 +207,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren khuỵu một gối xuống nền đất lạnh, lồng ngực bên phải bỏng rát như vừa nuốt phải than hồng, lượng chakra trong cơ thể tụt xuống sát đáy chỉ sau một lần thi triển."
+          "text": "Ren khuỵu một gối xuống nền đất lạnh, chân phải hơi tê cứng sau hàng giờ chịu tải, còn lá phổi phải mang di chứng thời chiến bỏng rát như vừa nuốt phải than hồng; lượng chakra trong cơ thể tụt xuống sát đáy chỉ sau một lần thi triển."
         },
         {
           "type": "paragraph",
@@ -205,11 +215,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tốn quá nhiều chakra cho một lần vung tay, — Arai đứng khoanh tay bên cột gỗ, nhận xét khô khốc. — Nếu gặp đối thủ biết giữ khoảng cách và ép cậu tung đòn này hai lần liên tiếp, cậu sẽ tự gục trước khi chạm vào áo hắn."
+          "text": "Arai đứng khoanh tay bên cột gỗ, đẩy nhẹ gọng kính rồi buông một câu nhận xét khô khốc:"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi biết, — Ren lau mồ hôi trên trán, chậm rãi đứng dậy."
+          "text": "— Tốn quá nhiều chakra cho một lần vung tay. Nếu gặp đối thủ biết giữ khoảng cách và ép cậu tung đòn này hai lần liên tiếp, cậu sẽ tự gục trước khi chạm vào áo hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết, — Ren lau mồ hôi trên trán, kéo nhẹ vạt băng cổ tay trái rồi chậm rãi đứng dậy."
         },
         {
           "type": "paragraph",
@@ -256,15 +270,15 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Không khí trong làng bắt đầu đặc quánh lại kể từ sau vụ ẩu đả ở quán rượu vài ngày, đặc biệt là quanh khu vực cư trú của gia tộc Uchiha — nơi những đội tuần tra của Cảnh Vệ Đội đột ngột tăng tần suất kiểm tra nhưng ánh mắt người qua lại lại ngày càng khép kín và căng thẳng."
+          "text": "Không khí trong làng bắt đầu đặc quánh lại kể từ sau vụ ẩu đả ở quán rượu vài ngày, đặc biệt là quanh khu vực cư trú của gia tộc Uchiha — nơi những đội tuần tra của **Cảnh Vệ Đội Konoha** (lực lượng trị an nội đô do chính gia tộc Uchiha đảm nhiệm) đột ngột tăng tần suất kiểm tra nhưng ánh mắt người qua lại lại ngày càng khép kín và căng thẳng."
         },
         {
           "type": "paragraph",
-          "text": "Đêm thu hôm đó, đội Nha nhận lệnh khẩn lúc nửa đêm: phong tỏa và bảo vệ vòng ngoài rìa nam khu Uchiha, phối hợp cùng lực lượng cảnh giới ngăn chặn bất kỳ kẻ nào xâm nhập hoặc tẩu thoát trái phép. Khi Ren và Nha — trong bộ giáp Ám Bộ, mặt nạ sứ và áo choàng trắng ngà có mũ — vừa đáp xuống mái ngói đầu ngõ dẫn vào cổng chính, mùi máu tanh nồng đặc quánh đã xộc thẳng vào mũi."
+          "text": "Đêm thu hôm đó, đội Nha nhận lệnh khẩn lúc nửa đêm: phong tỏa và bảo vệ vòng ngoài rìa nam khu Uchiha, phối hợp cùng lực lượng cảnh giới chính quy ngăn chặn bất kỳ kẻ nào xâm nhập hoặc tẩu thoát trái phép. Khi Ren và Nha — trong bộ giáp Ám Bộ xám bạc, chiếc mặt nạ cáo sứ trắng, thanh kiếm dài buộc chéo sau lưng ẩn dưới lớp **áo choàng trắng ngà có mũ**, cùng thanh **tantō** cài gọn ngang hông — vừa đáp xuống mái ngói đầu ngõ dẫn vào cổng chính, mùi máu tanh nồng đặc quánh đã xộc thẳng vào mũi."
         },
         {
           "type": "paragraph",
-          "text": "— Chuyện gì xảy ra bên trong? — Ren hỏi khẽ, tay đặt sẵn lên chuôi kiếm."
+          "text": "— Chuyện gì xảy ra bên trong? — Ren hỏi khẽ, tay đặt sẵn lên chuôi tantō ngang hông thay vì trường kiếm sau lưng vốn khó xoay trở giữa hẻm hẹp."
         },
         {
           "type": "paragraph",
@@ -280,7 +294,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Dừng lại! — Ren nhảy phắt xuống chắn ngang lối hẻm hẹp, tay phải rút tantō. Nha lập tức khóa góc rút phía sau bọn chúng, tay trái đặt sẵn lên chuôi đoản kiếm. — Xuất trình lệnh điều động có chữ ký của Hokage Đệ Tam."
+          "text": "— Dừng lại! — Ren nhảy phắt xuống chắn ngang lối hẻm hẹp, đầu gối chân phải hơi nhói lên khi tiếp đất nhưng tay phải vẫn rút gọn thanh tantō chỉ thẳng về phía trước. Nha lập tức khóa góc rút phía sau bọn chúng, tay trái đặt sẵn lên chuôi đoản kiếm. — Xuất trình lệnh điều động có chữ ký của Hokage Đệ Tam."
         },
         {
           "type": "paragraph",
@@ -292,11 +306,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren liếc nhanh qua con dấu trên tờ giấy — không phải chữ ký của Hiruzen, cũng chẳng có mã xác nhận của Ưng. Ba kẻ này mang khí chất lạnh lẽo, vô cảm đến kỳ quái của ROOT — tổ chức ngầm hoạt động tách biệt khỏi chuỗi chỉ huy chính quy của Hokage. Trong không khí đặc quánh mùi máu từ bên trong tường bao dội ra, sự xuất hiện của bọn chúng lúc nửa đêm chẳng khác nào kền kền rình xác."
+          "text": "Ren liếc nhanh qua con dấu trên tờ giấy — không phải chữ ký của Hiruzen, cũng chẳng có mã xác nhận của Ưng. Ba kẻ này mang khí chất lạnh lẽo, vô cảm đến kỳ quái của **ROOT** — tổ chức đặc nhiệm ngầm hoạt động tách biệt hoàn toàn khỏi chuỗi chỉ huy chính quy của Hokage, nhận mệnh lệnh riêng từ cấp trên và luôn đeo mặt nạ trắng trơn không họa tiết thú. Trong không khí đặc quánh mùi máu từ bên trong tường bao dội ra, sự xuất hiện của bọn chúng lúc nửa đêm chẳng khác nào kền kền rình xác."
         },
         {
           "type": "paragraph",
-          "text": "— Văn bản không có thẩm quyền của Hokage hoặc chỉ huy Phân bộ Tác chiến đặc biệt đều vô hiệu tại vành đai này, — Nha bước lên một bước, giọng cứng như thép. — Cấp trên không cho phép bàn giao hiện trường cho bất kỳ đơn vị ngoài luồng nào. Rút lui, hoặc chúng tôi coi các người là kẻ xâm nhập."
+          "text": "Nha bước lên một bước, giọng cứng như thép dội qua lớp mặt nạ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Văn bản không có thẩm quyền của Hokage hoặc chỉ huy Phân bộ Tác chiến đặc biệt đều vô hiệu tại vành đai này. Cấp trên không cho phép bàn giao hiện trường cho bất kỳ đơn vị ngoài luồng nào. Rút lui, hoặc chúng tôi coi các người là kẻ xâm nhập."
         },
         {
           "type": "paragraph",
@@ -304,11 +322,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi không cần hiểu, — Ren bước thêm nửa bước song song với Nha, lưỡi tantō bọc nhẹ một lớp chakra Phong mỏng đủ để không khí quanh mũi thép rít khẽ. — Tôi chỉ biết lệnh của Hokage Đệ Tam là không để bất kỳ ai mang thứ gì ra khỏi cổng này."
+          "text": "Ren bước thêm nửa bước đứng song song với Nha, lưỡi tantō bọc nhẹ một lớp chakra Phong mỏng đủ để không khí quanh mũi thép rít khẽ:"
         },
         {
           "type": "paragraph",
-          "text": "Ba kẻ nghi thuộc ROOT đứng im đối diện trong năm giây căng như dây đàn. Cuối cùng, kẻ đi đầu thu mảnh giấy lại, không nói thêm lời nào rồi đồng loạt nhảy ngược qua tường bao, biến mất vào bóng tối phía tây mà không để lại một tiếng động."
+          "text": "— Tôi không cần hiểu. Tôi chỉ biết lệnh của Hokage Đệ Tam là không để bất kỳ ai mang thứ gì ra khỏi cổng này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba kẻ thuộc ROOT đứng im đối diện trong năm giây căng như dây đàn. Cuối cùng, kẻ đi đầu thu mảnh giấy lại, không nói thêm lời nào rồi đồng loạt nhảy ngược qua tường bao, biến mất vào bóng tối phía tây mà không để lại một tiếng động."
         },
         {
           "type": "paragraph",
@@ -332,7 +354,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hai đường gió đầu tiên rít lên chói tai, xẻ ngọt phần đỉnh và thân giữa bức tường đất thành một khe hở rộng gần một thước. Đường gió thứ ba quét ngang khoảng sân phía sau, làm chệch hướng thanh kiếm của tên đi đầu vừa kịp lao tới, tạo khoảng trống đủ rộng để Ren lách vào đánh văng vũ khí của tên thứ hai bằng tantō."
+          "text": "Hai đường gió đầu tiên rít lên chói tai, xẻ ngọt phần đỉnh và thân giữa bức tường đất thành một khe hở rộng gần một thước. Đường gió thứ ba quét ngang khoảng sân phía sau, làm chệch hướng thanh kiếm của tên đi đầu vừa kịp lao tới, tạo khoảng trống đủ rộng để Ren lách vào đánh văng vũ khí của tên thứ hai bằng thanh tantō ngang hông."
         },
         {
           "type": "paragraph",
@@ -340,7 +362,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Xong rồi, — Ren hạ tay xuống, khuỵu nhẹ một gối vì lồng ngực bên phải nhói buốt sau khi ép thuật cấp A, hơi thở khàn đặc dội lại trong lớp mặt nạ sứ."
+          "text": "— Xong rồi, — Ren hạ tay xuống, khuỵu nhẹ một gối vì vết thương cũ ở phổi phải nhói buốt sau khi ép thuật cấp A và chân phải lại căng tức sau cú đáp mạnh, hơi thở khàn đặc dội lại trong lớp mặt nạ cáo sứ trắng."
         },
         {
           "type": "paragraph",
@@ -379,27 +401,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Trên nóc tòa nhà hành chính cũ của Phân bộ Tác chiến đặc biệt, Hatake Kakashi đứng tựa lưng vào lan can sắt, tay cầm một cuốn sổ bàn giao mỏng. Đứng đối diện anh là Ren — vẫn trong bộ giáp xám quen thuộc, chiếc mặt nạ trắng kẹp ngang hông."
+          "text": "Trên nóc tòa nhà hành chính cũ của Phân bộ Tác chiến đặc biệt — nơi các tiểu đội Ám Bộ mới đang tập hợp ở sân dưới — Hatake Kakashi đứng tựa lưng vào lan can sắt, tay cầm một cuốn sổ bàn giao mỏng. Đứng đối diện anh là Ren, vẫn mặc bộ giáp xám bạc quen thuộc, thanh kiếm dài vắt sau lưng và thanh tantō ngang hông, chiếc mặt nạ cáo sứ trắng kẹp bên thắt lưng. Giữ nguyên kỷ luật bảo mật ngay trong khu trực chiến của Ám Bộ, hai người đứng sát mép tường khuất, hạ thấp giọng hết mức và tuyệt đối không gọi tên thật của nhau."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu định rời Ám Bộ thật sao, Kakashi? — Ren hỏi khẽ."
+          "text": "— Cậu định rời Ám Bộ thật sao? — Ren hỏi khẽ, mắt vẫn liếc chừng lối cầu thang lên sân thượng."
         },
         {
           "type": "paragraph",
-          "text": "— Hokage Đệ Tam đã phê chuẩn rồi, — Kakashi đáp, giọng bình thản sau lớp mặt nạ vải che nửa mặt. — Tôi đã ở trong bóng tối đủ lâu rồi, Ren. Nếu cứ tiếp tục giữ tay dính máu kiểu này, tôi sợ mình sẽ chẳng còn nhìn nổi ánh sáng ban ngày nữa. Với lại... có những việc ở ngoài sáng cần người làm hơn."
+          "text": "— Hokage Đệ Tam đã phê chuẩn rồi, — Kakashi đáp, giọng bình thản sau lớp mặt nạ vải che nửa mặt. — Tôi đã ở trong bóng tối đủ lâu rồi. Nếu cứ tiếp tục giữ tay dính máu kiểu này, tôi sợ mình sẽ chẳng còn nhìn nổi ánh sáng ban ngày nữa. Với lại... có những việc ở ngoài sáng cần người làm hơn."
         },
         {
           "type": "paragraph",
-          "text": "Ren im lặng nhìn xuống sân tập phía dưới, nơi các phân đội mới đang tập hợp. Trong một góc khuất của lòng mình, hắn từng có lúc nghĩ tới việc xin chuyển sang làm jōnin hướng dẫn bình thường, nhưng rồi lại tự gạt đi. Nếu hắn rời đi, ai sẽ là người đứng cạnh Vũ, Thạch và Nha trong những chuyến đi không bản đồ sắp tới?"
+          "text": "Ren im lặng nhìn xuống sân tập phía dưới, nơi những bóng áo giáp xám đang di chuyển lặng lẽ. Trong một góc khuất của lòng mình, hắn từng có lúc nghĩ tới việc xin chuyển sang làm jōnin hướng dẫn bình thường, nhưng rồi lại tự gạt đi. Nếu hắn rời đi, ai sẽ là người đứng cạnh Vũ, Thạch và Nha trong những chuyến đi không bản đồ sắp tới?"
         },
         {
           "type": "paragraph",
-          "text": "— Bảo trọng, Kakashi, — Ren nói."
+          "text": "— Bảo trọng nhé, — Ren nói gọn."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu cũng vậy, — Kakashi gật đầu, quay lưng bước xuống cầu thang. — Đừng tự ép phổi mình quá mức với cái thuật Phong độn mới đó."
+          "text": "— Cậu cũng vậy, — Kakashi gật đầu, kẹp cuốn sổ bàn giao vào nách rồi quay lưng bước xuống cầu thang. — Đừng tự ép lá phổi phải của mình quá mức với cái thuật Phong độn mới đó."
         },
         {
           "type": "paragraph",
@@ -407,7 +429,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cuối giờ chiều, sau khi thay sang bộ thường phục jōnin xám tro để ghé qua khu chợ phía đông mua ít thuốc dán cơ, Ren đi ngang qua cổng Học viện Ninja đúng lúc tan tầm. Dưới gốc cây ngân hạnh bên đường, hắn bắt gặp một hình ảnh nhỏ bé quen thuộc."
+          "text": "Cuối giờ chiều, sau khi thay sang bộ thường phục jōnin xám tro để ghé qua khu chợ phía đông mua ít thuốc dán cơ cho chân phải, Ren đi ngang qua cổng Học viện Ninja đúng lúc tan tầm. Dưới gốc cây ngân hạnh bên đường, hắn bắt gặp một hình ảnh nhỏ bé quen thuộc."
         },
         {
           "type": "paragraph",
@@ -451,15 +473,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Sáng hôm sau — khi mọi thủ tục hành chính bị dồn ứ từ đêm thảm sát Uchiha vừa được bộ phận Phản gián nối lại — một tờ giấy niêm phong đỏ được gửi thẳng tới bàn làm việc của Ren: lệnh triệu tập điều tra kỷ luật đối với sự cố tiết lộ thông tin tại quán rượu phía đông."
+          "text": "Sáng hôm sau — khi mọi thủ tục hành chính bị dồn ứ từ đêm thảm sát Uchiha vừa được Bộ phận Phản gián & Thẩm vấn nội bộ nối lại — một tờ giấy niêm phong đỏ được gửi thẳng tới bàn làm việc của Ren: lệnh triệu tập điều tra kỷ luật đối với sự cố tiết lộ thông tin tại quán rượu phía đông."
         },
         {
           "type": "paragraph",
           "text": "Cuộc chiến ở ngoài kia tạm lắng xuống, nhưng bản án dành cho sai lầm của chính hắn mới chỉ bắt đầu."
-        },
-        {
-          "type": "paragraph",
-          "text": "### NGUYÊN VĂN CHƯƠNG 11"
         }
       ]
     }

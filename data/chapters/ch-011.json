@@ -5,7 +5,7 @@
   "title": "Một thế hệ mới",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 4969,
+  "wordCount": 5297,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -23,11 +23,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Trong ngăn kéo khóa kín của bàn làm việc tại phòng chỉ huy đội Hồ, Ren vẫn giữ một bản sao biên bản kỷ luật cũ đã ngả màu ở mép giấy. Đó là kết quả của cuộc điều tra kéo dài hai tháng sau sự cố quán rượu năm hắn ba mươi tuổi: bộ phận Phản gián xác nhận không có mục tiêu chiến lược, tọa độ hành quân hay nội dung cụ thể nào bị rò rỉ, nhưng việc Ren xác nhận sự tồn tại của một nhiệm vụ cấp S trước nhân sự không có thẩm quyền vẫn bị khép vào lỗi vi phạm bảo mật. Bản án dành cho hắn là **khiển trách bằng văn bản**, lưu vĩnh viễn trong hồ sơ khi xét thăng chức; còn Hasegawa bị đình chỉ công tác và kỷ luật nội bộ."
+          "text": "Trong ngăn kéo khóa kín của bàn làm việc tại phòng chỉ huy đội Hồ, Ren vẫn giữ một bản sao biên bản kỷ luật cũ đã ngả màu ở mép giấy. Đó là kết quả của cuộc điều tra kéo dài hai tháng sau sự cố quán rượu năm hắn ba mươi tuổi: **Bộ phận Phản gián & Thẩm vấn nội bộ** — đơn vị chuyên trách trong Ám Bộ phụ trách kiểm soát rò rỉ tin mật, điều tra nội gián và xử lý kỷ luật mật vụ phối hợp cùng Cục Tình báo — xác nhận không có mục tiêu chiến lược, tọa độ hành quân hay nội dung cụ thể nào bị lộ, nhưng việc Ren xác nhận sự tồn tại của một nhiệm vụ cấp S trước nhân sự không có thẩm quyền vẫn bị khép vào lỗi vi phạm bảo mật. Bản án dành cho hắn là **khiển trách bằng văn bản**, lưu vĩnh viễn trong hồ sơ khi xét thăng chức; còn Hasegawa bị đình chỉ công tác và kỷ luật nội bộ."
         },
         {
           "type": "paragraph",
-          "text": "Tờ giấy đó từng nằm yên như một vết sẹo hành chính suốt nhiều năm. Hai năm trước, khi Nha được điều chuyển lên bộ phận Chỉ huy, Ren giữ quyền chỉ huy tạm thời đội Nha trong gần một năm đầy biến động. Phải đến gần một năm trở lại đây — qua nhiều đợt đánh giá thực chiến và đề xuất trực tiếp của Ưng — Ren mới chính thức được bổ nhiệm làm đội trưởng ở tuổi ba mươi bốn, đổi tên đơn vị từ Nha sang **đội Hồ**."
+          "text": "Tờ giấy đó từng nằm yên như một vết sẹo hành chính suốt nhiều năm. Hai năm trước, khi Nha được điều chuyển lên **Bộ phận Chỉ huy / Tham mưu Phân bộ** — cấp tham mưu dưới quyền trực tiếp của Ưng chuyên điều phối tác chiến, tổng hợp tình báo chiến trường và phát lệnh khẩn cho các phân đội — Ren giữ quyền chỉ huy tạm thời đội Nha trong gần một năm đầy biến động. Phải đến gần một năm trở lại đây — qua nhiều đợt đánh giá thực chiến và đề xuất trực tiếp của Ưng — Ren mới chính thức được bổ nhiệm làm đội trưởng ở tuổi ba mươi bốn, đổi tên đơn vị từ Nha sang **Đội Hồ**: tiểu đội phản ứng nhanh chủ lực của Phân bộ Tác chiến đặc biệt chuyên đảm nhận đột kích, hộ tống mật và ứng cứu khẩn cấp trên các tuyến biên giới."
         },
         {
           "type": "paragraph",
@@ -35,7 +35,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Chiều hôm nay, trong phòng họp nhỏ của Phân bộ Tác chiến đặc biệt, Ren đặt phong thư niêm phong sáp đỏ mang dấu ấn trực tiếp của Hokage Đệ Tam xuống mặt bàn gỗ trước mặt ba người đồng đội."
+          "text": "Chiều hôm nay, trong phòng họp nhỏ của Phân bộ Tác chiến đặc biệt, Ren đặt phong thư niêm phong sáp đỏ mang dấu ấn trực tiếp của Hokage Đệ Tam xuống mặt bàn gỗ trước mặt ba người đồng đội. Hắn mặc bộ giáp Ám Bộ xám bạc ôm sát, tay trái quấn băng vải che vết sẹo cổ tay dài cũ, chiếc mặt nạ cáo sứ trắng đặt ngay bên cạnh tập hồ sơ."
         },
         {
           "type": "paragraph",
@@ -43,23 +43,35 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ liếc nhanh qua tập hồ sơ mỏng kèm theo, nhíu mày:"
+          "text": "Vũ liếc nhanh qua tập hồ sơ mỏng kèm theo, nhíu mày hỏi thẳng:"
         },
         {
           "type": "paragraph",
-          "text": "— Thảo Ẩn đã biết Matsuda là người tuồn tin cho Konoha?"
+          "text": "— Thảo Ẩn đã biết Matsuda là người tuồn tin cho Konoha rồi sao?"
         },
         {
           "type": "paragraph",
-          "text": "— Biết rồi, — Ren đáp gọn. — Vì thế mọi phương án giải cứu cô nhân viên tình báo kia bằng đột kích đều đã bị bác bỏ do Thảo Ẩn giăng bẫy quá dày. Lệnh của Hokage Đệ Tam là hoàn tất cuộc trao đổi trong ba ngày tới."
+          "text": "Ren gật nhẹ, đẩy tập ảnh tình báo sang giữa bàn:"
         },
         {
           "type": "paragraph",
-          "text": "— Nếu quay về Thảo Quốc, Matsuda chắc chắn chết, — Thạch nói khẽ, tay đặt lên xấp giấy phong ấn. — Có phương án nào rút ông ta ngược lại sau khi trao đổi không, đội trưởng?"
+          "text": "— Biết rồi. Vì thế mọi phương án giải cứu cô nhân viên tình báo kia bằng đột kích đều đã bị bác bỏ do Thảo Ẩn giăng bẫy quá dày. Lệnh của Hokage Đệ Tam là hoàn tất cuộc trao đổi trong ba ngày tới."
         },
         {
           "type": "paragraph",
-          "text": "— Không, — Ren khép hồ sơ lại. — Không có bất kỳ phương án giải cứu khả thi nào được xác nhận. Việc của chúng ta là giữ cho Matsuda còn sống nguyên vẹn tới đúng vạch trao đổi."
+          "text": "Thạch đặt tay lên xấp giấy phong ấn bên hông, giọng trầm xuống:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu quay về Thảo Quốc, Matsuda chắc chắn chết. Có phương án nào rút ông ta ngược lại sau khi trao đổi không, đội trưởng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khép tập hồ sơ lại, không tránh né sự thật:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không. Không có bất kỳ phương án giải cứu khả thi nào được xác nhận. Việc của chúng ta là giữ cho Matsuda còn sống nguyên vẹn tới đúng vạch trao đổi."
         },
         {
           "type": "paragraph",
@@ -83,19 +95,31 @@
         },
         {
           "type": "paragraph",
-          "text": "Rạng sáng hôm sau, đội Hồ rời cổng nam Konoha dưới màn sương mỏng. Matsuda bị khóa cổ tay bằng xích sắt nhẹ nối vào cổ tay trái của Thạch để vừa giữ khoảng cách kiểm soát vừa tiện theo dõi nhịp tim. Suốt ngày đầu tiên đi qua vùng đồng bằng Hỏa Quốc, người đàn ông ba mươi chín tuổi hầu như không nói một lời nào, bước chân nặng trĩu như người đang tự đi về phía pháp trường của chính mình."
+          "text": "Rạng sáng hôm sau, đội Hồ rời cổng nam Konoha dưới màn sương mỏng trong trang bị tác chiến đầy đủ: áo choàng trắng ngà có mũ phủ ngoài giáp xám bạc, thanh kiếm dài cài sau lưng và thanh tantō ngang hông. Matsuda bị khóa cổ tay bằng xích sắt nhẹ nối vào cổ tay trái của Thạch để vừa giữ khoảng cách kiểm soát vừa tiện theo dõi nhịp tim. Suốt ngày đầu tiên đi qua vùng đồng bằng Hỏa Quốc, người đàn ông ba mươi chín tuổi hầu như không nói một lời nào, bước chân nặng trĩu như người đang tự đi về phía pháp trường của chính mình."
         },
         {
           "type": "paragraph",
-          "text": "— Ông ta không ăn trưa, — Thạch báo cáo khẽ với Ren khi cả đội dừng lại bên bờ suối cạn lấy nước lúc quá ngọ. — Huyết áp tụt nhẹ, tinh thần đang rơi vào trạng thái buông xuôi. Nếu để ông ta giữ suy nghĩ tự kết liễu, rất dễ xảy ra sự cố trước khi tới Ba Quốc."
+          "text": "Khi cả đội dừng lại bên bờ suối cạn lấy nước lúc quá ngọ, Thạch kiểm tra lại mạch cổ tay tù nhân rồi báo cáo khẽ với Ren:"
         },
         {
           "type": "paragraph",
-          "text": "— Để mắt tới từng cử động tay của ông ta, — Ren nói, mắt vẫn quét qua dải đồi phía trước. — Không để lại bất kỳ mảnh kim loại hay vật sắc nhọn nào trong tầm với. Từ ngày mai khi qua ranh giới Ba Quốc, Vũ mở tầm cảm nhận liên tục, Miêu đi trước nửa dặm dọn đường. Thảo Ẩn không ngu đến mức để yên cho một nhân chứng sống biết quá nhiều thứ như Matsuda bước qua cầu bình yên đâu."
+          "text": "— Ông ta không ăn trưa. Huyết áp tụt nhẹ, tinh thần đang rơi vào trạng thái buông xuôi. Nếu để ông ta giữ suy nghĩ tự kết liễu, rất dễ xảy ra sự cố trước khi tới Ba Quốc."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi hiểu rồi, đội trưởng, — Miêu gật đầu, tay kiểm tra lại nút buộc hai ống cuộn Thủy độn bên hông."
+          "text": "Ren đứng trên mỏm đá thấp, mắt vẫn quét qua dải đồi phía trước:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để mắt tới từng cử động tay của ông ta. Không để lại bất kỳ mảnh kim loại hay vật sắc nhọn nào trong tầm với. Từ ngày mai khi qua ranh giới Ba Quốc, Vũ mở tầm cảm nhận liên tục, Miêu đi trước nửa dặm dọn đường. Thảo Ẩn không ngu đến mức để yên cho một nhân chứng sống biết quá nhiều thứ như Matsuda bước qua cầu bình yên đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu gật đầu, tay kiểm tra lại nút buộc hai ống cuộn Thủy độn bên hông rồi đáp gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hiểu rồi, đội trưởng."
         }
       ]
     },
@@ -150,7 +174,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Haruno Sakura tròn mắt quay sang nhìn Naruto rồi nhìn người đeo mặt nạ đứng trên cầu thang. Uchiha Sasuke hơi nheo mắt lại, ánh nhìn sắc bén lướt nhanh qua chiếc mặt nạ cáo trắng rồi dừng lại ở thanh tantō ngang hông Ren."
+          "text": "Haruno Sakura tròn mắt quay sang nhìn Naruto rồi nhìn người đeo mặt nạ đứng trên cầu thang. Uchiha Sasuke hơi nheo mắt lại, ánh nhìn sắc bén lướt nhanh qua chiếc mặt nạ cáo sứ trắng, lướt qua bao kiếm dài thấp thoáng sau tà áo choàng trắng ngà rồi dừng lại ở thanh tantō ngang hông Ren."
         },
         {
           "type": "paragraph",
@@ -183,6 +207,12 @@
       "order": 3,
       "heading": "III. Kết giới giữa làn mưa đá",
       "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch11-tutruhogioi.png",
+          "alt": "Minh họa Kết Giới Thuật: Tứ Trụ Hộ Giới — lồng kết giới bốn cột bảo hộ cục bộ",
+          "caption": "Minh họa nhẫn thuật: Kết Giới Thuật: Tứ Trụ Hộ Giới (cấp A) — dựng bốn cột sáng bảo hộ cục bộ từ cuộn thuật thức."
+        },
         {
           "type": "paragraph",
           "text": "Ba mũi lao sắt bọc bùa nổ lao xuyên qua vách gỗ ẩm, ghim thẳng vào giữa sàn nhà tầng trệt ngay chỗ Ren vừa đứng cách đó hai giây."
@@ -245,11 +275,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Hai đòn Thổ độn giáng thẳng vào vách kết giới. Mặt đất dưới chân Ren rung lên dữ dội. Từng đường nứt nhỏ lan dọc theo bốn cột sáng khiến lượng chakra trong cơ thể Ren bị rút hụt đi một mảng lớn ngay tức khắc — loại kết giới cấp A này vốn tiêu hao tỷ lệ thuận theo sát thương hứng chịu, chỉ cần thêm hai đòn nặng nữa là mạch dẫn sẽ đứt gãy."
+          "text": "Hai đòn Thổ độn giáng thẳng vào vách kết giới. Mặt đất dưới chân Ren rung lên dữ dội, truyền một cú chấn động ngược lên khớp chân phải đang trụ cứng. Từng đường nứt nhỏ lan dọc theo bốn cột sáng khiến lượng chakra trong cơ thể Ren bị rút hụt đi một mảng lớn ngay tức khắc — loại kết giới cấp A này vốn tiêu hao tỷ lệ thuận theo sát thương hứng chịu, chỉ cần thêm hai đòn nặng nữa là mạch dẫn sẽ đứt gãy. Ngay lập tức, một cơn đau tức quen thuộc bóp nghẹt lấy lá phổi phải mang di chứng thời chiến của hắn; hơi thở rít khẽ sau lớp mặt nạ sứ trắng khi hắn phải nén cơ hoành để dòng chakra không bị đứt đoạn giữa chừng."
         },
         {
           "type": "paragraph",
-          "text": "— Miêu, giữ thấp trọng tâm! — Ren nghiến chặt răng gằn giọng, giữ nguyên ấn tay trái duy trì vách kết giới trong khi tay phải rút phăng tantō bọc chakra Phong mỏng để tự vệ trước đợt tấn công kế tiếp từ hành lang."
+          "text": "— Miêu, giữ thấp trọng tâm! — Ren nghiến chặt răng gằn giọng trong lồng ngực đau nhói, giữ nguyên ấn tay trái duy trì vách kết giới trong khi tay phải rút phăng tantō ngang hông bọc chakra Phong mỏng để tự vệ trước đợt tấn công kế tiếp từ hành lang, giữ nguyên thanh kiếm dài sau lưng khỏi vướng khung cửa hẹp."
         },
         {
           "type": "paragraph",
@@ -261,7 +291,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren không bỏ lỡ nửa nhịp trống. Hắn thu hồi kết giới ngay khi áp lực Thổ độn vừa dứt, lướt nhanh bằng Phong Ảnh Bộ áp sát tên còn lại vừa rơi xuống mái hiên, dùng chuôi tantō đánh ngất gã tại chỗ trước khi gã kịp cắn ống độc tự sát."
+          "text": "Ren không bỏ lỡ nửa nhịp trống. Hắn thu hồi kết giới ngay khi áp lực Thổ độn vừa dứt, nén cơn tức rát trong lá phổi phải lại để dùng thân pháp Thuấn Thân bứt tốc Ám Bộ phóng xuyên qua khung cửa sổ vỡ, áp sát tên còn lại vừa rơi xuống mái hiên và dùng chuôi tantō đánh ngất gã tại chỗ trước khi gã kịp cắn ống độc tự sát."
         },
         {
           "type": "paragraph",
@@ -269,7 +299,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Bên trong căn phòng tầng hai, Ren từ từ đứng thẳng người dậy, hơi thở nặng nề hơn thường lệ vì lượng chakra vừa tiêu hao đột ngột. Dưới chân hắn, bốn lá cuộn thuật thức của *Tứ Trụ Hộ Giới* đã cháy sém rách nát hoàn toàn — không thể tái sử dụng được nữa."
+          "text": "Bên trong căn phòng tầng hai, Ren từ từ đứng thẳng người dậy, một tay khẽ ấn nhẹ lên mạn sườn phải nơi lá phổi vừa chịu sức ép nén chakra đột ngột khiến nhịp thở còn hơi khàn đặc. Dưới chân hắn, bốn lá cuộn thuật thức của *Tứ Trụ Hộ Giới* đã cháy sém rách nát hoàn toàn — không thể tái sử dụng được nữa."
         },
         {
           "type": "paragraph",
@@ -336,7 +366,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cậu nhóc tóc vàng từng nghĩ người đàn ông có giọng nói quen thuộc ở cổng Học viện kia là một tiền bối tử tế. Nhưng ngay lúc này, trước mắt cậu, chính người đó đang lạnh lùng ghì chặt một ông chú trung niên đang khóc lóc xin được chết, ép ông ta bước tiếp tới chỗ chết chắc chắn ở bên kia thung lũng."
+          "text": "Cậu nhóc tóc vàng từng nghĩ người đàn ông có giọng nói quen thuộc ở cổng Học viện kia là một jōnin tử tế. Nhưng ngay lúc này, trước mắt cậu, chính người đó đang lạnh lùng ghì chặt một ông chú trung niên đang khóc lóc xin được chết, ép ông ta bước tiếp tới chỗ chết chắc chắn ở bên kia thung lũng."
         },
         {
           "type": "paragraph",
@@ -431,11 +461,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi nhận lỗi, Arai-san, — Ren cúi đầu bình thản. — Không gian lúc đó quá hẹp, tôi mở kết giới trong trạng thái đang di chuyển."
+          "text": "Ren cúi đầu bình thản, chấp nhận lời phê bình không biện hộ nửa lời:"
         },
         {
           "type": "paragraph",
-          "text": "— Lần sau thì tính trước khoảng cách rồi hãy ném cuộn, — Arai thở dài, mở ngăn tủ lấy ra một xấp giấy trắng mới tinh đặt xuống bàn. — Vẽ lại từ đầu đi. Và nhớ: kết giới không phải bức tường gạch cứ đứng im chịu đòn là xong. Nếu có ngày cậu phải đứng giữa trận địa không có sẵn cuộn giấy, cậu định lấy gì giữ mạng cho đồng đội mình?"
+          "text": "— Tôi nhận lỗi, Arai-san. Không gian lúc đó quá hẹp, tôi mở kết giới trong trạng thái đang di chuyển nên độ ổn định bị lệch nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Arai thở dài một hơi, mở ngăn tủ lấy ra một xấp giấy trắng mới tinh đặt xuống bàn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần sau thì tính trước khoảng cách rồi hãy ném cuộn. Vẽ lại từ đầu đi. Và nhớ: kết giới không phải bức tường gạch cứ đứng im chịu đòn là xong. Nếu có ngày cậu phải đứng giữa trận địa không có sẵn cuộn giấy, cậu định lấy gì giữ mạng cho đồng đội mình?"
         },
         {
           "type": "paragraph",
@@ -464,10 +502,6 @@
         {
           "type": "paragraph",
           "text": "Ren gấp gọn tờ lệnh, nhét vào túi giáp ngực rồi bước ra ngoài màn đêm lất phất gió xuân. Ánh đèn lồng dọc con phố chính phía trước phủ Hokage vẫn sáng trưng như chưa từng có những cuộc trao đổi máu lạnh nào diễn ra bên ngoài biên giới. Một thế hệ mới đang chuẩn bị bước lên võ đài của kỳ thi Chūnin dưới ánh sáng ban ngày — còn với đội Hồ, chuỗi ngày bình yên ngắn ngủi vừa chính thức khép lại để nhường chỗ cho những cơn bão ngầm mới."
-        },
-        {
-          "type": "paragraph",
-          "text": "HỎA ẢNH: NHỮNG KẺ KHÔNG CÓ TÊN"
         }
       ]
     }

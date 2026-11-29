@@ -5,7 +5,7 @@
   "title": "Bài học đầu tiên của Ám Bộ",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 5182,
+  "wordCount": 5626,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -23,7 +23,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren ngồi ở mép phải dãy bàn. Vết sẹo cũ dưới lớp giáp vai vẫn hơi nhói mỗi khi hắn đổi tư thế, nhắc nhớ về trận đánh với Kamei và cuộc rút lui của Genzō mấy tháng trước trong chiến dịch Đoạn Nha. Hắn không còn là tân binh mới bước chân vào Ám Bộ nữa, nhưng cũng chưa phải đội trưởng. Danh nghĩa hiện tại của hắn vẫn là đội phó đội Nha — người đứng ngay dưới Nha và trên Vũ cùng Thạch."
+          "text": "Ren ngồi ở mép phải dãy bàn trong bộ giáp xám bạc của Ám Bộ, chiếc áo choàng trắng ngà có mũ vắt gọn qua vai, thanh kiếm dài cài chéo sau lưng còn thanh tantō ngắn hơn nằm sát ngang hông. Vết sẹo cũ dưới lớp giáp vai vẫn hơi nhói mỗi khi hắn đổi tư thế, nhắc nhớ về trận đánh với Kamei và cuộc rút lui của Genzō mấy tháng trước trong chiến dịch Đoạn Nha. Cơn ẩm lạnh buổi sớm dưới tán tuyết tùng cũng khiến lá phổi phải từng mang thương tích thời chiến của hắn hơi tức nhẹ, buộc hắn giữ nhịp thở chậm và nông. Hắn không còn là tân binh mới bước chân vào Ám Bộ nữa, nhưng cũng chưa phải đội trưởng. Danh nghĩa hiện tại của hắn vẫn là đội phó đội Nha — người đứng ngay dưới Nha và trên Vũ cùng Thạch."
         },
         {
           "type": "paragraph",
@@ -146,7 +146,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Chiều muộn, sau khi buổi sát hạch kết thúc và danh sách trúng tuyển tạm thời được niêm phong gửi lên bộ phận chỉ huy, Ren đứng dựa lưng vào cột gỗ ngoài hành lang khu tập luyện, tháo mặt nạ ra hít một hơi không khí lạnh của buổi chiều tà."
+          "text": "Trên cành tuyết tùng cao, Ren cũng khẽ điều hòa lại nhịp thở. Suốt hai mươi phút bám theo qua làn sương lạnh nhân tạo, vết thương cũ ở phổi phải chỉ âm ỉ nhắc chừng nếu hắn tăng tốc đột ngột, còn đầu gối và chân phải hơi nhói nhẹ sau cú tiếp đất dọc thân cây cổ thụ — cái giá quen thuộc của một cơ thể không trẻ hơn được nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều muộn, sau khi buổi sát hạch kết thúc và danh sách trúng tuyển tạm thời được niêm phong gửi lên bộ phận chỉ huy, Ren đứng dựa lưng vào cột gỗ ngoài hành lang khu tập luyện vắng người, tháo chiếc mặt nạ cáo sứ trắng ra để hít một hơi không khí lạnh của buổi chiều tà. Dưới ánh nắng xiên, vết sẹo mờ bên thái dương và đường sẹo dài lộ ra sau mép băng vải cổ tay trái hiện lên rõ hơn khi hắn dùng mu bàn tay lau lớp hơi nước bám trên mặt nạ."
         },
         {
           "type": "paragraph",
@@ -170,7 +174,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren nhún nhẹ vai, tra lại chiếc mặt nạ trắng vào thắt lưng:"
+          "text": "Ren nhún nhẹ vai, tra lại chiếc mặt nạ cáo sứ trắng vào thắt lưng:"
         },
         {
           "type": "paragraph",
@@ -213,23 +217,31 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đội Ô thuộc bộ phận Truy bắt và Thu hồi đã khóa hai cửa đèo phía bắc và phía đông từ canh ba, — Nha đáp. — Nhiệm vụ của chúng ta là ép hắn xuống khe đá phía nam, phối hợp với đội Ô bắt sống. Cục Tình báo cần lời khai của Sōji, không lấy xác."
+          "text": "Nha gõ nhẹ lên hai điểm chốt phía bắc hẻm núi trên tấm bản đồ ẩm."
         },
         {
           "type": "paragraph",
-          "text": "Vũ khẽ gật đầu, hai ngón tay đưa lên chạm nhẹ thái dương:"
+          "text": "— Đội Ô thuộc Bộ phận Truy bắt và Thu hồi — đơn vị Oinin chuyên truy sát phản nhẫn, chặn đường rút và thu hồi hoặc tiêu hủy thi thể để giữ bí mật huyết kế lẫn nhẫn thuật làng — đã khóa hai cửa đèo phía bắc và phía đông từ canh ba, — Nha giải thích ngắn gọn. — Nhưng lần này không phải lệnh xử tử tại chỗ. Cục Tình báo trung ương — nơi phụ trách thẩm vấn tù binh, giải mã và đối chiếu đường dây hậu cần — cần lời khai sống của Sōji, nên nhiệm vụ của chúng ta là ép hắn xuống khe đá phía nam rồi phối hợp với đội Ô bắt sống."
         },
         {
           "type": "paragraph",
-          "text": "— Từ đây tới khe đá phía nam mất khoảng hai khắc hành quân. Nếu Sōji đang bị thương nhẹ hoặc thiếu tiếp tế sau khi vượt biên giới, hắn sẽ tìm chỗ có nước ngọt và vách đá che lưng."
+          "text": "Vũ khẽ gật đầu, hai ngón tay đưa lên chạm nhẹ thái dương để ước lượng hướng gió và độ ẩm rừng:"
         },
         {
           "type": "paragraph",
-          "text": "— Thạch, chuẩn bị sẵn thuốc giải tê và kim cố định mạch chakra, — Nha ra lệnh. — Lôi độn của Thảo Ẩn thường đi kèm xung điện làm co cứng cơ. Nếu giao tranh tầm gần, không được để hắn kéo dài quá ba mươi giây."
+          "text": "— Từ đây tới khe đá phía nam mất khoảng hai khắc hành quân, — cô nhận định. — Nếu Sōji đang bị thương nhẹ hoặc thiếu tiếp tế sau khi vượt biên giới, hắn sẽ tìm chỗ có nước ngọt và vách đá che lưng."
         },
         {
           "type": "paragraph",
-          "text": "— Rõ, — Thạch vỗ nhẹ vào túi y cụ bên hông."
+          "text": "Nha quay sang người y nhẫn đứng cạnh thùng gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch, chuẩn bị sẵn thuốc giải tê và kim cố định mạch chakra, — anh ta ra lệnh. — Lôi độn của Thảo Ẩn thường đi kèm xung điện làm co cứng cơ. Nếu giao tranh tầm gần, không được để hắn kéo dài quá ba mươi giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — Thạch đáp ngắn gọn, vỗ nhẹ vào túi y cụ bên hông để kiểm tra lại khóa cài."
         },
         {
           "type": "paragraph",
@@ -281,11 +293,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đã đợi sẵn dưới lớp lá mục từ ba nhịp thở trước. Hắn không dùng sức mạnh áp đảo Sōji, mà dùng **Thổ Độn: Khởi Nham** tầm cực hẹp để phá trụ đứng của tên phản nhẫn ngay lúc gã vừa tiếp đất."
+          "text": "Ren đã đợi sẵn dưới lớp lá mục và áo choàng trắng ngà phủ bùn ẩm từ ba nhịp thở trước, mặc kệ cơn đau âm ỉ chạy dọc chân phải vì bó gối quá lâu trên nền đá lạnh. Hắn không dùng sức mạnh hay nhẫn thuật tốn chakra để áp đảo Sōji, mà chỉ kết một ấn đơn, thi triển một đòn Thổ độn cơ bản tầm cực hẹp để đẩy trồi gờ đá phá trụ đứng của tên phản nhẫn ngay lúc gã vừa tiếp đất."
         },
         {
           "type": "paragraph",
-          "text": "Mất thăng bằng nửa giây, Sōji vung tay phải chém ngang một đường Lôi độn đặc quánh hòng xé toạc không gian trước mặt. Ren không đỡ trực diện bằng thép thường — hắn xoay cổ tay, dồn luồng **chakra Phong** mỏng nhưng sắc lẹm chạy dọc lưỡi tantō, chém thẳng vào điểm yếu trên cổ tay cầm kiếm của đối phương."
+          "text": "Mất thăng bằng nửa giây, Sōji vung tay phải chém ngang một đường Lôi độn đặc quánh hòng xé toạc không gian trước mặt. Giữa khe đá chật hẹp vướng vách, Ren giữ nguyên thanh kiếm dài trong bao sau lưng, tay phải rút phăng thanh tantō ngang hông. Hắn xoay cổ tay, dồn luồng **chakra Phong** mỏng nhưng sắc lẹm chạy dọc lưỡi đoản kiếm, chém thẳng vào điểm yếu trên cổ tay cầm kiếm của đối phương."
         },
         {
           "type": "paragraph",
@@ -451,15 +463,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Biết. Ta từng nhận diện khuôn mặt này qua một đơn hàng trung chuyển ở vùng đệm phía bắc mấy tháng trước. Nhưng tao không giết hắn. Lúc đó người trực tiếp áp giải không phải người của tao, sau đó xác hay người sống về tay ai, tao không rõ."
+          "text": "— Biết. Tao từng nhận diện khuôn mặt này qua một đơn hàng trung chuyển ở vùng đệm phía bắc mấy tháng trước. Nhưng tao không giết hắn. Lúc đó người trực tiếp áp giải không phải người của tao, sau đó xác hay người sống về tay ai, tao không rõ."
         },
         {
           "type": "paragraph",
-          "text": "— Kẻ áp giải thuộc làng nào? — Đội trưởng đội Ô truy tiếp."
+          "text": "— Kẻ áp giải thuộc làng nào? — Đội trưởng đội Ô truy tiếp, ánh mắt sau lớp mặt nạ vẫn khóa chặt vào biểu cảm của tên tù binh."
         },
         {
           "type": "paragraph",
-          "text": "— Không có băng trán, cũng không dùng khẩu âm Thảo Ẩn hay Nham Ẩn, — Sōji tựa đầu ra sau ghế, nhắm mắt lại như đã nói hết những gì cần nói. — Chúng chỉ giao dịch qua người trung gian rồi biến mất trong đêm."
+          "text": "Sōji ho khan một tiếng, tựa đầu ra sau lưng ghế sắt trước khi nhắm mắt lại như đã nói hết những gì cần nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có băng trán, cũng không dùng khẩu âm Thảo Ẩn hay Nham Ẩn. Chúng chỉ giao dịch qua người trung gian rồi biến mất trong đêm."
         },
         {
           "type": "paragraph",
@@ -471,11 +487,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Lệnh của Ưng, — Nha nói nhỏ với đội phó, Vũ và Thạch khi cả đội tập hợp trong phòng trực kín. — Toàn bộ lời khai của Sōji và hồ sơ liên quan tới Bạch Hạc được chuyển thẳng về Cục Tình báo trung ương. Đội Nha **tạm rút khỏi tuyến điều tra Takeda** và các vụ mất tích sinh học từ hôm nay."
+          "text": "— Lệnh của Ưng, — Nha nói nhỏ với đội phó, Vũ và Thạch khi cả đội tập hợp trong phòng trực kín. — Toàn bộ lời khai của Sōji, tang vật dấu ấn và hồ sơ liên quan tới Bạch Hạc được chuyển giao trực tiếp về Cục Tình báo trung ương để Ban Thẩm vấn và Ban Đối chiếu Hậu cần tiếp quản. Đội Nha **tạm rút khỏi tuyến điều tra Takeda** và các vụ mất tích sinh học từ hôm nay."
         },
         {
           "type": "paragraph",
-          "text": "Ren khựng lại nửa nhịp:"
+          "text": "Ren khựng lại nửa nhịp, hơi thở hụt nhẹ nơi lá phổi phải sau một đêm dài hít gió ẩm trong tầng hầm:"
         },
         {
           "type": "paragraph",
@@ -483,7 +499,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đó chính là lý do chúng ta phải rút, — Nha ngắt lời, giọng bình tĩnh nhưng không cho phép tranh cãi. — Phân bộ Tác chiến đặc biệt là nắm đấm thực thi, không phải đơn vị điều tra hồ sơ mật. Cậu không có quyền xem toàn bộ hồ sơ của Cục Tình báo đâu, đội phó. Biết quá nhiều về một đường dây chưa xác định nguồn gốc chỉ khiến cậu phân tâm trong nhiệm vụ mới."
+          "text": "— Đó chính là lý do chúng ta phải rút, — Nha ngắt lời, giọng bình tĩnh nhưng không cho phép tranh cãi. — Phân bộ Tác chiến đặc biệt là nắm đấm thực thi, không phải đơn vị điều tra hồ sơ mật. Cục Tình báo có thẩm quyền tổng hợp đầu mối từ nhiều nguồn khác nhau mà các tiểu đội ngoài hiện trường không được phép tiếp cận. Cậu không có quyền xem toàn bộ hồ sơ của họ đâu, đội phó. Biết quá nhiều về một đường dây chưa xác định nguồn gốc chỉ khiến cậu phân tâm trong nhiệm vụ mới."
         },
         {
           "type": "paragraph",
@@ -531,10 +547,6 @@
         {
           "type": "paragraph",
           "text": "Ngoài kia, tiếng chuông báo đổi ca chiều của làng Lá vừa ngân lên chậm rãi. Bài học đầu tiên của Ám Bộ đối với một đứa trẻ thiên tài vừa mới bắt đầu — còn với Ren, cuộc chiến giữ cho đồng đội mình sống sót trở về vẫn chưa từng dừng lại một ngày nào."
-        },
-        {
-          "type": "paragraph",
-          "text": "HỎA ẢNH: NHỮNG KẺ KHÔNG CÓ TÊN"
         }
       ]
     }

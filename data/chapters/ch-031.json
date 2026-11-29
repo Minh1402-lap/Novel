@@ -5,7 +5,7 @@
   "title": "Ngã ba Cửu Khúc",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 5874,
+  "wordCount": 5936,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -27,7 +27,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hai lớp kết giới không dựng theo kiểu khép kín hoàn toàn, — Vũ nói khẽ, hai ngón tay phải vẫn đặt hờ trên thái dương sau lớp mặt nạ. Cô vừa mất gần mười phút dò từng mạch chakra mỏng manh giăng quanh lòng chảo. — Lớp ngoài nối bằng các cọc gỗ khắc bùa dọc theo hai đường mòn chính từ hướng đông và hướng tây, chỉ kích hoạt khi có lượng chakra vượt ngưỡng trung bình đi ngang qua. Lớp trong sát hàng rào gỗ dày hơn, cảm nhận theo rung động mặt đất và thân nhiệt, nhưng bị nhiễu ở đoạn hợp lưu ba con suối phía nam."
+          "text": "— Hai lớp kết giới không dựng theo kiểu khép kín hoàn toàn, — Vũ nói khẽ, hai ngón tay trái vẫn đặt hờ trên thái dương sau lớp mặt nạ. Cô vừa mất gần mười phút dò từng mạch chakra mỏng manh giăng quanh lòng chảo. — Lớp ngoài nối bằng các cọc gỗ khắc bùa dọc theo hai đường mòn chính từ hướng đông và hướng tây, chỉ kích hoạt khi có lượng chakra vượt ngưỡng trung bình đi ngang qua. Lớp trong sát hàng rào gỗ dày hơn, cảm nhận theo rung động mặt đất và thân nhiệt, nhưng bị nhiễu ở đoạn hợp lưu ba con suối phía nam."
         },
         {
           "type": "paragraph",
@@ -71,7 +71,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Sườn đồi phía đông, cách cổng chính nửa dặm, có một bãi đá lở. Thạch, cậu đặt bốn lá bùa nổ hẹn giờ nối dây ở đó, nhưng không đặt sát nhau — chia làm hai đợt cách nhau năm nhịp thở để tạo cảm giác có một tốp trinh sát Thảo Ẩn đang phá vòng ngoài."
+          "text": "— Sườn đồi phía đông, cách cổng chính nửa dặm, có một bãi đá lở, — Ren chỉ mũi kunai lên nét vạch trên đất, giọng hạ thấp. — Thạch, cậu đặt bốn lá bùa nổ hẹn giờ nối dây ở đó, nhưng không đặt sát nhau — chia làm hai đợt cách nhau năm nhịp thở để tạo cảm giác có một tốp trinh sát Thảo Ẩn đang phá vòng ngoài."
         },
         {
           "type": "paragraph",
@@ -103,7 +103,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn đặt tay phải lên chuôi kiếm dài đeo chéo sau lưng — thanh kiếm tiêu chuẩn của ANBU mà suốt từ trận hẻm đá Vách Đen tới giờ hắn rất ít khi rút ra vì vướng phổi phải và thói quen dùng tantō tầm gần. Ngón tay cái khẽ đẩy nhẹ chốt khóa vỏ kiếm, kiểm tra độ trơn."
+          "text": "Hắn đặt tay phải lên chuôi kiếm dài đeo chéo sau lưng — thanh kiếm tiêu chuẩn của ANBU vốn là thứ vũ khí hắn ít khi rút trong không gian hẹp vì thói quen dùng tantō cận chiến. Ngón tay cái khẽ đẩy nhẹ chốt khóa vỏ kiếm, kiểm tra độ trơn."
         },
         {
           "type": "paragraph",
@@ -289,7 +289,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tai trái của Ren — nơi vẫn còn di chứng tổn thương từ trận khe Đá Đỏ — lập tức ù đặc như có ai dùi thẳng một thanh sắt nóng vào trong. Tầm nhìn trước mắt hắn chao đảo nửa nhịp, lồng ngực bên phải nhói lên một cơn buốt nhọn khi nhịp thở bị sóng âm làm lệch."
+          "text": "Tai trái của Ren — nơi vốn mang di chứng điếc mờ từ cuộc tập kích Konoha trước kia và vừa bị kích đau lại ở trận khe Đá Đỏ — lập tức ù đặc như có ai dùi thẳng một thanh sắt nóng vào trong. Tầm nhìn trước mắt hắn chao đảo nửa nhịp, lồng ngực bên phải nhói lên một cơn buốt nhọn khi nhịp thở bị sóng âm làm lệch."
         },
         {
           "type": "paragraph",
@@ -379,6 +379,12 @@
       "heading": "IV. Rút lui dưới bóng mây đỏ",
       "blocks": [
         {
+          "type": "image",
+          "src": "assets/images/ch31-akatsuki.png",
+          "alt": "Hai bóng áo choàng đen vân mây đỏ xuất hiện bên kia thung lũng Cửu Khúc",
+          "caption": "Hai kẻ mặc áo choàng đen vân mây đỏ quan sát ngọn lửa ở thung lũng Cửu Khúc trước khi rút ngang vùng đệm hướng đông bắc."
+        },
+        {
           "type": "paragraph",
           "text": "Tiếng la hét và tiếng bước chân rầm rập từ sườn đồi đông lập tức dồn ngược trở lại khu trại. Bảy tên lính tuần cùng hai tên còn sót lại ở cổng chính đang lao về như một bầy ong vỡ tổ."
         },
@@ -408,11 +414,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đội trưởng! Hướng tây — rìa đèo Điền Quốc, cách đây chưa đầy một dặm!"
+          "text": "— Đội trưởng! Hướng tây nam — dọc đường mòn ven ranh giới Thảo Quốc, cách đây chưa đầy một dặm! — Vũ báo gấp qua hơi thở đứt quãng."
         },
         {
           "type": "paragraph",
-          "text": "— Tiếp viện của Âm Ẩn? — Thạch hỏi gấp, tay đặt sẵn lên túi bùa nổ."
+          "text": "— Tiếp viện của Âm Ẩn? — Thạch hỏi nhanh, tay đặt sẵn lên túi bùa nổ."
         },
         {
           "type": "paragraph",
@@ -464,11 +470,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Họ không chạy thẳng xuống hạ lưu ngay mà men theo vách đá cao bên sườn nam, leo ngược lên một mỏm đá khuất bóng cây để quan sát hướng tây — vừa để chắc chắn bọn Âm Ẩn không đuổi theo nhóm của Thạch, vừa để xác nhận danh tính hai kẻ vừa xuất hiện."
+          "text": "Họ không chạy thẳng xuống hạ lưu ngay mà men theo vách đá cao bên sườn nam, leo ngược lên một mỏm đá khuất bóng cây để quan sát hướng tây nam — vừa để chắc chắn bọn Âm Ẩn không đuổi theo nhóm của Thạch, vừa để xác nhận danh tính hai kẻ vừa xuất hiện."
         },
         {
           "type": "paragraph",
-          "text": "Từ trên mỏm đá cao nhìn xuống thung lũng đang cháy rực, Ren rút nhanh ống nhòm từ túi giáp ngực, nheo mắt nhìn sang triền núi đối diện ở hướng tây bắc, cách khu trại chừng ba trăm bước."
+          "text": "Từ trên mỏm đá cao nhìn xuống thung lũng đang cháy rực, Ren rút nhanh ống nhòm từ túi giáp ngực, nheo mắt nhìn sang triền núi đối diện ở hướng tây nam, cách khu trại chừng ba trăm bước."
         },
         {
           "type": "paragraph",
@@ -488,7 +494,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tim Ren thắt lại một nhịp. Hơi thở trong lồng ngực hắn tự động nén chặt xuống, không phải vì sợ hãi đơn thuần, mà vì bản năng sinh tồn của một jōnin từng chạm trán gã mang đại đao bên bờ kênh Konoha và đối diện cả hai ở thị trấn suối nóng hơn một tháng trước. Nếu khoảng cách này rút ngắn lại một nửa và hai kẻ kia quay đầu nhìn lên mỏm đá này, ngay cả khi đội Hồ ở trạng thái sung sức nhất cũng chưa chắc thoát được nửa người."
+          "text": "Tim Ren thắt lại một nhịp. Hơi thở trong lồng ngực hắn tự động nén chặt xuống, không phải vì sợ hãi đơn thuần, mà vì bản năng sinh tồn của một jōnin từng chạm trán gã mang đại đao ở cửa bắc gần bờ kênh Konoha và đối diện cả hai ở thị trấn suối nóng hơn một tháng trước. Nếu khoảng cách này rút ngắn lại một nửa và hai kẻ kia quay đầu nhìn lên mỏm đá này, ngay cả khi đội Hồ ở trạng thái sung sức nhất cũng chưa chắc thoát được nửa người."
         },
         {
           "type": "paragraph",
@@ -496,11 +502,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Gã cao lớn mang đại đao khẽ nhún vai, nói gì đó với Itachi mà từ khoảng cách này Ren không thể nghe thấy. Itachi chỉ đứng im nhìn ngọn lửa cháy rực ở Cứ điểm Cửu Khúc thêm vài giây, rồi cả hai đồng loạt quay lưng, bước tiếp dọc theo đường mòn hướng đông — hướng cắt ngang vùng đệm về phía Hỏa Quốc — rồi biến mất hoàn toàn vào bóng đêm đặc quánh."
+          "text": "Gã cao lớn mang đại đao khẽ nhún vai, nói gì đó với Itachi mà từ khoảng cách này Ren không thể nghe thấy. Itachi chỉ đứng im nhìn ngọn lửa cháy rực ở Cứ điểm Cửu Khúc thêm vài giây, rồi cả hai đồng loạt quay lưng, bước tiếp dọc theo đường mòn hướng đông bắc — hướng rút ngang qua vùng đệm tránh Hỏa Quốc để tiến sang căn cứ khác ngoài biên giới — rồi biến mất hoàn toàn vào bóng đêm đặc quánh."
         },
         {
           "type": "paragraph",
-          "text": "— Chúng không để tâm tới bọn Âm Ẩn, — Vũ thở hắt ra một hơi thật dài, vai cô hơi sụm xuống khi hai luồng chakra nặng nề kia rời khỏi phạm vi cảm nhận. — Nhưng hướng đi đó... chúng đang tiến sâu về phía đông."
+          "text": "— Chúng không để tâm tới bọn Âm Ẩn, — Vũ thở hắt ra một hơi thật dài, vai cô hơi sụm xuống khi hai luồng chakra nặng nề kia rời khỏi phạm vi cảm nhận. — Hướng đi đó không chọc vào Konoha, chúng đang vòng ngang vùng đệm tiến về hướng đông bắc."
         },
         {
           "type": "paragraph",
@@ -559,11 +565,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn ngẩng đầu nhìn về hướng đông nam — hướng trở về Hỏa Quốc. Phía sau họ, bầu trời vùng đệm vẫn còn vương một vệt khói đen mỏng tan dần trong sương sớm. Và đâu đó trên cùng dải đất biên giới đó, hai bóng áo choàng đen vân mây đỏ vẫn đang lặng lẽ bước về phía trước."
+          "text": "Hắn ngẩng đầu nhìn về hướng đông nam — hướng trở về Hỏa Quốc. Phía sau họ, bầu trời vùng đệm vẫn còn vương một vệt khói đen mỏng tan dần trong sương sớm. Và đâu đó trên dải đường mòn vùng đệm phía đông bắc kia, hai bóng áo choàng đen vân mây đỏ vẫn đang lặng lẽ bước về phía trước."
         },
         {
           "type": "paragraph",
-          "text": "— Vũ, thả con chim ưng dự phòng cuối cùng đi, — Ren nói, tay chỉnh lại dây đeo lớp mặt nạ trắng. — Báo về sở chỉ huy: Cứ điểm Cửu Khúc đã bị tiêu hủy, thu giữ tài liệu tuyến trong, hộ tống một mẫu ấn chú sống về Konoha. Và quan trọng nhất... báo cáo tọa độ chính xác của Uchiha Itachi cùng gã mang đại đao đang di chuyển về hướng đông."
+          "text": "— Vũ, thả con chim ưng dự phòng cuối cùng đi, — Ren nói, tay chỉnh lại dây đeo lớp mặt nạ trắng. — Báo về sở chỉ huy: Cứ điểm Cửu Khúc đã bị tiêu hủy, thu giữ tài liệu tuyến trong, hộ tống một mẫu ấn chú sống về Konoha. Và quan trọng nhất... báo cáo tọa độ chính xác của Uchiha Itachi cùng gã mang đại đao đang di chuyển ngang vùng đệm về hướng đông bắc."
         },
         {
           "type": "paragraph",
@@ -576,5 +582,5 @@
       ]
     }
   ],
-  "endingLine": "Hết chương 31 — Ngã ba Cửu Khúc."
+  "endingLine": "Hết chương 31."
 }

@@ -5,7 +5,7 @@
   "title": "Khoảng lặng dưới vách đá",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 3632,
+  "wordCount": 3768,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -83,11 +83,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không bị dịch chuyển thêm, — Thạch nói, tay miết nhẹ mép băng. — Nhưng bốn ngày tới cậu mà nhảy cao hay va chạm mạnh là gãy hẳn đấy, lúc đó tôi không khiêng cậu về Konoha nổi đâu."
+          "text": "— Không bị dịch chuyển thêm, — Thạch nói, tay miết nhẹ mép băng. — Nhưng bốn ngày tới cậu mà cố nhảy cao hay vung chân mạnh là nó đâm thẳng vào màng phổi đấy; lúc đó đừng bảo tôi phải mổ lồng ngực giữa hang đá ẩm này."
         },
         {
           "type": "paragraph",
-          "text": "— Biết rồi, lắm mồm, — Miêu lầm bầm, nhưng vẫn ngoan ngoãn giữ nguyên tư thế."
+          "text": "— Biết rồi, ông bác sĩ dọa ma, — Miêu lầm bầm, nhưng vẫn ngoan ngoãn giữ nguyên tư thế."
         },
         {
           "type": "paragraph",
@@ -99,7 +99,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chạm vạch đỏ, nhưng chưa rách, — Ren đáp, tay phải đặt nhẹ lên bụng dưới, giữ nhịp thở chậm và sâu. — Tai trái vẫn hơi ù sau quả chuông đồng, tầm hai ngày nữa sẽ ổn."
+          "text": "— Chạm vạch đỏ, nhưng chưa rách, — Ren đáp, tay phải đặt nhẹ lên bụng dưới, giữ nhịp thở chậm và sâu. — Tai trái vốn đã ù từ di chứng cũ ở Konoha, dính thêm quả chuông đồng nên giờ càng đặc lại, tầm hai ngày nữa mới dịu xuống mức cũ."
         },
         {
           "type": "paragraph",
@@ -107,7 +107,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi biết, — Ren gật đầu. — Vì thế chúng ta mới có hai ngày ở đây."
+          "text": "— Tôi biết, — Ren gật đầu, khẽ nhếch môi kéo vạt áo xuống che lớp băng hông. — Vì thế chúng ta mới phải chui vào cái hốc đá ẩm ướt này hai ngày, thay vì gõ cửa xin ngủ trọ ở thị trấn Thảo Quốc."
         }
       ]
     },
@@ -116,6 +116,12 @@
       "order": 2,
       "heading": "II. Đêm thứ nhất: Bóng tuần tra dưới khe đá",
       "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch30-khoinham.png",
+          "alt": "Minh họa Thổ Độn: Khởi Nham — đạp gót tạo gờ đá nhọn phá trụ đối phương ở cự ly gần",
+          "caption": "Minh họa nhẫn thuật: Thổ Độn: Khởi Nham — kết ấn đơn kết hợp đạp gót dựng gờ đá nhọn phá trụ trong một đến hai bước."
+        },
         {
           "type": "paragraph",
           "text": "Bầu không khí trong hang đá lắng xuống khi màn đêm buông nhanh ngoài cửa hang. Tiếng mưa rơi ngoài vách đá đều đều như một bức màn che chắn tự nhiên. Cả đội không đốt lửa — khói và ánh sáng ở vùng đệm biên giới lúc này chẳng khác nào tự cắm cờ chỉ điểm cho trinh sát địch."
@@ -126,11 +132,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Trong ánh sáng lờ mờ từ viên đá phát sáng bọc vải mỏng, Ren trải lại tấm bản đồ da thuộc thu được từ hộp thiếc của tên chỉ huy Âm Ẩn ở khe Đá Đỏ. Mọi dữ liệu đã được kiểm kê rõ từ rạng sáng: thời hạn năm ngày để địch gom toàn bộ vật mẫu sống về Cứ điểm Cửu Khúc ở ngã ba biên giới tây bắc, và tờ phụ chú cảnh báo hai kẻ mặc áo choàng đen vân mây đỏ đang di chuyển dọc vùng đệm từ ranh giới Vũ Quốc – Thảo Quốc về hướng đông."
+          "text": "Trong ánh sáng lờ mờ từ viên đá phát sáng bọc vải mỏng, Ren trải lại tấm bản đồ da thuộc thu được từ hộp thiếc của tên chỉ huy Âm Ẩn ở khe Đá Đỏ. Mọi dữ liệu đã được kiểm kê rõ từ rạng sáng: thời hạn năm ngày để địch gom toàn bộ vật mẫu sống về Cứ điểm Cửu Khúc ở ngã ba biên giới tây bắc, và tờ phụ chú cảnh báo hai kẻ mặc áo choàng đen vân mây đỏ xuất hiện tại vùng đệm tây nam gần ranh giới Vũ Quốc – Thảo Quốc, đang rút ngang qua vùng đệm về hướng đông bắc sang căn cứ trung chuyển khác ngoài biên giới Hỏa Quốc."
         },
         {
           "type": "paragraph",
-          "text": "— Nếu chúng đi về hướng đông, đường cắt ngang vùng đệm giữa Thảo Quốc và Điền Quốc rất dễ trùng với lộ trình rút của chúng ta, — Vũ mở mắt, giọng khàn đặc nhưng đã tỉnh táo hơn sau giấc ngủ ngắn. Cô ngồi dậy, dựa lưng vào vách đá, tay giữ nhẹ bên sườn phải."
+          "text": "— Nếu chúng cắt chéo từ tây nam sang hướng đông bắc, đường đi qua vùng đệm giữa Thảo Quốc và Điền Quốc rất dễ sượt qua ngã ba tây bắc hoặc trùng với lộ trình rút của chúng ta, — Vũ mở mắt, giọng khàn đặc nhưng đã tỉnh táo hơn sau giấc ngủ ngắn. Cô ngồi dậy, dựa lưng vào vách đá, tay giữ nhẹ bên sườn phải."
         },
         {
           "type": "paragraph",
@@ -138,7 +144,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Phải, — Ren gấp gọn tấm bản đồ, nhét lại vào túi ngực. Hắn nhớ lại buổi chiều hỗn loạn ở thị trấn suối nóng hơn một tháng trước, khi Uchiha Itachi và gã đàn ông cao lớn mang thanh đại đao quấn băng xuất hiện ngay trước mặt Jiraiya, và trước đó nữa là cuộc chạm trán giữa ban ngày bên bờ kênh Konoha với Kakashi, Asuma và Kurenai. Áp lực chakra của bọn chúng không phải thứ một đội Ám Bộ đang mang thương tích có thể đụng vào. — Trong tình trạng hiện tại — một người rạn sườn, một người vừa cạn chakra, một người rách vai, và tôi không thể mở thuật cấp A — nếu chạm mặt bọn chúng, kết cục duy nhất là chết sạch."
+          "text": "— Phải, — Ren gấp gọn tấm bản đồ, nhét lại vào túi ngực. Hắn nhớ lại buổi chiều hỗn loạn ở thị trấn suối nóng hơn một tháng trước, khi đối diện trực tiếp với Uchiha Itachi và gã đàn ông cao lớn mang thanh đại đao quấn băng ngay trên hành lang quán trọ trước mặt Jiraiya; và trước đó nữa là lần chạm trán giữa ban ngày ở cửa bắc Konoha — nơi một mình hắn phải xoay xở giữ lối thoát dân cư trước thanh đại đao hút chakra của gã cao lớn kia trong lúc tiếng giao chiến từ khu bờ kênh gần đó vọng sang. Áp lực chakra của bọn chúng không phải thứ một đội Ám Bộ đang mang thương tích có thể đụng vào. — Trong tình trạng hiện tại — một người rạn sườn, một người vừa cạn chakra, một người rách vai, và tôi không thể mở thuật cấp A — nếu chạm mặt bọn chúng, kết cục duy nhất là chết sạch."
         },
         {
           "type": "paragraph",
@@ -214,7 +220,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đứng nguyên tại chỗ thêm năm nhịp thở, tai trái ù đặc vì áp lực vận động đột ngột, vết thương hông trái nhói lên một cơn buốt nhọn khi lớp băng thấm thêm chút máu mới. Hắn khẽ thở ra bằng bụng dưới, kìm lại cơn ho chực trào nơi cuống họng."
+          "text": "Ren đứng nguyên tại chỗ thêm năm nhịp thở, tai trái vốn mang thương tích cũ từ Konoha lại ù đặc vì áp lực vận động đột ngột, vết thương hông trái nhói lên một cơn buốt nhọn khi lớp băng thấm thêm chút máu mới. Hắn khẽ thở ra bằng bụng dưới, kìm lại cơn ho chực trào nơi cuống họng."
         },
         {
           "type": "paragraph",
@@ -324,7 +330,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Phía trước hai dặm là thung lũng Cửu Khúc, — Vũ nói khẽ, hai ngón tay vẫn đặt hờ trên thái dương. — Có ít nhất hai lớp kết giới cảnh giới tầm xa, và số lượng chakra tập trung bên trong đông hơn khe Đá Đỏ gấp ba lần."
+          "text": "— Phía trước hai dặm là thung lũng Cửu Khúc, — Vũ nói khẽ, hai ngón tay trái vẫn đặt hờ trên thái dương. — Có ít nhất hai lớp kết giới cảnh giới tầm xa, và số lượng chakra tập trung bên trong đông hơn khe Đá Đỏ gấp ba lần."
         },
         {
           "type": "paragraph",
@@ -341,5 +347,5 @@
       ]
     }
   ],
-  "endingLine": "Hết chương 30 — Khoảng lặng dưới vách đá."
+  "endingLine": "Hết chương 30."
 }

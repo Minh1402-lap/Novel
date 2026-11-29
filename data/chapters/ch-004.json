@@ -5,7 +5,7 @@
   "title": "Người được phép nói dối",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 8347,
+  "wordCount": 10639,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -75,7 +75,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Các ngươi phải đưa hắn đến Cục Tình báo khi còn sống. Không được công khai thân phận, không thông báo trước cho lực lượng cảnh vệ. Hạn chế tối đa ảnh hưởng đến gia đình hắn."
+          "text": "— Các ngươi phải đưa hắn đến Cục Tình báo — cơ quan chuyên trách thẩm vấn, giải mã và kiểm chứng hồ sơ mật của làng — khi còn sống. Không được công khai thân phận, không thông báo trước cho lực lượng cảnh vệ. Hạn chế tối đa ảnh hưởng đến gia đình hắn."
         },
         {
           "type": "paragraph",
@@ -87,11 +87,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Có. Nhưng theo đánh giá, năng lực chiến đấu của hắn không cao."
+          "text": "— Có. Nhưng theo đánh giá, năng lực chiến đấu của hắn không cao — Hiruzen đáp."
         },
         {
           "type": "paragraph",
-          "text": "Ren đọc lại hồ sơ."
+          "text": "Ren cúi xuống đọc lại hồ sơ."
         },
         {
           "type": "paragraph",
@@ -99,7 +99,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Đệ Tam khẽ gật đầu:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Nói đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chỉ tay vào dòng chức vụ trên giấy:"
         },
         {
           "type": "paragraph",
@@ -107,7 +115,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không trực tiếp."
+          "text": "— Không trực tiếp — Hiruzen đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngẩng lên nhìn thẳng vào bàn làm việc:"
         },
         {
           "type": "paragraph",
@@ -159,7 +171,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Bóng người đứng khuất trong góc phòng khẽ cúi đầu:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen cầm lấy chiếc tẩu gỗ nhưng chưa vội châm lửa."
         },
         {
           "type": "paragraph",
@@ -199,11 +219,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Hai tuần phục hồi đã kết thúc từ ba ngày trước. Chân phải của hắn không còn đau khi di chuyển bình thường, dù khả năng chịu lực vẫn chưa hoàn toàn trở lại như trước."
+          "text": "Hai tuần phục hồi đã kết thúc từ ba ngày trước. Chân phải của hắn không còn đau khi di chuyển bình thường, dù khả năng chịu lực cường độ cao vẫn chưa hoàn toàn trở lại như trước, và lá phổi phải mang thương tích mạn tính từ chiến dịch Thảo Quốc vẫn hơi nhói nhẹ mỗi khi gặp gió sớm."
         },
         {
           "type": "paragraph",
-          "text": "Thạch đã xác nhận đủ điều kiện làm nhiệm vụ."
+          "text": "Thạch đã xác nhận đủ điều kiện làm nhiệm vụ, miễn là hắn biết giữ nhịp thở và tránh giao chiến kéo dài."
         },
         {
           "type": "paragraph",
@@ -211,7 +231,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Ren bước ngang hàng với đội trưởng, thuận tay chỉnh lại quai áo choàng:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha không quay đầu lại:"
         },
         {
           "type": "paragraph",
@@ -219,31 +247,35 @@
         },
         {
           "type": "paragraph",
-          "text": "— Bắt người trong làng có được tính phụ cấp nguy hiểm không?"
+          "text": "— Bắt người ngay trong làng thế này có được tính phụ cấp nguy hiểm không? — Ren hỏi, giọng tỉnh khô."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi vừa nhận nhiệm vụ chưa đầy năm phút."
+          "text": "Nha liếc sang người đội phó bên cạnh:"
         },
         {
           "type": "paragraph",
-          "text": "— Ta chỉ muốn bảo đảm Konoha không vi phạm quyền lợi người lao động."
+          "text": "— Cậu vừa nhận nhiệm vụ chưa đầy năm phút."
         },
         {
           "type": "paragraph",
-          "text": "Vũ đi ngang qua."
+          "text": "— Tôi chỉ muốn bảo đảm làng không xén bớt quyền lợi người lao động thôi."
         },
         {
           "type": "paragraph",
-          "text": "— Ám Bộ không có công đoàn."
+          "text": "Vũ đi ngang qua hai người, giọng trầm mà sắc:"
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn cô với vẻ kinh ngạc."
+          "text": "— Ám Bộ không có mục phụ cấp đó."
         },
         {
           "type": "paragraph",
-          "text": "— Thảo nào các ngươi sống khổ như chó."
+          "text": "Ren nhìn cô rồi chép miệng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thảo nào chẳng thấy ai tình nguyện nộp đơn xin vào phân bộ này."
         },
         {
           "type": "paragraph",
@@ -410,7 +442,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Về chuyện gì?"
+          "text": "— Về chuyện gì? — Masaru hỏi, giọng hơi căng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha cất văn bản vào trong áo:"
         },
         {
           "type": "paragraph",
@@ -418,11 +454,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Masaru liếc nhanh về phía cánh cửa nhà còn sáng đèn:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Tôi có thể về nói với vợ một tiếng không?"
         },
         {
           "type": "paragraph",
-          "text": "— Chúng tôi sẽ thông báo cho gia đình anh."
+          "text": "— Chúng tôi sẽ có người thông báo cho gia đình anh — Nha đáp gọn, giữ khoảng cách vừa đủ để đối phương không thể đột ngột lùi vào sân."
         },
         {
           "type": "paragraph",
@@ -709,7 +749,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Bên ngoài học viện, Ren đứng cạnh một người phụ nữ thuộc bộ phận bảo vệ nhân sự của Konoha."
+          "text": "Bên ngoài học viện, Ren đứng cạnh một người phụ nữ thuộc Bộ phận Bảo vệ Nhân sự của Konoha — đơn vị hậu phương chuyên trách tách ly, hộ tống và bảo vệ thân nhân các đối tượng đang nằm trong diện điều tra mật."
         },
         {
           "type": "paragraph",
@@ -725,7 +765,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Người phụ nữ cúi xuống."
+          "text": "Người phụ nữ cúi xuống cho ngang tầm mắt thằng bé."
         },
         {
           "type": "paragraph",
@@ -733,11 +773,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Yūta hơi nhíu mày, tay siết nhẹ quai cặp sách:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Bố cháu cũng ở đó sao?"
         },
         {
           "type": "paragraph",
-          "text": "— Bố cháu đang làm việc."
+          "text": "— Bố cháu đang bận làm việc — cô nhẹ giọng trấn an."
         },
         {
           "type": "paragraph",
@@ -841,7 +885,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Ren liếc về phía khung cửa sổ đang lao xao tiếng cãi vã:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Không sao. Thầy còn trẻ, chịu được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka hơi sững lại:"
         },
         {
           "type": "paragraph",
@@ -849,7 +901,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ý tôi là nếu phải trông đám này mỗi ngày, ba tháng sau tôi sẽ tự nguyện xin ra biên giới."
+          "text": "— Ý tôi là nếu phải trông đám này mỗi ngày, chắc ba tháng sau tôi tự nguyện xin ra trực ngoài biên giới — Ren đáp tỉnh bơ."
         },
         {
           "type": "paragraph",
@@ -888,11 +940,15 @@
       "blocks": [
         {
           "type": "paragraph",
+          "text": "Tại khu thẩm vấn ngầm của Cục Tình báo Konoha — nơi quy tụ Ban Giải mã và Đọc ký ức của gia tộc Yamanaka cùng Ban Thẩm vấn chuyên trách khai thác lời khai — ánh đèn dầu hắt thứ ánh sáng vàng vọt lên hai chiếc ghế gỗ đặt giữa phòng."
+        },
+        {
+          "type": "paragraph",
           "text": "— Em trai tôi đã chết sáu năm trước."
         },
         {
           "type": "paragraph",
-          "text": "Kenta ngồi đối diện Inoichi."
+          "text": "Kenta ngồi đối diện Yamanaka Inoichi."
         },
         {
           "type": "paragraph",
@@ -908,7 +964,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Kenta nhìn tờ giấy."
+          "text": "Kenta cúi mắt nhìn tờ giấy hồi lâu rồi ngẩng lên:"
         },
         {
           "type": "paragraph",
@@ -916,11 +972,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Inoichi không chớp mắt, gõ nhẹ đầu ngón tay lên mặt bàn:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Ở đâu?"
         },
         {
           "type": "paragraph",
-          "text": "— Nơi tôi bị giam giữ."
+          "text": "— Nơi tôi bị giam giữ — Kenta đáp, giọng trầm hẳn xuống."
         },
         {
           "type": "paragraph",
@@ -932,7 +992,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Kenta lắc đầu:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi nghiêng người tới một chút:"
         },
         {
           "type": "paragraph",
@@ -940,7 +1008,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Kenta siết chặt hai bàn tay đặt trên đầu gối:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Có thể."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vị trưởng tộc Yamanaka gặng hỏi tiếp:"
         },
         {
           "type": "paragraph",
@@ -948,11 +1024,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cũng có thể."
+          "text": "— Cũng có thể — Kenta đáp khẽ."
         },
         {
           "type": "paragraph",
-          "text": "Kenta đưa hai tay lên mặt."
+          "text": "Kenta đưa hai tay lên ôm mặt."
         },
         {
           "type": "paragraph",
@@ -996,19 +1072,27 @@
         },
         {
           "type": "paragraph",
+          "text": "Kenta chậm rãi gật đầu:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Có."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy tại sao không báo cáo chi tiết này ngay khi trở về?"
+          "text": "— Vậy tại sao không báo cáo chi tiết này ngay khi trở về? — Inoichi truy thẳng vào điểm mấu chốt."
         },
         {
           "type": "paragraph",
-          "text": "Kenta im lặng."
+          "text": "Kenta im lặng một lúc lâu."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi sợ."
+          "text": "— Tôi sợ — hắn thì thầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi nheo mắt quan sát sắc mặt đối phương:"
         },
         {
           "type": "paragraph",
@@ -1016,19 +1100,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không."
+          "text": "Kenta ngẩng phắt đầu dậy, đôi mắt đỏ ngầu:"
         },
         {
           "type": "paragraph",
-          "text": "Hắn ngẩng đầu."
-        },
-        {
-          "type": "paragraph",
-          "text": "Đôi mắt đỏ ngầu."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi sợ các anh sẽ tìm ra nó rồi giết nó."
+          "text": "— Không. Tôi sợ các anh sẽ tìm ra nó rồi giết nó."
         },
         {
           "type": "paragraph",
@@ -1124,11 +1200,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đã có người can thiệp vào ký ức của hắn."
+          "text": "— Đã có người can thiệp vào ký ức của hắn — Inoichi nói, đặt tay lên lưng ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách cuộc điều tra lập tức hỏi:"
         },
         {
           "type": "paragraph",
           "text": "— Bí thuật của Yamanaka?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi lắc đầu, rút khăn lau mồ hôi trên trán:"
         },
         {
           "type": "paragraph",
@@ -1220,7 +1304,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hắn đến gặp anh bao nhiêu lần?"
+          "text": "— Hắn đến gặp anh bao nhiêu lần? — Ibiki hỏi, mắt không rời khỏi gương mặt người đàn ông trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masaru nuốt nước bọt:"
         },
         {
           "type": "paragraph",
@@ -1228,11 +1316,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Địa điểm?"
+          "text": "— Địa điểm? — trưởng ban Thẩm vấn gõ nhẹ đầu ngón tay lên mặt bàn sắt."
         },
         {
           "type": "paragraph",
-          "text": "Masaru trả lời."
+          "text": "Masaru trả lời từng nơi một, giọng hơi run."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki ghi chép nhanh vào tập hồ sơ rồi ngẩng lên:"
         },
         {
           "type": "paragraph",
@@ -1240,7 +1332,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Điều tra lại thông tin về một số ninja mất tích trong chiến tranh."
+          "text": "— Điều tra lại thông tin về một số ninja mất tích trong chiến tranh — Masaru đáp vội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki khép nhẹ tập giấy lại:"
         },
         {
           "type": "paragraph",
@@ -1248,7 +1344,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đã kiểm tra giấy tờ!"
+          "text": "— Tôi đã kiểm tra giấy tờ! — Masaru buột miệng phản bác."
         },
         {
           "type": "paragraph",
@@ -1268,7 +1364,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ibiki tiếp tục:"
+          "text": "Ibiki tiếp tục, giọng nặng và đều như tiếng búa gõ xuống sàn đá:"
         },
         {
           "type": "paragraph",
@@ -1276,7 +1372,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Masaru vội lắc đầu:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Không!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki ép sát thêm một nhịp:"
         },
         {
           "type": "paragraph",
@@ -1284,11 +1388,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Masaru đáp nhỏ hơn, hai tay siết vào mép quần:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Không."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy tại sao?"
+          "text": "— Vậy tại sao? — Ibiki gằn từng chữ."
         },
         {
           "type": "paragraph",
@@ -1308,7 +1416,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— ..."
+          "text": "Masaru im bặt, không dám ngẩng mắt khỏi mặt bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki lạnh lùng tiếp lời:"
         },
         {
           "type": "paragraph",
@@ -1344,7 +1456,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi không thấy mặt."
+          "text": "— Tôi không thấy mặt — hắn nói khẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki đặt bút lên mặt giấy trắng:"
         },
         {
           "type": "paragraph",
@@ -1352,7 +1468,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Mặt nạ mèo. Có hai đường màu đỏ ở bên má."
+          "text": "— Mặt nạ mèo. Có hai đường màu đỏ ở bên má — Masaru nhắm mắt cố nhớ lại từng nét vẽ."
         },
         {
           "type": "paragraph",
@@ -1360,11 +1476,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Trang phục?"
+          "text": "— Trang phục? — anh hỏi tiếp."
         },
         {
           "type": "paragraph",
-          "text": "— Đồng phục Ám Bộ Konoha."
+          "text": "— Đồng phục Ám Bộ Konoha — Masaru khẳng định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki gạch một nét đậm dưới dòng mô tả rồi ngẩng lên:"
         },
         {
           "type": "paragraph",
@@ -1387,11 +1507,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Tại khu vực lưu trữ nội bộ của Ám Bộ, Ren đứng trước một giá đựng mặt nạ."
+          "text": "Tại khu vực lưu trữ nội bộ của Ám Bộ, Ren đứng trước một giá đựng mặt nạ, trên mặt vẫn đeo chiếc mặt nạ cáo sứ trắng để giữ đúng quy tắc bảo mật khi làm việc cùng đơn vị hậu cần. Đây là bộ phận quản lý trang bị và bảo quản vật chứng độc lập của Ám Bộ — nơi chịu trách nhiệm niêm phong tang vật thu giữ, đối chiếu mã khí tài cấp phát và truy vết nguồn gốc mặt nạ hay nhẫn cụ, tách biệt hoàn toàn với các đội tác chiến trực tiếp."
         },
         {
           "type": "paragraph",
-          "text": "Bên cạnh hắn là Nha và một nhân viên quản lý trang bị."
+          "text": "Bên cạnh hắn là Nha và một nhân viên quản lý trang bị của kho chứng cứ."
         },
         {
           "type": "paragraph",
@@ -1403,15 +1523,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren cầm một chiếc lên."
+          "text": "Ren cầm một chiếc lên, xoay nhẹ dưới ánh đèn để kiểm tra lớp men bên trong."
         },
         {
           "type": "paragraph",
-          "text": "— Đẹp đấy. Đổi mặt nạ được không?"
+          "text": "— Nét sơn mới, viền khuyết ở mép tai trái — hắn nhận xét gọn. — Đổi mẫu thử đối chiếu được không?"
         },
         {
           "type": "paragraph",
-          "text": "Người quản lý đáp:"
+          "text": "Người quản lý đáp thẳng, không ngẩng khỏi sổ ghi chép:"
         },
         {
           "type": "paragraph",
@@ -1419,27 +1539,35 @@
         },
         {
           "type": "paragraph",
+          "text": "Ren hạ chiếc mặt nạ xuống vài phân:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Tại sao?"
         },
         {
           "type": "paragraph",
-          "text": "— Mật danh của ngươi là Hồ."
+          "text": "Nhân viên kho gõ ngón tay lên dòng quy định trong sổ:"
         },
         {
           "type": "paragraph",
-          "text": "— Cáo không được thích mèo à?"
+          "text": "— Mật danh của anh là Hồ. Quy định nội bộ không cho phép tự ý sử dụng hoặc giữ mẫu mặt nạ khác đơn vị phân bổ."
         },
         {
           "type": "paragraph",
-          "text": "Nha giật chiếc mặt nạ khỏi tay hắn."
+          "text": "— Tôi chỉ xem kết cấu men phủ xem có phải hàng xưởng nội bộ hay không thôi — Ren giải thích ngắn gọn."
         },
         {
           "type": "paragraph",
-          "text": "— Đừng nghịch vật chứng."
+          "text": "Nha giơ tay lấy chiếc mặt nạ khỏi tay đội phó, đặt lại ngay ngắn lên khay vải:"
         },
         {
           "type": "paragraph",
-          "text": "— Rõ."
+          "text": "— Đừng chạm lâu vào vật chứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ — Ren thu tay về, đứng thẳng người."
         },
         {
           "type": "paragraph",
@@ -1475,7 +1603,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cũng có khả năng."
+          "text": "— Cũng có khả năng — nhân viên kho khép cuốn sổ đối chiếu lại."
         },
         {
           "type": "paragraph",
@@ -1483,11 +1611,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chuyển thông tin cho bộ phận phản gián. Chúng ta không có quyền tự ý điều tra các đơn vị khác."
+          "text": "— Chuyển thông tin cho Bộ phận Phản gián — đơn vị chuyên rà soát rò rỉ nội bộ và điều tra nghi vấn gián điệp trong hàng ngũ ninja làng. Chúng ta không có quyền tự ý điều tra các đơn vị khác."
         },
         {
           "type": "paragraph",
-          "text": "Đúng lúc đó, một giọng nói vang lên từ cửa."
+          "text": "Đúng lúc đó, một giọng nói trầm, đều vang lên từ cửa."
         },
         {
           "type": "paragraph",
@@ -1499,23 +1627,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Hatake Kakashi."
+          "text": "Một thành viên Ám Bộ vừa bước vào kho, mặt nạ sứ trắng che kín khuôn mặt, chỉ để lộ mái tóc bạc dựng ngược quen thuộc phía trên lớp áo giáp xám. Cả ánh nhìn lẫn phong thái bình thản ấy đều quá quen đối với Ren, nhưng trước mặt nhân viên kho chứng cứ, kỷ luật mật vụ không cho phép bất kỳ ai thốt ra tên thật của đối phương."
         },
         {
           "type": "paragraph",
-          "text": "Trên người là đồng phục Ám Bộ, mái tóc bạc dựng lên như thường lệ."
+          "text": "Ren nhìn chiếc mặt nạ trên tay chỉ huy đội bạn, rồi nhìn lại ba chiếc đặt trên khay vật chứng."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn chiếc mặt nạ trong tay hắn."
+          "text": "— Đội trưởng — Ren cất giọng khô khốc."
         },
         {
           "type": "paragraph",
-          "text": "Rồi nhìn sang ba chiếc trên bàn."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Đội trưởng."
+          "text": "Nha liếc sang:"
         },
         {
           "type": "paragraph",
@@ -1523,31 +1647,31 @@
         },
         {
           "type": "paragraph",
-          "text": "— Bắt thằng này luôn đi. Nhìn mặt đã thấy không đáng tin."
+          "text": "— Có người đứng dựa cửa nghe lén kìa — Ren hất nhẹ cằm. — Nhìn dáng đứng đã thấy không đáng tin rồi."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi bình thản đáp:"
+          "text": "Người mới đến bình thản đáp, không để lộ chút dao động nào sau lớp mặt nạ:"
         },
         {
           "type": "paragraph",
-          "text": "— Tiền bối nên soi gương trước."
+          "text": "— Hồ nên tự kiểm điểm tác phong trước khi nhận xét người khác."
         },
         {
           "type": "paragraph",
-          "text": "Ren bật cười."
+          "text": "Ren khẽ nhếch mép sau lớp mặt nạ cáo:"
         },
         {
           "type": "paragraph",
-          "text": "— Khá lắm. Có tiến bộ về khả năng giao tiếp rồi."
+          "text": "— Khá lắm. Gần đây khả năng đối đáp tiến bộ hẳn rồi đấy."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi không để ý đến hắn nữa."
+          "text": "Vị chỉ huy tóc bạc không để ý đến hắn nữa."
         },
         {
           "type": "paragraph",
-          "text": "Anh đưa cho Nha một cuộn giấy."
+          "text": "Anh bước tới trước mặt Nha, đưa ra một cuộn giấy có dấu sáp đỏ:"
         },
         {
           "type": "paragraph",
@@ -1563,7 +1687,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đơn vị của ngươi phụ trách vòng ngoài?"
+          "text": "— Đơn vị của cậu phụ trách vòng ngoài? — Nha hỏi, hạ thấp giọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đội trưởng tóc bạc gật đầu:"
         },
         {
           "type": "paragraph",
@@ -1571,39 +1699,43 @@
         },
         {
           "type": "paragraph",
+          "text": "Nha cuộn tờ lệnh lại:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Thời gian bắt đầu?"
         },
         {
           "type": "paragraph",
-          "text": "— Ngay khi bộ phận điều tra xác nhận phương án."
+          "text": "— Ngay khi bộ phận điều tra xác nhận phương án — đối phương đáp gọn."
         },
         {
           "type": "paragraph",
-          "text": "Ren dựa vào cạnh bàn."
+          "text": "Ren dựa nhẹ vào cạnh bàn gỗ, chỉnh lại dây đeo thanh kiếm dài sau lưng cho khỏi vướng vào giá kệ."
         },
         {
           "type": "paragraph",
-          "text": "— Cuối cùng cũng có người chia sẻ công việc."
+          "text": "— Cuối cùng cũng có người chia sẻ bớt việc."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi nhìn hắn."
+          "text": "Chỉ huy đơn vị hỗ trợ quay sang nhìn hắn qua hai khe mắt mặt nạ:"
         },
         {
           "type": "paragraph",
-          "text": "— Tiền bối không hỏi nhiệm vụ cụ thể à?"
+          "text": "— Hồ không hỏi nhiệm vụ cụ thể à?"
         },
         {
           "type": "paragraph",
-          "text": "— Nếu ta cần biết, đội trưởng sẽ nói. Nếu không cần biết, hỏi làm đéo gì?"
+          "text": "— Nếu tôi cần biết, đội trưởng sẽ nói — Ren đáp tỉnh bơ. — Còn không cần biết thì hỏi thêm chỉ tổ tốn nước bọt."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi khẽ gật đầu."
+          "text": "Người tóc bạc khẽ gật đầu."
         },
         {
           "type": "paragraph",
-          "text": "Đó là một trong số ít câu nói của Ren mà anh hoàn toàn đồng ý."
+          "text": "Đó là một trong số ít câu nói của Hồ mà anh hoàn toàn đồng ý."
         },
         {
           "type": "paragraph",
@@ -1627,7 +1759,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cũng không một thành viên nào trong đơn vị Kakashi được thông báo toàn bộ nội dung lời khai."
+          "text": "Cũng không một thành viên nào trong đơn vị tăng cường được thông báo toàn bộ nội dung lời khai."
         },
         {
           "type": "paragraph",
@@ -1647,7 +1779,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đọc xong nhiệm vụ."
+          "text": "Ren đọc xong nhiệm vụ, cài lại khóa giáp ngực màu xám bạc rồi khoác chiếc áo choàng trắng ngà có mũ ra ngoài. Hắn kiểm tra dây đeo thanh kiếm dài chéo sau lưng và thử độ trơn của thanh tantō giắt ngang hông."
         },
         {
           "type": "paragraph",
@@ -1655,23 +1787,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch hỏi:"
+          "text": "Thạch ngẩng lên từ túi y cụ, cau mày nhìn sang:"
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi biết gì mà thú vị?"
+          "text": "— Đội phó biết chuyện gì mà thấy thú vị?"
         },
         {
           "type": "paragraph",
-          "text": "— Không biết gì cả."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren đeo mặt nạ."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Chính vì thế mới thú vị."
+          "text": "— Không biết gì cả — Ren đeo chiếc mặt nạ cáo sứ trắng có vân đỏ lên mặt, kéo gọn mũ áo choàng. — Chính vì không biết gì nên mới thú vị."
         }
       ]
     },
@@ -1710,7 +1834,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đứng dưới mái hiên, dựa lưng vào một cây cột."
+          "text": "Ren đứng dưới mái hiên, dựa lưng vào một cây cột gỗ, vạt áo choàng trắng ngà che bớt chuôi kiếm dài sau lưng."
         },
         {
           "type": "paragraph",
@@ -1782,7 +1906,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren không rút vũ khí."
+          "text": "Ren khẽ đặt tay phải gần chuôi tantō bên hông, chưa vội rút vũ khí."
         },
         {
           "type": "paragraph",
@@ -1794,7 +1918,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Người mang mặt nạ đi đầu hỏi:"
+          "text": "Người mang mặt nạ đi đầu khẽ nghiêng đầu:"
         },
         {
           "type": "paragraph",
@@ -1802,7 +1926,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chờ xác nhận bổ sung."
+          "text": "— Chờ xác nhận bổ sung — Nha đáp gọn, ánh mắt sau mặt nạ không rời tay đối phương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ dẫn đầu hơi bước lên nửa bước, giọng trầm xuống:"
         },
         {
           "type": "paragraph",
@@ -1810,7 +1938,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vậy hãy yêu cầu cấp trên của ngươi liên lạc với chỉ huy phụ trách."
+          "text": "— Vậy hãy yêu cầu cấp trên của các anh liên lạc với chỉ huy phụ trách tại đây — Nha cắt ngang dứt khoát."
         },
         {
           "type": "paragraph",
@@ -1850,7 +1978,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi nhận nhầm rồi."
+          "text": "— Anh nhận nhầm người rồi."
         },
         {
           "type": "paragraph",
@@ -1858,7 +1986,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không! Chính là ngươi!"
+          "text": "— Không! Chính là anh ta!"
         },
         {
           "type": "paragraph",
@@ -1906,11 +2034,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vũ!"
+          "text": "— Vũ! — Nha quát ngắn."
         },
         {
           "type": "paragraph",
-          "text": "— Hai người tiến lên! Một người lùi lại!"
+          "text": "— Hai người tiến lên! Một người lùi lại! — Vũ báo cáo tức thì qua nhịp cảm nhận chakra."
         },
         {
           "type": "paragraph",
@@ -1926,7 +2054,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn rút đoản đao."
+          "text": "Hành lang gỗ quá hẹp để vung thanh kiếm dài sau lưng mà không vướng xà ngang hoặc phạm phải tù nhân, nên hắn rút phăng thanh tantō giắt ngang hông."
         },
         {
           "type": "paragraph",
@@ -1934,7 +2062,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đỡ được đòn đầu tiên, sau đó bị một cú thúc vào vai khiến hắn lùi lại."
+          "text": "Ren đỡ được đòn đầu tiên, sau đó bị một cú thúc mạnh vào vai phải khiến hắn lùi lại nửa bước. Cú chấn động ép ngược vào lồng ngực làm lá phổi phải vừa qua hai tuần điều dưỡng bỗng nhói lên khô khốc."
         },
         {
           "type": "paragraph",
@@ -1978,11 +2106,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren chửi thầm."
+          "text": "Ren chửi thầm trong đầu."
         },
         {
           "type": "paragraph",
-          "text": "*Địt mẹ. Chơi bẩn thế.*"
+          "text": "*Khốn kiếp. Giả giọng ngay trong bóng tối.*"
         },
         {
           "type": "paragraph",
@@ -2010,7 +2138,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren lập tức rời khỏi khu vực giao chiến theo phương án đã thống nhất từ trước."
+          "text": "Ren lập tức rời khỏi khu vực giao chiến theo phương án đã thống nhất từ trước. Khi dồn lực xoay hông né đòn, chân phải vừa mới phục hồi khẽ nhói buốt, buộc hắn phải điều chỉnh trọng tâm sang chân trái."
         },
         {
           "type": "paragraph",
@@ -2018,7 +2146,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một đòn Phong độn ngắn buộc hắn dừng lại."
+          "text": "Ren kết ấn một tay, phóng ra một luồng Phong độn ngắn buộc hắn phải dừng lại. Nhưng cái giá cho nhịp vận công đột ngột ấy là hơi thở trong lồng ngực bên phải rát buốt lên trông thấy, mồ hôi lạnh rịn ra sau gáy. Hắn ép nhịp thở chậm lại, biết rõ giới hạn thể lực của mình không cho phép kéo dài một trận đánh đơn độc trong đêm tối."
         },
         {
           "type": "paragraph",
@@ -2030,11 +2158,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thạch?"
+          "text": "— Thạch? — Ren gọi kiểm tra, giọng hơi khàn nhưng vẫn giữ bình tĩnh."
         },
         {
           "type": "paragraph",
-          "text": "— Mục tiêu an toàn!"
+          "text": "— Mục tiêu an toàn! — Thạch đáp gọn từ phòng trong."
         },
         {
           "type": "paragraph",
@@ -2082,7 +2210,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren phối hợp áp sát từ phía còn lại."
+          "text": "Ren nén cơn tức ở lá phổi phải, phối hợp áp sát từ phía còn lại."
         },
         {
           "type": "paragraph",
@@ -2102,11 +2230,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vũ?"
+          "text": "— Vũ? — Nha hỏi ngay."
         },
         {
           "type": "paragraph",
-          "text": "— Hắn đang rời khỏi công trình!"
+          "text": "— Hắn đang rời khỏi công trình! — Vũ xác nhận."
         },
         {
           "type": "paragraph",
@@ -2118,7 +2246,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đó là khu vực phụ trách của đơn vị bên ngoài."
+          "text": "Đó là khu vực phụ trách của đơn vị bên ngoài. Hơn nữa, với lá phổi đang căng tức và trụ chân phải vừa chớm mỏi, truy kích mù quáng vào đêm tối chỉ tự tạo sơ hở cho kẻ địch phản công."
         },
         {
           "type": "paragraph",
@@ -2146,11 +2274,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren ngồi xổm trước mặt hắn."
+          "text": "Ren ngồi xổm trước mặt hắn, hạ mũi tantō xuống ngang cổ đối phương."
         },
         {
           "type": "paragraph",
-          "text": "— Ồ. Mày có định giải thích không?"
+          "text": "— Ồ. Thế mày có định giải thích không?"
         },
         {
           "type": "paragraph",
@@ -2162,15 +2290,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren cũng cười."
+          "text": "Ren nhún vai sau lớp áo choàng:"
         },
         {
           "type": "paragraph",
-          "text": "— Thế thì tốt. Tao đỡ phải nghe mày nói."
+          "text": "— Thế thì tốt. Tao cũng đỡ phải nghe mày nói nhảm."
         },
         {
           "type": "paragraph",
-          "text": "Hắn nhìn xuống bàn tay phải của đối phương."
+          "text": "Ánh mắt hắn chợt quét xuống bàn tay phải của đối phương."
         },
         {
           "type": "paragraph",
@@ -2178,7 +2306,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch chưa kịp lên tiếng thì Ren đã giẫm mạnh lên bàn tay ấy."
+          "text": "Thạch chưa kịp lên tiếng thì Ren đã giẫm mạnh mũi giày lên bàn tay ấy."
         },
         {
           "type": "paragraph",
@@ -2186,15 +2314,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Người đàn ông gào lên."
+          "text": "Người đàn ông gào lên đau đớn."
         },
         {
           "type": "paragraph",
-          "text": "Ren vẫn giữ nguyên nụ cười."
+          "text": "Ren không hề dao động sau lớp mặt nạ cáo, giữ nguyên lực chân đè chặt cổ tay đối phương xuống sàn."
         },
         {
           "type": "paragraph",
-          "text": "— Bắt đầu kết ấn trước mặt tao? Mày coi thường tao hơi quá rồi đấy."
+          "text": "— Bắt đầu kết ấn ngay trước mặt tao? Mày coi thường tao hơi quá rồi đấy."
         },
         {
           "type": "paragraph",
@@ -2206,7 +2334,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Rõ."
+          "text": "— Rõ — cả hai đồng thanh đáp, tản ra làm việc."
         },
         {
           "type": "paragraph",
@@ -2218,23 +2346,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch nhìn bàn tay biến dạng của tù nhân, rồi nhìn Ren."
+          "text": "Thạch nhìn bàn tay biến dạng của tù nhân, rồi ngước nhìn Ren với vẻ mặt trầm xuống:"
         },
         {
           "type": "paragraph",
-          "text": "— Có cần mạnh tay đến mức này không?"
+          "text": "— Có cần mạnh tay đến mức này không, đội phó?"
         },
         {
           "type": "paragraph",
-          "text": "— Lần trước chúng ta để một thằng kích hoạt thuật thức bảo mật ngay trước mặt mình."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren đứng dậy."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Lần này thử mang một thằng sống về xem sao."
+          "text": "— Lần trước chúng ta để một tên kích hoạt thuật thức bảo mật ngay trước mặt mình — Ren đáp tỉnh khô, lau sơ bụi trên mũi giày rồi tra thanh tantō lại bao da ngang hông. — Lần này tôi muốn thử mang một cái miệng sống về xem sao."
         },
         {
           "type": "paragraph",
@@ -2261,43 +2381,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Trước mặt hắn là một thành viên Ám Bộ tóc bạc."
+          "text": "Trước mặt hắn là một thành viên Ám Bộ đeo mặt nạ sứ trắng, để lộ mái tóc bạc dựng ngược quen thuộc dưới lớp mũ áo choàng."
         },
         {
           "type": "paragraph",
-          "text": "— Hatake Kakashi."
+          "text": "Tên phản kích nheo mắt nhìn mái tóc bạc ấy rồi buột miệng:"
         },
         {
           "type": "paragraph",
-          "text": "Kakashi nhìn hắn."
+          "text": "— Con trai Nanh Trắng? Không ngờ bọn chúng lại điều cả Ninja sao chép tới giữ vòng ngoài."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi biết ta?"
+          "text": "Người đội trưởng Ám Bộ không xác nhận cũng chẳng phủ nhận."
         },
         {
           "type": "paragraph",
-          "text": "— Con trai Nanh Trắng. Ninja sao chép. Khó mà không biết."
+          "text": "Dưới lớp mặt nạ, đôi mắt vẫn lạnh lẽo bất động. Tên ninja quay đầu nhìn lại phía sau. Không thấy người truy kích, nhưng hắn biết điều đó không có nghĩa là đường rút đã an toàn."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi không đáp."
-        },
-        {
-          "type": "paragraph",
-          "text": "Tên ninja quay đầu nhìn lại."
-        },
-        {
-          "type": "paragraph",
-          "text": "Không thấy người truy kích."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hắn biết điều đó không có nghĩa là phía sau an toàn."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Đáng tiếc. Ta không có thời gian chơi với ngươi."
+          "text": "— Đáng tiếc. Ta không có thời gian chơi với ngươi — kẻ xâm nhập gằn giọng."
         },
         {
           "type": "paragraph",
@@ -2305,7 +2409,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Kakashi rút đoản đao."
+          "text": "Kakashi rút tantō ngang hông."
         },
         {
           "type": "paragraph",
@@ -2341,7 +2445,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một phân thân xuất hiện, lao về phía Kakashi."
+          "text": "Một phân thân xuất hiện, lao về phía người đội trưởng tóc bạc."
         },
         {
           "type": "paragraph",
@@ -2361,11 +2465,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Một người trong đơn vị Kakashi bị đẩy lùi."
+          "text": "Một người trong đơn vị hỗ trợ bị đẩy lùi."
         },
         {
           "type": "paragraph",
-          "text": "Người còn lại lập tức hỗ trợ."
+          "text": "Người còn lại lập tức bổ khuyết vào góc trống."
         },
         {
           "type": "paragraph",
@@ -2389,15 +2493,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn ngẩng đầu nhìn Kakashi."
+          "text": "Hắn ngẩng đầu nhìn chiếc mặt nạ trắng đối diện."
         },
         {
           "type": "paragraph",
-          "text": "— Ta cứ tưởng ngươi sẽ dùng Chidori."
+          "text": "— Ta cứ tưởng ngươi sẽ dùng Chidori — hắn khàn giọng nói."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi thu vũ khí."
+          "text": "Kakashi thu vũ khí vào bao, giọng qua mặt nạ phẳng lặng không chút gợn sóng:"
         },
         {
           "type": "paragraph",
@@ -2405,7 +2509,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đối phương sững lại."
+          "text": "Đối phương sững lại:"
         },
         {
           "type": "paragraph",
@@ -2413,11 +2517,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Phải."
+          "text": "— Phải — Kakashi đáp ngắn gọn."
         },
         {
           "type": "paragraph",
-          "text": "Tên ninja bật cười."
+          "text": "Tên ninja bật cười khẽ:"
         },
         {
           "type": "paragraph",
@@ -2429,15 +2533,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Một thành viên trong đội Kakashi đã phát hiện dấu hiệu chakra bất thường trên cơ thể hắn và lập tức yêu cầu hỗ trợ."
+          "text": "Một thành viên trong đội vừa phát hiện dấu hiệu chakra bất thường trên cơ thể hắn và lập tức báo động:"
         },
         {
           "type": "paragraph",
-          "text": "Kakashi nhìn những đường nét phong ấn vừa xuất hiện dưới lớp áo đối phương."
+          "text": "— Đội trưởng! Có ấn chú kích hoạt trên ngực hắn!"
         },
         {
           "type": "paragraph",
-          "text": "— Cần chuyên gia phong ấn."
+          "text": "Kakashi cúi xuống nhìn những đường nét phong ấn vừa hiện lên dưới lớp áo đối phương:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cần chuyên gia phong ấn. Giữ chặt tay hắn lại."
         },
         {
           "type": "paragraph",
@@ -2473,7 +2581,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Mất dấu. Có thể đã sử dụng thuật biến thân hoặc được hỗ trợ từ bên ngoài."
+          "text": "— Mất dấu, đội trưởng. Có thể đã sử dụng thuật biến thân hoặc được hỗ trợ từ bên ngoài."
         },
         {
           "type": "paragraph",
@@ -2485,7 +2593,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Rõ."
+          "text": "— Rõ — hai thuộc cấp cúi đầu nhận lệnh."
         },
         {
           "type": "paragraph",
@@ -2516,7 +2624,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Khi đội cảnh vệ đến nơi, khu vực giao chiến đã được phong tỏa."
+          "text": "Khi Cảnh Vệ Đội Konoha — lực lượng trị an nội đô do gia tộc Uchiha đảm nhiệm — đến nơi, khu vực giao chiến đã được phong tỏa."
         },
         {
           "type": "paragraph",
@@ -2540,7 +2648,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hoạt động đặc biệt theo lệnh trực tiếp của Hokage."
+          "text": "— Hoạt động đặc biệt theo lệnh trực tiếp của Hokage — Nha đáp, giọng trầm và giữ đúng quy chuẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fugaku nheo mắt lại một chút:"
         },
         {
           "type": "paragraph",
@@ -2548,7 +2660,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Nha trả lời gọn:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Chưa ghi nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tộc trưởng Uchiha hỏi tiếp, ánh mắt quét qua những vết nứt trên nền gạch:"
         },
         {
           "type": "paragraph",
@@ -2580,7 +2700,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đây là khu vực thuộc trách nhiệm của chúng tôi. Các ngươi không thể cứ thế..."
+          "text": "— Đây là khu vực thuộc trách nhiệm của chúng tôi. Các anh không thể cứ thế..."
         },
         {
           "type": "paragraph",
@@ -2592,7 +2712,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đưa ta xem văn bản xác nhận."
+          "text": "— Đưa ta xem văn bản xác nhận — Fugaku nói thẳng với Nha."
         },
         {
           "type": "paragraph",
@@ -2604,11 +2724,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ta cần biết liệu có nguy cơ đối với dân cư xung quanh hay không."
+          "text": "— Ta cần biết liệu có nguy cơ đối với dân cư xung quanh hay không — ông nói, giọng nghiêm lại."
         },
         {
           "type": "paragraph",
-          "text": "— Có khả năng một đối tượng đã rời khỏi khu vực. Chúng tôi sẽ chuyển thông tin nhận dạng sau khi xác minh."
+          "text": "— Có khả năng một đối tượng đã rời khỏi khu vực — Nha đáp. — Chúng tôi sẽ chuyển thông tin nhận dạng sau khi xác minh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fugaku gật nhẹ đầu:"
         },
         {
           "type": "paragraph",
@@ -2616,7 +2740,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Fugaku quay sang thuộc cấp."
+          "text": "Ông quay sang thuộc cấp."
         },
         {
           "type": "paragraph",
@@ -2624,7 +2748,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vâng."
+          "text": "— Vâng — các thành viên cảnh vệ đồng loạt đáp."
         },
         {
           "type": "paragraph",
@@ -2664,7 +2788,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Phụ thân."
+          "text": "— Phụ thân — Itachi cúi đầu chào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fugaku dừng bước trước cổng trụ sở:"
         },
         {
           "type": "paragraph",
@@ -2672,7 +2800,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Mẫu thân bảo con đến xem người có về ăn tối không."
+          "text": "— Mẫu thân bảo con đến xem người có về ăn tối không — cậu bé đáp lễ phép."
         },
         {
           "type": "paragraph",
@@ -2696,7 +2824,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Công việc của Hokage đại nhân."
+          "text": "— Công việc của Hokage đại nhân — Fugaku đáp ngắn gọn."
         },
         {
           "type": "paragraph",
@@ -2775,7 +2903,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tên?"
+          "text": "— Tên? — Ibiki hỏi, giọng đều đều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tù nhân ngẩng cằm lên:"
         },
         {
           "type": "paragraph",
@@ -2783,7 +2915,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Trưởng ban Thẩm vấn lặp lại, không hề nâng cao giọng:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Tên?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông đáp cứng:"
         },
         {
           "type": "paragraph",
@@ -2819,11 +2959,19 @@
         },
         {
           "type": "paragraph",
+          "text": "Ibiki hơi nheo mắt:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Ai ban hành mệnh lệnh?"
         },
         {
           "type": "paragraph",
-          "text": "— Cấp trên trực tiếp."
+          "text": "— Cấp trên trực tiếp — tù nhân đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki đặt khuỷu tay lên mặt bàn:"
         },
         {
           "type": "paragraph",
@@ -2903,7 +3051,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Người phụ trách mở bản đối chiếu nhân sự:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Một người từng phục vụ tại đơn vị trinh sát phía bắc, hồ sơ công khai hiện ghi nhận đã chuyển sang nhiệm vụ dài hạn. Người còn lại chưa xác định được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen khẽ cau mày:"
         },
         {
           "type": "paragraph",
@@ -2911,7 +3067,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chưa đủ chứng cứ."
+          "text": "— Chưa đủ chứng cứ — nhân viên xác minh đáp."
         },
         {
           "type": "paragraph",
@@ -2931,7 +3087,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Giữ riêng hai tù nhân. Không cho bất kỳ đơn vị nào tiếp nhận nếu không có sự cho phép trực tiếp của ta."
+          "text": "— Giữ riêng hai tù nhân — Hiruzen mở mắt ra lệnh. — Không cho bất kỳ đơn vị nào tiếp nhận nếu không có sự cho phép trực tiếp của ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách cúi đầu:"
         },
         {
           "type": "paragraph",
@@ -2939,15 +3099,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Đệ Tam xoay người nhìn về phía cửa sổ tối:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Triệu tập Inoichi và Shikaku."
         },
         {
           "type": "paragraph",
-          "text": "— Vâng."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người phụ trách rời đi."
+          "text": "— Vâng — người phụ trách nhận lệnh rồi lập tức lui ra."
         },
         {
           "type": "paragraph",
@@ -3002,7 +3162,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vậy cái thằng ta vừa giẫm gãy tay có khả năng là người của mình?"
+          "text": "— Vậy kẻ tôi vừa giẫm gãy tay có khả năng là người của mình?"
         },
         {
           "type": "paragraph",
@@ -3018,27 +3178,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren ngả đầu ra sau."
+          "text": "Ren ngả đầu ra sau lưng ghế, xoa nhẹ bên sườn phải để làm dịu cảm giác căng tức còn sót lại từ lá phổi."
         },
         {
           "type": "paragraph",
-          "text": "— Lần tới trước khi đánh nhau, chắc chúng ta nên ngồi thành vòng tròn, mỗi thằng tự giới thiệu tên, tuổi, sở thích và nơi công tác."
+          "text": "— Lần tới trước khi giao chiến, có khi hai bên nên ngồi lại trao đổi thẻ nhận dạng trước cho đỡ phiền."
         },
         {
           "type": "paragraph",
-          "text": "Vũ lạnh nhạt nói:"
+          "text": "Vũ lạnh nhạt lên tiếng:"
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi nghĩ còn đùa được à?"
+          "text": "— Đội phó nghĩ giờ còn đùa được à?"
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn cô."
+          "text": "Ren nhìn cô, giọng lắng xuống vài phần:"
         },
         {
           "type": "paragraph",
-          "text": "— Không đùa thì mày muốn tao khóc à?"
+          "text": "— Tôi đâu có đùa. Không nói cho nhẹ đầu thì ngồi nhìn tờ báo cáo chắc nó tự đổi chữ à, Vũ?"
         },
         {
           "type": "paragraph",
@@ -3054,35 +3214,39 @@
         },
         {
           "type": "paragraph",
-          "text": "— Quyết định ngăn đối phương kết ấn của ngươi phù hợp với tình huống. Việc hắn có phải ninja Konoha hay không sẽ do bộ phận điều tra xác minh."
+          "text": "— Quyết định ngăn đối phương kết ấn của cậu phù hợp với tình huống — Nha nhận xét. — Việc hắn có phải ninja Konoha hay không sẽ do bộ phận điều tra xác minh."
         },
         {
           "type": "paragraph",
-          "text": "Ren gật đầu."
+          "text": "Ren gật đầu:"
         },
         {
           "type": "paragraph",
-          "text": "— Ta không hối hận về việc đó."
+          "text": "— Tôi không hối hận về việc đó."
         },
         {
           "type": "paragraph",
-          "text": "— Ta biết."
+          "text": "Nha khép tờ báo cáo lại:"
         },
         {
           "type": "paragraph",
-          "text": "— Nếu hắn thật sự là người của mình, sau này gặp lại ta sẽ mời hắn uống rượu."
+          "text": "— Tôi biết."
         },
         {
           "type": "paragraph",
-          "text": "Thạch ngẩng lên."
+          "text": "— Nếu hắn thật sự là người của mình, sau này gặp lại tôi sẽ mời hắn một chầu rượu — Ren nói thêm, nửa thật nửa đùa."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi làm gãy tay người ta rồi mời uống rượu?"
+          "text": "Thạch ngẩng lên từ túi thuốc:"
         },
         {
           "type": "paragraph",
-          "text": "— Chứ chẳng lẽ đưa tay mình cho hắn giẫm lại?"
+          "text": "— Anh làm gãy tay người ta rồi mời uống rượu thật à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chẳng lẽ đưa tay mình cho hắn giẫm lại? — Ren nhún vai."
         },
         {
           "type": "paragraph",
@@ -3094,7 +3258,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một lúc sau, Kakashi bước vào."
+          "text": "Một lúc sau, chỉ huy đơn vị hỗ trợ bước vào, trên mặt vẫn giữ nguyên chiếc mặt nạ sứ trắng đúng quy định tác chiến liên đội."
         },
         {
           "type": "paragraph",
@@ -3114,23 +3278,27 @@
         },
         {
           "type": "paragraph",
-          "text": "— Được huấn luyện bài bản. Người chúng tôi bắt giữ có kinh nghiệm đối phó với các đơn vị đặc nhiệm."
+          "text": "— Được huấn luyện bài bản. Người chúng tôi bắt giữ có kinh nghiệm đối phó với các đơn vị đặc nhiệm — vị đội trưởng tóc bạc đáp gọn."
         },
         {
           "type": "paragraph",
-          "text": "Ren hỏi:"
+          "text": "Ren nghiêng người tới trước:"
         },
         {
           "type": "paragraph",
-          "text": "— Theo ngươi, nếu không có đơn vị hỗ trợ thì đội ta có khả năng thắng không?"
+          "text": "— Theo cậu, nếu không có đơn vị hỗ trợ thì đội chúng tôi có khả năng giải quyết gọn không?"
         },
         {
           "type": "paragraph",
-          "text": "Kakashi suy nghĩ."
+          "text": "Người tóc bạc suy nghĩ trong hai giây rồi gật đầu:"
         },
         {
           "type": "paragraph",
           "text": "— Có."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chống cằm:"
         },
         {
           "type": "paragraph",
@@ -3138,43 +3306,47 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không thể đánh giá chính xác."
+          "text": "— Không thể đánh giá chính xác — đối phương đáp bình thản."
         },
         {
           "type": "paragraph",
-          "text": "— Thế mà ta cứ tưởng ngươi sẽ nói một mình ngươi cân hết cả ba."
+          "text": "Ren tặc lưỡi:"
         },
         {
           "type": "paragraph",
-          "text": "Kakashi nhìn hắn."
+          "text": "— Thế mà tôi cứ tưởng cậu sẽ nói một mình cậu cũng cân hết cả ba."
         },
         {
           "type": "paragraph",
-          "text": "— Tiền bối đọc ít truyện kiếm hiệp lại đi."
+          "text": "Đôi mắt sau lớp mặt nạ sứ khẽ liếc sang hắn:"
         },
         {
           "type": "paragraph",
-          "text": "Ren bật cười."
+          "text": "— Hồ đọc ít truyện kiếm hiệp lại đi."
         },
         {
           "type": "paragraph",
-          "text": "— Mẹ kiếp. Ai dạy ngươi nói chuyện kiểu đó thế?"
+          "text": "Ren bật cười khẽ:"
         },
         {
           "type": "paragraph",
-          "text": "— Tiền bối."
+          "text": "— Trời ạ. Ai dạy cậu kiểu đối đáp đó thế?"
         },
         {
           "type": "paragraph",
-          "text": "Lần này, ngay cả Nha cũng phải quay mặt đi."
+          "text": "— Học từ cậu thôi, Hồ — người tóc bạc đáp tỉnh bơ."
         },
         {
           "type": "paragraph",
-          "text": "Sau khi cuộc họp kết thúc, Kakashi và Ren cùng rời khỏi cơ sở."
+          "text": "Lần này, ngay cả Nha cũng phải quay mặt sang chỗ khác."
         },
         {
           "type": "paragraph",
-          "text": "Hai người đi trên mái nhà, không ai vội về."
+          "text": "Sau khi cuộc họp kết thúc, Ren và Kakashi cùng rời khỏi cơ sở bảo mật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi đã ra khỏi khu vực giới nghiêm, hai người tháo mặt nạ cất vào thắt lưng rồi thong thả đi dọc theo dãy mái ngói vắng người, không ai vội về nhà."
         },
         {
           "type": "paragraph",
@@ -3182,11 +3354,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tiền bối từng nhận được mệnh lệnh sai chưa?"
+          "text": "— Cậu từng nhận được mệnh lệnh sai chưa?"
         },
         {
           "type": "paragraph",
-          "text": "Ren suy nghĩ."
+          "text": "Ren suy nghĩ một lát rồi gật đầu:"
         },
         {
           "type": "paragraph",
@@ -3194,23 +3366,31 @@
         },
         {
           "type": "paragraph",
+          "text": "Kakashi khẽ nghiêng mặt sang:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Từ Hokage?"
         },
         {
           "type": "paragraph",
-          "text": "— Từ người có quyền chỉ huy ta lúc đó."
+          "text": "— Từ người có quyền chỉ huy tôi lúc đó — Ren đáp."
         },
         {
           "type": "paragraph",
-          "text": "— Tiền bối đã làm gì?"
+          "text": "Kakashi im lặng nửa nhịp rồi hỏi tiếp:"
         },
         {
           "type": "paragraph",
-          "text": "— Chấp hành."
+          "text": "— Vậy cậu đã làm gì?"
         },
         {
           "type": "paragraph",
-          "text": "Kakashi quay sang."
+          "text": "— Chấp hành — Ren nói gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi quay sang nhìn thẳng vào hắn:"
         },
         {
           "type": "paragraph",
@@ -3226,11 +3406,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tiền bối biết mệnh lệnh đó sai?"
+          "text": "Kakashi nheo mắt lại:"
         },
         {
           "type": "paragraph",
-          "text": "— Lúc nhận thì không biết."
+          "text": "— Khi ấy cậu biết mệnh lệnh đó sai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lúc nhận thì không biết — Ren lắc đầu."
         },
         {
           "type": "paragraph",
@@ -3238,7 +3422,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Sau này nghĩ lại, ta tìm được cả đống dấu hiệu đáng nghi. Nhưng lúc ấy chẳng ai trong chúng ta nhận ra."
+          "text": "— Sau này nghĩ lại, tôi tìm được cả đống dấu hiệu đáng nghi. Nhưng lúc ấy chẳng ai trong chúng tôi nhận ra."
         },
         {
           "type": "paragraph",
@@ -3266,23 +3450,23 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vâng?"
+          "text": "— Gì thế? — Kakashi quay sang."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi có thể nghi ngờ mệnh lệnh. Có thể yêu cầu xác nhận. Có thể đề xuất phương án khác."
+          "text": "Ren nhìn anh, giọng điềm tĩnh hơn hẳn thường ngày:"
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn anh."
+          "text": "— Cậu có thể nghi ngờ mệnh lệnh. Có thể yêu cầu xác nhận. Có thể đề xuất phương án khác. Nhưng đừng nghĩ bản thân sẽ luôn đủ sáng suốt để biết đâu là quyết định đúng. Tôi từng nghĩ thế rồi."
         },
         {
           "type": "paragraph",
-          "text": "— Nhưng đừng nghĩ bản thân sẽ luôn đủ thông minh để biết đâu là quyết định đúng. Ta từng nghĩ thế rồi."
+          "text": "Kakashi im lặng lắng nghe tiếng gió đêm lùa qua mái ngói, không ngắt lời."
         },
         {
           "type": "paragraph",
-          "text": "— ..."
+          "text": "Ren khẽ nhún vai:"
         },
         {
           "type": "paragraph",
@@ -3290,7 +3474,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Kakashi im lặng."
+          "text": "Kakashi không đáp thêm gì nữa."
         },
         {
           "type": "paragraph",
@@ -3298,7 +3482,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren vươn vai."
+          "text": "Ren vươn vai, khẽ nắn bóp bắp chân phải hơi mỏi rồi quay sang hỏi:"
         },
         {
           "type": "paragraph",
@@ -3306,23 +3490,23 @@
         },
         {
           "type": "paragraph",
+          "text": "Kakashi nhét hai tay vào túi áo:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Tôi còn công việc."
         },
         {
           "type": "paragraph",
-          "text": "— Thế thôi. Ta cũng chẳng định trả tiền cho ngươi."
+          "text": "— Thế thôi. Tôi cũng chẳng định bao cậu — Ren đáp, rồi nhảy xuống con đường tối phía dưới."
         },
         {
           "type": "paragraph",
-          "text": "Hắn nhảy xuống con đường phía dưới."
+          "text": "Kakashi đứng lại trên mái ngói thêm một lát."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi đứng lại một lúc."
-        },
-        {
-          "type": "paragraph",
-          "text": "Rồi biến mất theo hướng khác."
+          "text": "Rồi anh cũng biến mất theo hướng khác."
         }
       ]
     },
@@ -3365,7 +3549,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi nghĩ hắn vô tội không?"
+          "text": "— Anh nghĩ hắn vô tội không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khoanh tay dựa tường:"
         },
         {
           "type": "paragraph",
@@ -3373,15 +3561,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ta hỏi hắn có phản bội không."
+          "text": "Thạch lắc đầu:"
         },
         {
           "type": "paragraph",
-          "text": "— Không biết."
+          "text": "— Ý tôi là hắn có phản bội làng không?"
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn hai đứa trẻ."
+          "text": "— Không biết — Ren đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhìn hai đứa trẻ."
         },
         {
           "type": "paragraph",
@@ -3469,11 +3661,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Inoichi ngẩng lên từ xấp biên bản:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Nói đi."
         },
         {
           "type": "paragraph",
-          "text": "— Trong số những hồ sơ hắn đã sao chép, có tổng cộng hai mươi ba hồ sơ nhân sự."
+          "text": "— Trong số những hồ sơ hắn đã sao chép, có tổng cộng hai mươi ba hồ sơ nhân sự — nhân viên báo cáo đưa xấp tài liệu tới trước mặt ông."
         },
         {
           "type": "paragraph",
@@ -3572,7 +3768,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ren ngồi tại quán Ichiraku, trước mặt là một bát mì nóng."
+          "text": "Ren ngồi tại quán Ichiraku trong bộ thường phục dân sự, trước mặt là một bát mì nóng."
         },
         {
           "type": "paragraph",
@@ -3580,7 +3776,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Naruto nhìn hắn."
+          "text": "Naruto nhìn hắn, mắt sáng lên:"
         },
         {
           "type": "paragraph",
@@ -3588,23 +3784,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đặt đũa xuống."
+          "text": "Ren đặt đũa xuống, khẽ thở dài rồi đưa ngón trỏ lên miệng ra hiệu nhỏ tiếng:"
         },
         {
           "type": "paragraph",
-          "text": "— Đệt."
+          "text": "— Nói khẽ thôi nhóc. Quán còn có khách đấy."
         },
         {
           "type": "paragraph",
-          "text": "Teuchi nhìn sang."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ren, đừng chửi thề trước mặt trẻ con."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Xin lỗi ông chủ."
+          "text": "Teuchi quay lại mỉm cười chào khách quen, không hỏi han gì về công việc của Ren. Trong quán lúc này còn hai người dân buôn đang ngồi góc quầy, và ở khoảng mái nhà chéo bên kia phố, Ren thoáng cảm nhận được một dao động chakra rất khẽ thuộc phiên trực cảnh giới của làng. Hắn giữ nguyên vẻ mặt bình thản, tuyệt đối không liếc mắt lên mái nhà hay để lộ bất kỳ phản xạ nghề nghiệp nào trước mặt đứa trẻ."
         },
         {
           "type": "paragraph",
@@ -3612,15 +3800,23 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chân chú khỏi rồi à?"
+          "text": "— Chân chú khỏi rồi à? — thằng bé hỏi oang oang."
         },
         {
           "type": "paragraph",
-          "text": "— Ừ."
+          "text": "Ren kéo lại chiếc bát của mình, đáp ngắn gọn:"
         },
         {
           "type": "paragraph",
-          "text": "— Chú sửa được ống nước chưa?"
+          "text": "— Ừ, đi lại bình thường rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto chống cằm lên quầy gỗ tò mò:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế chú sửa được ống nước chưa?"
         },
         {
           "type": "paragraph",
@@ -3628,11 +3824,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Nó vẫn nhớ câu nói dối ngu ngốc từ lần gặp trước."
+          "text": "Nó vẫn nhớ câu chuyện bịa đặt vụng về từ lần gặp trước."
         },
         {
           "type": "paragraph",
-          "text": "— Chưa. Ống nước ở làng này khó sửa lắm."
+          "text": "— Chưa. Đường ống ở khu này rắc rối lắm, đụng đâu cũng vướng — Ren giữ nguyên vỏ bọc thợ sửa ống nước."
         },
         {
           "type": "paragraph",
@@ -3640,19 +3836,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren quay sang Teuchi."
+          "text": "Ren quay sang Teuchi, giọng tỉnh bơ:"
         },
         {
           "type": "paragraph",
-          "text": "— Ông chủ, có món mì nào ăn vào làm trẻ con câm miệng không?"
+          "text": "— Ông chủ, có món mì nào ăn vào làm trẻ con bớt nói nhiều không?"
         },
         {
           "type": "paragraph",
-          "text": "— Không có."
+          "text": "Teuchi bật cười lắc đầu:"
         },
         {
           "type": "paragraph",
-          "text": "— Tiếc thật."
+          "text": "— Không có đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiếc thật — Ren chép miệng."
         },
         {
           "type": "paragraph",
@@ -3668,11 +3868,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren không hỏi Naruto về cuộc sống ở học viện, không đề cập đến cha mẹ nó, cũng chẳng có ý định truyền dạy nhẫn thuật cho một đứa trẻ mới gặp vài lần."
+          "text": "Ren không hỏi Naruto về cuộc sống ở học viện, không đề cập đến cha mẹ nó, cũng không nói bất kỳ điều gì dính dáng tới ninja hay nhiệm vụ bí mật ở nơi công cộng. Hắn chỉ muốn ăn hết bữa tối yên tĩnh như một người dân bình thường trước khi ca trực tiếp theo bắt đầu."
         },
         {
           "type": "paragraph",
-          "text": "Hắn chỉ muốn ăn hết bữa tối trước khi có người gọi đi làm nhiệm vụ."
+          "text": "Naruto vừa húp xong một đũa mì lớn liền ngẩng phắt đầu lên:"
         },
         {
           "type": "paragraph",
@@ -3680,7 +3880,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Ren vừa thổi bát mì vừa hỏi:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Gì nữa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thằng bé vỗ ngực tuyên bố:"
         },
         {
           "type": "paragraph",
@@ -3688,11 +3896,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ừ. Thế thì nhớ tăng lương cho ninja."
+          "text": "— Ừ. Thế thì nhớ giảm thuế cho mấy người thợ sửa ống nước bọn chú — Ren nói tỉnh khô."
         },
         {
           "type": "paragraph",
-          "text": "— Cháu sẽ tăng gấp mười lần!"
+          "text": "Naruto gật đầu cái rụp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu sẽ miễn thuế luôn cho chú!"
         },
         {
           "type": "paragraph",
@@ -3756,7 +3968,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Thành viên Ám Bộ đang chờ bên cạnh cúi đầu."
+          "text": "Thành viên Ám Bộ đang chờ bên cạnh cúi đầu:"
         },
         {
           "type": "paragraph",
@@ -3764,11 +3976,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Hiruzen đóng dấu xác nhận lên góc tờ giấy rồi dặn thêm:"
+        },
+        {
+          "type": "paragraph",
           "text": "— Không điều động họ đến cùng một địa điểm."
         },
         {
           "type": "paragraph",
-          "text": "— Rõ."
+          "text": "— Rõ — người mật vụ nhận lệnh rồi biến mất."
         },
         {
           "type": "paragraph",
@@ -3800,15 +4016,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn không biết rằng từ sáng hôm ấy, bộ phận phản gián đã bổ sung tên mình vào một danh sách cần bảo vệ đặc biệt."
+          "text": "Hắn không biết rằng từ sáng hôm ấy, Bộ phận Phản gián đã bổ sung tên mình vào một danh sách cần bảo vệ đặc biệt."
         },
         {
           "type": "paragraph",
           "text": "Càng không biết có những người bên ngoài Konoha đã đọc hồ sơ của hắn trước cả khi nhiệm vụ tại trạm liên lạc số mười bảy bắt đầu."
-        },
-        {
-          "type": "paragraph",
-          "text": "HỎA ẢNH: NHỮNG KẺ KHÔNG CÓ TÊN"
         }
       ]
     }

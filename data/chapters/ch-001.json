@@ -5,7 +5,7 @@
   "title": "Người chết không cần tên",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 7871,
+  "wordCount": 9966,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -39,11 +39,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Bạch Hạc không về?"
+          "text": "— Bạch Hạc không về? — ông ta hỏi, giọng đều đều như đang kiểm kê một lô kunai hỏng."
         },
         {
           "type": "paragraph",
-          "text": "— Không về."
+          "text": "— Không về, — người đại diện tiểu đội vừa trở về đáp ngắn gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách quân nhu lật sang trang tiếp theo, ngòi bút khựng lại trên ô ghi chú."
         },
         {
           "type": "paragraph",
@@ -51,19 +55,23 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đã xử lý."
+          "text": "— Đã xử lý tại hiện trường."
         },
         {
           "type": "paragraph",
-          "text": "— Khả năng thông tin bị tiết lộ?"
+          "text": "Một khoảng lặng trôi qua giữa tiếng mưa rì rầm vọng từ ống thông gió."
         },
         {
           "type": "paragraph",
-          "text": "— Không thể xác nhận hoàn toàn. Đội trưởng đã gửi báo cáo riêng."
+          "text": "— Khả năng thông tin bị tiết lộ? — ông ta hỏi tiếp, không ngẩng đầu."
         },
         {
           "type": "paragraph",
-          "text": "Người phụ trách quân nhu gật đầu, cất chiếc mặt nạ vào trong một chiếc hộp."
+          "text": "— Không thể xác nhận hoàn toàn. Đội trưởng đã gửi báo cáo riêng lên cấp trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách quân nhu gật đầu, cất chiếc mặt nạ vào trong một chiếc hộp gỗ rồi đóng nắp lại."
         },
         {
           "type": "paragraph",
@@ -75,7 +83,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một người đàn ông ngồi ở cuối bàn đang ăn nốt chiếc bánh đậu đỏ. Hắn khoảng hai mươi tám tuổi, tóc đen cắt ngắn, trên cổ tay trái có một vết sẹo kéo dài vào bên trong tay áo."
+          "text": "Một người đàn ông ngồi ở cuối bàn đang ăn nốt chiếc bánh đậu đỏ. Hắn khoảng hai mươi tám tuổi, tóc đen cắt ngắn hơi dựng, gương mặt góc cạnh có một vết sẹo mờ vắt qua bên má gần thái dương, trên cổ tay trái còn hằn một vết sẹo cũ kéo dài vào bên trong tay áo."
         },
         {
           "type": "paragraph",
@@ -95,7 +103,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Chức vụ hiện tại: đội phó một tiểu đội tác chiến trực thuộc Hokage."
+          "text": "Chức vụ hiện tại: đội phó một tiểu đội thuộc **Phân bộ Tác chiến đặc biệt** của Ám Bộ Konoha — nhánh lực lượng phản ứng nhanh chuyên đảm nhiệm đột kích, bảo vệ mục tiêu trọng yếu và tác chiến bí mật ngoài biên giới, vận hành theo chuỗi chỉ huy trực tiếp từ Hokage qua Tổng chỉ huy toàn Ám Bộ và Chỉ huy Phân bộ xuống từng tiểu đội bốn người."
         },
         {
           "type": "paragraph",
@@ -103,23 +111,31 @@
         },
         {
           "type": "paragraph",
+          "text": "Trên ghế bên cạnh hắn đặt chiếc mặt nạ cáo bằng sứ trắng có vân đỏ cùng chiếc áo choàng trắng ngà có mũ dùng cho những chuyến di chuyển dài ngày. Ren mặc bộ đồ đen không tay cổ lọ ôm sát bên dưới lớp giáp ngực Ám Bộ màu xám bạc, bắp tay phải xăm ký hiệu Ám Bộ được quấn hờ bằng một dải băng vải trắng, giáp cẳng tay xám đen, quần đen ống rộng có túi đùi, băng cổ chân và dép shinobi đen. Sau lưng hắn đeo chéo một thanh kiếm dài, còn ngang hông gài gọn thanh tantō ngắn dùng cho cận chiến."
+        },
+        {
+          "type": "paragraph",
           "text": "Ren nhìn chiếc hộp vừa được đóng lại."
         },
         {
           "type": "paragraph",
-          "text": "— Đáng tiếc thật."
+          "text": "— Đáng tiếc thật, — hắn khẽ nói."
         },
         {
           "type": "paragraph",
-          "text": "Người bên cạnh quay đầu."
+          "text": "Người ngồi bên cạnh quay đầu lại."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi thân với Bạch Hạc à?"
+          "text": "— Cậu thân với Bạch Hạc à?"
         },
         {
           "type": "paragraph",
-          "text": "— Không. Hắn còn nợ ta tám trăm ryō."
+          "text": "— Không, — Ren nhún vai, phủi vài mảnh vụn đậu đỏ trên ngón tay. — Hắn còn nợ tôi tám trăm ryō."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đồng nghiệp kia khựng lại nửa giây, ánh mắt sau lớp mặt nạ lướt sang đầy cạn lời."
         },
         {
           "type": "paragraph",
@@ -127,11 +143,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Người chết đúng là biết cách quỵt nợ."
+          "text": "— Người chết đúng là biết cách quỵt nợ, — Ren kết luận thản nhiên."
         },
         {
           "type": "paragraph",
-          "text": "Ren cười, phủi vụn bánh trên đầu gối rồi đứng dậy."
+          "text": "Hắn cười nhẹ, phủi vụn bánh trên đầu gối rồi đứng dậy."
         },
         {
           "type": "paragraph",
@@ -151,7 +167,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Chỉ có bàn tay vô thức siết chặt chiếc mặt nạ hình cáo."
+          "text": "Chỉ có bàn tay vô thức siết chặt chiếc mặt nạ cáo sứ trắng."
         }
       ]
     },
@@ -166,15 +182,23 @@
         },
         {
           "type": "paragraph",
+          "text": "Theo cơ cấu tiểu đội tiêu chuẩn của Phân bộ Tác chiến đặc biệt, bốn người trong một đội được bố trí theo các vai trò chuyên biệt để bù đắp cho nhau trên chiến trường:"
+        },
+        {
+          "type": "paragraph",
           "text": "Đội trưởng, mật danh Nha, ba mươi tư tuổi, chuyên về Thổ độn và chỉ huy tác chiến."
         },
         {
           "type": "paragraph",
-          "text": "Vũ, nữ ninja hai mươi sáu tuổi, phụ trách cảm nhận và tình báo."
+          "text": "Đội phó, mật danh Hồ — tức Ren — phụ trách trinh sát tiền tiêu, cận chiến bằng tantō hoặc kiếm thuật kết hợp Phong độn và Thổ độn cơ bản."
         },
         {
           "type": "paragraph",
-          "text": "Thạch, hai mươi tư tuổi, y liệu ninja kiêm hỗ trợ phong ấn."
+          "text": "Vũ, nữ ninja hai mươi sáu tuổi, phụ trách cảm nhận chakra, ảo thuật hỗ trợ và phân tích tình báo chiến trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch, hai mươi tư tuổi, y liệu ninja kiêm hỗ trợ phong ấn và giải ấn."
         },
         {
           "type": "paragraph",
@@ -186,7 +210,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cái giá phải trả là hai ngón tay của Nha, một bên phổi của Ren bị tổn thương và ba tháng nằm viện của Thạch."
+          "text": "Cái giá phải trả là một vết chém xé rách gân lòng bàn tay trái của Nha để lại vết sẹo sâu đến tận bây giờ, lá phổi phải của Ren bị tổn thương mạn tính và ba tháng nằm viện của Thạch."
         },
         {
           "type": "paragraph",
@@ -194,7 +218,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha trải bản đồ lên bàn."
+          "text": "Nha trải bản đồ lên bàn, dùng đầu ngón tay chỉ vào một điểm đánh dấu đỏ."
         },
         {
           "type": "paragraph",
@@ -202,7 +226,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren kéo ghế ngồi xuống."
+          "text": "Ren kéo ghế ngồi xuống, liếc qua ký hiệu địa hình."
         },
         {
           "type": "paragraph",
@@ -210,7 +234,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chưa tìm thấy."
+          "text": "— Chưa tìm thấy, — Nha đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nheo mắt lại một chút."
         },
         {
           "type": "paragraph",
@@ -222,27 +250,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ nhíu mày."
+          "text": "Vũ nhíu mày, hai ngón tay khẽ chạm lên mép bản đồ."
         },
         {
           "type": "paragraph",
-          "text": "— Cả ba cùng biến mất mà không có giao chiến?"
+          "text": "— Cả ba cùng biến mất mà không có dấu hiệu giao chiến sao, đội trưởng?"
         },
         {
           "type": "paragraph",
-          "text": "— Đúng."
+          "text": "— Đúng, — Nha trả lời rồi lấy ra một cuộn giấy khác đặt chồng lên bản đồ. — Vấn đề không nằm ở trạm liên lạc. Hai tuần trước, trạm này tiếp nhận một phần tài liệu về mạng lưới phòng thủ phía đông Konoha. Trong đó có lịch thay đổi nhân sự và các tuyến vận chuyển quân nhu."
         },
         {
           "type": "paragraph",
-          "text": "Nha lấy ra một cuộn giấy khác."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Vấn đề không nằm ở trạm liên lạc. Hai tuần trước, trạm này tiếp nhận một phần tài liệu về mạng lưới phòng thủ phía đông Konoha. Trong đó có lịch thay đổi nhân sự và các tuyến vận chuyển quân nhu."
-        },
-        {
-          "type": "paragraph",
-          "text": "Thạch ngẩng đầu."
+          "text": "Thạch ngẩng đầu, giọng điềm tĩnh nhưng hơi trầm xuống."
         },
         {
           "type": "paragraph",
@@ -250,11 +270,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Một phần."
+          "text": "— Một phần, — Nha xác nhận."
         },
         {
           "type": "paragraph",
-          "text": "Ren chống cằm."
+          "text": "Ren chống cằm lên mu bàn tay, nhìn thẳng vào tập hồ sơ."
         },
         {
           "type": "paragraph",
@@ -262,7 +282,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cánh cửa phòng họp mở ra."
+          "text": "Cánh cửa phòng họp mở ra trước khi Nha kịp trả lời."
         },
         {
           "type": "paragraph",
@@ -270,7 +290,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Bốn thành viên đồng loạt đứng dậy."
+          "text": "Bốn thành viên đồng loạt đứng dậy cúi chào."
         },
         {
           "type": "paragraph",
@@ -278,11 +298,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hiruzen ra hiệu cho họ ngồi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ông đặt tẩu thuốc xuống bàn, nhìn bản đồ trong vài giây."
+          "text": "Hiruzen ra hiệu cho họ ngồi xuống. Ông đặt tẩu thuốc lên góc bàn, nhìn tấm bản đồ trong vài giây rồi mới cất tiếng:"
         },
         {
           "type": "paragraph",
@@ -290,7 +306,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Quyền hạn giao chiến? — Nha hỏi."
+          "text": "— Quyền hạn giao chiến thì sao, thưa ngài? — Nha hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen gõ nhẹ tẩu thuốc xuống gạt tàn, ánh mắt nghiêm nghị."
         },
         {
           "type": "paragraph",
@@ -298,11 +318,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren giơ tay."
+          "text": "Ren giơ tay lên ngang vai."
         },
         {
           "type": "paragraph",
-          "text": "— Xin hỏi một việc, Hokage đại nhân."
+          "text": "— Xin phép hỏi một việc, Hokage đại nhân."
         },
         {
           "type": "paragraph",
@@ -310,11 +330,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nếu những người mất tích đã phản bội thì sao?"
+          "text": "Hiruzen quay sang nhìn thẳng vào người đội phó."
         },
         {
           "type": "paragraph",
-          "text": "Hiruzen nhìn hắn."
+          "text": "— Nếu những người mất tích đã phản bội thì sao? — Ren hỏi tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn thẳng vào mắt Ren vài nhịp thở."
         },
         {
           "type": "paragraph",
@@ -322,7 +346,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Còn nếu không thể?"
+          "text": "— Còn nếu không thể? — Ren hỏi tiếp, giọng không lên xuống."
         },
         {
           "type": "paragraph",
@@ -330,11 +354,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ta giao quyền quyết định tại hiện trường cho đội trưởng của các ngươi."
+          "text": "— Ta giao quyền quyết định tại hiện trường cho đội trưởng của các ngươi, — Hiruzen đáp dứt khoát."
         },
         {
           "type": "paragraph",
-          "text": "Nha cúi đầu."
+          "text": "Nha cúi đầu nhận lệnh."
         },
         {
           "type": "paragraph",
@@ -358,7 +382,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tuân lệnh."
+          "text": "— Tuân lệnh, — cả bốn người đồng thanh đáp."
         },
         {
           "type": "paragraph",
@@ -366,19 +390,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đeo mặt nạ lên."
+          "text": "Ren đưa tay kéo chiếc mặt nạ cáo sứ trắng lên che kín khuôn mặt."
         },
         {
           "type": "paragraph",
-          "text": "Thạch nhìn sang."
+          "text": "Thạch nhìn sang hắn trong lúc thu gọn hộp dụng cụ y tế."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi nghĩ sao?"
+          "text": "— Đội phó nghĩ sao?"
         },
         {
           "type": "paragraph",
-          "text": "— Ta nghĩ Hokage đại nhân muốn chúng ta trở về."
+          "text": "— Tôi nghĩ Hokage đại nhân muốn chúng ta trở về, — giọng Ren qua lớp mặt nạ sứ hơi trầm và kín hơn hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch khép túi đựng cuộn phong ấn lại."
         },
         {
           "type": "paragraph",
@@ -386,15 +414,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren chỉnh lại thanh đoản đao sau lưng."
+          "text": "Ren đứng dậy, chỉnh lại dây đeo thanh kiếm dài vắt chéo sau lưng, rồi kiểm tra lại khóa giữ của thanh tantō gài ngang hông — thứ vũ khí ngắn gọn hắn luôn ưu tiên khi phải đột nhập địa hình hẹp."
         },
         {
           "type": "paragraph",
-          "text": "— Hoàn thành nhiệm vụ rồi trở về. Hai việc đó đâu có mâu thuẫn."
+          "text": "— Hoàn thành nhiệm vụ rồi trở về, — Ren đáp nhẹ. — Hai việc đó đâu có mâu thuẫn."
         },
         {
           "type": "paragraph",
-          "text": "Hắn dừng một chút."
+          "text": "Hắn dừng một chút khi khoác thêm chiếc áo choàng trắng ngà lên vai."
         },
         {
           "type": "paragraph",
@@ -421,19 +449,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha ra hiệu dừng lại khi cả đội còn cách mục tiêu một khoảng khá xa."
+          "text": "Nha ra hiệu dừng lại khi cả đội còn cách mục tiêu một khoảng khá xa, ẩn mình sau những tán thông ẩm ướt."
         },
         {
           "type": "paragraph",
-          "text": "Vũ nhắm mắt."
+          "text": "Vũ nhắm mắt, hai ngón tay khẽ đặt lên thái dương."
         },
         {
           "type": "paragraph",
-          "text": "Mưa đã ngừng từ buổi trưa. Đất rừng vẫn còn ẩm, mùi lá mục hòa lẫn với mùi gỗ."
+          "text": "Mưa đã ngừng từ buổi trưa. Đất rừng vẫn còn ẩm, mùi lá mục hòa lẫn với mùi gỗ mục."
         },
         {
           "type": "paragraph",
-          "text": "— Không phát hiện chakra bất thường trong phạm vi cảm nhận. Nhưng có một vùng nhiễu ở phía sau nhà kho."
+          "text": "— Không phát hiện chakra bất thường trong phạm vi cảm nhận, — Vũ báo cáo khẽ, giọng đều và gọn. — Nhưng có một vùng nhiễu ở phía sau nhà kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha quay nhẹ đầu về phía cô."
         },
         {
           "type": "paragraph",
@@ -441,7 +473,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Có thể. Cũng có thể do địa hình."
+          "text": "— Có thể, — Vũ mở mắt, ánh nhìn lướt về mái nhà gỗ phía dưới thung lũng. — Cũng có thể do địa hình đá ẩm gây nhiễu."
         },
         {
           "type": "paragraph",
@@ -449,7 +481,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn không tiến lên ngay."
+          "text": "Hắn không tiến lên ngay, chỉ giấu nửa người sau thân cây, quan sát kỹ từng chi tiết nhỏ."
         },
         {
           "type": "paragraph",
@@ -465,7 +497,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đội trưởng, ta muốn xem báo cáo của đội tuần tra một lần nữa."
+          "text": "— Đội trưởng, tôi muốn xem báo cáo của đội tuần tra một lần nữa."
         },
         {
           "type": "paragraph",
@@ -473,7 +505,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đọc hết hai lượt rồi chỉ vào một dòng."
+          "text": "Ren đọc hết hai lượt rồi chỉ vào một dòng ghi chú ở giữa trang."
         },
         {
           "type": "paragraph",
@@ -481,7 +513,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đúng."
+          "text": "— Đúng, — Nha gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngước mắt chỉ xuống khoảng sân trước cửa kho."
         },
         {
           "type": "paragraph",
@@ -489,19 +525,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch nhìn về phía nhà kho."
+          "text": "Thạch nheo mắt nhìn theo hướng tay Ren."
         },
         {
           "type": "paragraph",
-          "text": "— Trước khi mất tích?"
+          "text": "— Trước khi mất tích chăng, đội phó?"
         },
         {
           "type": "paragraph",
-          "text": "— Có thể. Nhưng trong báo cáo không nhắc đến chuyện đó. Trời mưa suốt từ hôm qua. Những giỏ dược liệu kia được che bằng vải mới, không có dấu hiệu bị ngấm nước lâu ngày."
+          "text": "— Có thể, — Ren đáp chậm rãi. — Nhưng trong báo cáo không nhắc đến chuyện đó. Trời mưa suốt từ hôm qua. Những giỏ dược liệu kia được che bằng vải mới, mép vải còn khô ráo, không có dấu hiệu bị ngấm nước lâu ngày."
         },
         {
           "type": "paragraph",
-          "text": "Vũ tiếp lời:"
+          "text": "Vũ tiếp lời ngay, giọng hạ xuống thêm nửa tông:"
         },
         {
           "type": "paragraph",
@@ -509,23 +545,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hoặc vẫn luôn ở đây."
+          "text": "— Hoặc vẫn luôn ở đây, — Ren cuộn tờ báo cáo trả lại cho đội trưởng. — Tôi không thích những nơi sạch sẽ thế này."
         },
         {
           "type": "paragraph",
-          "text": "Ren trả lại báo cáo."
+          "text": "Nha không lập tức ra lệnh xâm nhập. Anh cho Vũ tiếp tục giữ vị trí cao để giám sát toàn bộ chu vi, còn Ren và Thạch khảo sát khu vực ngoại vi dọc bờ suối."
         },
         {
           "type": "paragraph",
-          "text": "— Ta không thích những nơi sạch sẽ thế này."
-        },
-        {
-          "type": "paragraph",
-          "text": "Nha không lập tức ra lệnh xâm nhập. Anh ta cho Vũ tiếp tục giám sát, còn Ren và Thạch khảo sát khu vực ngoại vi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Gần nửa giờ sau, Thạch phát hiện một đoạn dây niêm phong đã đứt ở cạnh bờ suối. Dấu hiệu trên đó thuộc hệ thống liên lạc của Konoha."
+          "text": "Gần nửa giờ sau, Thạch phát hiện một đoạn dây niêm phong đã đứt vướng vào rễ cây cạnh bờ nước. Dấu hiệu trên đó thuộc hệ thống liên lạc của Konoha."
         },
         {
           "type": "paragraph",
@@ -537,15 +565,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch kiểm tra một lúc."
+          "text": "Thạch kiểm tra một lúc rồi rút tay về."
         },
         {
           "type": "paragraph",
-          "text": "— Chết ít nhất hai ngày. Nguyên nhân có thể là tổn thương nội tạng. Không có dấu hiệu tự kích hoạt thuật thức bảo mật."
+          "text": "— Chết ít nhất hai ngày, — y nhẫn báo cáo. — Nguyên nhân có thể là tổn thương nội tạng do chưởng lực. Không có dấu hiệu tự kích hoạt thuật thức bảo mật."
         },
         {
           "type": "paragraph",
-          "text": "Vũ lấy hồ sơ đối chiếu."
+          "text": "Vũ lấy hồ sơ đối chiếu từ túi áo trong."
         },
         {
           "type": "paragraph",
@@ -553,7 +581,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren ngồi xổm bên cạnh thi thể."
+          "text": "Ren ngồi xổm bên cạnh thi thể, ánh mắt sau mặt nạ cáo dừng lại ở phần đầu và cổ nạn nhân."
         },
         {
           "type": "paragraph",
@@ -561,11 +589,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch hiểu ý hắn."
+          "text": "Thạch hiểu ngay ý hắn, lắc đầu khẽ:"
         },
         {
           "type": "paragraph",
-          "text": "— Ta không thể xác định ký ức đã bị khai thác hay chưa."
+          "text": "— Tôi không thể xác định ký ức đã bị khai thác hay chưa."
         },
         {
           "type": "paragraph",
@@ -577,7 +605,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đó là lý do đội thu hồi thi thể luôn tồn tại trong cơ cấu quân sự của những làng ninja lớn."
+          "text": "Đó là lý do trong cơ cấu Ám Bộ luôn có **Bộ phận Truy bắt và Thu hồi** — những đội Oinin như Đội Ô — chuyên truy sát phản nhẫn, thu hồi hoặc tiêu hủy thi thể để bảo mật huyết kế và nhẫn thuật của làng."
         },
         {
           "type": "paragraph",
@@ -593,39 +621,43 @@
         },
         {
           "type": "paragraph",
-          "text": "— Rõ."
+          "text": "— Rõ, — Thạch và Ren đồng thanh đáp."
         },
         {
           "type": "paragraph",
-          "text": "Ren giúp Thạch hoàn thành công việc."
+          "text": "Ren giúp Thạch trải cuộn giấy niêm phong và hoàn tất công việc."
         },
         {
           "type": "paragraph",
-          "text": "Khi đứng dậy, hắn nhìn về phía khu rừng bên kia suối."
+          "text": "Khi đứng dậy, hắn nhìn sang khu rừng rậm bên kia suối, nơi sương chiều bắt đầu đặc lại."
         },
         {
           "type": "paragraph",
-          "text": "— Jun không tự đến đây."
+          "text": "— Jun không tự đến đây, — Ren nói."
         },
         {
           "type": "paragraph",
-          "text": "— Vì sao?"
+          "text": "Nha quay lại nhìn đội phó."
         },
         {
           "type": "paragraph",
-          "text": "— Không biết. Chỉ là ta không nghĩ người giết hắn sẽ bất cẩn đến mức để thi thể ở một nơi chúng ta có thể tìm thấy tương đối dễ dàng."
+          "text": "— Vì sao cậu nghĩ vậy?"
         },
         {
           "type": "paragraph",
-          "text": "Nha nhìn hắn."
+          "text": "— Không có chứng cứ cụ thể, — Ren chỉnh lại vạt áo choàng. — Chỉ là tôi không nghĩ người giết hắn lại bất cẩn đến mức để thi thể ở một nơi chúng ta có thể tìm thấy tương đối dễ dàng thế này."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi cho rằng đây là mồi nhử?"
+          "text": "Nha nhìn hắn một thoáng rồi hỏi thẳng:"
         },
         {
           "type": "paragraph",
-          "text": "— Ta cho rằng chúng ta nên hành động như thể nó là mồi nhử."
+          "text": "— Cậu cho rằng đây là mồi nhử?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi cho rằng chúng ta nên hành động như thể nó là mồi nhử."
         },
         {
           "type": "paragraph",
@@ -637,7 +669,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Thay vào đó, Vũ sử dụng một phương tiện liên lạc đã được chuẩn bị trước để gửi báo cáo về trạm hỗ trợ gần nhất. Trong khi chờ phản hồi, cả đội mở rộng phạm vi trinh sát."
+          "text": "Thay vào đó, Vũ sử dụng một phương tiện liên lạc tầm trung đã được chuẩn bị trước để gửi báo cáo về trạm cảnh giới gần nhất. Trong khi chờ phản hồi, cả đội mở rộng phạm vi trinh sát vòng ngoài."
         },
         {
           "type": "paragraph",
@@ -668,11 +700,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ở bên cạnh hắn, một nữ ninja đang quan sát căn nhà thông qua một thuật thức cảm nhận."
+          "text": "Ở bên cạnh hắn, một nữ ninja đang quan sát căn nhà thông qua một thuật thức cảm nhận, ngón tay đặt khẽ lên vòng tròn vẽ bằng mực chakra."
         },
         {
           "type": "paragraph",
-          "text": "— Bốn người. Có khả năng là Ám Bộ Konoha."
+          "text": "— Bốn người. Có khả năng là Ám Bộ Konoha, — cô ta đáp khẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông đeo mặt nạ xám khẽ nheo mắt."
         },
         {
           "type": "paragraph",
@@ -680,7 +716,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không chắc chắn. Một trong số chúng phát hiện thi thể rồi rút khỏi phạm vi."
+          "text": "— Không chắc chắn hoàn toàn, — nữ ninja lắc đầu. — Một trong số chúng phát hiện thi thể ở hạ lưu rồi cả nhóm lập tức rút khỏi phạm vi giám sát."
         },
         {
           "type": "paragraph",
@@ -708,23 +744,27 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chuyển sang phương án rút lui — người đeo mặt nạ xám nói."
+          "text": "— Chuyển sang phương án rút lui, — người đeo mặt nạ xám nói."
         },
         {
           "type": "paragraph",
-          "text": "Nữ ninja quay đầu."
+          "text": "Nữ ninja quay đầu lại, giọng hơi ngập ngừng."
         },
         {
           "type": "paragraph",
-          "text": "— Chúng ta đã đợi ba ngày."
+          "text": "— Chúng ta đã đợi suốt ba ngày ở đây."
         },
         {
           "type": "paragraph",
-          "text": "— Vì thế mới phải rút. Chúng có thể đã gọi tiếp viện."
+          "text": "— Vì thế mới phải rút, — gã chỉ huy ngắt lời lạnh nhạt. — Chúng có thể đã gọi tiếp viện từ trạm biên phòng gần nhất."
         },
         {
           "type": "paragraph",
-          "text": "— Còn hai tù binh?"
+          "text": "Nữ ninja liếc về góc hầm tối phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn hai tù binh thì sao?"
         },
         {
           "type": "paragraph",
@@ -764,27 +804,31 @@
         },
         {
           "type": "paragraph",
-          "text": "Cả đội lập tức chú ý."
+          "text": "Cả đội lập tức chú ý, áp sát vào thân cây giữ tầm nhìn."
         },
         {
           "type": "paragraph",
-          "text": "— Bao nhiêu? — Nha hỏi."
+          "text": "— Bao nhiêu? — Nha hỏi khẽ."
         },
         {
           "type": "paragraph",
-          "text": "— Ít nhất ba nguồn chakra. Một nguồn rất yếu. Đang di chuyển về phía bắc."
+          "text": "— Ít nhất ba nguồn chakra, một nguồn trong số đó rất yếu, — Vũ đáp nhanh, ngón tay vẫn ghì bên thái dương. — Đang di chuyển về phía bắc."
         },
         {
           "type": "paragraph",
-          "text": "— Vùng nhiễu?"
+          "text": "Nha liếc về hướng nhà kho."
         },
         {
           "type": "paragraph",
-          "text": "— Vẫn còn. Ta không xác định được bên trong có bao nhiêu người."
+          "text": "— Vùng nhiễu thì sao?"
         },
         {
           "type": "paragraph",
-          "text": "Ren quan sát bản đồ."
+          "text": "— Vẫn còn. Tôi không xác định được bên trong còn bao nhiêu người ẩn náu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quan sát bản đồ trải trên đầu gối."
         },
         {
           "type": "paragraph",
@@ -800,19 +844,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Trạm gần nhất báo đã cử một đội tuần tra đến hỗ trợ. Ít nhất hai giờ."
+          "text": "— Trạm gần nhất báo đã cử một đội tuần tra biên phòng đến hỗ trợ, — Vũ đáp. — Nhưng đường núi trơn trượt, ít nhất phải hai giờ nữa mới tới nơi."
         },
         {
           "type": "paragraph",
-          "text": "Thạch nói:"
+          "text": "Thạch nói khẽ:"
         },
         {
           "type": "paragraph",
-          "text": "— Nguồn chakra yếu có thể là một trong hai người mất tích."
+          "text": "— Nguồn chakra yếu kia có thể là một trong hai nhân viên tình báo mất tích."
         },
         {
           "type": "paragraph",
-          "text": "Nha gật đầu."
+          "text": "Nha gật đầu dứt khoát."
         },
         {
           "type": "paragraph",
@@ -828,7 +872,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Vết thương cũ ở phổi khiến hắn không thích những cuộc truy kích đường dài, nhất là trong thời tiết lạnh. Mỗi khi vận động quá mức, lồng ngực bên phải lại đau như có một vật cùn chèn vào."
+          "text": "Vết thương cũ ở lá phổi phải khiến hắn không thích những cuộc truy kích đường dài, nhất là trong thời tiết lạnh ẩm sau mưa. Mỗi khi vận động liên tục ở tốc độ cao, lồng ngực bên phải lại đau tức như có một vật cùn chèn vào, khiến hơi thở trở nên nông và rít nhẹ."
         },
         {
           "type": "paragraph",
@@ -852,7 +896,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ ra hiệu."
+          "text": "Vũ ra hiệu bằng tay."
         },
         {
           "type": "paragraph",
@@ -888,7 +932,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Anh ta đưa ra một chuỗi ký hiệu tay."
+          "text": "Anh đưa ra một chuỗi ký hiệu tay."
         },
         {
           "type": "paragraph",
@@ -952,7 +996,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Thổ độn dựng lên một bức tường chắn."
+          "text": "Thổ độn dựng lên một bức tường chắn đất đá dày đặc."
         },
         {
           "type": "paragraph",
@@ -984,19 +1028,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren rút đoản đao."
+          "text": "Ren gạt phắt vạt áo choàng sang một bên, tay phải rút thanh tantō ngắn từ bao gài ngang hông, để mặc thanh kiếm dài vẫn nằm yên sau lưng để khỏi vướng víu giữa tán cây rậm rạp."
         },
         {
           "type": "paragraph",
-          "text": "— Đội trưởng, ta xin phép đưa ra một nhận xét."
+          "text": "— Đội trưởng, tôi xin phép đưa ra một nhận xét, — hắn nói gọn qua mặt nạ cáo."
         },
         {
           "type": "paragraph",
-          "text": "— Nói!"
+          "text": "— Nói nhanh! — Nha quát trong lúc đẩy chakra giữ bức tường đất."
         },
         {
           "type": "paragraph",
-          "text": "— Chúng ta gặp phải một đám rất khó chịu."
+          "text": "Ren xoay nhẹ cổ tay trái kiểm tra dây đai giáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta gặp phải một đám rất khó chịu đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha dồn chakra giữ bức tường đất, cắt ngang ngay lập tức:"
         },
         {
           "type": "paragraph",
@@ -1008,7 +1060,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren cười."
+          "text": "Ren bật cười khẽ sau lớp mặt nạ."
         },
         {
           "type": "paragraph",
@@ -1023,7 +1075,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Kẻ địch đầu tiên Ren đối mặt sử dụng kiếm."
+          "text": "Kẻ địch đầu tiên Ren đối mặt sử dụng trường kiếm."
         },
         {
           "type": "paragraph",
@@ -1031,15 +1083,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Đối phương mạnh hơn hắn về kiếm thuật."
+          "text": "Đối phương mạnh hơn hắn về kiếm thuật thuần túy, lại có lợi thế tầm vươn từ thanh kiếm dài hơn hẳn."
         },
         {
           "type": "paragraph",
-          "text": "Đường kiếm không hoa mỹ, không có động tác thừa. Mỗi lần vũ khí va chạm, lực truyền xuống cổ tay khiến những ngón tay của Ren tê rần."
+          "text": "Đường kiếm không hoa mỹ, không có động tác thừa. Mỗi lần hai lưỡi thép va chạm, lực truyền xuống cổ tay khiến những ngón tay cầm tantō của Ren tê rần. Nếu rút thanh kiếm dài sau lưng ra giữa khoảng rừng chật hẹp này, hắn càng dễ vướng cành cây và lộ sơ hở ở tốc độ chuyển nhịp."
         },
         {
           "type": "paragraph",
-          "text": "Ren lùi lại."
+          "text": "Ren lùi lại nửa bước."
         },
         {
           "type": "paragraph",
@@ -1047,7 +1099,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn ném một thanh kunai, kết ấn."
+          "text": "Hắn ném một thanh kunai, tay trái lập tức kết ấn đơn."
         },
         {
           "type": "paragraph",
@@ -1055,15 +1107,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Luồng gió làm lệch hướng một đợt tấn công, nhưng không gây ra thương tích đáng kể."
+          "text": "Luồng gió ép bật một đợt chém xuống, làm lệch hướng tấn công nhưng không gây ra thương tích đáng kể."
         },
         {
           "type": "paragraph",
-          "text": "Kẻ đeo mặt nạ tránh sang một bên, thanh kiếm tiếp tục chém xuống."
+          "text": "Kẻ đeo mặt nạ tránh sang một bên, thanh kiếm tiếp tục chém dọc xuống vai Ren."
         },
         {
           "type": "paragraph",
-          "text": "Ren dùng đoản đao đỡ."
+          "text": "Ren giơ thanh tantō lên đỡ ngang."
         },
         {
           "type": "paragraph",
@@ -1087,7 +1139,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vũ!"
+          "text": "— Vũ! — hắn gọi ngắn."
         },
         {
           "type": "paragraph",
@@ -1095,7 +1147,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ảo thuật của Vũ không đủ mạnh để khống chế một ninja đặc nhiệm được huấn luyện bài bản. Chỉ trong chớp mắt, tên địch đã giải được thuật."
+          "text": "Ảo thuật của Vũ không đủ mạnh để khống chế một ninja đặc nhiệm được huấn luyện bài bản. Chỉ trong chớp mắt, tên địch đã tự cắn đầu lưỡi hoặc ép chakra để giải được thuật."
         },
         {
           "type": "paragraph",
@@ -1103,11 +1155,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn rút về phía đồng đội."
+          "text": "Hắn rút nhanh về phía đội hình đồng đội."
         },
         {
           "type": "paragraph",
-          "text": "Nha đang giao chiến với hai người, liên tục sử dụng Thổ độn để hạn chế khả năng tiếp cận của đối phương. Anh ta không có ý định đánh bại cả hai."
+          "text": "Nha đang giao chiến với hai người, liên tục sử dụng Thổ độn để hạn chế khả năng tiếp cận của đối phương. Anh không có ý định đánh bại cả hai."
         },
         {
           "type": "paragraph",
@@ -1115,31 +1167,31 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thạch, tình trạng tù binh?"
+          "text": "— Thạch, tình trạng tù binh? — Nha hỏi dồn giữa hai đợt kết ấn."
         },
         {
           "type": "paragraph",
-          "text": "— Chưa tiếp cận được!"
+          "text": "— Chưa tiếp cận được, đội trưởng! — Thạch đáp từ sau gốc cây lớn, tay đã cầm sẵn cuộn băng và kunai."
         },
         {
           "type": "paragraph",
-          "text": "Một loạt shuriken bay tới."
+          "text": "Một loạt shuriken bay tới cắt ngang khoảng trống."
         },
         {
           "type": "paragraph",
-          "text": "Ren né tránh, nhưng một chiếc sượt qua bắp tay trái."
+          "text": "Ren nghiêng người né tránh, nhưng một chiếc vẫn sượt qua bắp tay trái, rạch qua lớp vải áo."
         },
         {
           "type": "paragraph",
-          "text": "Máu bắt đầu thấm ra ngoài lớp áo."
+          "text": "Máu bắt đầu thấm ra ngoài, ấm và dính."
         },
         {
           "type": "paragraph",
-          "text": "Vũ lên tiếng:"
+          "text": "Vũ lên tiếng cảnh báo ngay:"
         },
         {
           "type": "paragraph",
-          "text": "— Có một người đang tách ra! Phía bắc!"
+          "text": "— Có một người đang tách ra! Hướng bắc!"
         },
         {
           "type": "paragraph",
@@ -1151,11 +1203,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hồ, phối hợp với ta! Vũ, bảo vệ Thạch!"
+          "text": "— Hồ, phối hợp với tôi! Vũ, bảo vệ Thạch!"
         },
         {
           "type": "paragraph",
-          "text": "Ren đổi vị trí."
+          "text": "Ren lập tức đổi vị trí."
         },
         {
           "type": "paragraph",
@@ -1167,7 +1219,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha dùng Thổ độn cản trở đường di chuyển của đối phương. Ren áp sát, đoản đao chém xuống. Kẻ địch chống đỡ được đòn đầu tiên nhưng buộc phải rời khỏi vị trí có lợi."
+          "text": "Nha dùng Thổ độn đẩy mặt đất trồi lên cản trở bước chân của đối phương. Ren áp sát từ góc mù, lưỡi tantō chém xuống cổ tay đối thủ. Kẻ địch chống đỡ được đòn đầu tiên nhưng buộc phải nhảy giật lùi khỏi vị trí có lợi."
         },
         {
           "type": "paragraph",
@@ -1247,7 +1299,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren bật cười."
+          "text": "Ren bật cười khẽ sau chiếc mặt nạ cáo."
         },
         {
           "type": "paragraph",
@@ -1263,15 +1315,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chỉ có một vấn đề nhỏ thôi."
+          "text": "Ren hơi nghiêng đầu, giọng bình thản đến lạnh người."
         },
         {
           "type": "paragraph",
-          "text": "Ren hơi nghiêng đầu."
+          "text": "— Chỉ có một vấn đề nhỏ thôi. Nếu chúng tôi rút lui, làm sao biết các ngươi sẽ giữ lời?"
         },
         {
           "type": "paragraph",
-          "text": "— Nếu chúng ta rút lui, làm sao biết ngươi sẽ giữ lời?"
+          "text": "Tên địch siết nhẹ cổ tay đặt sát cổ Sayo."
         },
         {
           "type": "paragraph",
@@ -1279,11 +1331,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Có chứ."
+          "text": "— Có chứ, — Ren đáp ngay."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn về phía Sayo."
+          "text": "Hắn chuyển ánh mắt về phía Sayo."
         },
         {
           "type": "paragraph",
@@ -1307,7 +1359,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Trả lời ta."
+          "text": "— Trả lời đi, — hắn nói đều đều."
         },
         {
           "type": "paragraph",
@@ -1327,7 +1379,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Anh ta biết đội phó của mình đang làm gì."
+          "text": "Anh biết đội phó của mình đang làm gì."
         },
         {
           "type": "paragraph",
@@ -1347,15 +1399,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi nói cứ như ta thích chuyện đó lắm vậy."
-        },
-        {
-          "type": "paragraph",
-          "text": "Giọng Ren vẫn nhẹ nhàng."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ta còn định mời cô ấy ăn cơm sau khi trở về cơ."
+          "text": "— Ngươi nói cứ như tôi thích chuyện đó lắm vậy, — giọng Ren vẫn nhẹ nhàng, gần như vô cảm. — Tôi còn định mời cô ấy ăn cơm sau khi trở về cơ."
         },
         {
           "type": "paragraph",
@@ -1387,7 +1431,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha cất tiếng:"
+          "text": "Nha cất tiếng, giọng trầm xuống:"
         },
         {
           "type": "paragraph",
@@ -1395,11 +1439,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Tên địch nheo mắt sau lớp mặt nạ."
+        },
+        {
+          "type": "paragraph",
           "text": "— Ngươi nghĩ ta sẽ tin?"
         },
         {
           "type": "paragraph",
-          "text": "— Không cần tin. Tự đánh giá đi."
+          "text": "— Không cần tin, — Nha đáp dứt khoát. — Tự đánh giá đi."
         },
         {
           "type": "paragraph",
@@ -1447,19 +1495,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thạch!"
+          "text": "— Thạch! — Nha quát."
         },
         {
           "type": "paragraph",
-          "text": "Y liệu ninja lao tới."
+          "text": "Y liệu ninja lao tới đón lấy Sayo giữa không trung."
         },
         {
           "type": "paragraph",
-          "text": "Vũ theo sát để bảo vệ."
+          "text": "Vũ theo sát để bảo vệ hai người."
         },
         {
           "type": "paragraph",
-          "text": "Nha dựng một lớp phòng thủ ngăn đòn tấn công từ phía đối phương, trong khi Ren giữ vị trí bên cạnh."
+          "text": "Nha dựng một lớp phòng thủ đất đá ngăn đòn tấn công từ phía đối phương, trong khi Ren giữ vị trí bọc lót bên cạnh."
         },
         {
           "type": "paragraph",
@@ -1467,11 +1515,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren chỉ kịp nhìn thấy ánh kiếm."
+          "text": "Ren chỉ kịp nhìn thấy ánh kiếm lóe lên giữa màn sương."
         },
         {
           "type": "paragraph",
-          "text": "Hắn cố tránh."
+          "text": "Hắn cố xoay người tránh."
         },
         {
           "type": "paragraph",
@@ -1479,7 +1527,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một cơn đau dữ dội truyền từ đùi phải."
+          "text": "Một cơn đau dữ dội truyền từ đùi phải khi lưỡi kiếm xé rách lớp quần đen và cắt sâu vào phần cơ."
         },
         {
           "type": "paragraph",
@@ -1495,15 +1543,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren nằm ngửa trên mặt đất, thở dốc."
+          "text": "Ren nằm ngửa trên mặt đất, thở dốc. Phổi phải kéo theo một cơn đau tức khi hắn hít vội luồng không khí lạnh."
         },
         {
           "type": "paragraph",
-          "text": "— Đau thật đấy..."
+          "text": "— Đau thật đấy... — hắn lẩm bẩm qua kẽ răng."
         },
         {
           "type": "paragraph",
-          "text": "Nha chạy tới."
+          "text": "Nha chạy tới bên cạnh."
         },
         {
           "type": "paragraph",
@@ -1511,39 +1559,39 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren thử nhấc chân."
+          "text": "Ren thử nhấc chân phải lên, nhăn mặt dưới lớp mặt nạ."
         },
         {
           "type": "paragraph",
-          "text": "— Được, nếu ngươi không yêu cầu ta chạy."
+          "text": "— Được, nếu đội trưởng không yêu cầu tôi chạy."
         },
         {
           "type": "paragraph",
-          "text": "— Vũ, tình hình?"
+          "text": "Nha quay sang người trinh sát đang áp sát."
         },
         {
           "type": "paragraph",
-          "text": "— Địch đang rút. Ta cảm nhận được ít nhất bốn người. Không xác định được hai người còn lại."
+          "text": "— Vũ, tình hình thế nào?"
         },
         {
           "type": "paragraph",
-          "text": "— Không truy kích."
+          "text": "— Địch đang rút về hướng bắc, — Vũ báo cáo gọn. — Tôi cảm nhận được ít nhất bốn người. Không xác định được hai người còn lại."
         },
         {
           "type": "paragraph",
-          "text": "Nha đưa mắt nhìn Thạch."
+          "text": "Nha lập tức chốt lệnh, đưa mắt nhìn sang y nhẫn."
         },
         {
           "type": "paragraph",
-          "text": "— Tù binh?"
+          "text": "— Không truy kích. Thạch, tù binh thế nào?"
         },
         {
           "type": "paragraph",
-          "text": "— Còn sống! Có chấn thương ở vai và vài vết thương cũ. Cần đưa về điều trị."
+          "text": "— Còn sống, đội trưởng! — Thạch đáp trong lúc tay vẫn phát ánh sáng xanh lục của y thuật trị liệu. — Có chấn thương ở vai và vài vết thương cũ. Cần đưa về điều trị sớm."
         },
         {
           "type": "paragraph",
-          "text": "Ren thở phào."
+          "text": "Ren thở phào, cố thả lỏng lồng ngực đang thắt lại."
         },
         {
           "type": "paragraph",
@@ -1555,15 +1603,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch quay sang quát:"
+          "text": "Thạch quay sang quát gọn, giọng nghiêm nghị đúng kiểu một bác sĩ đang mất kiên nhẫn:"
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi còn cười được à? Nằm im!"
+          "text": "— Lúc này mà đội phó còn đùa được sao? Nằm yên đó để tôi cầm máu!"
         },
         {
           "type": "paragraph",
-          "text": "— Ta có chạy được đâu."
+          "text": "— Yên tâm, tôi cũng có chạy nổi đâu, — Ren đáp nhẹ, ngả đầu xuống lớp lá ẩm."
         }
       ]
     },
@@ -1574,7 +1622,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Đội hỗ trợ gồm bốn ninja Konoha, do một chūnin địa phương chỉ huy."
+          "text": "Đội hỗ trợ gồm bốn ninja Konoha từ lực lượng tuần tra biên phòng — đơn vị cảnh giới chính quy chịu trách nhiệm giữ các trạm gác và tuyến đường vành đai quanh biên giới Hỏa Quốc — do một chūnin địa phương chỉ huy."
         },
         {
           "type": "paragraph",
@@ -1590,15 +1638,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Chúng tôi nhận được yêu cầu hỗ trợ. Đối phương đâu?"
+          "text": "— Chúng tôi nhận được yêu cầu hỗ trợ, — Hayato lên tiếng khi vừa tiếp đất. — Đối phương đâu rồi?"
         },
         {
           "type": "paragraph",
-          "text": "— Đã rút về phía bắc — Nha đáp. — Không tự ý truy kích. Các ngươi phụ trách bảo vệ khu vực."
+          "text": "— Đã rút về phía bắc, — Nha đáp lạnh nhạt. — Không tự ý truy kích. Các cậu phụ trách bảo vệ chu vi khu vực này."
         },
         {
           "type": "paragraph",
-          "text": "— Nhưng chúng ta có tám người. Nếu đuổi theo ngay..."
+          "text": "Hayato khựng lại một nhịp rồi nhìn về cánh rừng phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng chúng ta có tám người. Nếu đuổi theo ngay bây giờ..."
         },
         {
           "type": "paragraph",
@@ -1614,7 +1666,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Anh ta thậm chí không nhìn thấy ánh mắt ấy."
+          "text": "Anh ta thậm chí không nhìn thấy ánh mắt ấy sau chiếc mặt nạ sứ trắng."
         },
         {
           "type": "paragraph",
@@ -1622,11 +1674,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tuân lệnh — Hayato đáp."
+          "text": "— Tuân lệnh, — Hayato đáp."
         },
         {
           "type": "paragraph",
-          "text": "Trong lúc Thạch xử lý vết thương cho Ren, một thành viên đội hỗ trợ phát hiện một ninja đối phương bị bỏ lại cách đó không xa."
+          "text": "Trong lúc Thạch xử lý vết thương trên đùi phải cho Ren, một thành viên đội hỗ trợ phát hiện một ninja đối phương bị bỏ lại cách đó không xa."
         },
         {
           "type": "paragraph",
@@ -1638,39 +1690,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren được dìu đến bên cạnh."
+          "text": "Ren được dìu đến bên cạnh, ngồi bệt xuống một tảng đá phủ rêu."
         },
         {
           "type": "paragraph",
-          "text": "— Xin chào."
+          "text": "— Xin chào, — hắn lên tiếng."
         },
         {
           "type": "paragraph",
-          "text": "Ninja đối phương không trả lời."
+          "text": "Ninja đối phương im lặng, ánh mắt cảnh giác nhìn chiếc mặt nạ cáo."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi có tên không?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Im lặng."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren ngồi xuống một tảng đá."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Không có cũng tốt. Đỡ mất công làm quen."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hắn quan sát đối phương một lúc rồi hỏi:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Người còn lại ở đâu?"
+          "text": "— Không có tên à? Cũng tốt, đỡ mất công làm quen, — Ren nói tiếp rồi quan sát kỹ thương tích của đối phương. — Người còn lại ở đâu?"
         },
         {
           "type": "paragraph",
@@ -1678,11 +1710,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Kenta. Nam, ba mươi hai tuổi. Một trong hai người mà các ngươi bắt giữ."
+          "text": "— Kenta. Nam, ba mươi hai tuổi. Một trong hai người mà các ngươi bắt giữ, — Ren đọc rành mạch từng chữ."
         },
         {
           "type": "paragraph",
-          "text": "Tên địch khẽ cười."
+          "text": "Tên địch khẽ cười khẩy."
         },
         {
           "type": "paragraph",
@@ -1690,11 +1722,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Ren nghiêng đầu."
+        },
+        {
+          "type": "paragraph",
           "text": "— Vậy hắn còn sống?"
         },
         {
           "type": "paragraph",
-          "text": "— Ai biết được."
+          "text": "— Ai biết được, — tên địch đáp lửng lơ."
         },
         {
           "type": "paragraph",
@@ -1702,11 +1738,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ta hiểu rồi."
+          "text": "— Tôi hiểu rồi."
         },
         {
           "type": "paragraph",
-          "text": "Tên địch nhìn vết thương trên chân hắn."
+          "text": "Tên địch liếc xuống vết máu thấm ướt băng gạc trên đùi phải hắn."
         },
         {
           "type": "paragraph",
@@ -1714,11 +1750,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn xuống."
+          "text": "Ren nhìn xuống chân mình."
         },
         {
           "type": "paragraph",
-          "text": "— Ừ. Cũng là con người cả. Bị chém thì chảy máu, bị đâm thì chết. Ngươi có vẻ cũng không khác gì ta."
+          "text": "— Ừ. Cũng là con người cả. Bị chém thì chảy máu, bị đâm thì chết. Ngươi xem ra cũng chẳng khá hơn tôi là bao."
         },
         {
           "type": "paragraph",
@@ -1726,19 +1762,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn sang Thạch."
+          "text": "Ren nhìn sang y nhẫn của đội."
         },
         {
           "type": "paragraph",
-          "text": "— Có thể đưa hắn đi không?"
+          "text": "— Thạch, có thể đưa hắn đi cùng không?"
         },
         {
           "type": "paragraph",
-          "text": "— Có thể, nếu ổn định thương tích trước. Nhưng sẽ làm chậm việc di chuyển của chúng ta."
+          "text": "Thạch cúi xuống kiểm tra mạch cổ tên tù binh rồi ngẩng lên đáp:"
         },
         {
           "type": "paragraph",
-          "text": "— Làm đi. Người sống có giá trị hơn."
+          "text": "— Có thể, nếu ổn định thương tích trước. Nhưng chắc chắn sẽ làm chậm tốc độ di chuyển của cả đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm đi, — Ren gật đầu. — Người sống vẫn có giá trị hơn."
         },
         {
           "type": "paragraph",
@@ -1786,11 +1826,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren không thể đứng dậy đủ nhanh."
+          "text": "Ren không thể đứng dậy đủ nhanh vì vết thương ở đùi phải."
         },
         {
           "type": "paragraph",
-          "text": "Hayato phải kéo hắn lùi ra ngoài."
+          "text": "Hayato phải túm vai kéo hắn lùi ra ngoài."
         },
         {
           "type": "paragraph",
@@ -1806,7 +1846,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hayato nuốt nước bọt."
+          "text": "Hayato nuốt nước bọt, giọng hơi run:"
         },
         {
           "type": "paragraph",
@@ -1814,19 +1854,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ừ — Ren đáp."
+          "text": "— Ừ, — Ren đáp ngắn gọn, phủi lớp bụi đất trên đầu gối."
         },
         {
           "type": "paragraph",
-          "text": "— Chỉ để chúng ta không bắt được hắn?"
+          "text": "Hayato vẫn nhìn chằm chằm vào thi thể cháy xém một phần dưới đất."
         },
         {
           "type": "paragraph",
-          "text": "— Chỉ?"
+          "text": "— Chỉ để chúng ta không bắt được hắn thôi sao?"
         },
         {
           "type": "paragraph",
-          "text": "Ren quay đầu."
+          "text": "— Chỉ? — Ren quay đầu lại."
         },
         {
           "type": "paragraph",
@@ -1834,7 +1874,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi có biết thông tin về một đơn vị tình báo có thể khiến bao nhiêu người chết không?"
+          "text": "— Cậu có biết thông tin về một đơn vị tình báo có thể khiến bao nhiêu người chết không?"
         },
         {
           "type": "paragraph",
@@ -1933,15 +1973,23 @@
         },
         {
           "type": "paragraph",
-          "text": "— Lần cuối cô nhìn thấy hắn?"
+          "text": "Nha giữ nguyên giọng đều đặn, không thúc ép nhưng không cho phép né tránh."
         },
         {
           "type": "paragraph",
-          "text": "— Tối hôm kia. Chúng đưa anh ấy đi thẩm vấn. Sau đó tôi không gặp lại nữa."
+          "text": "— Lần cuối cô nhìn thấy anh ta?"
         },
         {
           "type": "paragraph",
-          "text": "— Có khả năng hắn vẫn ở trạm liên lạc?"
+          "text": "— Tối hôm kia, — Sayo nuốt khan. — Chúng đưa anh ấy đi thẩm vấn. Sau đó tôi không gặp lại nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha ghi nhận mốc thời gian rồi hỏi tiếp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có khả năng anh ta vẫn còn ở trạm liên lạc không?"
         },
         {
           "type": "paragraph",
@@ -1957,7 +2005,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Sayo im lặng một nhịp trước khi trả lời."
+        },
+        {
+          "type": "paragraph",
           "text": "— Hai cuộn tài liệu vận chuyển. Một phần mật mã liên lạc cũ. Chúng hỏi rất nhiều về lịch điều động nhân sự của các đơn vị bảo vệ Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha nhìn thẳng vào cô."
         },
         {
           "type": "paragraph",
@@ -1965,7 +2021,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Sayo im lặng."
+          "text": "Sayo cúi gằm xuống."
         },
         {
           "type": "paragraph",
@@ -1977,15 +2033,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Có — cô nói."
+          "text": "— Có, — cô nói, giọng nhỏ đến mức gần như bị tiếng gió át đi."
         },
         {
           "type": "paragraph",
-          "text": "Giọng nói rất nhỏ."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi đã nói về tuyến đường vận chuyển vật tư. Tôi nghĩ những thông tin đó không quá quan trọng. Nhưng chúng tiếp tục hỏi..."
+          "text": "— Tôi đã nói về tuyến đường vận chuyển vật tư, — Sayo cắn môi, hai vai khẽ run. — Tôi nghĩ những thông tin đó không quá quan trọng. Nhưng chúng tiếp tục hỏi..."
         },
         {
           "type": "paragraph",
@@ -2001,7 +2053,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Anh ta chỉ tiếp tục hỏi những thông tin cần thiết để xác định mức độ thiệt hại."
+          "text": "Anh chỉ tiếp tục hỏi những thông tin cần thiết để xác định mức độ thiệt hại."
         },
         {
           "type": "paragraph",
@@ -2037,7 +2089,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cô muốn nghe câu trả lời nào?"
+          "text": "— Cô muốn nghe câu trả lời nào? — hắn hỏi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo ngẩng lên nhìn thẳng vào đôi mắt sau khe mặt nạ cáo."
         },
         {
           "type": "paragraph",
@@ -2045,7 +2101,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nếu không còn cách nào cứu cô, và việc để cô rơi vào tay đối phương gây ra hậu quả nghiêm trọng hơn, ta sẽ cân nhắc."
+          "text": "— Nếu không còn cách nào cứu cô, và việc để cô rơi vào tay đối phương gây ra hậu quả nghiêm trọng hơn, tôi sẽ cân nhắc."
         },
         {
           "type": "paragraph",
@@ -2053,7 +2109,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Dù tôi là ninja Konoha?"
+          "text": "— Dù tôi là ninja Konoha? — giọng cô hơi nghẹn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không tránh ánh nhìn đó."
         },
         {
           "type": "paragraph",
@@ -2061,11 +2121,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Anh..."
-        },
-        {
-          "type": "paragraph",
-          "text": "Cô cắn chặt môi."
+          "text": "— Anh... — Sayo cắn chặt môi, không nói thêm được chữ nào."
         },
         {
           "type": "paragraph",
@@ -2125,7 +2181,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Sau đó, trên đường rút lui, hắn vẫn kể chuyện cười như mọi khi."
+          "text": "Sau đó, trên đường rút lui, hắn vẫn giữ những câu bông đùa khô khan như mọi khi."
         },
         {
           "type": "paragraph",
@@ -2149,11 +2205,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Vẫn là khuôn mặt ấy."
+          "text": "Vẫn là khuôn mặt góc cạnh mang vết sẹo mờ ấy."
         },
         {
           "type": "paragraph",
-          "text": "Vẫn là những câu đùa nhạt nhẽo ấy."
+          "text": "Vẫn là những câu nói tỉnh bơ ấy."
         },
         {
           "type": "paragraph",
@@ -2177,19 +2233,23 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ta vẫn có thể làm việc."
+          "text": "— Tôi vẫn có thể tiếp tục làm việc."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi đang làm chậm đội hình — Nha đáp."
+          "text": "— Cậu đang làm chậm đội hình, — Nha đáp dứt khoát."
         },
         {
           "type": "paragraph",
-          "text": "— Ta có thể hỗ trợ trinh sát tại chỗ."
+          "text": "Ren khẽ nhíu mày dưới mặt nạ."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi bị thương ở chân, chakra đã tiêu hao đáng kể, phổi có vấn đề. Nếu xảy ra giao chiến, ta phải cử người bảo vệ ngươi."
+          "text": "— Tôi có thể hỗ trợ trinh sát tại chỗ, không cần di chuyển tốc độ cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu bị rách cơ đùi phải, chakra đã tiêu hao đáng kể, lá phổi phải lại đang có dấu hiệu quá tải sau trận đánh, — Nha nói thẳng từng vấn đề. — Nếu xảy ra giao chiến thêm lần nữa, tôi phải cử người quay lại bảo vệ cậu."
         },
         {
           "type": "paragraph",
@@ -2268,15 +2328,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đứng bên cạnh, chống một cây nạng do bệnh viện cung cấp."
+          "text": "Ren đứng bên cạnh, chống một cây nạng gỗ do bệnh viện cung cấp. Cả hai đã tháo mặt nạ khi bước vào trình diện trực tiếp trước Hokage."
         },
         {
           "type": "paragraph",
-          "text": "— Tổn thất của đối phương?"
+          "text": "— Tổn thất của đối phương? — Hiruzen hỏi."
         },
         {
           "type": "paragraph",
-          "text": "— Xác nhận một người chết. Có ít nhất một người khác bị thương. Không xác định được tổng thiệt hại."
+          "text": "— Xác nhận một người chết, — Nha đáp. — Có ít nhất một người khác bị thương. Không xác định được tổng thiệt hại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen gật nhẹ, ánh mắt dừng trên dòng đánh giá kỹ thuật chiến đấu."
         },
         {
           "type": "paragraph",
@@ -2336,7 +2400,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đã chuyển bản gốc cho bộ phận phân tích. Kết quả ban đầu cho thấy nét chữ có nhiều điểm tương đồng với Kenta."
+          "text": "— Đã chuyển bản gốc cho bộ phận phân tích chữ viết và mật mã của Cục Tình báo. Kết quả ban đầu cho thấy nét chữ có nhiều điểm tương đồng với Kenta."
         },
         {
           "type": "paragraph",
@@ -2344,27 +2408,27 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nhưng chúng ta không biết hắn viết trong hoàn cảnh nào."
+          "text": "— Nhưng chúng ta không biết anh ta viết trong hoàn cảnh nào."
         },
         {
           "type": "paragraph",
-          "text": "Hiruzen nhìn sang."
+          "text": "Hiruzen nhìn sang người đội phó đang tựa trọng lượng lên cây nạng."
         },
         {
           "type": "paragraph",
-          "text": "— Ý ngươi là?"
+          "text": "— Ý cậu là sao? — ông hỏi."
         },
         {
           "type": "paragraph",
-          "text": "— Có thể hắn phát hiện nội gián. Có thể hắn bị ép viết. Cũng có thể đối phương cố tình để lại thứ này nhằm khiến chúng ta nghi ngờ lẫn nhau."
+          "text": "— Có thể anh ta phát hiện nội gián thật. Có thể anh ta bị ép viết. Cũng có thể đối phương cố tình để lại thứ này nhằm khiến chúng ta nghi ngờ lẫn nhau, — Ren nói rành mạch."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhún vai."
+          "text": "Hắn nhún nhẹ vai."
         },
         {
           "type": "paragraph",
-          "text": "— Nếu chỉ dựa vào một mảnh giấy để bắt đầu thanh trừng người trong làng, ta nghĩ kẻ địch sẽ rất vui."
+          "text": "— Nếu chỉ dựa vào một mảnh giấy để bắt đầu thanh trừng người trong làng, tôi nghĩ kẻ địch sẽ rất hài lòng."
         },
         {
           "type": "paragraph",
@@ -2372,47 +2436,55 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi có đề xuất gì?"
+          "text": "— Cậu có đề xuất gì? — ông hỏi tiếp."
         },
         {
           "type": "paragraph",
-          "text": "— Thay đổi những thông tin đã bị lộ. Kiểm tra những người có quyền tiếp cận hồ sơ, nhưng không vội kết luận. Đồng thời tìm Kenta."
+          "text": "— Thay đổi những thông tin đã bị lộ. Kiểm tra những người có quyền tiếp cận hồ sơ, nhưng không vội kết luận. Đồng thời tiếp tục tìm Kenta."
         },
         {
           "type": "paragraph",
-          "text": "— Dù khả năng hắn còn sống rất thấp?"
+          "text": "Hiruzen nhìn thẳng vào người đội phó đang tựa trọng lượng lên cây nạng."
         },
         {
           "type": "paragraph",
-          "text": "— Khi chưa tìm thấy thi thể, ta vẫn muốn biết hắn đang ở đâu."
+          "text": "— Dù khả năng anh ta còn sống rất thấp?"
         },
         {
           "type": "paragraph",
-          "text": "Hiruzen nhìn Ren một lúc."
+          "text": "— Khi chưa tìm thấy thi thể, tôi vẫn muốn biết anh ta đang ở đâu, — Ren đáp."
         },
         {
           "type": "paragraph",
-          "text": "— Ta nghe nói ngươi đã yêu cầu đội trưởng cho tiếp tục tham gia nhiệm vụ dù bị thương."
+          "text": "Hiruzen nhìn Ren một lúc, rồi chuyển ánh mắt xuống chiếc nạng gỗ."
         },
         {
           "type": "paragraph",
-          "text": "Ren cười."
+          "text": "— Ta nghe nói cậu đã yêu cầu đội trưởng cho tiếp tục tham gia nhiệm vụ dù đang bị thương."
         },
         {
           "type": "paragraph",
-          "text": "— Chỉ là ý kiến cá nhân thôi."
+          "text": "Ren cười nhẹ, giữ thái độ chừng mực."
         },
         {
           "type": "paragraph",
-          "text": "— Bệnh viện yêu cầu ngươi nghỉ ít nhất ba tuần."
+          "text": "— Chỉ là đề xuất nghiệp vụ tại chỗ thôi, thưa ngài."
         },
         {
           "type": "paragraph",
-          "text": "— Bác sĩ thường hay nói quá."
+          "text": "— Bệnh viện yêu cầu cậu nghỉ ít nhất ba tuần, — Hiruzen nhắc."
         },
         {
           "type": "paragraph",
-          "text": "— Bốn tuần."
+          "text": "Ren vẫn giữ nụ cười chừng mực trên môi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Y nhẫn thường hay dự phòng quá tay một chút ạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn tuần, — Hiruzen chốt ngắn gọn."
         },
         {
           "type": "paragraph",
@@ -2424,11 +2496,15 @@
         },
         {
           "type": "paragraph",
+          "text": "Hiruzen nhướn mày nhìn thẳng sang."
+        },
+        {
+          "type": "paragraph",
           "text": "— Năm tuần?"
         },
         {
           "type": "paragraph",
-          "text": "— Bốn tuần rất hợp lý ạ."
+          "text": "— Bốn tuần rất hợp lý ạ, — Ren cúi đầu đáp ngay không chút chần chừ."
         },
         {
           "type": "paragraph",
@@ -2452,15 +2528,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn quay đầu."
+          "text": "Hắn quay đầu lại, giữ nguyên tư thế đứng nghiêm dù đang chống nạng."
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi đã đưa một người còn sống trở về."
+          "text": "— Có thuộc hạ."
         },
         {
           "type": "paragraph",
-          "text": "— Vâng."
+          "text": "— Ngươi đã đưa một người còn sống trở về, — Hiruzen nói chậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ chớp mắt trước lời ghi nhận hiếm hoi ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng, — hắn đáp khẽ."
         },
         {
           "type": "paragraph",
@@ -2583,7 +2667,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn đưa tay sờ mặt mình."
+          "text": "Hắn đưa tay sờ lên vết sẹo mờ bên má mình."
         },
         {
           "type": "paragraph",
@@ -2767,7 +2851,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn còn phải đến chợ mua cá, nhận tiền nhiệm vụ và tìm một người sửa lại thanh đoản đao đã bị hư hại."
+          "text": "Hắn còn phải đến chợ mua cá, nhận tiền nhiệm vụ và tìm một thợ rèn uy tín để sửa lại thanh tantō đã bị mẻ lưỡi trong trận vừa rồi."
         },
         {
           "type": "paragraph",
@@ -2806,7 +2890,7 @@
         },
         {
           "type": "paragraph",
-          "text": "| Nhân sự        | Tình trạng |"
+          "text": "| Nhân sự | Tình trạng |"
         },
         {
           "type": "paragraph",
@@ -2814,19 +2898,19 @@
         },
         {
           "type": "paragraph",
-          "text": "| Nha — Chỉ huy  | Hoàn thành |"
+          "text": "| Nha — Chỉ huy | Hoàn thành |"
         },
         {
           "type": "paragraph",
-          "text": "| Hồ — Đội phó   | Bị thương  |"
+          "text": "| Hồ — Đội phó | Bị thương |"
         },
         {
           "type": "paragraph",
-          "text": "| Vũ — Cảm nhận  | Hoàn thành |"
+          "text": "| Vũ — Cảm nhận / Ảo thuật | Hoàn thành |"
         },
         {
           "type": "paragraph",
-          "text": "| Thạch — Y liệu | Hoàn thành |"
+          "text": "| Thạch — Y liệu / Phong ấn | Hoàn thành |"
         },
         {
           "type": "paragraph",
@@ -2890,7 +2974,7 @@
         },
         {
           "type": "paragraph",
-          "text": "**Chức vụ:** Đội phó tiểu đội tác chiến"
+          "text": "**Chức vụ:** Đội phó tiểu đội tác chiến — Phân bộ Tác chiến đặc biệt"
         },
         {
           "type": "paragraph",
@@ -2902,7 +2986,7 @@
         },
         {
           "type": "paragraph",
-          "text": "| Năng lực               | Đánh giá nội bộ  |"
+          "text": "| Năng lực | Đánh giá nội bộ |"
         },
         {
           "type": "paragraph",
@@ -2910,47 +2994,47 @@
         },
         {
           "type": "paragraph",
-          "text": "| Thể thuật              | Khá              |"
+          "text": "| Thể thuật | Khá |"
         },
         {
           "type": "paragraph",
-          "text": "| Kiếm thuật             | Khá              |"
+          "text": "| Kiếm thuật | Khá |"
         },
         {
           "type": "paragraph",
-          "text": "| Nhẫn thuật             | Khá              |"
+          "text": "| Nhẫn thuật | Khá |"
         },
         {
           "type": "paragraph",
-          "text": "| Ảo thuật               | Trung bình       |"
+          "text": "| Ảo thuật | Trung bình |"
         },
         {
           "type": "paragraph",
-          "text": "| Phong ấn thuật         | Nghiệp vụ cơ bản |"
+          "text": "| Phong ấn thuật | Nghiệp vụ cơ bản |"
         },
         {
           "type": "paragraph",
-          "text": "| Cảm nhận chakra        | Hạn chế          |"
+          "text": "| Cảm nhận chakra | Hạn chế |"
         },
         {
           "type": "paragraph",
-          "text": "| Trinh sát              | Tốt              |"
+          "text": "| Trinh sát | Tốt |"
         },
         {
           "type": "paragraph",
-          "text": "| Phản gián              | Tốt              |"
+          "text": "| Phản gián | Tốt |"
         },
         {
           "type": "paragraph",
-          "text": "| Phán đoán chiến trường | Tốt              |"
+          "text": "| Phán đoán chiến trường | Tốt |"
         },
         {
           "type": "paragraph",
-          "text": "| Phối hợp tiểu đội      | Tốt              |"
+          "text": "| Phối hợp tiểu đội | Tốt |"
         },
         {
           "type": "paragraph",
-          "text": "**Hạn chế thể chất:** Tổn thương phổi cũ, sức bền suy giảm khi giao chiến kéo dài."
+          "text": "**Hạn chế thể chất:** Tổn thương phổi phải mạn tính, sức bền suy giảm khi giao chiến kéo dài; vừa tiếp nhận thêm chấn thương cơ đùi phải."
         },
         {
           "type": "paragraph",
@@ -2982,7 +3066,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Kenta vẫn chưa được tìm thấy?"
+          "text": "— Kenta vẫn chưa được tìm thấy? — giọng lão trầm đục vang lên trong bóng tối."
         },
         {
           "type": "paragraph",
@@ -2994,6 +3078,10 @@
         },
         {
           "type": "paragraph",
+          "text": "Lão đặt mép tờ giấy xuống bàn."
+        },
+        {
+          "type": "paragraph",
           "text": "— Hiruzen đã có hành động gì?"
         },
         {
@@ -3002,7 +3090,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Danzō đặt tờ giấy xuống."
+          "text": "Danzō đặt hẳn tờ giấy xuống."
         },
         {
           "type": "paragraph",
@@ -3042,7 +3130,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Người thuộc ROOT biến mất."
+          "text": "Người thuộc **ROOT** — tổ chức đặc nhiệm ngầm do Danzō nắm giữ, tách biệt hoàn toàn khỏi chuỗi chỉ huy Ám Bộ chính quy của Hokage — lặng lẽ biến mất vào bóng tối."
         },
         {
           "type": "paragraph",

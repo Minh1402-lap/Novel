@@ -5,7 +5,7 @@
   "title": "Bóng trong rừng sương",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 5071,
+  "wordCount": 5092,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -37,7 +37,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Chiều ngày thứ mười bốn kể từ trận hẻm đá Vách Đen, ánh nắng cuối ngày hắt xiên qua hàng cây thông phía sau bệnh viện Konoha, phủ lên khoảng sân tập đất nện một màu vàng sậm."
+          "text": "Chiều ngày thứ mười lăm kể từ trận hẻm đá Vách Đen — tròn đúng hai tuần kể từ sáng Tsunade ký lệnh cấm xuất làng — ánh nắng cuối ngày hắt xiên qua hàng cây thông phía sau bệnh viện Konoha, phủ lên khoảng sân tập đất nện một màu vàng sậm."
         },
         {
           "type": "paragraph",
@@ -97,7 +97,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ta không có thói quen tự phá cái phổi của mình lần thứ ba đâu, — Ren đáp tỉnh bơ, cất tờ giấy chứng nhận vào túi áo."
+          "text": "— Tôi không có thói quen tự phá cái phổi của mình lần thứ ba đâu, — Ren đáp tỉnh bơ, cất tờ giấy chứng nhận vào túi áo."
         },
         {
           "type": "paragraph",
@@ -106,10 +106,6 @@
         {
           "type": "paragraph",
           "text": "— Đừng vội mừng, — Tsunade quay lưng bước vào hành lang bệnh viện, giọng lạnh lại. — Đội Báo vừa gửi tin mật từ hướng bắc về một tiếng trước. Chúng nó tìm thấy chỗ đóng quân của Gaijin rồi. Lên thẳng sở chỉ huy gặp Ưng ngay bây giờ."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -156,7 +152,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Lần đầu tiên sau hơn ba tuần lễ, cả bốn người đều mặc lại bộ giáp chiến đấu đầy đủ của Phân bộ Tác chiến đặc biệt: áo đen không tay cổ lọ ôm sát, giáp ngực xám bạc có đai khóa, giáp cẳng tay và quần đen có túi đùi. Ren quấn dải băng vải trắng gọn gàng quanh bắp tay phải, đeo thanh kiếm dài sau lưng, tantō giắt ngang hông và cầm chiếc mặt nạ sứ trắng tiêu chuẩn mới trong tay trái trước khi đeo lên mặt."
+          "text": "Lần đầu tiên sau tròn hai tuần dưỡng thương, cả bốn người đều mặc lại bộ giáp chiến đấu đầy đủ của Phân bộ Tác chiến đặc biệt: áo đen không tay cổ lọ ôm sát, giáp ngực xám bạc có đai khóa, giáp cẳng tay và quần đen có túi đùi. Ren quấn dải băng vải trắng gọn gàng quanh bắp tay phải, đeo lại thanh kiếm dài quen thuộc sau lưng, tantō giắt ngang hông như thường lệ và cầm chiếc mặt nạ sứ trắng tiêu chuẩn trong tay trái trước khi đeo lên mặt."
         },
         {
           "type": "paragraph",
@@ -165,10 +161,6 @@
         {
           "type": "paragraph",
           "text": "— Arai không phải kho bùa dự phòng của chúng ta, — Ren đáp ngắn, ấn mặt nạ sứ trắng vào khuôn mặt, siết chặt dây buộc sau gáy. — Đêm nay đánh bằng thứ mình tự mang theo được. Đi thôi."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -183,7 +175,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đêm cuối hạ trời không có gió, sương mù bắt đầu dâng lên từ mặt đất ẩm ướt dọc theo mép rừng bao quanh làng. Cả bốn người mặc giáp chiến đấu Ám Bộ di chuyển theo đội hình tam giác giãn rộng: Miêu giữ cánh phải dù vẫn tiết chế lực đạp chân trái, Thạch đi giữa bọc y tế, Ren dẫn đầu và Vũ giữ vị trí hậu vệ mở tầm cảm nhận."
+          "text": "Đêm giữa hạ trời không có gió, sương mù bắt đầu dâng lên từ mặt đất ẩm ướt dọc theo mép rừng bao quanh làng. Cả bốn người mặc giáp chiến đấu Ám Bộ di chuyển theo đội hình tam giác giãn rộng: Miêu giữ cánh phải dù vẫn tiết chế lực đạp chân trái, Thạch đi giữa bọc y tế, Ren dẫn đầu và Vũ giữ vị trí hậu vệ mở tầm cảm nhận."
         },
         {
           "type": "paragraph",
@@ -224,10 +216,6 @@
         {
           "type": "paragraph",
           "text": "Cả bốn bóng người lướt đi trong màn sương đêm dày đặc, bỏ lại phía sau ngôi làng đang chìm vào giấc ngủ nặng nề."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -270,7 +258,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Miêu bám mép nước vòng ra bến thuyền phía bắc hạ tên gác thuyền, cắt đứt dây neo thuyền rồi **giữ chốt luôn ở cửa hậu bờ sông**, tuyệt đối không rời vị trí. Vũ dùng ảo thuật khóa chặt tên ở cổng chính phía nam để Thạch châm kim khóa cứng thần kinh từ phía sau, rồi hai người ép sát ngay hai bên cửa chính. Tên trên mái kho để ta."
+          "text": "— Miêu bám mép nước vòng ra bến thuyền phía bắc hạ tên gác thuyền, cắt đứt dây neo thuyền rồi **giữ chốt luôn ở cửa hậu bờ sông**, tuyệt đối không rời vị trí. Vũ dùng ảo thuật khóa chặt tên ở cổng chính phía nam để Thạch châm kim khóa cứng thần kinh từ phía sau, rồi hai người ép sát ngay hai bên cửa chính. Tên trên mái kho để tôi."
         },
         {
           "type": "paragraph",
@@ -415,10 +403,6 @@
         {
           "type": "paragraph",
           "text": "Dưới ánh sáng mờ đục của bình minh đang lên trên mặt sông, đó là một người đàn ông trung niên khoảng bốn mươi tuổi, gương mặt thư sinh gầy gò không một vết sẹo chiến trận, mặc bộ áo vải bình dân của thương nhân giàu có — một khuôn mặt hoàn toàn xa lạ chưa từng có trong bất kỳ danh sách tội phạm truy nã nào của Konoha."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -506,5 +490,5 @@
       ]
     }
   ],
-  "endingLine": "Hết chương 27 — Bóng trong rừng sương."
+  "endingLine": "Hết chương 27."
 }

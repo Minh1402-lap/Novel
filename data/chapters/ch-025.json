@@ -5,7 +5,7 @@
   "title": "Túi mật mã đẫm máu",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 4758,
+  "wordCount": 4767,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -37,7 +37,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren ngồi trên chiếc ghế gỗ sát cửa ra vào, cẳng tay trái quấn băng dày vẫn rỉ ra một vệt đỏ nhạt mới. Hắn không tháo chiếc mặt nạ sứ trắng dính vệt máu khô, chỉ hé nhẹ phần cằm để uống một ngụm nước ấm do Thạch đưa tới. Mỗi lần nuốt xuống, lồng ngực bên phải lại nhói lên một nhịp âm ỉ — di chứng từ cú va đập mạnh vào vách đá sau khi bị chuôi đại đao đánh trúng mạn sườn trái ở hẻm đá Vách Đen, nhắc nhở hắn rằng cơn chấn động bên trong còn nguy hiểm hơn nhiều so với vết rách ngoài da ở cẳng tay."
+          "text": "Ren ngồi trên chiếc ghế gỗ sát cửa ra vào, thanh kiếm dài dựng gọn cạnh thành ghế còn cẳng tay trái quấn băng dày vẫn rỉ ra một vệt đỏ nhạt mới. Hắn không tháo chiếc mặt nạ sứ trắng dính vệt máu khô, chỉ hé nhẹ phần cằm để uống một ngụm nước ấm do Thạch đưa tới. Mỗi lần nuốt xuống, lồng ngực bên phải lại nhói lên một nhịp âm ỉ — di chứng từ cú va đập mạnh vào vách đá sau khi bị chuôi đại đao đánh trúng mạn sườn trái ở hẻm đá Vách Đen, nhắc nhở hắn rằng cơn chấn động bên trong còn nguy hiểm hơn nhiều so với vết rách ngoài da ở cẳng tay."
         },
         {
           "type": "paragraph",
@@ -82,10 +82,6 @@
         {
           "type": "paragraph",
           "text": "Ngọn đèn bão trên chòi canh số hai đột ngột phụt tắt."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -104,15 +100,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ ấn nhẹ hai ngón tay trái còn hơi đau lên thái dương, nhắm mắt tập trung cảm nhận trong màn mưa dày đặc đang dội xuống mái ngói. Chỉ hai giây sau, giọng cô hạ xuống lạnh băng khi nói trực tiếp với Ren và Thạch ở ngay trong phòng, đồng thời ấn nút tai nghe báo ngắn cho ba chūnin ở cổng trước:"
+          "text": "Vũ ấn nhẹ hai ngón tay trái còn hơi đau lên thái dương, nhắm mắt tập trung cảm nhận trong màn mưa dày đặc đang dội xuống mái ngói. Chỉ hai giây sau, cô ấn nút tai nghe báo ngắn cho ba chūnin ở cổng trước rồi quay sang nói ngay với Ren và Thạch ở trong phòng:"
         },
         {
           "type": "paragraph",
-          "text": "— Hai luồng chakra di chuyển rất nhanh, đang bám theo mép hàng rào gỗ phía tây để vòng ra sau trạm! Ba chūnin ngoài cổng vừa bị chặn chân bởi hai quả bom khói mù đánh lạc hướng. Bọn chúng định thọc thẳng vào phòng y tế từ cửa hậu!"
+          "text": "— Hai luồng chakra di chuyển rất nhanh, đang bám theo mép hàng rào gỗ phía tây để vòng ra sau trạm! — Vũ hạ giọng lạnh băng. — Ba chūnin ngoài cổng vừa bị chặn chân bởi hai quả bom khói mù đánh lạc hướng. Bọn chúng định thọc thẳng vào phòng y tế từ cửa hậu!"
         },
         {
           "type": "paragraph",
-          "text": "— Không kịp chờ viện binh từ Konoha đâu, — Ren nói nhanh, ánh mắt sau khe mặt nạ khóa chặt vào khe cửa hậu đang rung nhẹ dưới sức gió. — Cô giữ góc cửa sổ bên phải, dùng ảo thuật làm chậm bước đầu tiên của chúng ngay khi chúng chạm mép hiên. Ta khóa góc trái."
+          "text": "— Không kịp chờ viện binh từ Konoha đâu, — Ren nói nhanh, ánh mắt sau khe mặt nạ khóa chặt vào khe cửa hậu đang rung nhẹ dưới sức gió. — Cô giữ góc cửa sổ bên phải, dùng ảo thuật làm chậm bước đầu tiên của chúng ngay khi chúng chạm mép hiên; tôi khóa góc trái."
         },
         {
           "type": "paragraph",
@@ -189,10 +185,6 @@
         {
           "type": "paragraph",
           "text": "Mười phút sau, khi cơn mưa ngớt dần, ba chūnin sống sót của trạm gác bắc lặng lẽ khiêng thi thể người đồng đội trực chòi canh số hai từ chân tháp gỗ vào đặt tạm dưới mái hiên bên hông trạm, phủ lên một tấm vải bạt xám. Không ai nói câu nào; một chūnin trẻ tuổi ngồi sụp xuống bậc thềm gỗ, hai bàn tay run rẩy lau vệt bùn trên tấm băng trán Konoha của người đã khuất. Những người giữ trạm đã mất một đồng đội chỉ trong một đêm, và đến sáng mai vẫn phải tiếp tục đứng chốt ở chính chòi canh đó."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -284,10 +276,6 @@
         {
           "type": "paragraph",
           "text": "Tsunade hừ nhẹ một tiếng, quay sang gật đầu với Thạch và Shizune để xử lý vết rách cẳng tay trái cho Ren rồi bước nhanh sang phòng bên cạnh để kiểm tra vết thương nhiễm độc đùi trái cho Miêu."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -363,10 +351,6 @@
         {
           "type": "paragraph",
           "text": "— Rõ, thưa Hokage-sama, — Ưng cúi đầu nhận lệnh, rồi liếc sang Ren. — Tôi sẽ tạm giao tuyến tuần tra và truy vết vòng ngoài phía bắc cho Đội Báo đảm nhiệm trong thời gian đội Hồ hồi sức."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -397,7 +381,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Lần sau ta sẽ để cô tự đỡ thanh đại đao đó bằng cái đùi trái này nhé, — Ren đáp tỉnh bơ, kéo ghế ngồi xuống cạnh giường bệnh."
+          "text": "— Lần sau tôi sẽ để cô tự đỡ thanh đại đao đó bằng cái đùi trái này nhé, — Ren đáp tỉnh bơ, kéo ghế ngồi xuống cạnh giường bệnh."
         },
         {
           "type": "paragraph",
@@ -422,5 +406,5 @@
       ]
     }
   ],
-  "endingLine": "Hết chương 25 — Túi mật mã đẫm máu."
+  "endingLine": "Hết chương 25."
 }

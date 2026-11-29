@@ -5,7 +5,7 @@
   "title": "Cái giá của một cái tên",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 4107,
+  "wordCount": 4136,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -118,10 +118,6 @@
         {
           "type": "paragraph",
           "text": "Thạch nhanh chóng quấn thêm một vòng băng ép lên cẳng tay trái của Ren, rồi kéo xốc gã thương nhân áo choàng xám — lúc này mặt mũi trắng bệch, quần ướt sũng vì suýt chết dưới lưỡi kiếm của chính chủ cũ — đứng dậy khỏi hốc đá. Gã thương nhân nhìn xác tên sát thủ nằm dưới vũng máu, cuối cùng cũng hiểu ra một sự thật lạnh lẽo: đối với kẻ đứng sau tấm lệnh bài hình con rắn kia, mạng sống của gã hoàn toàn không có giá trị gì một khi đã rơi vào tay Ám Bộ Konoha."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -192,11 +188,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha nhìn xuống tập hồ sơ dày đặt cạnh bàn, giọng trầm xuống:"
+          "text": "Nha nhìn xuống tập hồ sơ dày đặt cạnh bàn rồi mở trang cuối:"
         },
         {
           "type": "paragraph",
-          "text": "— Vậy là toàn bộ đường dây suốt hơn ba tuần qua — từ chiếc thẻ biệt phái *04-82* của bộ phận hậu cần bị giữ lại dùng lén ở quầy vật tư tầng hai bệnh viện, tới Hagiwara, Okada, vụ mưu sát bất thành nhân chứng Kōda Shin cho tới trận đánh ở Vách Đen — tất cả đều nối về một mối: tuyến tình báo vòng ngoài của Âm Ẩn."
+          "text": "— Vậy là toàn bộ đường dây suốt hơn ba tuần qua — từ chiếc thẻ biệt phái *04-82* của bộ phận hậu cần bị giữ lại dùng lén ở quầy vật tư tầng hai bệnh viện, tới Hagiwara, Okada, vụ mưu sát bất thành nhân chứng Kōda Shin cho tới trận đánh ở Vách Đen — tất cả đều nối về một mối: tuyến tình báo vòng ngoài của Âm Ẩn, — Nha trầm giọng kết luận."
         },
         {
           "type": "paragraph",
@@ -225,10 +221,6 @@
         {
           "type": "paragraph",
           "text": "— Hokage-sama biết rõ rủi ro đó, — Ưng đáp, mắt nhìn thẳng vào Ren. — Nhưng sau cuộc xâm lược, phần lớn jōnin và các phân đội Ám Bộ chủ lực đều đang rải kín các chốt biên giới để giữ thế cân bằng với các làng khác. Cả Hatake Kakashi cũng vừa mới trở về từ nhiệm vụ xa chiều nay và lập tức đuổi theo dấu vết nhóm Shikamaru rồi. Đêm nay, việc của chúng ta là giữ chặt vòng trong bệnh viện và chờ tin từ tuyến bắc."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -287,7 +279,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đứng yên ở vị trí gác, nhớ lại cái đêm đầu tiên mình tạm cầm quyền chỉ huy một tổ trinh sát ở biên giới năm hai mươi mốt tuổi — cái đêm mà hai người lính đi cùng mình không bao giờ quay về được nữa."
+          "text": "Ren đứng yên ở vị trí gác, bất giác nhớ lại cái đêm đầu tiên năm hai mươi mốt tuổi — khi mới vào Ám Bộ được một năm và buộc phải tạm cầm quyền dẫn một tổ trinh sát nhỏ ba người ngoài tiền tuyến sau khi người dẫn đầu gục xuống — cái đêm mà hai đồng đội đi cùng hắn không bao giờ quay về được nữa."
         },
         {
           "type": "paragraph",
@@ -296,10 +288,6 @@
         {
           "type": "paragraph",
           "text": "Shikamaru nhìn cốc nước ấm đặt bên cạnh, khẽ ngẩng đầu lên nhìn bóng chiếc mặt nạ sứ trắng đứng bất động ở đầu hành lang một giây, rồi lặng lẽ siết chặt cốc nước trong tay đúng lúc cánh cửa phòng hồi sức của Naruto mở hé ra để y nhẫn mang bình dịch truyền mới vào."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
         }
       ]
     },
@@ -367,5 +355,5 @@
       ]
     }
   ],
-  "endingLine": "Hết chương 28 — Cái giá của một cái tên."
+  "endingLine": "Hết chương 28."
 }
