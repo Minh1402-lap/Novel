@@ -18,6 +18,12 @@
       "heading": "I. Những vết mực cũ và chiếc mặt nạ mới",
       "blocks": [
         {
+          "type": "image",
+          "src": "assets/images/ch11-tutruhogioi.png",
+          "alt": "Minh họa Kết Giới Thuật: Tứ Trụ Hộ Giới — lồng kết giới bốn cột bảo hộ cục bộ",
+          "caption": "Minh họa nhẫn thuật: Kết Giới Thuật: Tứ Trụ Hộ Giới (cấp A) — dựng bốn cột sáng bảo hộ cục bộ từ cuộn thuật thức."
+        },
+        {
           "type": "paragraph",
           "text": "Gần bốn năm trôi qua kể từ đêm đỏ máu ở khu gia tộc Uchiha, Konoha bước vào một mùa xuân khác hẳn — ít tiếng chuông báo động hơn, nhưng những vết nứt ngầm bên dưới bề mặt hòa bình vẫn chưa từng khép lại."
         },
@@ -207,12 +213,6 @@
       "order": 3,
       "heading": "III. Kết giới giữa làn mưa đá",
       "blocks": [
-        {
-          "type": "image",
-          "src": "assets/images/ch11-tutruhogioi.png",
-          "alt": "Minh họa Kết Giới Thuật: Tứ Trụ Hộ Giới — lồng kết giới bốn cột bảo hộ cục bộ",
-          "caption": "Minh họa nhẫn thuật: Kết Giới Thuật: Tứ Trụ Hộ Giới (cấp A) — dựng bốn cột sáng bảo hộ cục bộ từ cuộn thuật thức."
-        },
         {
           "type": "paragraph",
           "text": "Ba mũi lao sắt bọc bùa nổ lao xuyên qua vách gỗ ẩm, ghim thẳng vào giữa sàn nhà tầng trệt ngay chỗ Ren vừa đứng cách đó hai giây."

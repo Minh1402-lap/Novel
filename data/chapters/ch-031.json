@@ -18,6 +18,12 @@
       "heading": "I. Hai lớp lưới ở thung lũng ba suối",
       "blocks": [
         {
+          "type": "image",
+          "src": "assets/images/ch31-akatsuki.png",
+          "alt": "Hai bóng áo choàng đen vân mây đỏ xuất hiện bên kia thung lũng Cửu Khúc",
+          "caption": "Hai kẻ mặc áo choàng đen vân mây đỏ quan sát ngọn lửa ở thung lũng Cửu Khúc trước khi rút ngang vùng đệm hướng đông bắc."
+        },
+        {
           "type": "paragraph",
           "text": "Chiều ngày thứ năm của chiến dịch, mây xám sà xuống sát ngọn thông quanh ngã ba biên giới Điền Quốc, Thảo Quốc và Thác Quốc, khiến cả thung lũng Cửu Khúc chìm trong một thứ ánh sáng đục ngầu như nước vo gạo. Tiếng ba con suối nhỏ đổ dồn về lòng chảo đá tạo thành một dải âm thanh rì rào liên tục — thứ tạp âm tự nhiên hiếm hoi có thể che đi tiếng bước chân của một đội Ám Bộ đang áp sát vòng ngoài."
         },
@@ -378,12 +384,6 @@
       "order": 4,
       "heading": "IV. Rút lui dưới bóng mây đỏ",
       "blocks": [
-        {
-          "type": "image",
-          "src": "assets/images/ch31-akatsuki.png",
-          "alt": "Hai bóng áo choàng đen vân mây đỏ xuất hiện bên kia thung lũng Cửu Khúc",
-          "caption": "Hai kẻ mặc áo choàng đen vân mây đỏ quan sát ngọn lửa ở thung lũng Cửu Khúc trước khi rút ngang vùng đệm hướng đông bắc."
-        },
         {
           "type": "paragraph",
           "text": "Tiếng la hét và tiếng bước chân rầm rập từ sườn đồi đông lập tức dồn ngược trở lại khu trại. Bảy tên lính tuần cùng hai tên còn sót lại ở cổng chính đang lao về như một bầy ong vỡ tổ."

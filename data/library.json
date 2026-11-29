@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 32). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 1–31 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 32). Chương 1–31 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 1–31",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–31",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
       "latestVerifiedChapter": 31,
       "nextChapter": 32,
       "verifiedFullTextRange": "1–31",
-      "summaryOnlyRange": "01–11",
+      "summaryOnlyRange": null,
       "tags": [
         "Naruto",
         "ANBU",
@@ -26,7 +26,7 @@
           "id": "arc-01",
           "order": 1,
           "title": "Phần I — Những kẻ không có tên",
-          "note": "Chương 01–11 hiện mới có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn.",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc.",
           "chapterIds": [
             "ch-001",
             "ch-002",
@@ -79,116 +79,6 @@
         }
       ],
       "chapters": [
-        {
-          "id": "ch-001",
-          "number": 1,
-          "title": "Người chết không cần tên",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-002",
-          "number": 2,
-          "title": "Bốn tuần không có nhiệm vụ",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-003",
-          "number": 3,
-          "title": "Nơi trời không bao giờ tạnh mưa",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-004",
-          "number": 4,
-          "title": "Người được phép nói dối",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-005",
-          "number": 5,
-          "title": "Chó săn không sủa",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-006",
-          "number": 6,
-          "title": "Mệnh lệnh loại bỏ",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-007",
-          "number": 7,
-          "title": "Bài học đầu tiên của Ám Bộ",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-008",
-          "number": 8,
-          "title": "Chiến thắng không thuộc về kẻ mạnh nhất",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-009",
-          "number": 9,
-          "title": "Đừng chạm vào mặt nạ của ta",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-010",
-          "number": 10,
-          "title": "Những người không được tha thứ",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
-        {
-          "id": "ch-011",
-          "number": 11,
-          "title": "Một thế hệ mới",
-          "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
-        },
         {
           "id": "ch-001",
           "number": 1,

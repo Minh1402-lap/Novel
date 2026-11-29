@@ -18,6 +18,12 @@
       "heading": "I. Quán rượu giờ đổi ca",
       "blocks": [
         {
+          "type": "image",
+          "src": "assets/images/ch10-lienkhongnhan.png",
+          "alt": "Minh họa Phong Độn: Liên Không Nhận — ba đường gió cắt liên tiếp bằng chakra Phong nén",
+          "caption": "Minh họa nhẫn thuật: Phong Độn: Liên Không Nhận (cấp A) — nén chakra Phong thành ba đường cắt nối tiếp trong một nhịp thở."
+        },
+        {
           "type": "paragraph",
           "text": "Quán rượu nhỏ nằm cuối con hẻm sau khu chợ cá phía đông Konoha không phải nơi dành cho những kẻ thích phô trương. Bàn gỗ thấp sẫm màu dầu mỡ, khói cá nướng quyện với mùi rượu gạo rẻ tiền đặc quánh trong không gian chật hẹp, nơi phần lớn khách ngồi đều là chūnin các đơn vị tuần tra, nhân viên hậu cần và vài jōnin vừa hết ca trực đêm mới từ biên giới trở về."
         },
@@ -175,12 +181,6 @@
       "order": 3,
       "heading": "III. Mười tám tháng trong hành lang gió",
       "blocks": [
-        {
-          "type": "image",
-          "src": "assets/images/ch10-lienkhongnhan.png",
-          "alt": "Minh họa Phong Độn: Liên Không Nhận — ba đường gió cắt liên tiếp bằng chakra Phong nén",
-          "caption": "Minh họa nhẫn thuật: Phong Độn: Liên Không Nhận (cấp A) — nén chakra Phong thành ba đường cắt nối tiếp trong một nhịp thở."
-        },
         {
           "type": "paragraph",
           "text": "Những tháng sau đêm đó, Ren gần như cắt đứt toàn bộ thời gian nghỉ ngơi ở làng để vùi mình vào khu tập luyện kín phía sau tổng bộ Phân bộ."

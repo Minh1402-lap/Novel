@@ -18,6 +18,12 @@
       "heading": "I. Đường rút trong mưa",
       "blocks": [
         {
+          "type": "image",
+          "src": "assets/images/ch30-khoinham.png",
+          "alt": "Minh họa Thổ Độn: Khởi Nham — đạp gót tạo gờ đá nhọn phá trụ đối phương ở cự ly gần",
+          "caption": "Minh họa nhẫn thuật: Thổ Độn: Khởi Nham — kết ấn đơn kết hợp đạp gót dựng gờ đá nhọn phá trụ trong một đến hai bước."
+        },
+        {
           "type": "paragraph",
           "text": "Mưa ở vùng đệm đông bắc Thảo Quốc không trút xuống ào ạt như những cơn giông mùa hạ ở Hỏa Quốc, mà cứ rỉ rả, dai dẳng như một thứ nước xám lạnh thấm thẳng vào từng kẽ giáp. Hai dặm đường rừng tính từ khe Đá Đỏ về phía nam, đội Hồ đi không nhanh, nhưng tuyệt đối không để lại một dấu chân trọn vẹn nào trên lớp lá mục."
         },
@@ -116,12 +122,6 @@
       "order": 2,
       "heading": "II. Đêm thứ nhất: Bóng tuần tra dưới khe đá",
       "blocks": [
-        {
-          "type": "image",
-          "src": "assets/images/ch30-khoinham.png",
-          "alt": "Minh họa Thổ Độn: Khởi Nham — đạp gót tạo gờ đá nhọn phá trụ đối phương ở cự ly gần",
-          "caption": "Minh họa nhẫn thuật: Thổ Độn: Khởi Nham — kết ấn đơn kết hợp đạp gót dựng gờ đá nhọn phá trụ trong một đến hai bước."
-        },
         {
           "type": "paragraph",
           "text": "Bầu không khí trong hang đá lắng xuống khi màn đêm buông nhanh ngoài cửa hang. Tiếng mưa rơi ngoài vách đá đều đều như một bức màn che chắn tự nhiên. Cả đội không đốt lửa — khói và ánh sáng ở vùng đệm biên giới lúc này chẳng khác nào tự cắm cờ chỉ điểm cho trinh sát địch."

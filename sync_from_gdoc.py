@@ -172,10 +172,14 @@ def main():
     if not specs:
         raise RuntimeError("Không tìm thấy chương nguyên văn nào trong Chapter Archive.")
 
+    full_nums = {spec["number"] for spec in specs}
+    missing_summary_nums = [num for num, _, _ in SUMMARY_CHAPTERS if num not in full_nums]
     chapters_meta = []
     chapters_bundle = {}
 
     for num, title, arc_id in SUMMARY_CHAPTERS:
+        if num in full_nums:
+            continue
         chapters_meta.append({
             "id": f"ch-{num:03d}",
             "number": num,
@@ -223,16 +227,28 @@ def main():
         if ch_data["arcId"] == "arc-03":
             arc3_ids.append(ch_id)
 
+    chapters_meta.sort(key=lambda c: c["number"])
+
     first_num = specs[0]["number"]
     latest_num = specs[-1]["number"]
     next_num = latest_num + 1
+    summary_note = (
+        f"Chương {', '.join(f'{n:02d}' for n in missing_summary_nums)} hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; "
+        if missing_summary_nums
+        else ""
+    )
+    arc1_note = (
+        f"Chương {', '.join(f'{n:02d}' for n in missing_summary_nums)} hiện mới có hồ sơ tóm tắt; các chương còn lại đã có nguyên văn đầy đủ."
+        if missing_summary_nums
+        else "Nguyên văn đầy đủ đã xác minh từ Google Doc."
+    )
 
     library_data = {
         "schemaVersion": "1.0.0",
         "isPreviewBuild": True,
         "previewNotice": (
             f"Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: {next_num}). "
-            f"Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; "
+            f"{summary_note}"
             f"Chương {first_num}–{latest_num} là nguyên văn đã xác minh."
         ),
         "stories": [
@@ -241,12 +257,12 @@ def main():
                 "title": "Hỏa Ảnh: Những kẻ không có tên",
                 "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
                 "status": "ongoing",
-                "statusLabel": f"Đang cập nhật • Mới xác minh nguyên văn Ch. {first_num}–{latest_num}",
+                "statusLabel": f"Đang cập nhật • Đã xác minh nguyên văn Ch. {first_num}–{latest_num}",
                 "sourceDocUrl": f"https://docs.google.com/document/d/{DOC_ID}/edit",
                 "latestVerifiedChapter": latest_num,
                 "nextChapter": next_num,
                 "verifiedFullTextRange": f"{first_num}–{latest_num}",
-                "summaryOnlyRange": "01–11",
+                "summaryOnlyRange": ", ".join(f"{n:02d}" for n in missing_summary_nums) if missing_summary_nums else None,
                 "tags": ["Naruto", "ANBU", "Chiến tranh tối", "Tâm lý"],
                 "synopsis": (
                     "Theo chân Kurose Ren (mật danh Hồ), jōnin xuất thân dân thường chỉ huy đội phản ứng nhanh "
@@ -257,7 +273,7 @@ def main():
                         "id": "arc-01",
                         "order": 1,
                         "title": "Phần I — Những kẻ không có tên",
-                        "note": "Chương 01–11 hiện mới có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn.",
+                        "note": arc1_note,
                         "chapterIds": [f"ch-{n:03d}" for n in range(1, 12)],
                     },
                     {
