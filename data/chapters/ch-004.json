@@ -5,7 +5,7 @@
   "title": "Người được phép nói dối",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 10670,
+  "wordCount": 11224,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -717,7 +717,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Iruka lập tức trở nên nghiêm túc."
+          "text": "Iruka lập tức trở nên nghiêm túc, gọi xuống cuối lớp:"
         },
         {
           "type": "paragraph",
@@ -725,7 +725,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một học viên ở gần cuối lớp đứng dậy."
+          "text": "Một học viên ở gần cuối lớp đứng dậy:"
         },
         {
           "type": "paragraph",
@@ -733,7 +733,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Có người nhà đến đón em."
+          "text": "— Có người nhà đến đón em — Iruka nói nhẹ."
         },
         {
           "type": "paragraph",
@@ -1148,11 +1148,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Anh có đồng ý để chúng tôi kiểm tra ký ức không?"
+          "text": "— Anh có đồng ý để chúng tôi kiểm tra ký ức không? — Inoichi hỏi thẳng."
         },
         {
           "type": "paragraph",
-          "text": "Kenta nhìn ông."
+          "text": "Kenta nhìn ông:"
         },
         {
           "type": "paragraph",
@@ -1160,11 +1160,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Anh sẽ tiếp tục bị giám sát cho đến khi cuộc điều tra kết thúc. Việc kiểm tra bắt buộc, nếu cần thiết, phải được Hokage phê chuẩn."
+          "text": "— Anh sẽ tiếp tục bị giám sát cho đến khi cuộc điều tra kết thúc — trưởng tộc Yamanaka đáp điềm tĩnh. — Việc kiểm tra bắt buộc, nếu cần thiết, phải được Hokage phê chuẩn."
         },
         {
           "type": "paragraph",
-          "text": "Một lúc lâu sau, Kenta gật đầu."
+          "text": "Một lúc lâu sau, Kenta gật đầu:"
         },
         {
           "type": "paragraph",
@@ -1543,7 +1543,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Người quản lý đáp thẳng, không ngẩng khỏi sổ ghi chép:"
+          "text": "Người quản lý — một cựu chūnin lớn tuổi vốn nổi tiếng khó tính ở khu hậu cần — chẳng thèm ngẩng đầu khỏi sổ ghi chép, giọng khô khốc:"
         },
         {
           "type": "paragraph",
@@ -1559,19 +1559,35 @@
         },
         {
           "type": "paragraph",
-          "text": "Nhân viên kho gõ ngón tay lên dòng quy định trong sổ:"
+          "text": "Gã đội trưởng kho chứng cứ gõ cộc ngón tay lên dòng quy định đóng dấu đỏ trong sổ, giọng bắt đầu lên mặt dạy đời:"
         },
         {
           "type": "paragraph",
-          "text": "— Mật danh của anh là Hồ. Quy định nội bộ không cho phép tự ý sử dụng hoặc giữ mẫu mặt nạ khác đơn vị phân bổ."
+          "text": "— Mật danh của anh là Hồ. Quy định nội bộ không cho phép tự ý sử dụng hoặc giữ mẫu mặt nạ khác đơn vị phân bổ. Đừng tưởng lập được vài cái chiến công ngoài biên giới rồi muốn coi kho tang vật như tiệm tạp hóa ngoài chợ muốn đổi gì thì đổi."
         },
         {
           "type": "paragraph",
-          "text": "— Cáo không được thích mèo à? — Ren tỉnh bơ đáp."
+          "text": "Ren khẽ nghiêng đầu sau lớp mặt nạ cáo, hạ giọng trở nên lễ phép một cách đáng ngờ:"
         },
         {
           "type": "paragraph",
-          "text": "Nha giơ tay giật phăng chiếc mặt nạ khỏi tay đội phó, đặt lại ngay ngắn lên khay vải:"
+          "text": "— Ồ, thật thất lễ quá. Đội của tôi suốt ngày chạy ngoài mưa gió dọn xác nên đầu óc hơi thô kệch, quên mất quy trình thiêng liêng ở đây. Đúng là ngồi một chỗ trong phòng không cửa sổ đếm đồ cũ cả ngày vất vả thật, ngoài mấy dòng quy định trong sổ ra chắc chẳng còn chỗ nào để thể hiện uy quyền. Tôi thông cảm cho áp lực công việc của anh lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã quản lý kho đứng hình tại chỗ, ngòi bút đang chấm mực khựng hẳn giữa không trung, gân xanh bên thái dương giật nhẹ mà cổ họng nghẹn cứng không rặn nổi nửa câu phản bác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vẫn giữ nguyên tư thế đứng nghiêm túc, bồi thêm một câu tỉnh bơ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mà nói đi cũng phải nói lại, cáo không được thích mèo à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha liếc gã quản lý đang tím mặt, rồi giơ tay giật phăng chiếc mặt nạ khỏi tay đội phó, đặt lại ngay ngắn lên khay vải:"
         },
         {
           "type": "paragraph",
@@ -2278,39 +2294,43 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn nhìn Ren tiến đến."
+          "text": "Hắn nhìn Ren tiến đến, cố nén cơn đau rít qua kẽ răng:"
         },
         {
           "type": "paragraph",
-          "text": "— Các ngươi không biết mình vừa làm gì đâu."
+          "text": "— Các ngươi không biết mình vừa đụng vào ai đâu."
         },
         {
           "type": "paragraph",
-          "text": "Ren ngồi xổm trước mặt hắn, hạ mũi tantō xuống ngang cổ đối phương."
+          "text": "Ren ngồi xổm trước mặt hắn, hạ mũi tantō xuống ngang cổ đối phương, giọng bỗng mang theo vẻ thương cảm chân thành:"
         },
         {
           "type": "paragraph",
-          "text": "— Ồ. Thế mày có định mở mồm giải thích luôn không?"
+          "text": "— Thật à? Tội nghiệp vậy. Cả cái làng này không ai biết tên tuổi, đến lượt tự mày mở mồm cũng quên luôn mình là ai sao?"
         },
         {
           "type": "paragraph",
-          "text": "Người kia cười khẩy."
+          "text": "Tên tù binh khựng mặt lại một nhịp, rồi hằn học cười khẩy:"
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi không có tư cách biết."
+          "text": "— Ngươi không có tư cách biết. Đợi cấp trên của ta nhận được tin, lũ Ám Bộ chúng mày không giữ nổi cái mạng đâu!"
         },
         {
           "type": "paragraph",
-          "text": "Ren nhún vai sau lớp áo choàng:"
+          "text": "Ren khẽ gật gù sau lớp mặt nạ cáo, giọng vẫn đều đều tỉnh rụi:"
         },
         {
           "type": "paragraph",
-          "text": "— Thế thì tốt. Tao cũng đéo rảnh nghe thằng tù binh như mày sủa nhảm."
+          "text": "— Ồ, vậy nhớ dặn cấp trên của mày lúc nào rảnh thì viết đơn đặt lịch hẹn trước với bên tao. Nhớ đóng dấu xác nhận cho chuẩn, đừng dùng cái giấy lộn hết hạn như ba thằng chúng mày ban nãy, trông thảm lắm."
         },
         {
           "type": "paragraph",
-          "text": "Ánh mắt hắn chợt quét xuống bàn tay phải của đối phương."
+          "text": "Tên tù binh cứng họng, mặt đỏ bừng rồi tái đi vì nghẹn lời. Hắn không đáp nổi câu nào, chỉ lặng lẽ siết chặt hàm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt Ren chợt quét xuống bàn tay phải của đối phương."
         },
         {
           "type": "paragraph",
@@ -3502,15 +3522,35 @@
         },
         {
           "type": "paragraph",
-          "text": "Kakashi nhét hai tay vào túi áo:"
+          "text": "Kakashi nhét hai tay vào túi áo, giọng lười nhác đúng kiểu kẻ bận rộn:"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi còn việc."
+          "text": "— Tôi còn việc. Với lại tôi không có thói quen đi ăn tối với người vừa mới chê đầu óc tôi."
         },
         {
           "type": "paragraph",
-          "text": "— Thế thôi. Tao cũng đéo định trả tiền cho mày đâu — Ren đáp, rồi nhảy xuống con đường tối phía dưới."
+          "text": "Ren dừng bước trên mép ngói, quay hẳn sang nhìn anh bằng vẻ thương cảm sâu sắc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— À, ra là dạo này đọc mấy cuốn sách bìa hồng nhiều quá nên đầu óc chỉ còn đủ chỗ chứa mấy cảnh trong truyện, không nhét thêm được một câu khuyên tử tế nào nữa à? Xin lỗi nhé, tao cứ tưởng thiên tài như cậu vẫn còn dư vài ngăn trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khựng lại nửa giây, hàng lông mày sau dải băng trán hơi giật:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó là văn học nghệ thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ, loại văn học nghệ thuật khiến một đội trưởng Ám Bộ phải kéo kín mặt nạ ngồi đọc trộm ngoài góc quán trà để che cái tai đỏ lựng — Ren đáp tỉnh bơ, vỗ nhẹ vào vai anh. — Thôi, đi làm việc đi, nhà phê bình văn học. Tao cũng đéo định trả tiền cho mày đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi mở miệng định vặn lại nhưng rốt cuộc chỉ bật ra một tiếng thở hắt cạn lời, đành ngậm miệng nhìn theo bóng Ren nhảy xuống con đường tối phía dưới."
         },
         {
           "type": "paragraph",

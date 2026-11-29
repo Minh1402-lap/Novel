@@ -5,7 +5,7 @@
   "title": "Đừng chạm vào mặt nạ của ta",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 8312,
+  "wordCount": 8658,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -127,15 +127,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren bình thản rút một chiếc bánh đậu đỏ từ túi giấy ra cắn một miếng:"
+          "text": "Ren bình thản rút một chiếc bánh đậu đỏ từ túi giấy ra cắn một miếng, giọng lễ phép nghiêm trang đến đáng ghét:"
         },
         {
           "type": "paragraph",
-          "text": "— Được rồi, thiếu gia."
+          "text": "— À, tôi xin lỗi. Ý tôi là \"cháu trai của vị giám đốc điều hành toàn bộ ngôi làng này\". Nghe thế đủ khiêm tốn và đúng quy chuẩn hành chính chưa, thiếu gia?"
         },
         {
           "type": "paragraph",
-          "text": "— Cái đó còn tệ hơn đấy, — Asuma lắc đầu, bật cười bất lực."
+          "text": "Asuma suýt sặc ngụm khói thuốc, nghẹn lời nhìn thằng bạn cũ mất một nhịp rồi mới lắc đầu bật cười bất lực:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái đó còn tệ hơn đấy."
         },
         {
           "type": "paragraph",
@@ -163,15 +167,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Kiếm người yêu đi. Tao xin mày đấy, — Ren xoa nhẹ bả vai, thở dài thườn thượt."
+          "text": "Ren xoa nhẹ bả vai bị vỗ đến ê ẩm, nhìn thẳng vào bộ đồ bó sát xanh lét của bạn mình bằng ánh mắt đầy thương cảm chân thành:"
         },
         {
           "type": "paragraph",
-          "text": "Đám học viên tò mò nhìn bốn ninja trưởng thành. Kiba ghé tai Naruto hỏi nhỏ xem người đàn ông kia là ai, còn Naruto khoanh tay vẻ đắc ý khẳng định đó là một jōnin thực thụ. Sasuke quay đầu quan sát kỹ hơn. Một jōnin mà cậu chưa từng nghe cha hay anh trai nhắc đến: gương mặt góc cạnh với vết sẹo mờ bên thái dương, sống mũi hơi lệch, trang phục phổ thông và thái độ chẳng có chút uy nghiêm nào của một danh gia vọng tộc. Thậm chí người đó còn đang đứng tranh cãi với Asuma về giá bánh đậu đỏ."
+          "text": "— Mày đếm từng ngày không gặp tao suốt bốn tháng trời mà lại gọi là \"tình địch\" à, Guy? Tao hỏi thật nhé: ngoài tao với Kakashi ra, trong sổ tay của mày có tên người phụ nữ nào không? Nếu không có thì đừng đứng giữa sân trường hét toáng lên chuyện đếm ngày nhớ tao nữa, đám học viên nó hiểu nhầm hết cả đấy."
         },
         {
           "type": "paragraph",
-          "text": "Sasuke nhanh chóng mất hứng thú, cho đến khi Guy lên tiếng:"
+          "text": "Guy khựng hẳn nắm đấm giữa không trung, há hốc mồm mất hai giây vì không tìm thấy câu khẩu hiệu tuổi trẻ nào để đối phó với kiểu vặn vẹo tỉnh bơ ấy, còn Kurenai đứng bên cạnh thì phải đưa tay che miệng cười khẽ. Đám học viên tò mò nhìn bốn ninja trưởng thành. Kiba ghé tai Naruto hỏi nhỏ xem người đàn ông kia là ai, còn Naruto khoanh tay vẻ đắc ý khẳng định đó là một jōnin thực thụ. Sasuke quay đầu quan sát kỹ hơn. Một jōnin mà cậu chưa từng nghe cha hay anh trai nhắc đến: gương mặt góc cạnh với vết sẹo mờ bên thái dương, sống mũi hơi lệch, trang phục phổ thông và thái độ chẳng có chút uy nghiêm nào của một danh gia vọng tộc. Thậm chí người đó còn đang đứng tranh cãi với Asuma về giá bánh đậu đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sasuke nhanh chóng mất hứng thú, cho đến khi Guy hoàn hồn, lên tiếng rống vang:"
         },
         {
           "type": "paragraph",
@@ -195,7 +203,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không là không, — Ren phủi vụn bánh trên tay."
+          "text": "— Mày muốn cho mầm non xem tinh hoa thể thuật thì tự mày đứng ra xoay lộn ba vòng trước mặt chúng nó đi, — Ren phủi vụn bánh trên tay, đáp tỉnh khô. — Tao mặc đồng phục bình thường chứ có mặc bộ đồ bó xanh phát sáng như mày đâu."
         },
         {
           "type": "paragraph",
@@ -318,7 +326,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Mày trả thêm tiền cho tao đi, Asuma. Tao vừa vô tình kích hoạt một thứ rất đáng sợ rồi đấy."
+          "text": "— Mày trả thêm phụ cấp tổn hại thính giác cho tao đi, Asuma. Tao chỉ chém có một nhát mà bên kia nó tự nhân lên thành một ngàn nhát mỗi ngày rồi kìa."
         },
         {
           "type": "paragraph",
@@ -1089,15 +1097,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn cậu thanh niên tóc nâu không chớp mắt:"
+          "text": "Ren nhìn cậu thanh niên tóc nâu không chớp mắt, giọng tỉnh khô:"
         },
         {
           "type": "paragraph",
-          "text": "— Cậu càng ngày càng học được cách hỏi thẳng vào chỗ đau của người khác rồi đấy."
+          "text": "— Cảm ơn cậu đã quan tâm đến tình hình tài chính cá nhân của tôi, Tenzo. Tháng này tôi vẫn đủ tiền ăn mì, chưa đến mức phải đi chặt gỗ rừng nhà cậu đem bán lấy củi đâu. Cậu cứ yên tâm ngủ ngon nhé."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi bật cười khẽ sau lớp mặt nạ vải. Đúng lúc bốn người chuẩn bị rẽ về khu hành chính, một tiếng thét hoảng loạn bất ngờ vang lên ngay phía đầu cầu dẫn vào cổng làng. Một con ngựa kéo xe hàng đột ngột lồng lên vì giật mình, kéo theo cả cỗ xe gỗ nặng trịch lao thẳng về phía đám người đi bộ bên lề đường. Người đánh xe ra sức ghì cương nhưng không giữ nổi."
+          "text": "Tenzo sững người mất hai nhịp, cứng họng nhìn lại vì không ngờ một câu hỏi thăm xã giao bình thường lại bị bẻ ngược sang chuyện chặt gỗ nhẹ nhàng mà thâm đến thế. Kakashi bật cười khẽ sau lớp mặt nạ vải. Đúng lúc bốn người chuẩn bị rẽ về khu hành chính, một tiếng thét hoảng loạn bất ngờ vang lên ngay phía đầu cầu dẫn vào cổng làng. Một con ngựa kéo xe hàng đột ngột lồng lên vì giật mình, kéo theo cả cỗ xe gỗ nặng trịch lao thẳng về phía đám người đi bộ bên lề đường. Người đánh xe ra sức ghì cương nhưng không giữ nổi."
         },
         {
           "type": "paragraph",
@@ -1587,19 +1595,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn đứng ngẩn ra giữa lề đường vắng, nhìn tờ giấy bằng ánh mắt tuyệt vọng đến tột cùng rồi buột miệng chửi thẳng:"
+          "text": "Hắn đứng ngẩn ra giữa lề đường vắng, nhìn tờ giấy bằng ánh mắt thương cảm chính bản thân mình rồi lẩm bẩm tỉnh khô:"
         },
         {
           "type": "paragraph",
-          "text": "— Đệt mẹ, ông Arai! Ông định đào tạo ninja thực chiến hay đào tạo tiến sĩ thế hả?!"
+          "text": "— Mười bảy quyển sách... Đúng là người làm kết giới có khác, đầu óc lúc nào cũng nghĩ rộng rãi. Ông Arai chắc tưởng một ngày của tôi có bốn mươi tám tiếng để vừa tập chạy tạ vừa viết luận văn tiến sĩ thay ông ấy luôn ấy nhỉ?"
         },
         {
           "type": "paragraph",
-          "text": "Một người dân đi chợ khuya ngang qua nghe thấy tiếng chửi liền ngoái đầu lại nhìn đầy nghi hoặc. Ren lập tức gấp đôi tờ giấy nhét vào túi áo, gật đầu tỉnh bơ:"
+          "text": "Một người dân đi chợ khuya ngang qua nghe thấy tiếng lẩm bẩm liền ngoái đầu lại nhìn đầy nghi hoặc. Ren lập tức gấp đôi tờ giấy nhét vào túi áo, gật đầu lịch sự:"
         },
         {
           "type": "paragraph",
-          "text": "— Xin lỗi, chuyện gia đình."
+          "text": "— Xin lỗi, vợ tôi giao bài tập về nhà hơi nặng."
         },
         {
           "type": "paragraph",

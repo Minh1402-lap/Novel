@@ -5,7 +5,7 @@
   "title": "Những con quạ sau tang lễ",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6355,
+  "wordCount": 6759,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -59,6 +59,26 @@
         },
         {
           "type": "paragraph",
+          "text": "Cô y tá dừng bút, ngước lên nhìn từ khuôn mặt có vết sẹo mờ của Ren sang tờ bệnh án, giọng đầy hoài nghi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thợ sửa mái nhà kiểu gì mà toàn chấn thương vì khói nóng, sóng xung kích với suy kiệt chakra thế này? Anh nghĩ tôi mới tốt nghiệp Học viện hôm qua à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chớp mắt, trưng ra vẻ mặt vô tội pha chút thương cảm đầy chân thành:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dạo này mái nhà ở Konoha hay tự dưng bốc cháy với phát nổ bất thình lình lắm, cô y tá. Nghề nghiệp rủi ro cao, tôi cũng muốn xin sang làm nhân viên quầy tiếp nhận ngồi máy lạnh giống cô cho nhàn thân mà bệnh viện có chịu tuyển đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô y tá nghẹn họng mất hai giây, lườm hắn một cái sắc lẹm rồi cầm bút ghi tiếp."
+        },
+        {
+          "type": "paragraph",
           "text": "Ren hơi nghiêng đầu sang phải để nghe rõ hơn; tai trái vẫn ù đặc từ trận phòng thủ mái đấu trường. — Tôi không gãy xương sườn, — hắn nhắc khẽ."
         },
         {
@@ -67,11 +87,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren liếc cậu đồng đội một cái sắc lẻm rồi thu lại ánh nhìn. — Cậu muốn trực phòng cấp cứu cả tháng không, thằng oắt?"
+          "text": "Ren liếc cậu đồng đội một cái sắc lẻm, rồi khẽ tặc lưỡi ra vẻ thương hại:"
         },
         {
           "type": "paragraph",
-          "text": "Cô y tá thở dài, đóng sầm dấu tiếp nhận lên tập bệnh án."
+          "text": "— Cậu muốn trực phòng cấp cứu cả tháng không, thằng oắt? À quên, cậu vốn là y nhẫn, trực phòng cấp cứu là việc hằng ngày của cậu rồi. Tội nghiệp thật, dọa người khác bằng việc tăng ca mà quên mất bản thân cũng phải đứng trực chung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch khựng lại nửa nhịp, hơi mím môi không đáp nổi câu nào. Cô y tá thở dài, đóng sầm dấu tiếp nhận lên tập bệnh án."
         },
         {
           "type": "paragraph",
@@ -79,7 +103,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren ngậm miệng, nhấc thẻ cất vào túi áo. Thạch khẽ mỉm cười — một chiến thắng hiếm hoi — rồi dẫn hắn dọc hành lang về phía phòng khám số bảy."
+          "text": "Ren ngậm miệng, nhấc thẻ cất vào túi áo. Thạch nhanh chóng lấy lại vẻ điềm tĩnh thường ngày, dẫn hắn dọc hành lang về phía phòng khám số bảy."
         },
         {
           "type": "paragraph",
@@ -203,7 +227,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Bác sĩ xoa trán, chỉ thẳng ra tấm rèm cửa."
+          "text": "Bác sĩ nheo mắt giơ bút lên: — Thêm một chữ nữa thì từ bảy ngày tôi nâng thẳng lên mười lăm ngày đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lập tức im bặt, nhưng vẫn kịp liếc sang cậu y nhẫn bên cửa bằng ánh mắt đầy thương cảm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy chưa, tôi đã bảo cậu bớt bép xép chuyện bàn ghế mục trước mặt thầy thuốc rồi mà không nghe. Lại làm bác sĩ mất công tốn mực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch khựng mặt nửa giây vì bị úp sọt trắng trợn. Bác sĩ xoa trán, chỉ thẳng ra tấm rèm cửa."
         },
         {
           "type": "paragraph",
@@ -884,7 +920,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thạch đâu? — Ren hỏi, tay đặt đũa xuống cạnh bát."
+          "text": "— Cô với thằng Thạch hẹn nhau trước đúng không? — Ren hỏi bằng giọng thương cảm tỉnh bơ. — Một đứa dọa tiêm thuốc mê, một đứa vác thuốc bổ đến tận cửa. Hai người sợ tôi chết sớm thì không có ai đứng tên ký nhận đống công văn rác rưởi ở phân bộ chứ gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ khựng lại nửa nhịp, rồi đáp không chút dao động: — Ngài đánh giá bản thân chính xác quá rồi, thưa đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch đâu? — Ren tặc lưỡi, tay đặt đũa xuống cạnh bát."
         },
         {
           "type": "paragraph",
@@ -1000,11 +1044,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ta biết. Đó là lý do ta chưa từng thích cô được quá năm phút."
+          "text": "— Ta biết. Đó là lý do ta chưa từng thích cô được quá năm phút. Mà với nhan sắc dưới lớp mặt nạ của cô thì tôi cũng chưa từng nhận xét gì đâu nhé, tự hiểu đi."
         },
         {
           "type": "paragraph",
-          "text": "Vũ mỉm cười rất nhẹ. Rồi nụ cười biến mất."
+          "text": "Vũ khựng mắt nhìn hắn hai giây, không đáp nổi câu nào rồi mới bật cười rất nhẹ. Rồi nụ cười biến mất."
         },
         {
           "type": "paragraph",

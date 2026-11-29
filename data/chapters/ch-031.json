@@ -5,7 +5,7 @@
   "title": "Ngã ba Cửu Khúc",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6135,
+  "wordCount": 6381,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -311,7 +311,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Mẹ kiếp lũ Âm Ẩn... cả cái vùng đệm này bọn bay chỉ biết xài mỗi cái trò chuông đồng chó đẻ này thôi à?! — Ren gầm khẽ sau lớp mặt nạ sứ. Tên địch giật nảy người, hai mắt trợn ngược, sợi dây xích chuông đồng rơi xuống nền đất kêu một tiếng khô khốc rồi im bặt. Ren rút phăng lưỡi tantō ra, vẩy nhẹ máu rồi tra gọn vào vỏ ngang hông."
+          "text": "— Lại chuông đồng? — Ren gầm khẽ sau lớp mặt nạ sứ, giọng đầy vẻ thương cảm mỉa mai. — Tụi Âm Ẩn tụi bay được phát miễn phí đồ đồng nát theo chỉ tiêu hay sao mà thằng nào ra trận cũng lắc chuông như bán kẹo kéo thế? Giờ đứng im đấy nghe tiếng dao cắm vào ngực cho đỡ ồn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên địch giật nảy người, hai mắt trợn ngược nghẹn ứ máu tươi, sợi dây xích chuông đồng rơi xuống nền đất kêu một tiếng khô khốc rồi im bặt. Ren rút phăng lưỡi tantō ra, vẩy nhẹ máu rồi tra gọn vào vỏ ngang hông."
         },
         {
           "type": "paragraph",
@@ -359,15 +363,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren không dừng tay. Hắn bước tới một bước, tay phải kề mũi kiếm dài sát cổ họng tên chỉ huy đang rên rỉ dưới đất, đồng thời tay trái khép hờ hai ngón đặt ngang hông, sẵn sàng nén phóng một tia **Châm Phong** xuyên tim nếu gã nhúc nhích."
+          "text": "Ren không dừng tay. Hắn bước tới một bước, tay phải kề mũi kiếm dài sát cổ họng tên chỉ huy đang ôm mỏm tay cụt rên rỉ dưới đất, đồng thời tay trái khép hờ hai ngón đặt ngang hông, sẵn sàng nén phóng một tia **Châm Phong** xuyên tim nếu gã nhúc nhích."
         },
         {
           "type": "paragraph",
-          "text": "— Câm mõm và nằm im đó, thằng chó, — Ren nói, giọng qua lớp mặt nạ ANBU lạnh ngắt như lưỡi thép. — Hở răng ra cắn thuốc độc như con chó ở khe Đá Đỏ là tao xiên nát sọ mày trước khi thuốc kịp tan đấy."
+          "text": "— Đừng... đừng hòng bước ra khỏi thung lũng này... — tên chỉ huy vẫn gồng cổ rít qua kẽ răng đầy máu. — Lính của tao ngoài kia... sẽ băm nát tụi mày..."
         },
         {
           "type": "paragraph",
-          "text": "Tên chỉ huy run rẩy, nhưng khóe môi gã bỗng nhếch lên một nụ cười méo mó đầy máu:"
+          "text": "Ren khẽ nghiêng đầu sau lớp mặt nạ sứ trắng, giọng đều đều tỉnh rụi đầy vẻ thương cảm giả tạo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tội vậy? Vừa mở mồm đòi chôn xác tụi tao chung với vật mẫu mà chưa kịp dọn mồ đã tự rụng mất một cánh tay rồi à? Cái tay cụt của mày nằm ngay bên cạnh kia kìa, có cần tao nhặt lên nhét vào túi cho mày mang về làm kỷ niệm không? Còn đám lính ngoài kia của mày thì lo giữ cái mạng chó của mày trước đi, chứ tao sợ tụi nó chạy về tới nơi thì mày đã lạnh ngắt từ đời nào rồi. Câm mõm và nằm im đó — hở răng ra cắn thuốc độc như con chó ở khe Đá Đỏ là tao xiên nát sọ mày trước khi thuốc kịp tan đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy trừng mắt nghẹn cứng cổ họng không bật nổi thêm câu chửi nào, thân thể run rẩy nhưng khóe môi gã bỗng nhếch lên một nụ cười méo mó đầy máu khi ngoài cổng trại bỗng bùng lên ánh lửa tín hiệu:"
         },
         {
           "type": "paragraph",
@@ -549,7 +561,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Biết rồi, ông bác sĩ lắm lời, — Ren tặc lưỡi nhưng vẫn cởi khóa giáp hông ra cho Thạch xử lý. — Mẹ kiếp... cuối cùng cũng thoát khỏi cái chảo lửa đó mà còn đủ bốn mạng mang về."
+          "text": "— Tội nghiệp cậu ghê, Thạch, — Ren tặc lưỡi nhưng vẫn cởi khóa giáp hông ra cho Thạch xử lý, giọng đều đều tỉnh rụi. — Mới rời cái hang vôi được nửa ngày mà đã nhớ cảm giác khâu sống không thuốc tê tới mức mong tôi ngất dọc đường cho cậu đỡ ngứa tay à? Quấn nhanh lên, rồi còn ăn nốt chỗ lương khô cứng như gạch kia cho đỡ đói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch khựng tay quấn băng nửa giây rồi mới thắt nút gọn lỏn. — Đủ chắc rồi. Đi thôi, đội trưởng."
         },
         {
           "type": "paragraph",

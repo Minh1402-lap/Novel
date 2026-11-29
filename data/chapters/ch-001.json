@@ -5,7 +5,7 @@
   "title": "Người chết không cần tên",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 9935,
+  "wordCount": 10598,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -1115,6 +1115,22 @@
         },
         {
           "type": "paragraph",
+          "text": "— Chỉ có thế thôi à? — tên kiếm sĩ gằn giọng sau lớp mặt nạ xám, dồn lực ép lưỡi trường kiếm xuống khiến cổ tay Ren rung bần bật. — Quỳ xuống nộp mạng sớm đi, Ám Bộ Konoha, đỡ mất công tao phải chém thêm vài nhát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hơi nghiêng đầu qua lớp mặt nạ cáo, giọng nói sau khe sứ bỗng dịu xuống đầy vẻ thương cảm giả tạo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn lời khuyên chân thành của anh bạn, nhưng đội trưởng tôi khó tính lắm, không duyệt đơn xin quỳ đâu. Hay anh thử quỳ trước làm mẫu xem tư thế thế nào cho đúng chuẩn rồi tôi học hỏi theo, được không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gân xanh bên cổ tên kiếm sĩ giật lên một nhịp, hơi thở sau lớp mặt nạ bỗng nặng hẳn vì tức nghẹn. Hắn rút phắt kiếm lại, bổ mạnh xuống một đường chéo đầy sát khí hơn hẳn lúc nãy."
+        },
+        {
+          "type": "paragraph",
           "text": "*Mẹ kiếp. Tay phải của thằng chó này khỏe thật.*"
         },
         {
@@ -1734,23 +1750,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Tên địch liếc xuống vết máu thấm ướt băng gạc trên đùi phải hắn."
+          "text": "Tên địch liếc xuống vết máu thấm ướt băng gạc trên đùi phải hắn, nhếch mép khinh khỉnh:"
         },
         {
           "type": "paragraph",
-          "text": "— Ám Bộ Konoha cũng chỉ có thế thôi sao?"
+          "text": "— Ám Bộ Konoha cũng chỉ có thế thôi sao? Tưởng ghê gớm thế nào, hóa ra cũng chỉ là lũ biết chảy máu."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn xuống chân mình."
+          "text": "Ren cúi nhìn vết băng đỏ thẫm trên đùi mình, rồi ngẩng lên nhìn tên tù binh đang nằm liệt trên rêu, giọng lạnh tanh đầy vẻ tán thưởng giả tạo:"
         },
         {
           "type": "paragraph",
-          "text": "— Ừ. Ám Bộ cũng là người chứ có phải thần thánh quái gì đâu. Bị chém thì chảy máu, bị đâm thì chết. Mà trông ngươi nằm một đống dưới đất kia cũng chẳng khá hơn tôi là bao."
+          "text": "— Chúc mừng nhé, cậu vừa phát hiện ra một bí mật quân sự động trời đấy: con người bị kiếm chém thì chảy máu. Thảo nào cậu nằm bẹp một đống dưới đất mà vẫn tự tin thế, chắc tự hào vì mình chảy máu nhiều hơn tôi hả?"
         },
         {
           "type": "paragraph",
-          "text": "Hayato đứng bên cạnh, không hiểu vì sao người mang mặt nạ cáo lại có thể nói chuyện thoải mái như vậy với một kẻ vừa tìm cách giết mình."
+          "text": "Gương mặt tên địch cứng lại trong nửa giây, cổ họng nghẹn ứ không bật ra nổi câu mỉa mai nào tiếp theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayato đứng bên cạnh, không hiểu vì sao người mang mặt nạ cáo lại có thể nói chuyện tỉnh rụi như vậy với một kẻ vừa tìm cách giết mình."
         },
         {
           "type": "paragraph",
@@ -2254,6 +2274,62 @@
         {
           "type": "paragraph",
           "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai ninja địa phương ghép xong một chiếc cáng dã chiến từ cành cây và vải bạt cho Sayo rồi dìu cô đi trước vài bước để dọn đường. Chiếc cáng thứ hai vừa đặt xuống lớp lá ẩm, Nha hất cằm ra hiệu cho đội phó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trèo lên nằm đi, — đội trưởng nói gọn. — Hai người của đội hỗ trợ sẽ thay phiên khiêng cậu cùng Thạch về trạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn chiếc cáng gỗ thô sơ, rồi ngước nhìn Nha qua lớp mặt nạ cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng chu đáo thật đấy, — giọng hắn trầm xuống đầy vẻ cảm kích giả tạo. — Đánh nhau xong còn chuẩn bị sẵn giường nằm ngắm mây cho thuộc hạ. Thế trên đường về có kèm dịch vụ bóp vai với rót trà nóng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có kèm thêm một cú đấm vào vết khâu đùi nếu cậu không nằm xuống trong ba giây, — Nha đáp không chớp mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tặc lưỡi, ngoan ngoãn ngồi phịch xuống cáng rồi ngả lưng nằm ngay ngắn, kéo vạt áo choàng trắng ngà phủ lên người như đắp chăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch quỳ xuống bên cạnh, vừa siết lại dải nẹp cố định đùi phải cho hắn vừa cằn nhằn đúng giọng một bác sĩ đang mất kiên nhẫn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cơ đùi rách sâu thế này mà lúc nãy còn cố đứng dậy đấu khẩu với địch, rồi lại đòi ở lại trinh sát. Đội phó coi cái mạng mình rẻ mạt thế à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nằm yên trên cáng, xoay nhẹ chiếc mặt nạ cáo sang nhìn Thạch bằng thái độ thương cảm cực kỳ chân thành:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi mà chết thì lấy ai suốt ngày tạo việc làm cho cậu kiểm tra vết thương hả Thạch? Tôi giữ mạng là vì lo cho tương lai nghề nghiệp của cậu đấy. Cảm động không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay đang buộc dây cố định của Thạch khựng hẳn lại giữa không trung. Cậu y nhẫn nhìn chằm chằm vào lớp sứ trắng vô cảm trước mặt suốt hai nhịp thở, cổ họng nghẹn cứng không cãi nổi nửa lời, cuối cùng chỉ lặng lẽ siết mạnh nút thắt thêm một nấc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ái! Nhẹ tay thôi, thằng chó bác sĩ này! — Ren rít khẽ qua kẽ răng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Coi như tập làm quen với cảm giác được chăm sóc tận tình đi, đội phó, — Thạch đứng dậy phủi tay, giọng lạnh băng như không có chuyện gì xảy ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha quay mặt đi, không buồn bình luận thêm nửa chữ."
         },
         {
           "type": "paragraph",

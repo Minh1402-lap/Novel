@@ -5,7 +5,7 @@
   "title": "Khi bóng tối khoác áo mây đỏ",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 7002,
+  "wordCount": 7397,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -207,7 +207,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Phản bội ngay trong nội bộ. Làng ta đúng là đang suy tàn rồi, — Ren tặc lưỡi."
+          "text": "— Phản bội ngay trong nội bộ. Tốt lắm, về sau tôi nhớ phải trừ một nửa tiền thưởng quý của cô để bù chi phí bồi dưỡng tinh thần cho đội trưởng, — Ren tặc lưỡi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ khẽ cúi đầu đúng điều lệ: — Phân bộ không có hạng mục bồi dưỡng đó, thưa ngài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy thì tự trích lương ra mời tôi uống trà, — Ren đáp tỉnh bơ."
         },
         {
           "type": "paragraph",
@@ -525,7 +533,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren biết cô nói đúng, vẫn lẩm bẩm qua kẽ răng sau mặt nạ: — Hai phút thì hai phút, làm như tôi thích đứng đây hít mùi nước cống lắm ấy. — Hắn bảo Vũ ra tín hiệu đỏ với trạm xa. Ngay lúc ấy, một bóng đen lướt qua cây cầu — một con chó của đội tuần tra, lông ướt sũng, kéo lê dây buộc vào một túi dụng cụ rỗng. Asuma và Kurenai phóng đi theo hướng bờ kênh."
+          "text": "Ren biết cô nói đúng, nhưng vẫn ngước lên trả treo sắc lẹm qua lớp mặt nạ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai phút thì hai phút, chạy ra mà chặn cái tên vác dao phay kia lại giùm cái. Hai vị đứng trên mái hóng gió như đi dạo công viên thế này thì dân tôi chết ngập hết à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma khựng mắt nửa giây rồi cười khẩy một tiếng, cùng Kurenai phóng vút đi theo hướng bờ kênh. Ren bảo Vũ ra tín hiệu đỏ với trạm xa. Ngay lúc ấy, một bóng đen lướt qua cây cầu — một con chó của đội tuần tra, lông ướt sũng, kéo lê dây buộc vào một túi dụng cụ rỗng."
         },
         {
           "type": "paragraph",
@@ -692,7 +708,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi là kẻ khóa đường nước? — gã hỏi."
+          "text": "— Ngươi là kẻ khóa đường nước? — gã hỏi, ánh mắt liếc qua vết nứt dài trên chiếc mặt nạ cáo và nhịp thở hơi dốc của đối phương. — Một tên Ám Bộ thương tật đầy mình mà cũng dám đứng chắn đường ta à?"
         },
         {
           "type": "paragraph",
@@ -700,15 +716,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi chỉ là thợ sửa cống thôi, ông bạn, — Ren đáp lạnh, tay siết chuôi thép. — Hóa đơn thanh toán cầm sẵn đây, muốn trả tiền mặt hay ăn đao?"
+          "text": "— Tôi chỉ là thợ sửa cống thôi, ông bạn, — Ren đáp bằng giọng thương cảm tỉnh bơ, tay siết chuôi thép. — Còn tôi đang tội nghiệp cho cái làng nào thất nghiệp đến mức phải cho một thằng da xanh lè vác theo con cá khô quấn băng giẻ rách đi dạo phố giữa ban ngày thế này. Hết tiền mua vỏ kiếm đàng hoàng à?"
         },
         {
           "type": "paragraph",
-          "text": "Kisame bật cười: — Có vị thợ nào sửa cống bằng nhẫn thuật cấp jōnin?"
+          "text": "Kisame đứng hình đúng nửa nhịp, nụ cười nhếch mép trên gương mặt cá mập hơi cứng lại vì lần đầu nghe kẻ địch gọi thanh Samehada khét tiếng là \"con cá khô quấn băng giẻ rách\". Hắn bật cười trầm khàn:"
         },
         {
           "type": "paragraph",
-          "text": "— Ở Konoha cái quái gì cũng đắt đỏ cả, — hắn trả lời tỉnh bơ."
+          "text": "— Có vị thợ nào sửa cống bằng nhẫn thuật cấp jōnin, lại còn mồm mép láo toét thế không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ở Konoha cái quái gì cũng đắt đỏ cả, kể cả tiền trả cho loại khách vãng lai ăn nói vô duyên, — hắn trả lời tỉnh bơ. — Hóa đơn thanh toán cầm sẵn đây, muốn trả tiền mặt hay ăn đao?"
         },
         {
           "type": "paragraph",
@@ -756,11 +776,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thế thì ngươi thất bại thảm hại mẹ rồi. Cả khu phố đều biết nhà ngươi xả nước cống thối um lên kia kìa."
+          "text": "— Thế thì về bảo lại với đồng đội nhà ngươi là tai nó điếc còn nặng hơn cả cái tai trái đang ù đặc của tôi đấy, — Ren bồi tiếp bằng giọng thương cảm đều đều. — Xả hàng tấn nước cống thối um ngập nửa khu phố mà bảo “không làm ồn”, ở quê ngươi người ta dạy định nghĩa từ im lặng bằng tiếng thác đổ à?"
         },
         {
           "type": "paragraph",
-          "text": "Kisame vung kiếm lên. Một khối nước hình cá mập hiện ra, lớn hơn miệng lối mở. Ren tính khoảng cách: từ đây đến đầu đường chợ ba mươi bước. Miêu phải mất mười bước để mở nắp cống. Nếu đòn này đánh thẳng, nước ngập cả dãy nhà. Hắn không thể thắng nó bằng tường đất. Cũng không được dùng Liên Không Nhận."
+          "text": "Kisame khựng cứng mặt mất một giây, ánh mắt cá mập lạnh hẳn xuống trước khi vung kiếm lên. Một khối nước hình cá mập hiện ra, lớn hơn miệng lối mở. Ren tính khoảng cách: từ đây đến đầu đường chợ ba mươi bước. Miêu phải mất mười bước để mở nắp cống. Nếu đòn này đánh thẳng, nước ngập cả dãy nhà. Hắn không thể thắng nó bằng tường đất. Cũng không được dùng Liên Không Nhận."
         },
         {
           "type": "paragraph",
@@ -828,11 +848,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hóa đơn ghi chữ Hồ. Lần sau nhớ mang đủ tiền rồi hẵng vác mặt quay lại."
+          "text": "— Hóa đơn ghi chữ Hồ. Lần sau nhớ mang đủ tiền rồi hẵng vác mặt quay lại. Nhớ kiếm thêm cái bao bố mà bọc con dao cùn kia vào, vác trần ra đường làm bẩn hết ngói nhà dân tôi."
         },
         {
           "type": "paragraph",
-          "text": "Kisame cười lớn rồi biến mất qua dãy mái. Ren đứng yên cho đến khi không còn cảm thấy nước chuyển động dưới chân. Hắn mới khuỵu gối ho khan. Máu bắn lên ngón tay. Không nhiều. Hắn ghét việc phải đếm số giọt."
+          "text": "Kisame cười gằn một tiếng rồi biến mất qua dãy mái. Ren đứng yên cho đến khi không còn cảm thấy nước chuyển động dưới chân. Hắn mới khuỵu gối ho khan. Máu bắn lên ngón tay. Không nhiều. Hắn ghét việc phải đếm số giọt."
         }
       ]
     },
@@ -927,11 +947,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Câu an ủi thối nhất tôi từng nghe trong ngày hôm nay, — Ren đáp."
+          "text": "— Câu an ủi thối nhất tôi từng nghe trong ngày hôm nay, — Ren đáp gọn rồi liếc sang hướng bờ kênh. — Nhưng ít ra bản báo cáo của tôi không phải ghi dòng “đội trưởng Ám Bộ suýt bị một tên tóc đen liếc mắt làm ngất xỉu” đâu. Thôi lo dìu đồng đội cậu về trạm y tế đi."
         },
         {
           "type": "paragraph",
-          "text": "Guy xuất hiện sau Asuma. Anh quan sát Ren, rồi nhìn vị trí Thạch giữ người bệnh:"
+          "text": "Asuma khựng người mất nửa giây, liếc nhìn Kakashi đang bất tỉnh trên vai mình rồi tặc lưỡi lắc đầu, không nói thêm được câu nào. Guy xuất hiện sau Asuma. Anh quan sát Ren, rồi nhìn vị trí Thạch giữ người bệnh:"
         },
         {
           "type": "paragraph",

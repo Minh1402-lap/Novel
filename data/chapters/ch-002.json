@@ -5,7 +5,7 @@
   "title": "Bốn tuần không có nhiệm vụ",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 10873,
+  "wordCount": 11715,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -59,15 +59,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Anh có muốn nằm viện thêm một tuần nữa để tôi ký luôn giấy cấm ăn mặn không? — cô hỏi gằn."
+          "text": "— Cứ mở miệng là cợt nhả. Anh có muốn nằm viện thêm một tuần nữa để tôi ký luôn giấy cấm ăn mặn không? — cô hỏi gằn."
         },
         {
           "type": "paragraph",
-          "text": "— Xin lỗi, thưa bác sĩ, — Ren nhấc đôi nạng gỗ đứng dậy, gật đầu cực kỳ ngoan ngoãn. — Cô đúng là ân nhân cứu mạng tôi."
+          "text": "Ren nhấc đôi nạng gỗ đứng dậy, ngước nhìn cô bằng ánh mắt cực kỳ chân thành và lễ phép."
         },
         {
           "type": "paragraph",
-          "text": "Nữ y nhẫn không thèm đáp lời đùa, đẩy túi thuốc qua mép bàn."
+          "text": "— Ôi, bác sĩ lo cho chế độ dinh dưỡng của tôi chu đáo thế này làm tôi cảm động quá, — hắn đáp nhỏ nhẹ, giọng đầy thương cảm như sợ làm phiền ân nhân. — Nhưng bệnh viện đang thiếu giường, tôi sao dám mặt dày chiếm chỗ thêm một tuần chỉ để tận hưởng đặc quyền ăn nhạt của riêng mình được? Tấm lòng vàng đó bác sĩ cứ để dành cho bệnh nhân sau đi ạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nữ y nhẫn khựng tay cầm bút, nhìn trân trân vào gương mặt nghiêm túc vô tội vạ có vết sẹo mờ bên má kia suốt hai nhịp thở, nhất thời cứng họng không cãi nổi câu nào. Cô đẩy mạnh túi thuốc qua mép bàn."
         },
         {
           "type": "paragraph",
@@ -159,7 +163,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không sửa thì cầm về mà tự mài, — ông lão khoanh tay quay vào lò than."
+          "text": "— Không sửa thì cầm về mà tự mài, — ông lão khoanh tay quay vào lò than, giọng gắt gỏng. — Mang đoản đao đi đỡ trường kiếm cho nát cả sống thép rồi còn đứng đây kỳ kèo giá cả. Thân làm ninja mà không biết xót vũ khí thì vứt mẹ thanh kiếm dài sau lưng đi cho nhẹ xác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dựa nạng vào mép bàn, nhìn ông lão bằng ánh mắt đầy áy náy và thương cảm sâu sắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác dạy chí phải lắm, — hắn gật gù cực kỳ nghiêm chỉnh. — Lỗi tại cháu thiếu kinh nghiệm. Đáng ra lúc thằng khốn kia bổ thẳng xuống cổ, cháu nên bảo nó tạm dừng trận đánh một lát để cháu chạy về đây xin phép bác xem có được giơ tantō lên đỡ không. Lần sau cháu rút kinh nghiệm, cứ đứng yên né bằng đầu cho đỡ tốn công bác mài thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông lão khựng tay cầm kẹp than, quay phắt lại trừng mắt nhìn hắn. Lão há miệng định mắng tiếp, nhưng lý lẽ vô duyên đến mức hợp lý kia khiến cổ họng lão nghẹn ứ mất một nhịp, cuối cùng chỉ hừ lạnh một tiếng rồi quay ra nhìn túi tiền."
         },
         {
           "type": "paragraph",
@@ -638,11 +654,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Inoichi day nhẹ thái dương."
+          "text": "Inoichi day nhẹ thái dương, ánh mắt sắc lạnh chiếu thẳng sang hắn:"
         },
         {
           "type": "paragraph",
-          "text": "— Anh có thể đi rồi."
+          "text": "— Thái độ đó là sao, Kurose Ren? Anh coi buổi thẩm tra an ninh của Cục Tình báo là việc làm thêm tính theo giờ à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lập tức đứng thẳng lưng dựa vào đôi nạng, gương mặt giữ nguyên nét nghiêm trang mẫu mực đến mức không thể bắt bẻ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không dám, thưa ngài. Được ngồi hai tiếng trong phòng kín giải trình chuyện mình suýt mất mạng vì cứu nhân viên tình báo của cục là vinh dự vô cùng lớn lao đối với thuộc hạ, — hắn đáp rành mạch bằng giọng lễ phép chuẩn mực. — Chỉ là từ sáng đến giờ tôi chưa được ăn gì, sợ vinh dự này kéo dài quá bữa trưa sẽ ảnh hưởng đến sức khỏe của nhân lực đang trong thời gian phục hồi thôi ạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi im bặt nhìn chằm chằm vào bộ mặt không hề biến sắc của hắn suốt hai giây, nhất thời không tìm ra kẽ hở nào trong quy định để vặn lại. Phía bên cạnh, vai của người ninja ghi chép khẽ rung lên vì phải nín cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh có thể đi rồi, — Inoichi nói cụt lủn."
         },
         {
           "type": "paragraph",
@@ -1045,7 +1077,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch không thèm tranh luận thêm."
+          "text": "Thạch liếc mắt nhìn hắn, giọng bác sĩ vẫn đều đều nhưng lộ rõ vẻ bất lực:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội phó nghĩ mình là người sắt hay sao mà vết thương chưa lành đã vác xác ra sân đấu kiếm gỗ? Cứ thích tự hủy hoại cơ thể thế làm gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt đôi đũa xuống, ngẩng lên nhìn cậu y nhẫn bằng ánh mắt tràn đầy thương cảm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tao đâu có nghĩ mình là người sắt. Tao chỉ sợ nằm nhà bốn tuần lâu quá, tay nghề y thuật của mày bị cùn đi vì thiếu bệnh nhân khó tính để thực hành, — hắn đáp tỉnh bơ, giọng dịu dàng như đang khuyên bảo đàn em. — Tao hy sinh thân mình làm vật thí nghiệm miễn phí cho mày giữ phong độ đấy, Thạch ạ. Cảm động thì gắp cho tao miếng cá đi, đừng ngại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay đang cầm cuộn băng của Thạch khựng đứng giữa không trung. Cậu y nhẫn nhìn chằm chằm vào bản mặt vô liêm sỉ đang nhai cơm ngon lành kia suốt ba giây, cổ họng nghẹn lại không cãi nổi nửa câu. Cuối cùng Thạch chỉ hít sâu một hơi để giữ bình tĩnh, không thèm tranh luận thêm."
         },
         {
           "type": "paragraph",
@@ -2242,6 +2290,18 @@
         {
           "type": "paragraph",
           "text": "— Tôi sợ phải ngồi viết bản kiểm điểm y tế vì một thằng ngu tự xé rách vết khâu của chính mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chống mũi kiếm gỗ xuống nền cát, gật gù nhìn đội trưởng bằng ánh mắt đầy cảm thông sâu sắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— À, hóa ra là vậy, — hắn tặc lưỡi thương cảm. — Không phải đội trưởng sợ thua mất bữa tối, mà là sợ mỏi tay viết chữ. Tội nghiệp thật, làm chỉ huy tiểu đội Ám Bộ mà vất vả với cây bút quá. Hay tối nay tôi qua viết hộ ông một trang tập viết cho dẻo tay nhé?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha khựng lại mất một nhịp, ánh mắt lướt qua gương mặt tỉnh bơ nhễ nhại mồ hôi của đội phó. Đôi môi anh mím chặt lại trong hai giây như muốn phản bác, nhưng cuối cùng đành bỏ cuộc, quay mặt ra ngoài sân cát, khẽ lắc đầu không nói thêm lời nào."
         },
         {
           "type": "paragraph",

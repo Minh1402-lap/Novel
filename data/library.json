@@ -86,7 +86,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 10,
-          "wordCount": 9935,
+          "wordCount": 10598,
           "dataPath": "data/chapters/ch-001.json"
         },
         {
@@ -96,7 +96,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 10,
-          "wordCount": 10873,
+          "wordCount": 11715,
           "dataPath": "data/chapters/ch-002.json"
         },
         {
@@ -106,7 +106,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 12,
-          "wordCount": 12702,
+          "wordCount": 13134,
           "dataPath": "data/chapters/ch-003.json"
         },
         {
@@ -116,7 +116,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 12,
-          "wordCount": 10670,
+          "wordCount": 11224,
           "dataPath": "data/chapters/ch-004.json"
         },
         {
@@ -126,7 +126,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 11,
-          "wordCount": 8493,
+          "wordCount": 9176,
           "dataPath": "data/chapters/ch-005.json"
         },
         {
@@ -136,7 +136,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 12,
-          "wordCount": 9018,
+          "wordCount": 9581,
           "dataPath": "data/chapters/ch-006.json"
         },
         {
@@ -146,7 +146,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 6,
-          "wordCount": 6052,
+          "wordCount": 6481,
           "dataPath": "data/chapters/ch-007.json"
         },
         {
@@ -156,7 +156,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 11,
-          "wordCount": 11563,
+          "wordCount": 12294,
           "dataPath": "data/chapters/ch-008.json"
         },
         {
@@ -166,7 +166,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 9,
-          "wordCount": 8312,
+          "wordCount": 8658,
           "dataPath": "data/chapters/ch-009.json"
         },
         {
@@ -176,7 +176,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 5876,
+          "wordCount": 5986,
           "dataPath": "data/chapters/ch-010.json"
         },
         {
@@ -186,7 +186,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 5835,
+          "wordCount": 6049,
           "dataPath": "data/chapters/ch-011.json"
         },
         {
@@ -196,7 +196,7 @@
           "arcId": "arc-02",
           "availability": "verified_prose",
           "sectionCount": 11,
-          "wordCount": 8761,
+          "wordCount": 9167,
           "dataPath": "data/chapters/ch-012.json"
         },
         {
@@ -206,7 +206,7 @@
           "arcId": "arc-02",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 4432,
+          "wordCount": 4735,
           "dataPath": "data/chapters/ch-013.json"
         },
         {
@@ -216,7 +216,7 @@
           "arcId": "arc-02",
           "availability": "verified_prose",
           "sectionCount": 10,
-          "wordCount": 6630,
+          "wordCount": 7113,
           "dataPath": "data/chapters/ch-014.json"
         },
         {
@@ -226,7 +226,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 6,
-          "wordCount": 6355,
+          "wordCount": 6759,
           "dataPath": "data/chapters/ch-015.json"
         },
         {
@@ -236,7 +236,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 8,
-          "wordCount": 7687,
+          "wordCount": 8100,
           "dataPath": "data/chapters/ch-016.json"
         },
         {
@@ -246,7 +246,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 6,
-          "wordCount": 7002,
+          "wordCount": 7397,
           "dataPath": "data/chapters/ch-017.json"
         },
         {
@@ -256,7 +256,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 6,
-          "wordCount": 6798,
+          "wordCount": 7300,
           "dataPath": "data/chapters/ch-018.json"
         },
         {
@@ -266,7 +266,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 6,
-          "wordCount": 6974,
+          "wordCount": 7491,
           "dataPath": "data/chapters/ch-019.json"
         },
         {
@@ -276,7 +276,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 6,
-          "wordCount": 5913,
+          "wordCount": 6152,
           "dataPath": "data/chapters/ch-020.json"
         },
         {
@@ -286,7 +286,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 6,
-          "wordCount": 6197,
+          "wordCount": 6480,
           "dataPath": "data/chapters/ch-021.json"
         },
         {
@@ -296,7 +296,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 6905,
+          "wordCount": 7121,
           "dataPath": "data/chapters/ch-022.json"
         },
         {
@@ -306,7 +306,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 5780,
+          "wordCount": 6019,
           "dataPath": "data/chapters/ch-023.json"
         },
         {
@@ -316,7 +316,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 6636,
+          "wordCount": 6796,
           "dataPath": "data/chapters/ch-024.json"
         },
         {
@@ -326,7 +326,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 5033,
+          "wordCount": 5216,
           "dataPath": "data/chapters/ch-025.json"
         },
         {
@@ -336,7 +336,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 6057,
+          "wordCount": 6472,
           "dataPath": "data/chapters/ch-026.json"
         },
         {
@@ -346,7 +346,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 5291,
+          "wordCount": 5621,
           "dataPath": "data/chapters/ch-027.json"
         },
         {
@@ -356,7 +356,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 4454,
+          "wordCount": 4650,
           "dataPath": "data/chapters/ch-028.json"
         },
         {
@@ -366,7 +366,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 7910,
+          "wordCount": 8008,
           "dataPath": "data/chapters/ch-029.json"
         },
         {
@@ -376,7 +376,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 4324,
+          "wordCount": 4671,
           "dataPath": "data/chapters/ch-030.json"
         },
         {
@@ -386,7 +386,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 6135,
+          "wordCount": 6381,
           "dataPath": "data/chapters/ch-031.json"
         }
       ]
