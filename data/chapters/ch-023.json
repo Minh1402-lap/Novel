@@ -5,7 +5,7 @@
   "title": "Khi người bệnh mở mắt",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 5555,
+  "wordCount": 5519,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -15,17 +15,13 @@
     {
       "id": "sec-1",
       "order": 1,
-      "heading": null,
+      "heading": "I. Cổng nam lúc hoàng hôn",
       "blocks": [
         {
           "type": "image",
           "src": "assets/images/ch23-hokage-tsunade.png",
           "alt": "Senju Tsunade trong trang phục Hokage Đệ Ngũ",
           "caption": "Senju Tsunade nhậm chức Hokage Đệ Ngũ trước quảng trường Konoha."
-        },
-        {
-          "type": "paragraph",
-          "text": "#### I. Cổng nam lúc hoàng hôn"
         },
         {
           "type": "paragraph",
@@ -134,11 +130,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### II. Ngọn đèn ở tầng hai"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Ngọn đèn ở tầng hai",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Tám giờ tối cùng ngày, mùi thuốc sát trùng ở bệnh viện Konoha vẫn nồng như mọi đêm, nhưng bầu không khí ở sảnh tầng một lại khác hẳn những ngày trước. Vài y nhẫn trẻ đi lại vội vã hơn bình thường, trên tay ôm thêm các khay dụng cụ châm cứu và bình truyền dịch mới pha."
@@ -266,11 +265,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### III. Đêm dưới kho lưu trữ"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Đêm dưới kho lưu trữ",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Dưới tầng bán hầm sát dãy nhà giặt ủi, ngọn đèn dầu trên bàn làm việc của Kurosawa Hayato vẫn còn sáng."
@@ -346,11 +348,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### IV. Lời khai từ phòng thẩm vấn"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Lời khai từ phòng thẩm vấn",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Sáng hôm sau, bầu trời Konoha quang đãng hiếm thấy kể từ sau tang lễ Đệ Tam. Dưới sân chợ tạm và dọc các trục đường chính, người dân bắt đầu dựng lại thêm vài sạp hàng gỗ mới; tiếng rao bán cá khô và rau củ vang lên sớm hơn thường lệ khi tin đồn về việc một trong Tam Nin huyền thoại đã trở về chữa khỏi cho Kakashi lan khắp làng chỉ sau một đêm. Dù vậy, vẫn còn những khoảng đất trống giăng dây thừng chưa kịp dọn hết ngói vỡ, và nhiều quầy hàng chỉ có người già hoặc phụ nữ đứng bán thay cho những người chưa trở về sau cuộc xâm lược."
@@ -418,11 +423,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### V. Dưới bóng tượng đài đá"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Dưới bóng tượng đài đá",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Trưa ngày hôm sau, nắng trưa đầu hạ trải vàng rực rỡ khắp quảng trường trung tâm Konoha."

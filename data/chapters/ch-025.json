@@ -5,7 +5,7 @@
   "title": "Túi mật mã đẫm máu",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 4795,
+  "wordCount": 4758,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -15,17 +15,13 @@
     {
       "id": "sec-1",
       "order": 1,
-      "heading": null,
+      "heading": "I. Đêm không yên ở trạm gác bắc",
       "blocks": [
         {
           "type": "image",
           "src": "assets/images/ch25-ibiki.png",
           "alt": "Morino Ibiki, Đội trưởng Đội Tra tấn và Thẩm vấn Cục Tình báo Konoha",
           "caption": "Morino Ibiki — Đội trưởng Đội Tra tấn và Thẩm vấn tại cuộc họp mở túi mật mã."
-        },
-        {
-          "type": "paragraph",
-          "text": "#### I. Đêm không yên ở trạm gác bắc"
         },
         {
           "type": "paragraph",
@@ -90,11 +86,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### II. Cái bẫy trong màn mưa"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Cái bẫy trong màn mưa",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "— Tắt hết đèn trong phòng! — Vũ nói nhanh nhưng cực kỳ dứt khoát, lập tức thực hiện quyền chỉ huy tại chỗ. — Thạch giữ yên hai thương binh ở góc tường đá khuất cửa sổ. Hai y nhẫn rút dao mổ phòng thân, đứng sát lưng Thạch. Đội trưởng, anh giữ cửa hậu được không?"
@@ -194,11 +193,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### III. Đón người lúc rạng đông"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Đón người lúc rạng đông",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Năm giờ sáng, màn sương xám đặc quánh phủ kín các ngọn thông quanh trạm gác bắc."
@@ -286,11 +288,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### IV. Cuốn sổ trong túi da"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Cuốn sổ trong túi da",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Chiều hôm đó lúc ba giờ, tại văn phòng Hokage trên tầng cao nhất tòa nhà hành chính, bầu không khí nặng nề hơn hẳn ngoài phố."
@@ -362,11 +367,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### V. Khoảng lặng sau cơn bão"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Khoảng lặng sau cơn bão",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Chiều muộn, Ren quay trở lại tầng hai bệnh viện Konoha sau cuộc họp."

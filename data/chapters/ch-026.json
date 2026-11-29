@@ -5,7 +5,7 @@
   "title": "Kim gió trong hành lang tối",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 5487,
+  "wordCount": 5454,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -15,7 +15,7 @@
     {
       "id": "sec-1",
       "order": 1,
-      "heading": null,
+      "heading": "I. Bài thở dưới tay Đệ Ngũ",
       "blocks": [
         {
           "type": "image",
@@ -34,10 +34,6 @@
           "src": "assets/images/ch26-champhong.jpg",
           "alt": "Ren thi triển Phong Độn: Châm Phong trong hành lang tối bệnh viện",
           "caption": "Phong Độn: Châm Phong (Kim Gió) — tia gió nén xuyên qua làn khói cay."
-        },
-        {
-          "type": "paragraph",
-          "text": "#### I. Bài thở dưới tay Đệ Ngũ"
         },
         {
           "type": "paragraph",
@@ -214,11 +210,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### II. Hai luồng chakra trên mái nhà"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Hai luồng chakra trên mái nhà",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Gần trưa, khi Ren đang ăn nốt hộp cơm của Thạch thì cả tầng hai bỗng rung lên một nhịp ngắn."
@@ -354,11 +353,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### III. Kẻ mặc áo y tá"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Kẻ mặc áo y tá",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Mười một giờ đêm, Konoha chìm trong cơn mưa lất phất."
@@ -586,11 +588,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### IV. Người thứ bảy"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Người thứ bảy",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Hai giờ sáng, mưa ngừng hẳn."
@@ -722,11 +727,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### V. Ba trang sổ"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Ba trang sổ",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Bốn giờ sáng, Ren ngồi một mình trong phòng số chín. Cửa sổ phòng bên đã được đóng ván tạm. Ngoài hành lang, hai Ám Bộ mới thay ca gác trước phòng số mười."

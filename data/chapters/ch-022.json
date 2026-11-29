@@ -5,7 +5,7 @@
   "title": "Đường về cửa nam",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6601,
+  "wordCount": 6561,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -15,17 +15,13 @@
     {
       "id": "sec-1",
       "order": 1,
-      "heading": null,
+      "heading": "I. Bốn ngày chờ phim chụp",
       "blocks": [
         {
           "type": "image",
           "src": "assets/images/ch22-tsunade.png",
           "alt": "Senju Tsunade trong chiếc áo haori xanh lục trên đường trở về Konoha",
           "caption": "Người đàn bà mặc áo haori xanh trên đường trở về cửa nam Konoha."
-        },
-        {
-          "type": "paragraph",
-          "text": "#### I. Bốn ngày chờ phim chụp"
         },
         {
           "type": "paragraph",
@@ -146,11 +142,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### II. Khoảng sân đầy đá xếp thẳng hàng"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Khoảng sân đầy đá xếp thẳng hàng",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Chín giờ rưỡi sáng, nắng mới trải vàng trên dãy hành lang gỗ của Học viện Ninja, nơi một phần mái ngói phía tây vẫn đang lợp tạm bằng những tấm tôn xám."
@@ -246,11 +245,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### III. Lệnh xuất phát hướng nam"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Lệnh xuất phát hướng nam",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Một giờ chiều, phòng tác chiến số hai đông đủ cả đội Hồ cùng Ưng và Nha."
@@ -346,11 +348,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### IV. Đêm ở trạm gác Nam Môn"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Đêm ở trạm gác Nam Môn",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Gần mười một giờ đêm, đội Hồ đặt chân lên đoạn đường mòn chạy men theo sườn đồi phía tây thung lũng dẫn tới trạm gác Nam Môn."
@@ -478,11 +483,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### V. Người đàn bà mặc áo haori xanh"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Người đàn bà mặc áo haori xanh",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Cả đêm còn lại trôi qua không có thêm kẻ lạ nào xuất hiện trên sườn đèo Đá Đỏ, nhưng không ai trong đội Hồ chợp mắt sâu. Họ chia ca rà soát toàn bộ hai mươi dặm đường đá từ cầu treo lên tới điểm hẹn, gỡ thêm hai sợi dây báo động thô sơ do bọn tù binh giăng sẵn ở đoạn đường cua hẹp rồi xóa sạch dấu vết."

@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 29). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–28 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 30). Chương 01–11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–29 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–28",
+      "statusLabel": "Đang cập nhật • Mới xác minh nguyên văn Ch. 12–29",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 28,
-      "nextChapter": 29,
-      "verifiedFullTextRange": "12–28",
+      "latestVerifiedChapter": 29,
+      "nextChapter": 30,
+      "verifiedFullTextRange": "12–29",
       "summaryOnlyRange": "01–11",
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 28).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 29).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -71,7 +71,8 @@
             "ch-025",
             "ch-026",
             "ch-027",
-            "ch-028"
+            "ch-028",
+            "ch-029"
           ]
         }
       ],
@@ -292,8 +293,8 @@
           "title": "Đường về cửa nam",
           "arcId": "arc-03",
           "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6601,
+          "sectionCount": 5,
+          "wordCount": 6561,
           "dataPath": "data/chapters/ch-022.json"
         },
         {
@@ -302,8 +303,8 @@
           "title": "Khi người bệnh mở mắt",
           "arcId": "arc-03",
           "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 5555,
+          "sectionCount": 5,
+          "wordCount": 5519,
           "dataPath": "data/chapters/ch-023.json"
         },
         {
@@ -312,8 +313,8 @@
           "title": "Hẻm đá máu",
           "arcId": "arc-03",
           "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6061,
+          "sectionCount": 5,
+          "wordCount": 6024,
           "dataPath": "data/chapters/ch-024.json"
         },
         {
@@ -322,8 +323,8 @@
           "title": "Túi mật mã đẫm máu",
           "arcId": "arc-03",
           "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 4795,
+          "sectionCount": 5,
+          "wordCount": 4758,
           "dataPath": "data/chapters/ch-025.json"
         },
         {
@@ -332,8 +333,8 @@
           "title": "Kim gió trong hành lang tối",
           "arcId": "arc-03",
           "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 5487,
+          "sectionCount": 5,
+          "wordCount": 5454,
           "dataPath": "data/chapters/ch-026.json"
         },
         {
@@ -342,8 +343,8 @@
           "title": "Bóng trong rừng sương",
           "arcId": "arc-03",
           "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 5106,
+          "sectionCount": 5,
+          "wordCount": 5071,
           "dataPath": "data/chapters/ch-027.json"
         },
         {
@@ -352,9 +353,19 @@
           "title": "Cái giá của một cái tên",
           "arcId": "arc-03",
           "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 4135,
+          "sectionCount": 4,
+          "wordCount": 4107,
           "dataPath": "data/chapters/ch-028.json"
+        },
+        {
+          "id": "ch-029",
+          "number": 29,
+          "title": "Ranh giới không bản đồ",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 7549,
+          "dataPath": "data/chapters/ch-029.json"
         }
       ]
     }

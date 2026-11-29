@@ -24,8 +24,8 @@ SUMMARY_CHAPTERS = [
     (11, "Một thế hệ mới", "arc-01"),
 ]
 
-CH_HEADER_RE = re.compile(r"^(?:###\s*)?Chương\s+(\d+)\s*(?:[:—–-])\s*(.+)$")
-ROMAN_RE = re.compile(r"^(?:###\s*)?((?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV|XV)\.\s+.+)$")
+CH_HEADER_RE = re.compile(r"^(?:#{1,4}\s*)?Chương\s+(\d+)\s*(?:[:—–-])\s*(.+)$")
+ROMAN_RE = re.compile(r"^(?:#{1,4}\s*)?((?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV|XV)\.\s+.+)$")
 ENDING_RE = re.compile(r"^\*{0,2}(Hết chương\s+\d+[^*]*)\*{0,2}$")
 DIVIDER_RE = re.compile(r"^(?:\\?\*\\?\*\\?\*|---|===)$")
 
@@ -189,7 +189,22 @@ def main():
     for spec in specs:
         ch_data = parse_chapter(lines, spec)
         ch_id = ch_data["id"]
-        with open(os.path.join(CH_DIR, f"{ch_id}.json"), "w", encoding="utf-8") as f:
+        ch_path = os.path.join(CH_DIR, f"{ch_id}.json")
+        if os.path.exists(ch_path):
+            try:
+                with open(ch_path, "r", encoding="utf-8") as old_f:
+                    old_data = json.load(old_f)
+                old_imgs = [
+                    b
+                    for sec in old_data.get("sections", [])
+                    for b in sec.get("blocks", [])
+                    if b.get("type") == "image"
+                ]
+                if old_imgs and ch_data["sections"]:
+                    ch_data["sections"][0]["blocks"] = old_imgs + ch_data["sections"][0]["blocks"]
+            except Exception:
+                pass
+        with open(ch_path, "w", encoding="utf-8") as f:
             json.dump(ch_data, f, ensure_ascii=False, indent=2)
 
         chapters_bundle[ch_id] = ch_data

@@ -5,7 +5,7 @@
   "title": "Hẻm đá máu",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6061,
+  "wordCount": 6024,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -15,17 +15,13 @@
     {
       "id": "sec-1",
       "order": 1,
-      "heading": null,
+      "heading": "I. Hết hạn lệnh cấm",
       "blocks": [
         {
           "type": "image",
           "src": "assets/images/ch24-anbu-gorge.png",
           "alt": "Đội Ám Bộ Konoha trong nhiệm vụ phục kích sinh tử",
           "caption": "Đội Hồ trong cuộc phục kích sinh tử tại hẻm đá Vách Đen."
-        },
-        {
-          "type": "paragraph",
-          "text": "#### I. Hết hạn lệnh cấm"
         },
         {
           "type": "paragraph",
@@ -106,11 +102,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### II. Vùng chết ở hẻm đá Vách Đen"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Vùng chết ở hẻm đá Vách Đen",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Hai tiếng hai mươi phút sau, đội Hồ dừng lại trên đỉnh vách đá xám phủ đầy rêu ẩm phía nam hẻm đá Vách Đen."
@@ -218,11 +217,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### III. Cái giá dưới lòng hẻm"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Cái giá dưới lòng hẻm",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Lời cảnh báo của Miêu vừa dứt, từ phía lòng suối khô dưới chân vách đá, một luồng áp lực chakra nặng nề bùng lên."
@@ -358,11 +360,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### IV. Tứ Trụ Hộ Giới giữa trận lở"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Tứ Trụ Hộ Giới giữa trận lở",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Trong tích tắc nhìn thấy hai cuộn bùa nổ liên hoàn sáng rực lên trên tay đối phương, Ren biết nếu lùi lại để mặc cửa hang, sĩ quan Phản gián bên trong sẽ chết chắc — còn Thạch và Miêu đang kẹt ở hốc đá phía đông cũng không kịp chạy thoát khỏi bán kính đá lở."
@@ -482,11 +487,14 @@
         {
           "type": "scene_break",
           "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "#### V. Đường về trong máu"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Đường về trong máu",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Bốn mươi phút sau, đội Hồ mới dám dừng lại thở dốc trong một khe rừng thông rậm rạp cách trạm gác bắc chưa đầy một dặm, nơi đội tuần tra tiếp ứng của Konoha đã nhận được pháo hiệu xanh của Vũ và đang chạy ngược ra đón."
