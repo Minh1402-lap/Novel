@@ -5,7 +5,7 @@
   "title": "Cái giá của một cái tên",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 4650,
+  "wordCount": 5562,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -117,11 +117,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Tên cầm đầu rú lên một tiếng tắc nghẹn, cánh tay cầm đoản kiếm buông thõng xuống. Ren xoay ngược *tantō* lại, đâm thẳng một nhát dứt khoát xuyên qua tim đối thủ trước khi gã kịp rút bùa nổ tự sát."
+          "text": "Tên cầm đầu rú lên một tiếng tắc nghẹn, cánh tay cầm đoản kiếm buông thõng xuống. Ren xoay ngược *tantō* lại, đâm thẳng một nhát dứt khoát xuyên qua tim đối thủ rồi thuận tay vung ngang cắt đứt lìa cổ họng gã để chặn đứng mọi khả năng cắn bùa tự sát giờ chót."
         },
         {
           "type": "paragraph",
-          "text": "— Lôi độn với chả đoản kiếm, chém trượt tay tao thì tự chịu đi thằng chó, — Ren gằn giọng, rút mạnh lưỡi thép ra."
+          "text": "— Lôi độn với chả đoản kiếm, chém trượt tay tao thì tự chịu đi thằng chó, — Ren gằn giọng, rút mạnh lưỡi thép ra và giật phăng mảnh khăn đen thêu chỉ bạc trên cổ áo xác gã."
         },
         {
           "type": "paragraph",
@@ -137,11 +137,63 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cậu Thạch, tôi bắt đầu nghi cái cẳng tay trái này bị cậu yểm bùa rồi đấy, — Ren nhăn mặt sau lớp mặt nạ sứ trắng nhưng giọng vẫn tỉnh rụi. — Vừa cắt chỉ được ba hôm lại rách đúng chỗ cũ. Hay lần sau thấy kiếm sét bay tới tôi né phắt sang bên phải để nó cắm thẳng vào hộp sọ thằng thương nhân đứng sau lưng cậu nhé? Lúc đó cậu đỡ phải tốn băng gạc khâu tay cho tôi, chỉ việc khiêng cái xác không đầu về nộp cho lão Ibiki thôi, tiện cả đôi đường."
+          "text": "— Tôi bắt đầu nghi cái cẳng tay trái này bị cậu yểm bùa rồi đấy, — Ren nhăn mặt sau lớp mặt nạ sứ trắng nhưng giọng vẫn cố giữ vẻ tỉnh rụi. — Vừa cắt chỉ được ba hôm lại rách đúng chỗ cũ. Hay lần sau thấy kiếm sét bay tới tôi né phắt sang phải để nó cắm thẳng vào hộp sọ thằng thương nhân đứng sau lưng cậu nhé? Lúc đó cậu đỡ tốn băng gạc, chỉ việc khiêng xác không đầu về nộp cho Ibiki."
         },
         {
           "type": "paragraph",
-          "text": "Thạch khựng tay lại đúng một giây không cãi nổi nửa lời, chỉ lặng lẽ siết chặt nút băng thêm một nấc khiến Ren khẽ rít qua kẽ răng, rồi kéo xốc gã thương nhân áo choàng xám — lúc này mặt mũi trắng bệch, quần ướt sũng vì suýt chết dưới lưỡi kiếm của chính chủ cũ — đứng dậy khỏi hốc đá. Gã thương nhân nhìn xác tên sát thủ nằm dưới vũng máu, cuối cùng cũng hiểu ra một sự thật lạnh lẽo: đối với kẻ đứng sau tấm lệnh bài hình con rắn kia, mạng sống của gã hoàn toàn không có giá trị gì một khi đã rơi vào tay Ám Bộ Konoha."
+          "text": "Thạch chẳng thèm ngập ngừng lấy nửa giây mà kéo phắt nút băng siết chặt thêm một nấc khiến Ren khẽ rít qua kẽ răng, đáp trả lạnh tanh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài thử né sang phải xem Hokage-sama rút giấy xuất làng của ngài trước hay lột da tôi trước. Mới cắt chỉ được ba hôm mà cứ giơ cẳng tay trái ra hứng cả đại đao lẫn kiếm sét — tôi không yểm bùa, là ngài tự viết đơn xin vào bệnh viện đấy. Nằm yên tay đi, không bục nốt đường gân dưới là khỏi cầm dây cương luôn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đành ngậm miệng chịu trận, nhìn Thạch kéo xốc gã thương nhân áo choàng xám — lúc này mặt mũi trắng bệch, quần ướt sũng vì suýt chết dưới lưỡi kiếm của chính chủ cũ — đứng dậy khỏi hốc đá. Gã thương nhân nhìn xác tên sát thủ nằm dưới vũng máu, môi run cầm cập lắp bắp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta... ta là thương nhân hợp pháp... Ta không biết bọn sát thủ đó là ai... Xin đừng giết ta..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren liếc xuống chiếc đồng hồ trên cổ tay trái, ánh mắt sau lớp mặt nạ sứ trắng lạnh như băng. Bọn sát thủ đã chạy thoát báo tin; từ đây về tới hầm Ibiki còn mất gần ba tiếng đi bộ cùng một tù binh trói tay. Nếu tên môi giới này còn giấu bùa độc hoặc Âm Ẩn đang di chuyển người ngay chiều nay, chờ về tới làng mới hỏi thì đã muộn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ nguyên gã ở đây hai phút, — Ren nói lạnh tanh, rút thanh tantō dính máu của tên sát thủ bước thẳng tới trước mặt gã thương nhân. — Tôi không rảnh nghe kịch bản thương nhân vô tội suốt ba tiếng đường rừng đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đợi Kuroda kịp kêu lên tiếng thứ hai, Ren đã túm cổ áo gã quật ngã sấp xuống vũng bùn cạnh xác tên sát thủ, đạp gót giày đè chặt bả vai gã rồi vung mũi tantō rạch phăng gân cổ tay cả hai bên của gã!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ÁÁÁ!! — Kuroda thét lên xé họng khi máu tươi phun ra ướt đẫm bùn đỏ, mười ngón tay gã giật co quắp lại vô dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch lập tức quỳ xuống đè cứng gáy gã, vặn mạnh kiểm tra toàn bộ răng lợi không còn sót viên độc nào rồi rút ra hai cây kim bạc dài chuyên dụng đâm ngập thẳng vào hạch thần kinh giao cảm sau gáy và dưới xương đòn của gã. Cùng lúc đó, Vũ đặt hai ngón tay trái lên thái dương, rót thẳng một luồng ảo thuật tần số cao kích phát trực tiếp vào dây thần kinh thị giác và thính giác của Kuroda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả cơ thể gã thương nhân lập tức giật nảy lên điên dại như bị dội dầu sôi trực tiếp vào tủy sống. Không cần kìm sắt hay roi da, cơn đau thần kinh cộng hưởng với ảo giác xé thịt khiến Kuroda gào rống tới mức rách họng chỉ sau năm giây tra khảo nóng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng lại!! Tôi khai! Tôi tên Kuroda! Tôi làm cho người phát lương tuyến ngoài của Âm Ẩn!! — Gã sặc máu mũi, giãy giụa tuyệt vọng dưới đầu gối Ren. — Ba ngày trước hắn lệnh tôi đốt sổ ở Trạm Muối Cũ vì bên Âm Ẩn đã xong việc theo dõi bệnh viện... Chúng nó vừa đưa người vào đón mục tiêu quan trọng ra khỏi Konoha đêm qua rồi!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhếch môi lạnh buốt sau lớp mặt nạ, gật đầu cho Vũ rút ảo thuật và Thạch rút kim kích đau ra khỏi hạch cổ, rồi mới ném cho Thạch cuộn băng cầm máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Băng tạm hai cái cổ tay đứt gân lại kẻo hắn chảy máu chết dọc đường mất công khiêng xác về cho lão Ibiki, — Ren nói tỉnh bơ, tra tantō vào vỏ. — Thấy chưa, thương nhân buôn muối? Đỡ tốn khối nước bọt cãi cọ dọc đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch quấn vội băng ép cầm máu quanh hai cổ tay rỉ máu của Kuroda rồi nhét giẻ bịt chặt miệng gã lại. Ren kéo xác tên sát thủ chết dưới hố đá ném vào khe hẻm khuất, rắc nhanh một lượt bột ăn mòn phân hủy xác của Thạch lên thi thể để xóa sạch dấu vết trước khi cả đội lôi kẻ tù binh đã tàn phế cổ tay, thần kinh rã rời lê bước về phía cổng bắc Konoha."
         }
       ]
     },
@@ -152,19 +204,27 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bốn giờ chiều, đội Hồ đưa sống gã thương nhân áo choàng xám qua cổng bắc Konoha và áp giải thẳng xuống tầng hầm sâu nhất của **Đội Tra tấn và Thẩm vấn**, Cục Tình báo."
+          "text": "Bốn giờ chiều, đội Hồ đưa sống gã thương nhân áo choàng xám trong bộ dạng máu me thảm hại qua cổng bắc Konoha và quẳng thẳng xuống chiếc ghế sắt ở tầng hầm sâu nhất của **Đội Tra tấn và Thẩm vấn**, Cục Tình báo."
         },
         {
           "type": "paragraph",
-          "text": "Trong căn phòng đá kín mít không có cửa sổ, chỉ có một ngọn đèn dầu treo cao hắt ánh sáng vàng vọt xuống chiếc ghế sắt ở giữa phòng. Morino Ibiki ngồi đối diện với gã thương nhân, hai tay đan vào nhau đặt trên mặt bàn gỗ, còn Ren, Ưng và Nha đứng lặng lẽ ở góc tối sát cửa ra vào."
+          "text": "Trong căn phòng đá kín mít không có cửa sổ, chỉ có một ngọn đèn dầu treo cao hắt ánh sáng vàng vọt xuống chiếc ghế sắt ở giữa phòng. Morino Ibiki ngồi đối diện với gã thương nhân, hai tay đan vào nhau đặt trên mặt bàn gỗ, còn Ren, Ưng và Nha đứng lặng lẽ ở góc tối sát cửa ra vào. Ibiki liếc qua hai cổ tay quấn băng thấm máu rũ thõng vô lực và sắc mặt xám ngoét vì sốc thần kinh của Kuroda, khóe miệng đầy sẹo khẽ giật nhẹ một phân."
         },
         {
           "type": "paragraph",
-          "text": "Ibiki không dùng tới kìm kẹp hay roi da. Ông ta chỉ đặt tấm lệnh bài bằng đồng đen khắc hình con rắn cuộn thanh đoản đao gãy lên mặt bàn, bên cạnh chiếc khăn đen đẫm máu có thêu dấu chỉ bạc mảnh ở mép vải lấy từ xác tên sát thủ bịt miệng ở khe đất Nâu."
+          "text": "— Đội Hồ làm ăn gọn đấy, — Ibiki cất giọng trầm khàn, không dùng tới kìm kẹp hay roi da. Ông ta chỉ đặt tấm lệnh bài bằng đồng đen khắc hình con rắn cuộn thanh đoản đao gãy lên mặt bàn, bên cạnh chiếc khăn đen đẫm máu có thêu dấu chỉ bạc mảnh ở mép vải lấy từ xác tên sát thủ bịt miệng ở khe đất Nâu. — Chưa tới cửa hầm của ta mà các ngươi đã cắt sạch gân cổ tay với rút cạn mật gã rồi."
         },
         {
           "type": "paragraph",
-          "text": "— Tên ta là Kuroda, chỉ là thương nhân buôn muối hợp pháp có giấy thông hành đầy đủ! — Gã thương nhân cố giữ giọng bình tĩnh nhưng hai đầu gối vẫn va vào nhau lạch cạch. — Bọn Gaijin bắt cóc ta giữ ở Trạm Muối Cũ để bắt ta tính sổ sách hàng lậu cho chúng, ta hoàn toàn không biết gì về chuyện của Konoha cả!"
+          "text": "— Dưới hẻm đất gã còn định đóng kịch thương nhân hợp pháp nên chúng tôi giúp gã nhớ tên mình nhanh hơn một chút thôi, — Ren đáp tỉnh bơ từ góc tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kuroda ngồi rúm ró trên ghế sắt, hai cổ tay đứt gân treo lủng lẳng nhức buốt đến tận óc. Dù đã bị tra khảo nóng ngoài rừng, gã vẫn cắn răng run rẩy cố giấu phần chi tiết liên quan đến những đầu mối bên trong làng và danh tính người giao lệnh vì sợ bị sát thủ Âm Ẩn trả thù ngay trong ngục:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta... ta đã khai với bọn họ ở rừng rồi... Ta chỉ là kẻ chuyển bạc trung gian... Ta thật sự không biết chuyện bên trong Konoha hay bọn Gaijin làm gì cả..."
         },
         {
           "type": "paragraph",
@@ -172,7 +232,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Giấy thông hành hợp pháp không giải thích được vì sao chữ viết tay của ngươi lại nằm cạnh danh sách bảy kẻ nội gián của Konoha, — Ibiki cất giọng trầm khàn, chậm rãi. — Và càng không giải thích được vì sao trên đường áp giải về đây, chủ của ngươi lại cử ba sát thủ tới khe đất Nâu để cắt cổ ngươi trước khi ngươi kịp mở miệng."
+          "text": "— Cái tên và mấy câu khai sơ sài ngoài rừng không cứu được mạng ngươi đâu, Kuroda, — Ibiki cất giọng trầm khàn, chậm rãi. — Giấy thông hành hợp pháp không giải thích được vì sao chữ viết tay của ngươi lại nằm cạnh danh sách bảy kẻ nội gián của Konoha. Và càng không giải thích được vì sao trên đường áp giải về đây, chủ của ngươi lại cử ba sát thủ tới khe đất Nâu để cắt cổ ngươi trước khi ngươi kịp mở miệng."
         },
         {
           "type": "paragraph",
@@ -180,7 +240,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nếu không nhờ đội Ám Bộ này liều mạng gạt đòn thay, giờ này xác ngươi đã nằm làm mồi cho quạ ở biên giới rồi, — Ibiki nói tiếp, không lên giọng nửa phân. — Ngươi còn muốn giữ mạng cho kẻ vừa ra lệnh giết mình không?"
+          "text": "— Nếu không nhờ đội Ám Bộ này liều mạng gạt đòn thay — rồi cắt gân giữ sống ngươi mang về đây — giờ này xác ngươi đã nằm làm mồi cho quạ ở biên giới rồi, — Ibiki nói tiếp, tay đặt nhẹ lên đầu hai cây kim bạc lạnh ngắt trên bàn khiến đồng tử Kuroda co rút cực độ. — Hoặc là ngươi nôn hết phần còn lại ra đây, hoặc ta nhờ y nhẫn đội Hồ châm lại đúng hai huyệt cổ đó ngay trên chiếc ghế sắt này. Chọn đi."
         },
         {
           "type": "paragraph",
@@ -188,15 +248,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi... tôi khai hết... Xin đừng giao tôi lại cho bọn chúng..."
+          "text": "— Tôi... tôi khai hết! Xin đừng châm kim nữa... Xin đừng giao tôi lại cho bọn chúng..."
         },
         {
           "type": "paragraph",
-          "text": "Ibiki khẽ gật đầu với viên phụ tá ghi chép đứng bên cạnh. — Nói đi. Tấm lệnh bài đồng đen này là của ai?"
+          "text": "Ibiki khẽ gật đầu với viên phụ tá ghi chép đứng bên cạnh. — Nói đi. Tấm lệnh bài đồng đen này là của ai, và suốt một năm qua chúng bắt ngươi thu thập những gì ở Konoha?"
         },
         {
           "type": "paragraph",
-          "text": "— Hơn một năm trước, khi tôi đang nợ nần vì mất hai chuyến hàng ở biên giới Thảo Quốc, có một người đàn ông tự xưng là **người phát lương tuyến ngoài của Âm Ẩn** tìm tới, — Kuroda nói dồn dập, hơi thở đứt quãng. — Lúc đầu hắn chỉ thuê tôi làm đầu mối buôn lậu muối và gom tin thương nhân qua lại vùng đệm. Nhưng ngay sau cuộc xâm lược kỳ thi Chūnin, hắn đưa cho tôi tấm lệnh bài đồng đen này cùng rất nhiều bạc ròng, ra lệnh cho tôi móc nối với những văn thư, lính gác nghèo khó ở Konoha đang túng thiếu sau chiến tranh..."
+          "text": "— Hơn một năm trước, khi tôi đang nợ nần vì mất hai chuyến hàng ở biên giới Thảo Quốc, chính gã đàn ông tự xưng là **người phát lương tuyến ngoài của Âm Ẩn** đã tìm tới, — Kuroda nói dồn dập, hơi thở đứt quãng. — Lúc đầu hắn chỉ thuê tôi làm đầu mối buôn lậu muối và gom tin thương nhân qua lại vùng đệm. Nhưng ngay sau cuộc xâm lược kỳ thi Chūnin, hắn đưa cho tôi tấm lệnh bài đồng đen này cùng rất nhiều bạc ròng, ra lệnh cho tôi móc nối với những văn thư, lính gác nghèo khó ở Konoha đang túng thiếu sau chiến tranh..."
         },
         {
           "type": "paragraph",
@@ -228,7 +288,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hắn luôn đeo mặt nạ vải đen, giọng rất lạnh, mỗi lần trả bạc ròng đều dùng tiền đúc cũ từ Điền Quốc... — Kuroda nuốt nước bọt. — Ba ngày trước, hắn gửi thư báo chiến dịch theo dõi bệnh viện đã hoàn tất, ra lệnh cho tôi và Gaijin đốt hết sổ sách ở Trạm Muối Cũ rồi rút về phía bắc. Tôi có nghe lỏm gã phó của Gaijin nói nhỏ với nhau rằng bên Âm Ẩn sắp đón một người cực kỳ quan trọng từ trong Konoha ra ngoài..."
+          "text": "— Hắn luôn đeo mặt nạ vải đen, giọng rất lạnh, mỗi lần trả bạc ròng đều dùng tiền đúc cũ từ Điền Quốc... — Kuroda nuốt nước bọt. — Ba ngày trước, lúc hắn gửi thư báo chiến dịch theo dõi bệnh viện đã hoàn tất và ra lệnh đốt hết sổ sách ở Trạm Muối Cũ, tôi có nghe lỏm gã phó của Gaijin nói nhỏ với nhau rằng bên Âm Ẩn sắp đón một người cực kỳ quan trọng từ trong Konoha ra ngoài..."
         },
         {
           "type": "paragraph",
@@ -236,27 +296,35 @@
         },
         {
           "type": "paragraph",
-          "text": "Ibiki ra hiệu cho lính gác kéo Kuroda vào phòng giam biệt lập để tiếp tục khai thác chi tiết hai cuốn sổ bìa da bọc thiếc. Khi gã thương nhân bị lôi ngang qua góc cửa ra vào, Ren bước lên nửa bước chắn nhẹ tầm nhìn của gã, buông một câu đầy vẻ thương cảm tỉnh bơ:"
+          "text": "Ibiki ra hiệu cho lính gác kéo Kuroda vào phòng giam biệt lập để tiếp tục khai thác chi tiết hai cuốn sổ bìa da bọc thiếc. Khi gã thương nhân bị lôi ngang qua góc cửa ra vào, Ren liếc nhìn khuôn mặt tái mét của gã:"
         },
         {
           "type": "paragraph",
-          "text": "— Tội nghiệp thương nhân buôn muối quá, xuống tới hầm chưa kịp thấy mặt mũi cái kìm sắt ra sao đã hát sạch sành sanh từ đời cố nội rồi à? Mấy tờ giấy thông hành hợp pháp của ngươi đâu, không giơ lên dọa mấy anh lính gác nữa đi?"
+          "text": "— Mấy tờ giấy thông hành hợp pháp của ngươi đâu, không giơ lên dọa lính gác nữa à?"
         },
         {
           "type": "paragraph",
-          "text": "Kuroda rúm người lại, môi run cầm cập không thốt nổi một tiếng nào trước khi cánh cửa sắt nặng nề đóng sập sau lưng. Ren quay sang nhìn bộ đồ nghề thẩm vấn vẫn còn nguyên chưa mở khóa trên kệ tường, liếc qua Ibiki:"
+          "text": "Kuroda rúm người lại, hàm răng va vào nhau cầm cập nhưng vẫn lắp bắp van xin cuống cuồng trước khi cánh cửa sắt nặng nề đóng sập sau lưng: — Tôi... tôi khai hết rồi mà... đừng giao tôi cho bọn chúng...!"
         },
         {
           "type": "paragraph",
-          "text": "— Chuyến này hầm của ngài tiết kiệm được kha khá công lau dọn rồi đấy, đội trưởng Ibiki. Chưa kịp động tay mà khách đã tự giác thế này thì phí mất uy danh Cục Tình báo."
+          "text": "Ren quay sang nhìn bộ đồ nghề thẩm vấn vẫn còn nguyên chưa mở khóa trên kệ tường, buông một câu khô khốc với Ibiki:"
         },
         {
           "type": "paragraph",
-          "text": "Ibiki khẽ hừ một tiếng ngắn trong cổ họng, khóe miệng sẹo hơi nhếch lên: — Lũ cò tiền mặt chuột lúc nào chẳng thế. Chỉ sợ bọn chúng mở miệng quá muộn thôi."
+          "text": "— Chuyến này hàng giao tận nơi đã cắt gân sẵn sàng thế này, hầm của ngài hôm nay đỡ tốn công khởi động rồi đấy, đội trưởng Ibiki. Khách tự giác khai sạch trước khi chạm ghế sắt thì phí mất nửa bộ đồ nghề của Cục Tình báo."
         },
         {
           "type": "paragraph",
-          "text": "Ren lập tức thu lại vẻ cợt nhả khi bước tới gần bàn chỉ huy, giọng trầm hẳn xuống và nặng trĩu:"
+          "text": "Ibiki không hề nhếch mép, chỉ liếc thẳng qua khe mắt lạnh ngắt và đáp bằng đúng một câu sắc buốt của Ban Thẩm vấn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dưới hầm này, kẻ tự đắc vì rút gọn được quy trình thường chính là kẻ để sót câu hỏi quan trọng nhất, Hồ — lo tìm nốt đầu mối Điền Quốc cho sạch sẽ đi, đừng để có ngày chính ngươi phải xuống ngồi ghế sắt giải trình vì chủ quan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lập tức im re, tắt hẳn vẻ cợt nhả khi bước tới gần bàn chỉ huy, giọng trầm hẳn xuống và nặng trĩu:"
         },
         {
           "type": "paragraph",

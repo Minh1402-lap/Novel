@@ -5,7 +5,7 @@
   "title": "Kim gió trong hành lang tối",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6472,
+  "wordCount": 6422,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -53,15 +53,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cô Shizune này, tôi đi làm Ám Bộ mười bốn năm, cũng biết sơ qua về sinh lý hô hấp. Bắt hạ cơ hoành ép vào ổ bụng dưới thế này lúc thực chiến sẽ làm hở toàn bộ phần trung tâm cơ thể, lại còn hít vào bốn nhịp, giữ hai nhịp, thở ra sáu nhịp — vị chi mười hai giây một chu kỳ. Ngoài chiến trường chưa đợi tôi thở hết nhịp thứ tư thì kẻ địch nó đã xiên ba nhát qua cổ họng rồi. Cô có chắc giáo án phục hồi chức năng này không tính nhầm tốc độ ra đòn của ninja thành tốc độ đi dạo của rùa không đấy?"
+          "text": "— Cô Shizune này, tôi đi làm Ám Bộ mười bốn năm, cũng biết sơ qua về sinh lý hô hấp. Bắt hạ cơ hoành ép vào ổ bụng dưới thế này lại còn mười hai giây một chu kỳ — ngoài chiến trường chưa đợi thở hết nhịp thứ tư thì kẻ địch đã xiên ba nhát qua cổ họng rồi. Cô có chắc giáo án này không tính nhầm tốc độ ninja thành tốc độ rùa không đấy?"
         },
         {
           "type": "paragraph",
-          "text": "Shizune khẽ sững tay một nhịp trước màn vặn vẹo bằng lý lẽ sinh lý học không chớp mắt của Ren, gò má hơi ửng lên nhưng vẫn giữ nguyên nét mặt nghiêm túc của bác sĩ, mắt dán vào dòng chakra dưới lòng bàn tay mình:"
+          "text": "Shizune không hề sững tay hay lúng túng lấy nửa giây. Hai bàn tay tỏa chakra xanh lục của cô lập tức ấn sâu hơn một phân vào hai bên cơ hoành Ren, giữ nguyên nhịp ổn định rồi đập tan lý lẽ của hắn bằng giọng sắc lạnh chuyên môn:"
         },
         {
           "type": "paragraph",
-          "text": "— Nếu anh cứ tiếp tục thở bằng ngực trên như con cá mắc cạn thì hai tuần nữa cái phổi phải của anh cũng chẳng khác gì cái túi rách đâu, đội trưởng Hồ. Ninja cận chiến nào cũng quen chạy nhanh, đánh nhanh, hít ngắn. Phổi lành thì không sao. Phổi đã rách hai lần thì mỗi lần hít ngắn là một lần ép mô sẹo căng lên đến mức vỡ mạch máu. Bây giờ anh đang nằm viện chứ không phải đứng giữa trận, tập trung vào cơ hoành đi, đừng có lấy lý lẽ sinh lý ra trả treo với bác sĩ điều trị nữa."
+          "text": "— Đừng mang thói quen chiến trường ra bao biện cho một lá phổi đã rách hai lần, đội trưởng Hồ. Ninja cận chiến quen hít nông bằng ngực trên vì phản xạ căng cơ, nhưng trên nền mô sẹo phổi phải hiện tại, mỗi lần anh hít ngắn là một lần kéo rách đường khâu nhánh phế quản. Hơn nữa, hạ cơ hoành không làm hở trung tâm nếu giữ được áp lực đan điền — cái anh thiếu là sức bền cơ hoành chứ không phải lý thuyết. Bây giờ anh đang ngồi trên chiếu bệnh, ngậm miệng lại và hít đủ bốn nhịp cho tôi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hết đường cãi, đành ngậm miệng kéo hơi xuống bụng dưới theo đúng nhịp đếm của Shizune."
         },
         {
           "type": "paragraph",
@@ -97,23 +101,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren im lặng vài giây, đưa tay sờ nhẹ phần cơ hoành dưới xương ức rồi ngước lên nhìn vị Hokage Đệ Ngũ bằng vẻ mặt tỉnh bơ đến khó tin:"
+          "text": "Ren sờ nhẹ phần cơ hoành dưới xương ức, vẫn cố giữ mặt tỉnh bơ mở miệng trả treo thêm một câu:"
         },
         {
           "type": "paragraph",
-          "text": "— Thưa Hokage-sama, về nguyên lý kết hợp năng lượng thể chất với oxy thì tôi thông suốt rồi. Nhưng bắt một người vừa mới khâu nhánh phế quản ngồi phình bụng dưới tay cô Shizune ba tiếng mỗi ngày suốt hai tuần... Tỉ lệ trao đổi khí tăng đột ngột như vậy, nhỡ tôi chưa kịp nới rộng được cái bể chứa chakra mà đã bị kiềm hô hấp, hoa mắt ngất lăn ra chiếu ngay giữa giờ tập thì có được tính vào danh mục tai nạn lao động để bệnh viện bồi thường phụ cấp không?"
+          "text": "— Thưa Hokage-sama, về nguyên lý thì tôi thông suốt rồi. Nhưng bắt một người mới khâu nhánh phế quản ngồi phình bụng dưới tay cô Shizune ba tiếng mỗi ngày... Tỉ lệ trao đổi khí tăng đột ngột như vậy, nhỡ tôi chưa kịp nới rộng cái bể chứa chakra mà đã bị kiềm hô hấp, hoa mắt ngất lăn ra chiếu giữa giờ tập thì có được tính vào tai nạn lao động để bệnh viện bồi thường phụ cấp không?"
         },
         {
           "type": "paragraph",
-          "text": "Tsunade khựng lại một nhịp, khóe mắt khẽ giật nhẹ trước cái miệng trả treo y khoa không biết sợ trời đất của tên đội trưởng Ám Bộ. Shizune đứng bên cạnh vội cúi mặt che miệng nén cười, còn Tsunade thì nheo mắt đáp lại, giọng không chút vòng vo:"
+          "text": "*RẮC!*"
         },
         {
           "type": "paragraph",
-          "text": "— Không có tai nạn lao động nào ở đây hết. Hai tuần không biến ngươi thành Jiraiya. Nhưng làm đúng trong ba tháng, ngươi sẽ đánh lâu hơn hiện tại ít nhất một phần ba trước khi cạn. Làm đúng trong một năm, cái bể của ngươi sẽ không còn là bể của jōnin bình thường nữa. Còn nếu ngươi dám ngất giả vờ, lén chạy đi đánh nhau giữa chừng hay trốn buổi tập thở, — bà hạ giọng lạnh tanh, — ta sẽ không khâu phổi nữa đâu — ta vặn gãy hai chân cho ngươi nằm im trên giường đúng một năm để tha hồ mà điều hòa khí huyết luôn."
+          "text": "Chưa đợi Shizune kịp lên tiếng, Tsunade đã xoay tay bóp nát góc chiếc bàn thấp bằng gỗ ngay bên cạnh làm mảnh gỗ vụn rơi lả tả xuống chiếu. Đôi mắt nâu hổ phách trừng thẳng vào Ren lạnh như băng, dập tan hoàn toàn màn lý sự cùn của hắn bằng kiến thức y nhẫn cấp Sannin:"
         },
         {
           "type": "paragraph",
-          "text": "Ren lập tức thu lại vẻ cợt nhả, cúi đầu gọn lỏn:"
+          "text": "— Kiềm hô hấp cái đầu ngươi! Chu kỳ mười hai giây điều tiết hơi thở ra kéo dài sáu nhịp giữ cân bằng khí trong máu hoàn toàn khác với tăng thông khí nông gây choáng; thứ khiến ngươi hoa mắt chỉ là vì mười bốn năm qua ngươi toàn thở nông bằng ngực trên khiến cơ hoành yếu rớt thôi! Hai tuần không biến ngươi thành Jiraiya, nhưng làm đúng trong ba tháng, ngươi sẽ đánh lâu hơn hiện tại một phần ba trước khi cạn. Còn nếu ngươi còn dám lôi lý thuyết nửa mùa ra trả treo với ta, ngất giả vờ hay trốn một buổi tập thở, — bà hạ giọng lạnh buốt, — ta ký ngay lệnh chuyển ngươi xuống ngồi bàn giấy lưu trữ vĩnh viễn, hoặc vặn gãy hai chân cho ngươi nằm im trên giường đúng một năm để tha hồ mà điều hòa khí huyết!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cứng họng tắt tiếng hoàn toàn, sống lưng tự động thẳng tắp lại, ngoan ngoãn cúi đầu ngậm miệng giữ nhịp thở bụng dưới không dám ho he thêm nửa lời:"
         },
         {
           "type": "paragraph",
@@ -602,7 +610,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Xác gã đội lốt y tá dưới sân bệnh viện, — Ibiki nói, giọng đều đều. — Không ký hiệu chỉ xám. Không băng trán. Trên người không giấy tờ. Nhưng trong bao da buộc ở giáp hông bên dưới thắt lưng có một thứ còn nguyên vẹn sau vụ nổ."
+          "text": "— Xác gã đội lốt y tá nổ nát bét dưới sân bệnh viện, — Ibiki nói, giọng đều đều lạnh ngắt. — Thịt xương cháy sém vương khắp nền đá, không ký hiệu chỉ xám, không băng trán, trên người không giấy tờ. Nhưng trong bao da bọc thép buộc ở giáp hông bên dưới thắt lưng còn sót lại một thứ nguyên vẹn sau vụ nổ."
         },
         {
           "type": "paragraph",
@@ -706,23 +714,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren giữ nguyên vẻ mặt tỉnh bơ, liếc xuống lớp băng mới trên cẳng tay trái rồi ngước lên nhìn thẳng vào khuôn mặt đầy sẹo của đội trưởng Cục Tình báo:"
+          "text": "Ren liếc xuống lớp băng mới trên cẳng tay trái rồi ngước lên nhìn đội trưởng Cục Tình báo, cố giữ giọng bình thản:"
         },
         {
           "type": "paragraph",
-          "text": "— Cảm ơn lòng tốt của đội trưởng Ibiki. Nhưng với quy trình bảo mật dưới hầm của ngài, tôi chỉ sợ mình vừa búng một tia gió lỡ tay xuyên nhầm sang cổ họng tù binh trước khi ngài kịp hỏi mật mã, lúc đó ngài lại bắt tôi ngồi xuống ghế sắt khai thay phần thằng chết thì phiền cả đôi bên. Hơn nữa... — Ren hạ giọng đều đều như bàn chuyện thời tiết, — nghe đồn đồ chơi dưới hầm của ngài toàn hàng nặng đô, tôi mà xuống đó tập bắn lỡ bị nhân sự bên ngài tưởng nhầm là dụng cụ mới mà giữ lại luôn thì uổng công Hokage-sama khâu phổi cho tôi lắm."
+          "text": "— Cảm ơn lòng tốt của đội trưởng Ibiki. Nhưng tôi chỉ sợ mình vừa búng tia gió lỡ tay xuyên nhầm sang cổ họng tù binh trước khi ngài kịp hỏi mật mã, lúc đó ngài lại bắt tôi ngồi xuống ghế sắt khai thay phần người chết thì phiền cả đôi bên."
         },
         {
           "type": "paragraph",
-          "text": "Ibiki dừng chân hẳn lại ở ngưỡng cửa, đôi mắt lạnh lẽo liếc ngược lại Ren suốt hai giây im phăng phắc như đang cân xem tên Ám Bộ này gan to cỡ nào. Rồi khóe miệng đầy sẹo của ông ta khẽ nhếch lên một phân — không rõ là cười hay ghi nhớ vào sổ đen — trước khi ông ta đẩy cửa bước đi mất vào màn đêm hành lang."
+          "text": "Ibiki không hề dừng chân hay chớp mắt. Ông ta chỉ nghiêng nửa khuôn mặt đầy sẹo về phía Ren, buông đúng một câu lạnh buốt đặc trưng của Ban Thẩm vấn:"
         },
         {
           "type": "paragraph",
-          "text": "Ren ngồi tựa lưng vào thành giường, khẽ thở hắt ra một hơi dài trong bóng đèn vàng vọt:"
+          "text": "— Dưới hầm của ta không thiếu cách dạy một kẻ lắm lời biết giữ miệng cho đúng nhịp thở đâu, Hồ — chỉ sợ tới lúc bước ra ngươi chẳng còn hơi mà đếm nhịp với Đệ Ngũ nữa thôi."
         },
         {
           "type": "paragraph",
-          "text": "— Nói chuyện với lão sẹo mặt lúc hai giờ sáng đúng là tốn calo ngang tập thở bụng dưới. Mẹ kiếp, có trả thêm phụ cấp tôi cũng đéo chui xuống cái hầm đó để tập bắn đâu."
+          "text": "Nói xong, Ibiki đẩy cửa bước thẳng vào màn đêm hành lang. Ren lập tức im re, ngồi yên trên giường nghe tiếng bước chân nặng nề khuất dần ngoài cầu thang mà không thốt nổi thêm nửa câu nào."
         },
         {
           "type": "paragraph",

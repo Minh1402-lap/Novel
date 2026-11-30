@@ -5,7 +5,7 @@
   "title": "Vị khách của kỳ thi Chūnin",
   "arcId": "arc-02",
   "availability": "verified_prose",
-  "wordCount": 9182,
+  "wordCount": 11010,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -143,7 +143,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cuối cùng, Phân bộ Tác chiến đặc biệt duy trì lực lượng phản ứng nhanh — những tiểu đội cơ động cao không bị trói buộc vào vọng gác cố định, chỉ xuất kích khẩn cấp khi xảy ra tình huống cấp S vượt quá khả năng xử lý của lực lượng thông thường."
+          "text": "Cuối cùng, Phân bộ Tác chiến đặc biệt duy trì lực lượng phản ứng nhanh — những tiểu đội cơ động cao không bị trói buộc vào vọng gác cố định, chỉ xuất kích khẩn cấp khi xảy ra tình huống cấp S vượt quá khả năng xử lý của lực lượng thông thường. Khác với lực lượng tuần tra chỉ bắt giữ rồi lập biên bản, tiểu đội tác chiến đặc biệt được cấp quyền thanh trừng tại chỗ: phế gân kết ấn, moi tin nóng ngay trên thực địa và xử lý gọn bằng lưỡi đao cùng bột phân hủy đối với bất kỳ gián điệp hay kẻ xâm nhập nào vượt qua ranh giới cấm."
         },
         {
           "type": "paragraph",
@@ -1155,11 +1155,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Người kia im lặng."
+          "text": "Vị giám khảo nhíu mày, gạt phăng ngay không chút nao núng:"
         },
         {
           "type": "paragraph",
-          "text": "Hiruzen suy nghĩ rất lâu."
+          "text": "— Chuyện đó thuộc trách nhiệm bảo vệ vòng ngoài của các anh, không phải cái cớ để tự ý phá vỡ quy ước ngoại giao giữa các làng. Quyết định cuối cùng vẫn là của Hokage đại nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ hừ một tiếng dưới lớp sứ trắng rồi ngậm miệng lại. Hiruzen suy nghĩ rất lâu."
         },
         {
           "type": "paragraph",
@@ -1350,11 +1354,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Naruto sững người, bàn tay vừa định giơ lên lập tức rụt về."
+          "text": "Naruto giật bắn mình, bàn tay vừa định giơ lên lập tức rụt về."
         },
         {
           "type": "paragraph",
-          "text": "— Đây là khu vực tác chiến đang có báo động cấp S, — Ren nói tiếp, từng chữ sắc như dao cắt vọng rõ giữa khoảng đất trống. — Nghiêm cấm gọi tên thật hay tiết lộ danh tính của nhân sự Ám Bộ đang đeo mặt nạ làm nhiệm vụ trước mặt người ngoài. Lần trước ở trạm nghỉ biên giới tôi đã cảnh cáo một lần rồi. Nếu còn tái phạm, tôi sẽ lập tức gửi báo cáo kỷ luật trực tiếp về cho đội trưởng của cậu."
+          "text": "— Đây là khu vực tác chiến đang có báo động cấp S, — Ren nói tiếp, tay đặt lên chuôi tantō ngang hông, từng chữ lạnh như thép cứa giữa khoảng đất trống. — Ta đã cảnh cáo ngươi một lần ở trạm nghỉ Ba Quốc rồi. Ở chiến trường thật, kẻ nào mở miệng gọi tên thật hay chỉ điểm danh tính Ám Bộ đang đeo mặt nạ trước mặt người ngoài thì luật ngầm xử lý ngang gián điệp địch: cắt đứt cổ họng ngay tại chỗ rồi mới viết báo cáo sau. Ta không lặp lại lần thứ ba đâu, hạ nhẫn."
         },
         {
           "type": "paragraph",
@@ -1414,23 +1418,27 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cậu vừa bị một tội phạm truy nã cấp S tập kích. Thứ đang ăn mòn trên cổ cậu là một thuật thức cấm mà ngay cả nhiều jōnin kỳ cựu cũng chưa từng giải mã. Nếu cơn mất kiểm soát ban nãy lặp lại và khiến cậu quay dao đâm chết đồng đội, cậu định lấy cái chức chūnin ấy về để làm gì?"
+          "text": "— Cậu vừa bị một tội phạm truy nã cấp S tập kích. Thứ đang ăn mòn trên cổ cậu là một thuật thức cấm mà ngay cả nhiều jōnin kỳ cựu cũng chưa từng giải mã. Không kiểm tra y tế ngay tại đây thì cậu đừng hòng bước chân ra khỏi khu rừng này mà còn tư cách thi đấu."
         },
         {
           "type": "paragraph",
-          "text": "Sasuke khựng lại."
+          "text": "Sasuke không hề bị mấy lời ấy làm mềm lòng; ánh mắt đen vẫn ghim chặt đầy ngạo mạn và bất hợp tác:"
         },
         {
           "type": "paragraph",
-          "text": "Sakura nhìn cậu, đôi vai khẽ run."
+          "text": "— Chuyện tôi kiểm soát cơ thể mình thế nào không tới lượt một Ám Bộ ngoài cuộc xen vào. Bỏ cái tay khỏi chuôi đao đi, tôi tự biết giới hạn của mình."
         },
         {
           "type": "paragraph",
-          "text": "Naruto không hiểu hết từng khái niệm thuật thức Ren vừa nói, nhưng nó nhận ra ánh mắt của Sasuke đã dao động dữ dội."
+          "text": "— Tôi không tới đây để nghe cậu chứng minh lòng tự trọng, — Ren đáp lạnh băng, không buồn tranh cãi đạo lý thêm nửa chữ. — Ở phía sau tôi là ba thành viên Ám Bộ, trên cây kia còn đội của Shikamaru đang nhìn. Nếu cậu cứ chĩa kunai chống đối lệnh phong tỏa cấp S, tôi sẽ đánh gãy khớp tay cậu để Thạch khám cưỡng chế rồi gửi thẳng biên bản loại khỏi kỳ thi lên bàn Hokage. Chọn đi."
         },
         {
           "type": "paragraph",
-          "text": "Một lúc sau, Sasuke từ từ hạ mũi kunai xuống."
+          "text": "Cổ Sasuke chợt giật nhói một nhịp từ vết dấu ấn đang nóng rát dưới cổ áo; hơi thở cậu đứt quãng sau trận đánh kiệt sức, còn hai bên cánh rừng đã bị Vũ và Miêu khóa chặt góc thoát. Không phải vì bị thuyết phục, mà vì biết rõ có liều mạng lúc này cũng chỉ chuốc lấy cảnh bị khống chế nhục nhã ngay trước mặt Naruto và đám genin cùng khóa, Sasuke nghiến răng ken két trước khi từ từ hạ mũi kunai xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ để y nhẫn kiểm tra vết thương, — cậu gằn giọng, ánh nhìn vẫn sắc lạnh không chịu khuất phục. — Đừng hòng ra lệnh cho tôi như tù binh."
         },
         {
           "type": "paragraph",
@@ -1630,15 +1638,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Miêu khựng lại nửa nhịp trên cành cây:"
+          "text": "Miêu nhún vai đáp gọn ngay trên đà phóng qua cành cây:"
         },
         {
           "type": "paragraph",
-          "text": "— Chưa."
+          "text": "— Chưa. Nhưng nghe giọng đội trưởng than thở thì chắc cậu nhóc đó cũng không dễ đối phó hơn ngài là mấy."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy thì bớt suy diễn lung tung đi, — Ren chốt gọn, tăng tốc lao về phía trạm chỉ huy. — Ở cạnh thằng ranh đó hai tiếng là đủ muốn nhảy sông tự tử rồi."
+          "text": "— Cô cứ thử đứng trông nó hai tiếng xem rồi biết ai khó chịu hơn, — Ren chốt gọn, tăng tốc lao về phía trạm chỉ huy. — Ở cạnh thằng ranh đó nửa buổi là đủ muốn nhảy sông tự tử rồi."
         }
       ]
     },
@@ -1741,7 +1749,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ánh mắt vàng của Orochimaru khẽ nheo lại nửa nhịp trước khi khóe môi nhếch lên."
+          "text": "Đôi mắt vàng của Orochimaru không hề dao động, trái lại khóe môi tái nhợt càng cong lên một nụ cười rờn rợn như vừa nghe thấy trò tiêu khiển trẻ con:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái miệng sắc lẻm ấy hợp với mặt nạ cáo đấy, con cáo nhỏ. Tiếc là lưỡi dao trong tay ngươi lại ngắn hơn cái lưỡi trong miệng ngươi quá nhiều."
         },
         {
           "type": "paragraph",
@@ -1781,15 +1793,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren giữ nguyên thế thủ, đáp bằng giọng thương cảm tỉnh bơ sau lớp sứ trắng:"
+          "text": "Ren giữ nguyên thế thủ, cố nén nhịp thở đang kéo rát bên sườn phải để giữ giọng đều đều sau lớp sứ trắng:"
         },
         {
           "type": "paragraph",
-          "text": "— Giết một cựu Tam Nin bằng hai người nghe hơi tốn công. Tôi chỉ đứng đây sợ dưới này trần thấp tường hẹp, ngài vung tay quá trớn lại đập bẹp mất cái mặt tiền mới mượn thôi. Tội cho chủ cũ của nó lắm."
+          "text": "— Giết một cựu Tam Nin bằng hai người nghe hơi tốn công. Tôi chỉ đứng đây sợ dưới này trần thấp tường hẹp, ngài vung tay quá trớn lại đập bẹp mất cái mặt tiền mới mượn thôi."
         },
         {
           "type": "paragraph",
-          "text": "Độ cong trên khóe miệng Orochimaru khựng hẳn lại trong một nhịp thở, sát khí trong phòng lập tức nặng trĩu đến nghẹt thở."
+          "text": "Orochimaru không hề thu lại nụ cười, trái lại tiếng cười khẽ như tiếng trườn của loài rắn vang lên lạnh buốt sống lưng trong căn phòng kín:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lo cho khuôn mặt mượn của ta? Ta lại thấy đáng thương cho lá phổi phải đang rít lên từng hồi sau lớp giáp xám của ngươi hơn đấy, con cáo nhỏ. Chạy trốn từ khu rừng về tới đây mà vẫn phải đứng gồng mình để không ho ra máu trước mặt ta... ngươi định lấy thứ hơi tàn ấy ra làm trò cười cho ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lồng ngực Ren chợt lạnh toát. Hắn hoàn toàn câm nín sau lớp mặt nạ, không sao mở miệng đáp trả nổi nửa lời. Chỉ một cái liếc mắt hờ hững từ cách năm bước chân, gã Tam Nin kia đã nhìn thấu vết thương mạn tính mà hắn giấu kỹ dưới lớp áo giáp — và cái cách Orochimaru thong thả bóc trần nó chẳng khác nào đang vờn một con chuột đã nằm gọn trong tầm vuốt. Khoảng cách giữa một đội trưởng Ám Bộ bình thường và quái vật cấp S hiện ra rõ mồn một đến nghẹt thở."
         },
         {
           "type": "paragraph",
@@ -1945,7 +1965,47 @@
         },
         {
           "type": "paragraph",
-          "text": "Thông tin về hắn lập tức được chuyển đến bộ phận Phản gián — đơn vị chuyên trách kiểm tra nhân sự giả mạo, xử lý rò rỉ thông tin và truy tìm nội gián trong làng."
+          "text": "Nhưng hắn không rút một mình mà không để lại mắt xích cảnh giới bên ngoài. Đêm ấy, tại con hẻm ẩm thấp sau khu nhà chứa rác y tế bệnh viện, một gã mặc áo phu khuân vác cố tình nán lại thu hồi tín hiệu móc nối đã đụng thẳng vào mũi tantō của Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã ta định vung kunai tẩm độc phản kháng, nhưng Miêu đã áp sát từ bóng tường, cắt phăng gân kheo chân phải khiến đối phương khuỵu sụp xuống vũng nước đọng trước khi kịp hét lên một tiếng. Không có màn đánh ngất hay trói gô chờ tuần tra tới giải đi. Ren bước tới giẫm mạnh lên bả vai kẻ địch, lưỡi tantō lướt ngọt hai đường dứt khoát **cắt đứt toàn bộ gân cổ tay** hai bên để triệt tiêu hoàn toàn khả năng kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch, — Ren ra lệnh, giọng qua mặt nạ cáo lạnh như băng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch bước tới trong chiếc áo choàng đen có mũ, không chút biểu cảm của một bác sĩ bệnh viện mà chỉ còn sự lạnh lùng của y nhẫn Ám Bộ. Cậu ta bóp mạnh hai bên má kẻ địch, **tháo trật khớp hàm** rồi dùng kẹp thép cậy phăng hai chiếc răng hàm dưới có giấu nang độc ra ném xuống đất. Ngay sau đó, ba cây kim thép mảnh cắm ngập vào huyệt đạo dưới xương quai xanh và kẽ móng tay đối phương — **kim thần kinh kích đau** khiến toàn thân gã gián điệp co giật dữ dội nhưng không tài nào gào thành tiếng vì cổ họng chỉ phát ra những âm thanh ục ục nghẹn máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ tỉnh táo cho hắn, — Ren nói gọn. — Vũ, ép thông tin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ quỳ một gối phía trước, hai ngón tay chạm nhẹ lên thái dương kẻ bị trói, rót thẳng luồng **ảo thuật tần số cao** xuyên vào vỏ não đang rối loạn vì đau đớn. Chỉ mất chưa đầy hai mươi giây giữa những cơn giật bắn người và dòng máu mũi chảy ròng ròng, gã liên lạc viên đã run rẩy nôn sạch tọa độ điểm hẹn thứ cấp ngoài tường rào bệnh viện cùng ám hiệu rút lui của kẻ mang kính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren liếc nhìn Vũ. Cô khẽ gật đầu xác nhận lời khai đã chạm đáy ký ức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không nói thêm một chữ thừa thãi, Ren xoay ngược chuôi tantō, đâm thẳng một nhát chí mạng xuyên từ hốc mắt trái vào cuống họng, chấm dứt toàn bộ hơi thở của tên gián điệp ngay giữa hẻm tối. Thạch lập tức rắc một nhúm bột phân hủy xám xịt từ túi đùi lên thi thể đang nóng hổi; chỉ vài nhịp thở sau, xác chết, vũng máu lẫn mảnh vải áo phu khuân vác sủi bọt tan rã sạch sẽ xuống rãnh thoát nước, không để lại bất kỳ dấu vết nào cho đội tuần tra ca sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một gã tuần tra trẻ đi ngang đầu hẻm vừa thoáng nghe tiếng động khẽ định rọi đèn kiểm tra thì chết trân tại chỗ, tay cầm đèn pin khẽ run trước ánh nhìn lạnh buốt từ bốn chiếc mặt nạ sứ trắng đứng trong bóng tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quay lưng lại và đi tiếp tuyến tuần tra của cậu, — Ren cất giọng trầm đục, mũi tantō nhỏ giọt nước mưa vẫn chưa tra vỏ. — Hoặc bước thêm một bước nữa rồi tự giải thích với bộ phận Phản gián vì sao cậu lại tự ý chui vào khu vực tác chiến mật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người lính tuần nuốt khan, vội vàng cúi đầu sải bước biến mất khỏi đầu ngõ. Toàn bộ thông tin về Kabuto và điểm hẹn vừa moi được lập tức được chuyển thẳng đến bộ phận Phản gián — đơn vị chuyên trách kiểm tra nhân sự giả mạo, xử lý rò rỉ thông tin và truy tìm nội gián trong làng."
         },
         {
           "type": "paragraph",
@@ -2526,23 +2586,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Arai khựng tay cầm bút mất hai nhịp, trừng mắt qua tròng kính dày:"
+          "text": "Arai hừ khẽ một tiếng, ngòi bút vẫn sột soạt ghi tiếp chẳng thèm liếc mắt lên qua tròng kính dày:"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi còn khỏe hơn cái lá phổi rách của cậu nhiều, thằng ranh."
+          "text": "— Lão già này sống dai hơn cái lá phổi rách với cái đầu gối cà nhắc của cậu nhiều, thằng ranh ạ. Tuần trước cậu dựng Tứ Trụ Hộ Giới trước mặt Orochimaru có mấy chục giây mà suýt sùi bọt mép, hôm nay nặn ra được ba đường gió đã vội vênh mặt lên rồi. Tôi ghi thẳng vào hồ sơ là \"vẫn chưa đủ trình ra gió lớn\". Còn đứng lảm nhảm nữa hay cút ra kia tập bù cho đủ số?"
         },
         {
           "type": "paragraph",
-          "text": "— Vậy thì chúc mừng, tôi sẽ khắc nguyên câu “khá hơn, không tốt” lên bia mộ ông sau, lão già khó ở, — Ren đáp khô khốc, chỉnh lại lớp băng quấn qua vết sẹo cổ tay trái."
+          "text": "Ren mím chặt môi, câm nín mất hai giây vì bị lão chuyên gia bóc đúng điểm yếu chí mạng chẳng chừa đường cãi lại. Hắn chỉ đành chỉnh lại lớp băng quấn qua vết sẹo cổ tay trái, tặc lưỡi một tiếng rồi quay lưng bỏ đi."
         },
         {
           "type": "paragraph",
-          "text": "Arai khép tập giấy lại, hất cằm ra phía cổng sân tập:"
+          "text": "Arai khép tập giấy lại, chẳng buồn ngẩng lên khỏi bảng số liệu:"
         },
         {
           "type": "paragraph",
-          "text": "— Cút đi cho khuất mắt."
+          "text": "— Tập xong thì tự khóa cổng sân tập, đừng có vứt rác lại như lần trước."
         },
         {
           "type": "paragraph",
@@ -2602,11 +2662,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Áo cậu toạc ngay trước tim, còn cổ tay tôi chỉ bị cái thanh sắt cùn của cậu gõ sượt. Nếu đây là thực chiến thì giờ cậu đang nằm trong hòm gỗ đợi tôi đọc điếu văn rồi. Đòn cuối tôi cố tình chậm nửa nhịp là để cậu còn giữ lại chút sĩ diện trước mặt đám học trò đấy, thằng nghiện. Khỏi cảm ơn, tôi quen làm từ thiện cho người yếu thế rồi."
+          "text": "— Áo cậu toạc ngay trước tim, còn cổ tay tôi chỉ bị cái thanh sắt cùn của cậu gõ sượt. Đòn cuối tôi cố tình chậm nửa nhịp là để cậu còn giữ lại chút sĩ diện đấy, thằng nghiện. Khỏi cảm ơn."
         },
         {
           "type": "paragraph",
-          "text": "Asuma cứng họng mất một nhịp trước khi bật cười thành tiếng, lắc đầu chịu thua."
+          "text": "Asuma chẳng hề nao núng, gõ nhẹ chuôi Phi Yến vào lòng bàn tay rồi hất cằm thẳng về phía cổ tay trái đang run khẽ và lồng ngực phập phồng của Ren:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ thiện cái con khỉ. Cậu tự nhìn xem tay mình đang tê rần hay là cái phổi hỏng lại hết hơi rồi? Nếu đây là thực chiến, thanh Phi Yến dẫn Phong độn của tôi vừa xuyên thẳng từ cổ tay lên nách cậu trước khi mũi tantō ngắn ngủn kia chạm nổi vào lớp áo lót của tôi đấy. Đừng có lấy cái miệng dẻo ra che tốc độ tụt dốc của người ba mươi bốn tuổi, Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren liếc xuống vết bầm tím đang sưng tấy ở cổ tay rồi hít khẽ một hơi qua lồng ngực căng tức, chịu thua câm nín không cãi nổi nửa câu. Hắn tra tantō vào vỏ, ngồi phịch xuống bãi cỏ ven sân tập mà không thèm đáp trả nữa."
         },
         {
           "type": "paragraph",
@@ -2694,7 +2762,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Asuma nghẹn họng đúng một giây, rồi giơ ngón giữa theo bóng lưng hắn."
+          "text": "Asuma chẳng hề lúng túng, thong thả rít thêm một hơi rồi phà làn khói trắng ngược lên trời, liếc nhìn sắc mặt nhợt nhạt của bạn cũ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói thẳng là cậu ngửi khói thuốc liền ho sặc sụa chứ gì? Vòng vo sang thương cảm đám khói làm gì cho mệt thân. Với cái phổi rách mà còn đủ hơi đứng mắng mỏ thiên hạ dài dòng thế kia thì chắc cậu chưa chết được ngay đâu. Đi đi, tôi đứng xuôi gió rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tặc lưỡi, chẳng tìm nổi câu nào bẻ lại gã đồng nghiệp mặt dày ấy nên chỉ giơ tay phẩy đại rồi quay lưng đi thẳng."
         }
       ]
     },
@@ -3054,6 +3130,26 @@
         {
           "type": "paragraph",
           "text": "Bên dưới đấu trường, ninja Sa Ẩn và Âm Ẩn đồng loạt tấn công."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay trên hành lang tầng trên dẫn ra mái danh dự, hai tên ninja Âm Ẩn cải trang thành vệ sĩ rút đoản đao lao tới định khóa đường tiếp cận của đội Hồ. Một gã khán giả hoảng loạn chạy lạc hướng lao thẳng vào giữa khoảng trống, suýt chút nữa cản mất góc vung đao của Miêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nằm sát xuống cột đá, — Ren gầm khẽ, một tay túm gáy áo gã khán giả quăng gọn vào góc khuất sau trụ tường rồi lập tức lao thẳng về phía trước mà không ngoái đầu lại lấy một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc tên Âm Ẩn đi đầu giật mình vì khoảng trống vừa mở toang trước mắt, Ren đã áp sát trong một bước trượt, tung lưỡi tantō **cắt phăng động mạch cổ** đối phương. Máu tươi phụt thành vòi nóng hổi lên mảng tường đá, nhuộm đỏ cả bậc thang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên Âm Ẩn thứ hai vội lùi lại định kết ấn Hỏa độn, nhưng Miêu đã phóng tới như bóng ma. Lưỡi kunai trong tay cô đâm thẳng từ dưới cằm **xuyên thủng cuống họng** hắn trước khi ấn tay kịp hoàn thành, rồi xoay cổ tay rạch ngang khí quản cho tắt hẳn tiếng rít. Không một tù binh. Không một kẻ nào được phép còn thở hay rò rỉ vị trí phía sau đội hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng ló đầu ra khỏi cột cho đến khi còi thu quân vang lên, — Ren liếc lạnh về phía góc tường, tuyệt nhiên không nán lại thêm nửa giây để trấn an kẻ ngoài cuộc vì mệnh lệnh tối cao lúc này là mái đấu trường phía trên."
         },
         {
           "type": "paragraph",

@@ -5,7 +5,7 @@
   "title": "Đường về cửa nam",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 7121,
+  "wordCount": 7553,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -319,19 +319,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha đẩy qua mặt bàn hai hộp gỗ nhỏ chứa lựu đạn khói cay, pháo hiệu tầm trung và một cuộn phong ấn mới niêm phong."
+          "text": "Đúng lúc Nha đẩy qua mặt bàn hai hộp gỗ nhỏ chứa lựu đạn khói cay và pháo hiệu tầm trung, cửa phòng tác chiến khẽ gõ rồi mở ra. **Arai** — người phụ trách trực tiếp của Đội Kết giới, đơn vị chuyên thiết lập hệ thống kết giới bảo vệ làng và chế tác các cuộn phong ấn hộ vệ — bước vào đặt thêm một cuộn giấy mới niêm phong lên mép bàn."
         },
         {
           "type": "paragraph",
-          "text": "— Đây là cuộn *Tứ Trụ Hộ Giới* dự phòng thứ hai do Arai mới vẽ bổ sung riêng cho chuyến đi đường dài, đề phòng tình huống bất trắc ở biên giới, — Nha nói. — Arai nhắn ngươi giữ cho cẩn thận, đừng đốt thêm cuộn nào nữa trừ phi cả đội bị dồn vào chân tường."
+          "text": "— Đây là cuộn *Tứ Trụ Hộ Giới* dự phòng thứ hai ta mới vẽ xong sáng nay, — Arai nói thẳng với Ren. — Giữ cho cẩn thận, đừng đốt thêm cuộn nào nữa trừ phi cả đội bị dồn vào chân tường."
         },
         {
           "type": "paragraph",
-          "text": "— Nhắn lại với lão già keo kiệt đó là tôi thương cho cái ví tiền của Đội Kết giới quá, — Ren cất cuộn phong ấn vào túi trang bị, giọng tỉnh bơ đầy vẻ cảm thông giả tạo. — Cả cái phân bộ rộng thế mà lão tính toán từng tờ giấy vẽ bùa cứ như phải cắt từng miếng da đít mình ra bán ấy nhỉ? Lần sau nếu địch dồn cả đội vào chân tường, tôi hứa sẽ lịch sự xin phép chúng nó đứng chờ năm phút cho tôi gửi chim về ký đơn tạm ứng ngân sách của lão, chứ tuyệt đối không dám đốt chùa giấy mực quý báu của lão đâu."
+          "text": "— Nhắn lại với tổ kế toán của Đội Kết giới là tôi rất cảm thông cho ngân sách giấy mực của ông đấy, Arai, — Ren cất cuộn phong ấn vào túi trang bị, giọng khô khốc. — Tính toán từng tờ bùa thế này, lần sau địch dồn cả đội vào chân tường chắc tôi phải xin phép chúng nó đứng chờ năm phút để gửi chim về ký đơn tạm ứng của ông mất."
         },
         {
           "type": "paragraph",
-          "text": "Nha khựng tay cầm tập lệnh nửa giây, khóe miệng hơi giật dưới lớp mặt nạ rồi đành lắc đầu cho qua câu nói móc của bạn cũ, trong khi Ưng thu gọn xấp giấy trước mặt."
+          "text": "Arai chẳng những không sượng mặt mà còn gõ thẳng khớp ngón tay lên mặt bàn gỗ đánh *cốp* một tiếng, cắt ngang không cho Ren nói tiếp nửa chữ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu tưởng thứ mực dẫn chakra đó mua ngoài chợ à, Kurose? Một cuộn *Tứ Trụ Hộ Giới* ngốn năm ngày truyền tinh luyện và ba tuần hong khô của cả tổ kết giới. Đốt một cuộn hôm chung kết để kéo thằng lính gác ra khỏi biển lửa thì ta không tiếc, nhưng lần này mà còn tự ý lao đầu vào bẫy rồi đốt bừa như đốt giấy nháp thì tự vác xác sang xưởng vẽ ngồi nghiền mực trả nợ ba tháng, cấm mở miệng cãi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nói dứt câu, Arai quay lưng đóng sập cửa bước ra ngoài hành lang, để lại Ren ngậm miệng nuốt gọn câu cãi dở, chỉ biết khẽ tặc lưỡi chỉnh lại túi trang bị trong khi Ưng thu gọn xấp hồ sơ trước mặt."
         },
         {
           "type": "paragraph",
@@ -351,15 +359,23 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tội nghiệp cô quá, Miêu, — Ren đáp tỉnh rụi, chỉnh lại dây đeo kiếm dài sau lưng rồi rảo bước ra cầu thang sau. — Mắt mũi kiểu đó mà cũng đòi đi trinh sát đường rừng à? Cái mặt nạ trắng trơn này cốt là để mấy thằng chó ngoài biên giới nhìn nhầm tưởng lính mới cho chúng nó chủ quan mà thò cổ ra trước, đỡ phải nghe chúng nó nhìn vết nứt rồi đọc vanh vách bệnh án của ta như đọc thực đơn quán nhậu. Còn hơn cái loại đeo mặt nạ quen mặt quá tới mức chưa rút cung đã bị địch điểm danh."
+          "text": "— Mắt mũi kiểu đó mà cũng đòi đi trinh sát đường rừng à? — Ren đáp, chỉnh lại dây đeo kiếm dài sau lưng rồi rảo bước ra cầu thang sau. — Mặt nạ trắng trơn cốt là để bọn ngoài biên giới nhìn nhầm tưởng lính mới cho chúng chủ quan mà thò cổ ra trước, đỡ phải nghe chúng nhìn vết nứt rồi đọc vanh vách bệnh án của ta như hôm ở kho gỗ. Còn hơn đeo cái mặt nạ quen mặt quá tới mức chưa rút cung đã bị địch điểm danh."
         },
         {
           "type": "paragraph",
-          "text": "Miêu khựng bước một nhịp, nghẹn lời không cãi nổi câu nào trong khi Vũ từ phía sau buông một câu lạnh tanh: — Lính mới thì ít ra còn biết nghe lời bác sĩ hơn ngài đấy."
+          "text": "Miêu chẳng hề nao núng, bật trả lại ngay tắp lự không chậm nửa nhịp:"
         },
         {
           "type": "paragraph",
-          "text": "— Lại thêm một đứa nữa, — Ren lẩm bẩm rồi nhảy vọt xuống sân sau. — Chúng ta có tám tiếng để tới trạm Nam Môn trước nửa đêm. Xuất phát!"
+          "text": "— Ít ra tôi đeo mặt nạ quen mặt vẫn còn chạy nhảy đủ tốc độ, chứ có người vừa mở miệng cà khịa xong đã nhớ ra mình vẫn đang bị bác sĩ trưởng khoa cấm chạy đường dài với cấm dùng Phong độn suốt mười ngày kia kìa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ từ phía sau lập tức bồi thêm một câu lạnh tanh: — Lính mới thì ít ra còn biết nghe lời bác sĩ hơn ngài đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai đứa bay hợp rơ quá nhỉ, — Ren chịu thua, lầm bầm một câu rồi nhảy vọt xuống sân sau. — Chúng ta có tám tiếng để tới trạm Nam Môn trước nửa đêm. Xuất phát!"
         }
       ]
     },
@@ -466,15 +482,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nằm im, — giọng Ren lạnh băng nhưng đều đến rợn người sau lớp mặt nạ trắng khi gót chân trái hắn ép nhẹ lên gáy gã tù binh. — Chưa kịp châm mồi đã để rơi cả bùa nổ xuống vũng sỏi thì đừng lôi đồng bọn ra dọa ma nữa, tội nghiệp lắm. Thằng đồng bọn của ngươi bên kia bờ chắc giờ cũng đang nằm sấp mặt giống ngươi rồi. Thạch, xuống kiểm tra thuốc độc trong răng hàm."
+          "text": "— Nằm im, — giọng Ren lạnh băng sau lớp mặt nạ trắng khi gót chân trái hắn ép mạnh lên gáy gã tù binh, giữ chặt cánh tay đang giãy giụa của gã xuống sỏi. — Chưa kịp châm mồi đã đánh rơi cả bùa nổ xuống vũng sỏi thì đừng lôi đồng bọn ra dọa nữa. Thằng bên kia bờ giờ cũng nằm sấp mặt rồi."
         },
         {
           "type": "paragraph",
-          "text": "Tên tù binh cứng họng không kịp rít thêm tiếng nào. Thạch và Vũ trượt nhanh từ trên dốc xuống. Thạch quỳ xuống bóp mạnh hai bên quai hàm tên bị Ren khống chế, lấy ra một viên thủy tinh nhỏ giấu sau răng hàm rồi bóp nát xuống đất. Ở bờ bên kia, Miêu cũng vừa vác tên cảnh giới đã ngất lịm ném gọn lên bãi sỏi, hoàn tất việc tước vũ khí và tháo viên thuốc độc dự phòng."
+          "text": "— Thả tao ra, thằng chó Konoha—! — Tên tù binh vùng vẫy điên cuồng, rít chửi giữa vũng sỏi và cố vặn tay trái móc kim tẩm độc trong ống tay áo. Nhưng Ren vung gọn mũi tantō bằng tay phải, rạch đứt phăng gân cổ tay cả hai bên của gã sâu tới tận xương để năm ngón tay gã quắp lại vô dụng, vĩnh viễn không thể kết ấn hay rút ám khí giấu trong ống tay áo. Thạch và Vũ trượt nhanh từ trên dốc xuống. Thạch quỳ gối lên lưng gã tù binh mặc kệ tiếng gào tắc nghẹn, nắm mạnh cằm dưới vặn một cú dứt khoát *rắc* một tiếng tháo trật khớp hàm của gã ra ngoài, rồi dùng đầu kẹp thép cậy nát hai chiếc răng hàm sau cùng lớp thịt lợi rỉ máu để móc ra một viên nang thủy tinh nhỏ và bóp nát xuống nền sỏi."
         },
         {
           "type": "paragraph",
-          "text": "— Cả hai tên đều không đeo băng trán làng nào, — Miêu kiểm tra túi đồ của chúng bằng tay phải, lôi ra cuộn dây cước, bốn lá bùa nổ loại chậm và một tờ giấy vẽ phác sơ sài hình dáng hai người: một người đàn ông tóc trắng dài và một phụ nữ mặc áo khoác xanh lá. — Vũ khí phổ thông nhưng kỹ thuật ém chakra bài bản, chắc chắn là ninja lưu vong được thuê làm việc bẩn."
+          "text": "Ở bờ bên kia, Miêu cũng không đánh ngất thừa thãi tên cảnh giới. Cô khóa chặt gã xuống vũng sỏi, dùng dao cắt đứt ngọt cả hai bên gân cổ tay cho máu phun ướt găng, rồi kéo xác sống lết ngang qua lòng suối cạn ném phịch xuống chân Thạch. Thạch lập tức lặp lại đúng quy trình tàn bạo: tháo trật khớp hàm dưới và cậy vỡ răng hàm để moi sạch viên thuốc độc dự phòng trước khi trói quặt khuỷu tay cả hai tên ra sau lưng như hai tảng thịt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cả hai tên đều không đeo băng trán làng nào, — Miêu lau vết máu dính trên lưỡi dao bằng vạt áo của tù binh, sau đó dùng tay phải lục soát túi đồ của chúng, lôi ra cuộn dây cước, bốn lá bùa nổ loại chậm và một tờ giấy vẽ phác sơ sài hình dáng hai người: một người đàn ông tóc trắng dài và một phụ nữ mặc áo khoác xanh lá. — Vũ khí phổ thông nhưng kỹ thuật ém chakra bài bản, chắc chắn là ninja lưu vong được thuê làm việc bẩn."
         },
         {
           "type": "paragraph",
@@ -482,7 +502,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đưa cả hai vào gian sau trạm Nam Môn khóa riêng, — Ren ra lệnh cho Haruki lúc này vừa dẫn lính gác ra tiếp ứng. — Giữ người tới sáng chờ đội áp giải của sở chỉ huy tới nhận về Cục Tình báo thẩm vấn. Nếu chúng tỉnh lại, không ai được phép tiếp cận hay hỏi chuyện ngoài kíp trực chính."
+          "text": "— Quẳng cả hai vào gian giam sau trạm Nam Môn khóa riêng, — Ren ra lệnh cho Haruki lúc này vừa dẫn lính gác ra tiếp ứng, nhìn thẳng vào hai kẻ tù binh đang rên ư ử với quai hàm sưng lệch và cổ tay rỉ máu trong giẻ buộc cầm máu. — Chờ đội áp giải của sở chỉ huy tới ném thẳng vào ngục Cục Tình báo thẩm vấn. Nếu chúng cố cựa quậy, đập gãy nốt xương ống chân, không ai được phép tiếp cận hay hỏi chuyện ngoài kíp trực chính."
         },
         {
           "type": "paragraph",
@@ -569,15 +589,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren thu tấm thẻ lệnh vào túi áo, rồi không báo trước, hắn bước thẳng tới trước mặt Naruto, gõ mạnh một cú vào đỉnh đầu thằng bé khiến Naruto ôm đầu kêu lên một tiếng. Không khí quanh bãi đất lập tức đông cứng lại."
+          "text": "Ren thu tấm thẻ lệnh vào túi áo, rồi không báo trước, hắn bước sát tới trước mặt Naruto, bàn tay phải đặt thẳng lên chuôi tantō ngang hông. Luồng sát khí đặc quánh từ bốn chiếc mặt nạ sứ lập tức khóa chặt lấy thằng bé, khiến ngay cả Shizune cũng phải giật mình lùi nửa bước thủ thế còn không khí quanh bãi đất đông cứng lại như hầm băng."
         },
         {
           "type": "paragraph",
-          "text": "— Khi ta đang đeo mặt nạ và mặc trang bị Ám Bộ làm nhiệm vụ, tuyệt đối không được gọi tên thật, — giọng Ren lạnh hẳn đi sau lớp sứ trắng, đủ để cả Jiraiya lẫn Tsunade đều nghe rõ từng chữ. — Ở ngoài biên giới, một cái tên thật lọt ra ngoài có thể kéo theo cả mạng sống của đồng đội và gia đình họ. Nếu nhóc còn gọi tên thật trước mặt người ngoài khi ta đang đeo mặt nạ thêm một lần nào nữa, theo quy định bảo mật của Ám Bộ, ta sẽ lập tức tước quyền tiếp cận mọi thông tin và nhiệm vụ liên quan, đồng thời báo cáo lên cấp trên để Bộ phận Phản gián xử lý kỷ luật và cách ly thẩm tra ngay tại chỗ — bất kể nhóc đi cùng ai. Hiểu chưa?"
+          "text": "— Khi ta đang đeo mặt nạ và mặc trang bị Ám Bộ làm nhiệm vụ, cái tên ngươi vừa gọi không tồn tại, — giọng Ren lạnh như thép rút khỏi vỏ sau lớp sứ trắng, đủ để cả Jiraiya lẫn Tsunade nghe rõ từng chữ. — Ở ngoài biên giới, một cái tên thật lọt ra khỏi kẽ răng đồng nghĩa với việc cả đội ta bị lột da, và người nhà của họ trong làng bị cắt cổ trong đêm. Nghe cho rõ đây, nhóc con: theo luật sắt của Ám Bộ, nếu danh tính mật vụ bị phơi bày giữa vùng tác chiến, quy trình đầu tiên không phải viết bản kiểm điểm — mà là cắt đứt cổ họng kẻ vừa mở miệng để bịt đầu mối, sau đó chính kẻ bị lộ tên cũng phải tự rạch họng xóa sạch dấu vết. Mở miệng gọi sai một lần nữa, ta không cần biết có Tam Nin nào đang đứng cạnh che lưng cho ngươi đâu. Hiểu chưa?"
         },
         {
           "type": "paragraph",
-          "text": "Naruto ngây người nhìn chằm chằm vào đôi mắt đen sau khe mặt nạ, lần đầu tiên thấy cái lạnh thực sự của một mật vụ Ám Bộ chứ không còn vẻ cằn nhằn quen thuộc ở quán trọ nữa, liền nuốt nước bọt gật đầu lí nhí xin lỗi đội trưởng Hồ."
+          "text": "Naruto ngây người nhìn chằm chằm vào đôi mắt đen lạnh ngắt như lưỡi dao sau khe mặt nạ, lần đầu tiên cảm nhận trọn vẹn thứ tàn nhẫn máu lạnh của một mật vụ Ám Bộ chứ không còn vẻ cằn nhằn quen thuộc ở quán trọ nữa, liền nuốt nước bọt gật đầu trắng bệch cả mặt lí nhí xin lỗi đội trưởng Hồ."
         },
         {
           "type": "paragraph",

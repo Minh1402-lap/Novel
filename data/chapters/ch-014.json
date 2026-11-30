@@ -5,7 +5,7 @@
   "title": "Mệnh lệnh cuối cùng",
   "arcId": "arc-02",
   "availability": "verified_prose",
-  "wordCount": 7113,
+  "wordCount": 7947,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -30,7 +30,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Thạch vừa chạm hai ngón tay lên phần cổ còn nguyên vẹn dưới lớp áo cháy sém liền khựng lại:"
+          "text": "Thạch vừa chạm hai ngón tay lên phần cổ còn nguyên vẹn dưới lớp áo cháy sém liền dừng tay:"
         },
         {
           "type": "paragraph",
@@ -238,23 +238,27 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đề xuất thông minh đấy. Cô viết đơn trình lên Hokage, đợi ngài ấy ký duyệt đi."
+          "text": "— Đề xuất thông minh đấy. Cô viết đơn trình lên Hokage, đợi ngài ấy ký duyệt đi. À, quên mất, ngài ấy đang bận."
         },
         {
           "type": "paragraph",
-          "text": "Vũ khẽ khựng lại, không đáp lời mà chỉ nhìn chằm chằm vào vết máu sẫm trên cằm hắn."
+          "text": "Vũ siết chặt hộp thuốc trong tay, giọng sau mặt nạ lạnh như băng đáp thẳng:"
         },
         {
           "type": "paragraph",
-          "text": "Ren kéo chiếc mặt nạ cáo xuống che kín mặt, hất cằm về phía cột lửa tím phía trước:"
+          "text": "— Ngài không cần giở giọng mỉa mai đó với tôi. Uống thuốc xong rồi tự giữ nhịp thở đi, tôi không muốn phải viết thêm một bản báo cáo tử trận nữa hôm nay."
         },
         {
           "type": "paragraph",
-          "text": "— À, quên mẹ mất, ngài ấy đang bận."
+          "text": "Ren kéo chiếc mặt nạ cáo xuống che kín mặt, không đáp trả thêm nửa câu, chỉ khẽ gật đầu về phía cột lửa tím phía trước:"
         },
         {
           "type": "paragraph",
-          "text": "Vũ quay mặt đi."
+          "text": "— Biết rồi. Cô quay lại vị trí quét đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ xoay mặt đi."
         },
         {
           "type": "paragraph",
@@ -488,7 +492,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ khẽ mím môi dưới mặt nạ, không nói thêm câu nào."
+          "text": "Vũ gật đầu gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ. Tôi sẽ giữ tầm quét bốn góc."
         },
         {
           "type": "paragraph",
@@ -612,19 +620,23 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ngươi có biết ta là ai không?!"
+          "text": "— Ngươi có biết ta là ai không?! Ta có quyền khiếu nại thẳng lên hội đồng làng đấy!"
         },
         {
           "type": "paragraph",
-          "text": "— Không, — Ren gạt phắt cánh tay ông ta sang một bên, giọng lộ rõ vẻ thương cảm tỉnh bơ. — Tội nghiệp thật, lớn từng này tuổi đầu rồi mà còn phải chạy đi hỏi người lạ xem mình là ai. Nhưng xin lỗi, tôi là Ám Bộ chứ không phải nhân viên tìm người thân đi lạc. Mất trí nhớ hay mất nết thì đó cũng là vấn đề của cái đầu ông, không phải của tôi."
+          "text": "— Tôi không quan tâm ông là ai, — Ren gạt phắt cánh tay ông ta sang một bên, giọng trầm đục lạnh băng qua mặt nạ cáo. — Ở đây chỉ có hai loại người: người chịu xếp hàng để sống, và người đứng lại cãi nhau để bị trần sập đè chết. Tự chọn đi."
         },
         {
           "type": "paragraph",
-          "text": "Một vài người dân bật cười thành tiếng. Gã thương nhân nghẹn họng đỏ tía mặt, lắp bắp không nói nổi câu tiếp theo."
+          "text": "Gã thương nhân đỏ tía mặt định gào lên chửi tiếp:"
         },
         {
           "type": "paragraph",
-          "text": "Ren đã quay đi."
+          "text": "— Đồ láo xược! Cái làng này loạn tới mức một tên lính quèn cũng dám..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, một mảng vữa trần nứt toác rơi rầm xuống ngay sau gót chân lão, bụi đá văng tung tóe. Gã thương nhân giật bắn người rụt cổ lại, vừa lầm bầm chửi rủa vừa vội vã chen vào cuối hàng người chạy nạn. Ren đã quay đi."
         },
         {
           "type": "paragraph",
@@ -763,11 +775,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ừ. Công việc ổn định, phúc lợi như cứt, đồng nghiệp chết như rạ. Muốn nộp đơn ứng tuyển không, thằng ranh?"
+          "text": "— Ừ. Công việc ổn định, đồng nghiệp chết như rạ. Muốn nộp đơn ứng tuyển không, thằng ranh?"
         },
         {
           "type": "paragraph",
-          "text": "Tên Âm Nhẫn nhíu mày, hừ lạnh rút kunai lên:"
+          "text": "Tên Âm Nhẫn nhếch mép khinh khỉnh, vung thẳng mũi kunai lên:"
         },
         {
           "type": "paragraph",
@@ -775,15 +787,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren hơi nghiêng đầu sang phải, giữ mũi tantō thấp ngang thắt lưng:"
+          "text": "— Ít ra tao không phải đứng rình hành lang chém giết dân thường tay không tấc sắt để kiếm công trạng, — Ren đáp lạnh, giữ mũi tantō thấp ngang thắt lưng."
         },
         {
           "type": "paragraph",
-          "text": "— Còn lũ chuột chui cống bọn mày gọi việc đứng rình hành lang chém giết dân thường không tấc sắt là “chiến binh” à? Tội nghiệp thật, chắc ở làng tụi mày thằng thầy dạy chữ chết sớm nên không ai giải thích nổi nghĩa từ đó cho nghe."
+          "text": "Tên Âm Nhẫn chẳng thèm đứng nghe thêm nửa chữ, gầm lên chửi thẳng mặt:"
         },
         {
           "type": "paragraph",
-          "text": "Tên Âm Nhẫn sầm mặt, gân xanh nổi đầy trán. Ren bước lên một bước."
+          "text": "— Chiến tranh thì thằng nào còn sống là thắng, sủa lắm làm đéo gì! Giết sạch cả đám này đi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vừa dứt câu đã phóng loạt phi tiêu mở đường, bốn tên Âm Nhẫn đồng loạt lao tới xé gió. Ren bước lên một bước."
         },
         {
           "type": "paragraph",
@@ -803,31 +819,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren nghiêng người tránh, dùng chuôi kiếm đánh vào cổ tay đối phương rồi xoay lưỡi tantō."
+          "text": "Ren nghiêng người tránh, dùng chuôi kiếm đánh gãy xương cổ tay đối phương rồi xoay lưỡi tantō **cắt phăng động mạch cổ** hắn. Máu tươi phụt ngang hành lang, nhuộm đỏ mảng vữa vỡ trước khi tên này kịp rú lên thành tiếng."
         },
         {
           "type": "paragraph",
-          "text": "Một đường máu xuất hiện."
+          "text": "Tên thứ hai kinh hãi vội lùi bước kết ấn."
         },
         {
           "type": "paragraph",
-          "text": "Tên thứ hai kết ấn."
+          "text": "Ren lập tức tung cước đá xác tên thứ nhất đang co giật hất thẳng vào người hắn."
         },
         {
           "type": "paragraph",
-          "text": "Ren lập tức đá tên thứ nhất về phía hắn."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hai người va vào nhau."
-        },
-        {
-          "type": "paragraph",
-          "text": "Thuật chưa kịp hoàn thành."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ở bên trái, Miêu đang giao chiến với hai tên còn lại."
+          "text": "Hai thân hình va mạnh vào nhau. Thuật chưa kịp hoàn thành thì Miêu đã lướt ngang từ bên hông, rút kunai **đâm xuyên cuống họng** tên vừa ngã nhào xuống sàn. Ở cánh trái, một tên khác lao vào cận chiến nhưng cũng bị cô cắt đứt gân cổ tay cầm vũ khí rồi kết liễu gọn bằng một nhát **đâm thẳng qua hốc mắt**."
         },
         {
           "type": "paragraph",
@@ -839,7 +843,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một luồng chakra bất thường phát ra từ ống kim loại gắn trên cánh tay tên Âm Nhẫn trước mặt."
+          "text": "Một luồng chakra bất thường phát ra từ ống kim loại gắn trên cánh tay tên Âm Nhẫn còn lại ngay trước mặt."
         },
         {
           "type": "paragraph",
@@ -883,15 +887,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Mẹ kiếp… Nói to lên chút xem nào, thằng ranh, — Ren rít khẽ, giọng khàn đục mà tỉnh rụi đầy thương cảm giả tạo. — Tai trái tao vừa bị mày thổi điếc mẹ rồi. Mà phải gắn nguyên cái ống bơ sắt lên tay mới làm ù được một bên tai người khác mà đã vội gáy như gà trống thế, ở nhà mẹ mày không khen mày bao giờ à?"
+          "text": "— Mẹ kiếp… Nói to lên chút xem nào, thằng ranh, — Ren rít khẽ, giọng khàn đục qua kẽ răng dính máu. — Mấy trò vặt với cái ống sắt đó chưa đủ lấy mạng tao đâu."
         },
         {
           "type": "paragraph",
-          "text": "Tên Âm Nhẫn khựng mặt mất nửa nhịp vì tức nghẹn cổ, chưa kịp gào lại thì Ren đã ném thẳng một chiếc kunai xuống đất ngay trước mũi chân hắn."
+          "text": "— Vậy để tao thổi nốt bên tai còn lại của mày thành bùn! — tên Âm Nhẫn gào ngược lại, giơ phắt cánh tay gắn ống cộng hưởng định bồi thêm một phát sóng âm ở cự ly gần."
         },
         {
           "type": "paragraph",
-          "text": "Đối phương theo bản năng liếc nhìn xuống."
+          "text": "Ngay khoảnh khắc hắn bước dồn trọng tâm lao tới, Ren vung tay ném thẳng một chiếc kunai xuống nền đá ngay trước mũi chân đối phương để ép nhịp di chuyển. Đối phương theo bản năng liếc nhìn xuống."
         },
         {
           "type": "paragraph",
@@ -919,11 +923,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren áp sát, giữ thăng bằng bằng thị giác và đôi tai phải để dứt điểm."
+          "text": "Ren áp sát, giữ thăng bằng bằng thị giác và đôi tai phải để dứt điểm. Hắn không hạ gục để giữ tù binh vô ích: hai đường tantō sắc lạnh **cắt phăng gân cổ tay còn lại và gân khoeo chân** khiến tên Âm Nhẫn gục sụa xuống vũng máu, tứ chi hoàn toàn phế bỏ. Ren đè gối lên ngực đối phương, dùng tay trái **tháo trật khớp hàm** hắn, móc phăng viên nang độc giấu trong kẽ răng hàm ném sang bên, rồi gí mũi thép vào huyệt cổ:"
         },
         {
           "type": "paragraph",
-          "text": "Một cú đánh kết thúc trận chiến."
+          "text": "— Còn bao nhiêu tổ của tụi mày gài bùa nổ ở tầng dưới? Chỉ bằng ngón tay hoặc chết ngay lập tức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên Âm Nhẫn trợn trừng đôi mắt đầy tơ máu vì cơn đau xé gân cốt, run rẩy giơ một ngón tay đẫm máu rồi cố gượng ngửa cổ định cắn lưỡi tự sát. Ren không cho hắn kịp toại nguyện: lưỡi tantō xoay dọc **đâm xuyên cuống họng**, ghim chặt tên gián điệp xuống nền đá cho đến khi cơ thể hắn ngừng giật hẳn."
         },
         {
           "type": "paragraph",
@@ -939,7 +947,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Miêu vừa hạ được một tên, nhưng tên cuối cùng đã lùi về phía một cột chống."
+          "text": "Tên Âm Nhẫn cuối cùng đã lùi về phía một cột chống."
         },
         {
           "type": "paragraph",
@@ -1019,11 +1027,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Tên Âm Nhẫn cuối cùng nằm bất động dưới chân cô."
+          "text": "Tên Âm Nhẫn cuối cùng nằm gục dưới chân Miêu, cổ họng bị mũi kunai của cô **đâm xuyên từ gáy ra trước** ngay khoảnh khắc lá bùa rời tay hắn, dập tắt hoàn toàn khả năng kích hoạt thêm bất kỳ lá bùa dự phòng nào giấu trong vạt áo."
         },
         {
           "type": "paragraph",
-          "text": "— Cột còn nguyên!"
+          "text": "— Cột còn nguyên! — Miêu báo nhanh, rút mạnh lưỡi kunai khỏi cổ xác chết."
         },
         {
           "type": "paragraph",
@@ -1099,11 +1107,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch khẽ cúi đầu, không dám hé thêm nửa lời phản bác."
+          "text": "Thạch vẫn giữ nguyên vẻ mặt bình tĩnh, đáp gọn chẳng hề nao núng:"
         },
         {
           "type": "paragraph",
-          "text": "Lần này, bé gái bật cười."
+          "text": "— Tôi sẽ tự điền tên vào lịch trực. Nhưng trước hết ngài vẫn phải uống viên thuốc thứ hai sau bốn tiếng nữa, không miễn trừ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, bé gái bật cười. Ren tặc lưỡi, hết đường bắt bẻ đành quay đi."
         }
       ]
     },
@@ -1198,7 +1210,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren khựng lại nửa nhịp sau lớp mặt nạ nứt. Hắn thừa biết nhân lực rảnh tay lúc này ở sân đấu ít ỏi đến mức nào:"
+          "text": "Ren nheo mắt sau lớp mặt nạ nứt. Hắn thừa biết nhân lực rảnh tay lúc này ở sân đấu ít ỏi đến mức nào:"
         },
         {
           "type": "paragraph",
@@ -1859,15 +1871,39 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren dừng bước ngay đầu con đường rộng, rút phăng thanh kiếm dài sau lưng kê hờ lên vai. Hắn xoay nhẹ đầu đưa tai phải về phía trước, giọng qua lớp mặt nạ nứt đều đều đầy thương cảm đểu:"
+          "text": "Ren dừng bước ngay đầu con đường rộng, rút phăng thanh kiếm dài sau lưng kê hờ lên vai. Hắn xoay nhẹ đầu đưa tai phải về phía trước, giọng qua lớp mặt nạ nứt lạnh như thép:"
         },
         {
           "type": "paragraph",
-          "text": "— Tội nghiệp, mồm thối đến mức đứng cách năm mét vẫn ngửi thấy mùi. Đứa nào lừa mày rằng cái lũ chỉ biết kéo bầy đi móc lốp khu dân cư tụi bay có tư cách nhắc đến tên Hokage nhà tao thế? Với lại nếu tao tàn phế mà vẫn đứng đây cản đường, thì đám lính đánh thuê rẻ tiền tụi bay tính là thứ gì?"
+          "text": "— Miệng mày chắc còn cứng hơn cổ mày đấy, thằng Cát. Đứa nào lừa mày rằng cái lũ chỉ biết móc lốp dân thường có tư cách nhắc tên Hokage nhà tao?"
         },
         {
           "type": "paragraph",
-          "text": "Tên chỉ huy Sa Ẩn cứng họng mất một nhịp trước khi gào lên lao tới. Một tiếng va chát chúa vang lên giữa phố. Ren không đối đầu bằng sức bền khi phổi phải đang thắt lại; hắn dùng Thổ Độn nâng mặt đường hất lệch trụ chân tên đi đầu, vung thanh kiếm dài đánh gãy thế gọng kìm rồi ra hiệu cho Miêu và Thạch tách hướng chặn cánh."
+          "text": "— Đồ chó làng Lá, xuống địa ngục mà khóc thuê cho lão già của mày đi! — tên chỉ huy Sa Ẩn gầm lên đáp trả ngay tức khắc, vung tay phóng loạt phi tiêu kèm sợi chakra kéo thẳng con rối sát thủ lao ập tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng va chát chúa vang lên giữa phố. Ren không đối đầu bằng sức bền khi phổi phải đang thắt lại; hắn dùng Thổ Độn nâng mặt đường hất lệch trụ chân tên đi đầu, vung thanh kiếm dài đánh gãy thế gọng kìm rồi chém thẳng một đường sắc lẹm **cắt phăng động mạch cổ** gã chỉ huy Sa Ẩn trước khi hắn kịp kéo con rối dự phòng trong ống tay áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khi Thạch và Miêu tách hướng khóa chặt hai cánh hẻm, một cặp ninja địch khác định lẩn vào dãy nhà dân tìm đường bọc hậu. Miêu phóng nước ép sát vách tường làm lộ dấu chân rồi lao tới **đâm xuyên hốc mắt** tên đi trước. Tên còn lại — một trinh sát Âm Ẩn mang theo ống pháo hiệu mật — vội quay đầu bỏ chạy liền bị lưỡi kiếm dài của Ren chém ngang **phế đứt gân khoeo hai chân**, ngã sấp mặt xuống nền gạch vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tra thanh kiếm dài lại vào vỏ sau lưng khi kéo lê kẻ sống sót vào góc hẻm khuất, đổi sang thanh tantō ngang hông để khống chế. Hắn **cắt đứt gân cổ tay** cả hai bên tay kẻ địch để triệt khả năng kết ấn, **tháo trật khớp hàm** rồi cậy bỏ viên nang độc giấu dưới lưỡi. Thạch lập tức quỳ xuống bên cạnh, mặt nạ sứ trắng vô cảm khi cắm liên tiếp ba cây **kim thần kinh kích đau** vào huyệt đạo vùng cổ và kẽ móng tay đối phương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn cánh quân nào xuyên qua cổng nam nữa không? — Ren hỏi khẽ bằng giọng trầm lạnh qua lớp mặt nạ nứt, xoay nhẹ mũi tantō ghim qua bả vai tên trinh sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên Âm Ẩn co giật điên dại trong im lặng vì khớp hàm đã trật, nước mắt và máu mũi trào ra không kiểm soát trước cơn đau buốt óc từ chùm kim thần kinh của Thạch. Mất chưa tới mười lăm giây, ngón tay đẫm máu của hắn run rẩy vẽ lên mặt đất ký hiệu số không và hướng về phía bãi phế liệu ngoài tường thành nơi nhóm rút lui đã bị đánh bật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật nhẹ. Hắn xoay lưỡi tantō **đâm xuyên cuống họng** tên trinh sát để kết liễu dứt điểm tại chỗ, không giữ tù binh thừa thãi giữa khu vực chiến sự. Thạch lập tức rắc bột phân hủy lên thi thể kẻ mang ống pháo hiệu mật để xóa sạch mọi dấu vết khí tài trước khi quay lại sơ cứu cho nhóm dân thường và hai genin vừa được giải thoát."
         },
         {
           "type": "paragraph",
@@ -1891,11 +1927,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren sử dụng Thổ Độn thêm ba lần trước khi chakra xuống đến mức nguy hiểm."
-        },
-        {
-          "type": "paragraph",
-          "text": "Sau đó, hắn tra thanh kiếm dài lại vào vỏ sau lưng khi luồn vào từng con hẻm hẹp, đổi sang thanh tantō ngang hông để dứt điểm những tên còn sót lại."
+          "text": "Ren sử dụng Thổ Độn thêm ba lần trước khi chakra xuống đến mức nguy hiểm. Sau đó, hắn đi sâu vào từng ngách hẻm tối bằng thanh tantō ngang hông để tự tay **kiểm tra mạch và đâm bổ sung qua cuống họng** bất kỳ tên Âm Ẩn hay Sa Ẩn nào còn thoi thóp, bảo đảm không có kẻ giả chết đánh lén sau lưng tuyến sơ tán."
         },
         {
           "type": "paragraph",

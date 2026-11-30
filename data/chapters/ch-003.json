@@ -5,7 +5,7 @@
   "title": "Nơi trời không bao giờ tạnh mưa",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 13132,
+  "wordCount": 14665,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -95,19 +95,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch đứng sững, đầu bút khựng hẳn trên mặt giấy. Cậu y nhẫn nhìn chằm chằm vào bộ mặt nghiêm túc vô liêm sỉ của Ren suốt hai nhịp thở, cố tìm một kẽ hở để phản bác lại thứ lý lẽ bẻ cong trắng thành đen trơ trẽn kia mà không biết mở miệng từ đâu."
+          "text": "Thạch chẳng hề dao động lấy nửa nhịp. Cậu y nhẫn điềm nhiên hạ mũi bút xuống tờ y bạ, viết roạt mấy chữ sắc nét rồi mới ngước lên nhìn hắn bằng vẻ mặt vô cảm chuẩn mực:"
         },
         {
           "type": "paragraph",
-          "text": "Cuối cùng, Thạch đặt mạnh cây bút xuống bàn."
+          "text": "— Không cần đội phó phải chịu nhục hộ khoa y liệu đâu. Từ quý này tôi vừa được điều chuyển phụ trách luôn phần đề xuất khẩu phần dinh dưỡng và phụ cấp thực địa cho tiểu đội rồi. Nếu anh muốn chứng minh phòng khám còn hoạt động hiệu quả, tôi sẵn sàng ký ngay giấy giữ anh lại đây truyền dịch muối đắng ba ngày liền — vừa đủ chỉ tiêu bệnh nhân nội trú, vừa giúp anh khỏi phải lo nghĩ chuyện đi Vũ Quốc nữa. Anh chọn đi, nằm giường truyền dịch hay tự cút ra ngoài mặc giáp?"
         },
         {
           "type": "paragraph",
-          "text": "— Cút khỏi phòng khám của tôi ngay."
+          "text": "Ren nghẹn họng, nửa chữ phản bác cũng nuốt ngược vào trong cổ. Hắn đành ngậm miệng cài nốt khuy áo, vơ bộ giáp xám bạc khoác lên vai rồi lầm lũi bước ra cửa."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhếch mép cười, vui vẻ khoác thêm lớp giáp xám bạc lên người."
+          "text": "— Đúng là không biết đùa gì cả, — hắn lẩm bẩm sau lưng trước khi đóng sập cửa phòng khám lại."
         },
         {
           "type": "paragraph",
@@ -283,7 +283,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tùy tình huống thực tế mà thoái lui. Không để lộ thân phận, không gây thương vong cho dân thường. Sự hiện diện của Ám Bộ Konoha trên lãnh thổ Vũ Quốc có thể trở thành vấn đề ngoại giao nghiêm trọng."
+          "text": "— Tùy tình huống thực tế mà thoái lui. Không để lộ thân phận, tránh gây thương vong không cần thiết cho dân thường. Sự hiện diện của Ám Bộ Konoha trên lãnh thổ Vũ Quốc có thể trở thành vấn đề ngoại giao nghiêm trọng. — Lang dừng lại một nhịp, ánh mắt sau lớp mặt nạ sói lạnh xuống hẳn khi quét qua từng người. — Nhưng nếu lính gác hoặc trinh sát địch phát hiện lộ trình rút lui, tuyệt đối không đánh ngất bỏ lại: giết gọn tại chỗ, khai thác nóng nếu cần thiết rồi hủy xác sạch bằng bột ăn mòn hoặc Hỏa phù. Khi buộc phải lựa chọn, ưu tiên tuyệt đối là đưa mục tiêu về an toàn."
         },
         {
           "type": "paragraph",
@@ -383,11 +383,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Xà khựng bước nhìn chiếc mặt nạ cáo."
-        },
-        {
-          "type": "paragraph",
-          "text": "— ..."
+          "text": "Xà dừng lại nửa nhịp, liếc sang chiếc mặt nạ cáo như đang chờ một lời khuyên nghiêm túc hơn."
         },
         {
           "type": "paragraph",
@@ -1695,11 +1691,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Hai đơn vị gặp nhau bên ngoài thị trấn."
+          "text": "Hai đơn vị gặp nhau bên ngoài thị trấn dưới màn mưa rạng sáng đặc quánh."
         },
         {
           "type": "paragraph",
-          "text": "Mọi việc diễn ra thuận lợi trong vài giờ đầu tiên."
+          "text": "Ngay tại cửa cống đá bỏ hoang nơi hai mũi hợp quân — trong lúc Vũ kéo mũ áo mưa che kín mặt Aki và dẫn cô bé đi trước hai chục bước cùng Đăng — Xà từ bóng tối trên đường ống rỉ sét ra hiệu một dấu tay cắt ngang cổ. Cách đó mười bước chân, một tên trinh sát địch mặc áo mưa sẫm màu đang cúi người kiểm tra dấu chân bùn mới trên bờ kênh, tay đã chạm vào dây pháo hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có lời cảnh báo, cũng không có đòn đánh ngất. Ren lướt thẳng vào điểm mù của hắn như một cái bóng, tay trái bịt chặt miệng và giật ngửa cằm đối phương lên, tay phải vung thanh tantō đâm ngược từ dưới quai hàm xuyên thẳng lên cuống não rồi xoay nhẹ lưỡi thép cắt đứt động mạch cảnh. Tên trinh sát chỉ kịp giật nảy người một nhịp trong vòng tay Ren rồi mềm oặt hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch bước tới ngay lập tức, rút ống bột ăn mòn sinh học rắc đều lên cổ họng và lồng ngực cái xác rồi dán gọn một lá Hỏa phù. Một quầng lửa trắng xanh ép sát bùng lên lặng lẽ trong hai giây, hòa tan toàn bộ thi thể, quân trang và vết máu thành thứ bùn tro đen kịt trôi tuột xuống dòng nước cống đục ngầu, không để lại bất kỳ dấu vết nào cho đám truy binh phía sau lần theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mọi việc diễn ra gọn ghẽ đến mức Aki ở phía trước hoàn toàn không hay biết, và cả đội tiếp tục hành quân thuận lợi trong vài giờ đầu tiên."
         },
         {
           "type": "paragraph",
@@ -1759,15 +1767,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Lang lập tức thay đổi hướng di chuyển."
+          "text": "Lang lập tức thay đổi hướng di chuyển, vòng tránh qua rìa một con rạch lầy lội. Khi lướt qua mép bãi lau, họ thoáng thấy một tên lính trinh sát địa phương vừa bị đánh gục từ cuộc đụng độ phía trước đang bò lết trong bùn, một bên vai rách toạc giơ tay lên hướng về phía bóng người trong mưa. Đăng khựng chân lại nửa nhịp theo phản xạ, nhưng Lang chỉ đưa một ngón tay chỉ thẳng về phía trước, giọng trầm lạnh:"
         },
         {
           "type": "paragraph",
-          "text": "Họ không đến đây để tham gia xung đột nội bộ của Vũ Quốc."
+          "text": "— Đi thẳng. Không dừng, không can thiệp, không đốt chakra vào những kẻ ngoài phạm vi nhiệm vụ."
         },
         {
           "type": "paragraph",
-          "text": "Bất kể ai đang đánh nhau, nhiệm vụ của họ là đưa Đăng và Aki trở về."
+          "text": "Họ không đến đây để tham gia xung đột nội bộ của Vũ Quốc hay cứu vớt bất kỳ ai ngoài mục tiêu. Bất kể ai đang đánh nhau, ưu tiên tuyệt đối vẫn là đưa Đăng và Aki trở về."
         },
         {
           "type": "paragraph",
@@ -2482,7 +2490,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren khựng lại một nhịp, hơi nghiêng đầu nhìn xuống hắn qua khe mặt nạ cáo. Dù chẳng nhìn thấy biểu cảm dưới lớp sứ trắng, nhưng giọng nói của hắn bỗng dịu xuống, mang theo một sự thương cảm thật sự đến rợn người:"
+          "text": "Ren nghiêng đầu nhìn xuống hắn qua khe mặt nạ cáo. Dù chẳng nhìn thấy biểu cảm dưới lớp sứ trắng, nhưng giọng nói của hắn bỗng dịu xuống, mang theo một sự thương cảm thật sự đến rợn người:"
         },
         {
           "type": "paragraph",
@@ -2490,15 +2498,39 @@
         },
         {
           "type": "paragraph",
-          "text": "Mặt tên địch cứng đờ như hóa đá. Cơn giận đang bốc lên đầu đột ngột bị bẻ gãy giữa chừng khiến hắn há hốc miệng, mất hẳn hai giây chỉ biết nhìn trân trân lên chiếc mặt nạ cáo mà không nặn ra nổi một tiếng chửi."
+          "text": "Tên địch chẳng hề sững lại lấy nửa nhịp. Hai mắt đỏ vằn của hắn lập tức bùng lên sát khí điên cuồng, gân cổ nổi hằn lên gầm chửi lại ngay lập tức:"
         },
         {
           "type": "paragraph",
-          "text": "— Mày... — hắn nghiến răng ken két, cổ họng nghẹn ứ lại trước khi cố gằn ra một câu đe dọa khác. — Đừng có giở giọng! Các ngươi không chạy thoát được đâu. Nếu giết ta, các ngươi sẽ phải trả giá rất đắt đấy!"
+          "text": "— Câm cái mồm chó của mày lại, thằng khốn! Chết mẹ mày đi!"
         },
         {
           "type": "paragraph",
-          "text": "— Mọi thứ ở đời đều có giá cả. Thanh tantō của tôi tuần trước còn mất mười nghìn ryō để sửa kia kìa, — Ren đáp tỉnh bơ, cố che giấu tiếng thở hơi rít trong lồng ngực."
+          "text": "Hai bàn tay chưa bị khóa của hắn chớp nhoáng kết ấn ngay trong vũng bùn nhão."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy độn: Thủy Loạn Nhận!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một loạt lưỡi nước nén sắc lẹm bất ngờ bắn phụt ra từ vũng nước mưa ở cự ly gần, xé rách màn mưa lao thẳng vào ngực và yết hầu Ren. Bị đánh úp ngay tầm áp sát, Ren không còn đường lùi mà chỉ kịp ném mình lăn sầm qua vũng bùn lầy để né chỗ hiểm. Một lưỡi nước sượt ngang xé toạc vạt áo mưa lẫn lớp vải giáp ngoài bên vai trái, trong khi cú tiếp đất nặng nề dồn thẳng lên mạn sườn khiến lá phổi phải của hắn co thắt dữ dội. Ren ho sặc một tiếng nghẹn đặc sau lớp mặt nạ sứ, vị máu tanh nóng trào lên tận cuống họng, hơi thở kéo ra từng nhịp rít buốt óc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha lập tức kết ấn đánh bồi một đợt Thổ độn trồi lên ép chặt hai bả vai tên địch xuống bùn sâu hơn, khóa cứng cả phần thân trên của hắn trước khi hắn kịp tung thêm đòn thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gượng chống một tay đẩy người đứng dậy trong cơn đau thắt ở phổi phải, vừa thở rít vừa khập khiễng tiến lại gần. Tên địch vẫn nghiến răng ken két, gầm gừ đầy căm hận giữa vũng bùn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng có giở giọng! Các ngươi không chạy thoát được đâu. Nếu giết ta, các ngươi sẽ phải trả giá rất đắt đấy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mọi thứ ở đời đều có giá cả. Thanh tantō của tôi tuần trước còn mất mười nghìn ryō để sửa kia kìa, — Ren đáp khàn đặc, cố nén cơn ho đang cào rát trong lồng ngực."
         },
         {
           "type": "paragraph",
@@ -2518,67 +2550,87 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha quay sang nhìn đồng đội."
+          "text": "Nha quay sang nhìn đồng đội, ánh mắt sau mặt nạ lạnh băng."
         },
         {
           "type": "paragraph",
-          "text": "— Hồ, đủ rồi."
+          "text": "— Hồ, đủ rồi. Khai thác nóng sáu mươi giây tại chỗ. Lang và đội hai đang giữ vòng ngoài, không có thời gian đưa về trạm đâu."
         },
         {
           "type": "paragraph",
-          "text": "— Rõ."
+          "text": "— Rõ, — Ren đáp gọn."
         },
         {
           "type": "paragraph",
-          "text": "Ren đứng dậy."
+          "text": "Hắn bước thẳng tới, giẫm mũi dép lên ngực ấn mạnh tên ninja xuống bùn rồi dùng thanh tantō rạch hai đường chớp nhoáng cắt đứt phăng gân gấp cổ tay cả hai bên của đối phương. Tên địch rú lên một tiếng ngắn nghẹn ứ trước khi Ren dùng chuôi thép bẩy mạnh quai hàm hắn ra, kiểm tra và cậy phăng chiếc răng hàm giả giấu độc phía bên phải ném vào vũng nước, rồi nắn sập khớp hàm lại."
         },
         {
           "type": "paragraph",
-          "text": "Đúng lúc đó, Vũ hét lên:"
+          "text": "— Chữ xấu quá thì khỏi viết đơn, — Ren lầm bầm lạnh tanh, tay trái tóm lấy bàn tay phải đang giật run của tên địch, bẻ ngược ngón trỏ và ngón giữa gãy gập ra sau hai tiếng *rắc* khô khốc."
         },
         {
           "type": "paragraph",
-          "text": "— Chakra!"
+          "text": "— ÁAA—! — Tên tù binh trợn trừng mắt, gân cổ nổi hằn lên."
         },
         {
           "type": "paragraph",
-          "text": "Tên ninja bị khống chế bất ngờ thi triển một thuật thức bằng chính lượng chakra còn lại."
+          "text": "Thạch đã quỳ sẵn bên cạnh, rút ra ba cây kim thần kinh mảnh như sợi tóc và đâm ngập thẳng vào các hạch cảm giác dưới xương đòn, sau dái tai và đốt sống thắt lưng của hắn, truyền vào một dòng chakra y liệu ép toàn bộ dây thần kinh bùng cháy trong cơn đau buốt óc mà không cho phép nạn nhân ngất đi. Cùng lúc đó, Vũ đặt hai ngón tay lên thái dương tên địch, đẩy thẳng một luồng ảo thuật tần số cao vào dây thần kinh thính giác và thị giác đang quá tải, biến từng giọt mưa rơi xung quanh thành hàng vạn mũi kim rít chói xé toạc đại não."
         },
         {
           "type": "paragraph",
-          "text": "Một hình dạng bằng nước xuất hiện ngay cạnh Aki."
+          "text": "Đứng cách đó mấy bước dưới mái áo mưa, Đăng vội đưa tay định che mắt con gái nhưng không kịp; Aki chết lặng nhìn cảnh tượng tàn khốc diễn ra trước mắt trong màn mưa xám xịt."
         },
         {
           "type": "paragraph",
-          "text": "Ren không nhìn rõ đó là thuật gì."
+          "text": "Dưới đòn tra khảo nóng hợp lực của cả ba mật vụ Ám Bộ, tên tù binh co giật dữ dội đến sùi bọt mép hồng máu, đầu óc rách toạc không còn trụ nổi quá hai mươi giây."
         },
         {
           "type": "paragraph",
-          "text": "Hắn chỉ thấy dòng nước đang biến thành một lưỡi sắc nhọn."
+          "text": "— Nói! — Ren ghì chặt mẩu xương ngón tay vừa bẻ gãy của hắn xuống bùn. — Đứa nào thuê tụi bay chặn đường? Còn bao nhiêu mũi đang bám theo?"
         },
         {
           "type": "paragraph",
-          "text": "Không có thời gian để hỏi."
+          "text": "— Không... không phải Vũ Ẩn chính quy... — tên tù binh nấc lên từng tiếng đứt quãng giữa cơn co giật, máu mũi trào xuống môi. — Bọn tao... nhận lệnh từ phe ly khai... dọn sạch tàn dư tình báo nước ngoài ở rìa nam... Còn bốn tổ nữa... đang rải dọc kênh đào phía đông..."
         },
         {
           "type": "paragraph",
-          "text": "Không có thời gian để thuyết phục."
+          "text": "Vũ nhíu mày rút tay khỏi thái dương hắn, trao đổi ánh mắt nhanh với Nha: thông tin vừa khớp với nghi vấn về tình trạng chia rẽ vũ trang tại địa phương."
         },
         {
           "type": "paragraph",
-          "text": "Lưỡi tantō hạ xuống dứt khoát."
+          "text": "Nha gật đầu dứt khoát, ra hiệu kết thúc."
         },
         {
           "type": "paragraph",
-          "text": "Thuật thức tan rã."
+          "text": "— Đủ rồi. Xử lý sạch."
         },
         {
           "type": "paragraph",
-          "text": "Tên ninja không còn cử động."
+          "text": "Đúng khoảnh khắc Thạch vừa rút bớt mũi kim thần kinh ra nửa tấc để Ren kết liễu, tên ninja sắp chết trong cơn cuồng loạn cuối cùng bất ngờ dồn toàn bộ tàn lực chakra trong cổ họng, phun phì ra một lưỡi nước nén sắc lẹm phóng thẳng về phía Aki đang đứng cứng đờ cách đó vài bước chân."
         },
         {
           "type": "paragraph",
-          "text": "Ren rút lưỡi tantō lên, nhìn thi thể dưới chân, giọng khẽ bật lên một âm thanh khô khốc chẳng khác nào đang đùa cợt:"
+          "text": "Không cần một giây do dự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có thời gian để thuyết phục hay rào đón."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi tantō trên tay Ren vung ngang như chớp, cắt đứt phăng động mạch cảnh và khí quản của tên tù binh từ trái sang phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi nước vỡ tan tành giữa không trung thành một màn sương lạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu nóng phun xối xả nhuộm đỏ cả vũng bùn dưới mưa. Tên ninja giật mạnh một cái rồi bất động vĩnh viễn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vẩy nhẹ thanh tantō cho ráo máu, cúi nhìn cái xác dưới chân, giọng qua lớp mặt nạ cáo bật lên một âm thanh khô khốc chẳng khác nào đang đùa cợt:"
         },
         {
           "type": "paragraph",
@@ -2614,11 +2666,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren quay về phía Nha, lau sạch máu trên lưỡi tantō vào vạt áo mưa."
+          "text": "Ren quay về phía Nha, lau sạch máu trên lưỡi tantō vào vạt áo mưa rồi tra đao vào bao. Trong khi đó, Thạch đã nhanh chóng rắc một lớp bột ăn mòn sinh học phủ kín vết cắt trên cổ và phần thân trên cái xác, dán thẳng một lá Hỏa phù lên ngực hắn."
         },
         {
           "type": "paragraph",
-          "text": "— Mục tiêu cản đường đã bị loại bỏ."
+          "text": "Tiếng *xèo* trầm đục hòa lẫn làn khói trắng khét lẹt tan nhanh trong màn mưa nặng hạt. Chỉ sau vài nhịp thở, toàn bộ thi thể tên truy kích cùng vết máu thấm quanh vũng bùn đã hóa thành lớp tro sệt đen kịt, xóa sạch dấu vết trận tra khảo nóng lẫn vũ khí của Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mục tiêu cản đường đã được khai thác và tiêu hủy xong."
         },
         {
           "type": "paragraph",
@@ -2630,11 +2686,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Rõ, — Ren tra đao vào bao."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hai người rời khỏi nơi đó."
+          "text": "— Rõ, — cả Ren lẫn Thạch đồng thanh đáp rồi rời khỏi vũng bùn đang bốc hơi lạnh."
         },
         {
           "type": "paragraph",
@@ -3268,7 +3320,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đăng sững người."
+          "text": "Đăng im lặng nhìn xuống đống tro ướt nước mưa, hai vai chùng hẳn xuống."
         },
         {
           "type": "paragraph",
@@ -3858,7 +3910,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Các nhóm vũ trang tại địa phương có vẻ không hoạt động thống nhất. Nhóm truy kích chúng tôi tuyên bố có quyền bắt giữ cư dân Vũ Quốc. Nhưng đơn vị mang băng trán Vũ Ẩn xuất hiện sau đó lại hoàn toàn không thừa nhận họ."
+          "text": "— Các nhóm vũ trang tại địa phương có vẻ không hoạt động thống nhất. Trước khi kết thúc trận chạm trán, chúng tôi đã khai thác nóng được một đối tượng truy kích; hắn khai họ là lực lượng thuộc một phe ly khai đang thanh trừng mạng lưới tình báo nước ngoài ở rìa nam, hoàn toàn trái ngược với thái độ của đơn vị mang băng trán Vũ Ẩn xuất hiện sau đó."
         },
         {
           "type": "paragraph",
@@ -4276,7 +4328,7 @@
         },
         {
           "type": "paragraph",
-          "text": "**Tử trận:** 00."
+          "text": "**Tử trận:** 00. *(Đã diệt và hủy xác tại chỗ 01 trinh sát địch và 01 đối tượng truy kích sau khi khai thác nóng).*"
         },
         {
           "type": "paragraph",

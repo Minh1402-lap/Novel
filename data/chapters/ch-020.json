@@ -5,7 +5,7 @@
   "title": "Những mảnh sứ không ghép lại",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6152,
+  "wordCount": 6340,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -129,15 +129,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tốt lắm, Thạch, — Ren tựa lưng ra gối, giọng tỉnh bơ đầy vẻ thương cảm giả tạo. — Lần sau đi làm nhiệm vụ ta đứng ngay sau lưng ngươi, hễ thấy ngươi định cắn thuốc giảm đau ta cũng bắn thử một mũi xem cơ bắp y nhẫn phản ứng nhanh bằng cấp trên không nhé? Tội nghiệp, học y thuật bao năm mà suốt ngày chỉ mơ được găm tên vào bắp chân bệnh nhân nhà mình."
+          "text": "— Tốt lắm, Thạch, — Ren tựa lưng ra gối, giọng tỉnh bơ. — Lần sau đi làm nhiệm vụ ta đứng ngay sau lưng ngươi, hễ thấy ngươi định cắn thuốc giảm đau ta cũng bắn thử một mũi xem cơ bắp y nhẫn phản ứng nhanh bằng cấp trên không nhé?"
         },
         {
           "type": "paragraph",
-          "text": "Thạch khựng tay trên nắm cửa đúng một giây, môi mím chặt không đáp nổi câu nào rồi mới đóng cửa cái *cạch*."
+          "text": "— Ngài giữ hơi mà thở cho đều đi đã, đội trưởng, — Thạch đáp gọn không chớp mắt, mở cửa bước ra nửa bước rồi quay đầu lại bồi thêm. — Đêm qua ngài còn phải ngồi bệt lên thùng gỗ ho ra máu, ở đó mà dọa bắn tên vào y nhẫn. Ngài còn tự ý xuống giường trước trưa, tối nay tôi đổi thuốc giảm đau sang vị đắng nhất kho cho ngài uống cả tuần."
         },
         {
           "type": "paragraph",
-          "text": "— Lũ cấp dưới phản loạn, — Ren lầm bầm, với tay lấy nửa miếng táo cắn một miếng cho đỡ nhạt miệng."
+          "text": "Nói xong Thạch đóng cửa cái *cạch*, chẳng thèm đợi Ren trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lũ cấp dưới phản loạn, — Ren lầm bầm một mình, với tay lấy nửa miếng táo cắn một miếng cho đỡ nhạt miệng."
         },
         {
           "type": "paragraph",
@@ -303,7 +307,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đỡ tê rồi. Đau thì vẫn đau. Y nhẫn nói nếu tôi cố dùng lực bóp trước mười bốn ngày, mũi khâu gân sẽ bục. — Cô siết bốn ngón tay quanh quả bóng cao su, bóp chậm một nhịp rồi thả ra. — Nghe chán chết."
+          "text": "— Đỡ tê rồi, — Vũ đáp, mắt vẫn lạnh. — Đau thì vẫn đau. Y nhẫn nói nếu tôi cố dùng lực bóp trước mười bốn ngày, mũi khâu gân sẽ bục. — Cô siết bốn ngón tay quanh quả bóng cao su, bóp chậm một nhịp rồi thả ra. — Nghe chán chết."
         },
         {
           "type": "paragraph",
@@ -315,11 +319,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tội vậy? — Ren chép miệng, giọng thương cảm tỉnh rụi đến mức khó ưa. — Làm đội phó Ám Bộ sáu năm trời, giờ thành tích đáng tự hào nhất trong ngày là tự đổ súp lên ga giường để y tá tưởng genin mới tốt nghiệp à? Bảo Thạch nó mang thêm cho cô cái yếm dãi với thìa gỗ nữa cho đủ bộ. Ít ra đêm qua thằng Thạch mới suýt chọc ngón tay xuyên qua xương bả vai ta thôi chứ ta chưa tới mức phải lấy ga giường lau miệng."
+          "text": "— Làm đội phó Ám Bộ sáu năm trời, giờ thành tích đáng tự hào nhất trong ngày là tự đổ súp lên ga giường để y tá tưởng genin mới tốt nghiệp à? — Ren chép miệng, giọng tỉnh rụi. — Bảo Thạch nó mang thêm cho cô cái yếm dãi với thìa gỗ nữa cho đủ bộ. Ít ra đêm qua ta mới chỉ bị Thạch chọc ngón tay kiểm tra vai chứ chưa phải lấy ga giường lau miệng."
         },
         {
           "type": "paragraph",
-          "text": "Vũ mím môi cứng họng mất hai giây, ánh mắt lạnh băng liếc thẳng sang hắn nhưng chẳng tìm nổi nửa chữ để cãi lại. Đúng lúc đó tiếng cười nén làm ngực Ren nhói một cái, hắn vội đưa tay trái lên ấn nhẹ vào xương ức. Vũ lập tức dừng động tác bóp bóng, nheo mắt chộp ngay cơ hội lật thế:"
+          "text": "Vũ chẳng thèm chớp mắt, siết chặt quả bóng cao su trong tay phải rồi liếc thẳng sang đai vai của Ren, đáp trả sắc như dao gọt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ít ra tôi chỉ đổ nửa bát súp lên ga chứ chưa đến mức mới ngủ một đêm đã đè giãn chỉ khâu vai, cũng không phải giấu khăn tay dính máu dưới gối để lách mặt bác sĩ trưởng khoa như ai đó sáng nay đâu, đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren định mở miệng cãi lại nhưng tiếng cười nén vừa chớm lên đã làm ngực phải nhói một cái sắc lẹm. Hắn đành ngậm miệng chịu thua, vội đưa tay trái lên ấn nhẹ vào xương ức. Vũ lập tức dừng động tác bóp bóng, nheo mắt chộp ngay lấy sơ hở của hắn:"
         },
         {
           "type": "paragraph",
@@ -367,7 +379,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nha sắp qua, — Ren đáp. — Ông ấy vừa gửi tin nhắn giấy qua y tá trực: thẩm vấn sơ bộ bốn tù binh có chút đầu mối về kẻ thuê và nguồn lộ mật danh của ta. Ta muốn cô nghe cùng."
+          "text": "— Nha sắp qua, — Ren đáp. — Ông ấy vừa gửi tin nhắn giấy qua y tá trực: thẩm vấn sơ bộ hai tù binh có chút đầu mối về kẻ thuê và nguồn lộ mật danh của ta. Ta muốn cô nghe cùng."
         },
         {
           "type": "paragraph",
@@ -394,7 +406,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đêm qua, bốn tù binh khai nhận chúng là ninja lưu vong cấp thấp từng nhận việc lẻ ở biên giới Hỏa Quốc – Thảo Quốc, — Sakamoto nói. — Người thuê chúng trả tiền trước một nửa qua điểm giao dịch ở thị trấn trạm dừng phía bắc, không lộ mặt, dùng tên giả. Mục tiêu chính là lấy bản vẽ tuyến tiếp tế tạm thời mà tổ khảo sát của Morita Jun mang theo."
+          "text": "— Đêm qua, hai tù binh khai nhận chúng là ninja lưu vong cấp thấp từng nhận việc lẻ ở biên giới Hỏa Quốc – Thảo Quốc, — Sakamoto nói. — Người thuê chúng trả tiền trước một nửa qua điểm giao dịch ở thị trấn trạm dừng phía bắc, không lộ mặt, dùng tên giả. Mục tiêu chính là lấy bản vẽ tuyến tiếp tế tạm thời mà tổ khảo sát của Morita Jun mang theo."
         },
         {
           "type": "paragraph",
@@ -668,11 +680,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thương thật, mới hai mươi bốn tiếng mà ngươi đã mở miệng câu nào cũng như đang đặt sẵn cỗ quan tài cho cấp trên thế hả Thạch? — Ren đáp tỉnh bơ, liếc nhìn đôi mắt thâm quầng của cậu y nhẫn. — Nếu rảnh tới mức ngồi trù ta nằm viện thêm một tháng, sao ngươi không soi gương xem hai cái bọng mắt của ngươi đã thâm hơn cả đít nồi rồi kia kìa? Cút về ngủ đi kẻo sáng mai bệnh nhân tầng ba chưa chết mà bác sĩ trực đã lăn ra tắt thở trước."
+          "text": "— Mới hai mươi bốn tiếng mà ngươi đã mở miệng câu nào cũng như đang đặt sẵn cỗ quan tài cho cấp trên thế hả Thạch? — Ren đáp, liếc nhìn đôi mắt thâm quầng của cậu y nhẫn. — Nếu rảnh tới mức ngồi trù ta nằm viện thêm một tháng, sao ngươi không soi gương xem hai cái bọng mắt của ngươi đã thâm hơn cả đít nồi rồi kia kìa? Về ngủ đi kẻo sáng mai bệnh nhân tầng ba chưa chết mà bác sĩ trực đã lăn ra trước."
         },
         {
           "type": "paragraph",
-          "text": "Thạch khựng lại một nhịp, đưa tay sờ thử quầng mắt rồi chẳng cãi nổi nửa chữ, chỉ khẽ gật đầu đóng cửa phòng: — Tôi đi đây, đội trưởng nhớ đừng nằm đè lên bên phải nữa."
+          "text": "Thạch chẳng những không nao núng mà còn nhìn thẳng lại Ren, giọng đều như đọc bệnh án:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai cái bọng mắt này là vì ai hả đội trưởng? Tôi thức trắng đêm qua không phải để canh bệnh nhân tầng một, mà là để canh xem có ông đội trưởng nào tự ý nằm nghiêng phải làm bục chỉ vai rồi giấu khăn dính máu dưới gối không đấy. Ngài chịu nằm yên một đêm thì tôi cũng đỡ tốn thời gian đứng đây càm ràm rồi. Tôi đi đây, nhớ đừng nằm đè lên bên phải nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cứng họng không cãi thêm được câu nào, chỉ đành hừ nhẹ một tiếng khi cánh cửa phòng khép lại."
         },
         {
           "type": "paragraph",
@@ -680,7 +700,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren mở cuốn sổ bìa đen nhỏ của mình bằng tay trái. Dưới dòng chữ *\"Đêm kho gỗ Kuro: giữ được Aya và một công nhân; mất Morita Jun và Kashiwa; thu hồi sơ đồ; bốn tù binh\"* viết vội từ sáng sớm, hắn viết thêm một dòng mới bên dưới, nét chữ tay trái chậm nhưng thẳng hàng:"
+          "text": "Ren mở cuốn sổ bìa đen nhỏ của mình bằng tay trái. Dưới dòng chữ *\"Đêm kho gỗ Kuro: giữ được Aya và một công nhân; mất Morita Jun và Kashiwa; thu hồi sơ đồ; hai tù binh sống, hủy xác hai tên gác ngoài\"* viết vội từ sáng sớm, hắn viết thêm một dòng mới bên dưới, nét chữ tay trái chậm nhưng thẳng hàng:"
         },
         {
           "type": "paragraph",

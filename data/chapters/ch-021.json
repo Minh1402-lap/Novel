@@ -5,7 +5,7 @@
   "title": "Dấu mực trên bản sao",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6480,
+  "wordCount": 6730,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -55,15 +55,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Bốn phút để buộc một chiếc dây giày bằng răng... Tội nghiệp quá, Vũ, — Ren tặc lưỡi, giọng thương cảm tỉnh bơ đến mức nghe như thật. — May mà hôm nay không có địch đứng ngoài cửa đợi cô xỏ dép, chứ không chắc nó ngồi uống hết ấm trà rồi quay lại hỏi cô đã cắn xong nút thắt chưa. Với thành tích bốn phút đó, cô định nộp đơn xin đổi mật danh thành “Cún Con Ngậm Dây” hay vẫn giữ nguyên “Vũ”?"
+          "text": "— Bốn phút để buộc một chiếc dây giày bằng răng, — Ren tặc lưỡi, giọng khô khốc. — May mà hôm nay không có địch đứng ngoài cửa đợi cô xỏ dép, chứ không chắc nó ngồi uống hết ấm trà rồi quay lại hỏi cô đã cắn xong nút thắt chưa."
         },
         {
           "type": "paragraph",
-          "text": "Vũ khựng bước nửa giây ngay trên bậc đá, đôi mắt lạnh sau hàng mi thoáng sững lại rồi mím chặt môi không đáp nổi một chữ, chỉ hừ lạnh một tiếng qua mũi rồi đẩy mạnh cửa sở chỉ huy bước vào."
+          "text": "Vũ chẳng hề nao núng lấy nửa giây. Cô quay phắt đầu lại ngay trên bậc đá, ánh mắt lạnh băng quét thẳng từ chiếc đai treo vai phải xuống hàng cúc áo dài của Ren rồi đáp gọn lỏn:"
         },
         {
           "type": "paragraph",
-          "text": "— Đừng tự đắc quá, — Vũ nói khẽ sau lưng trước khi chạm chốt cửa phòng họp, giọng cố lấy lại vẻ lạnh tanh. — Tiến bộ kiểu đó vẫn chưa ném được kunai đâu."
+          "text": "— Ít ra tôi tự buộc được dây giày bằng một tay mà không làm giãn chỉ vai, cũng không phải nhờ y nhẫn cài hộ hàng cúc áo hay giấu khăn tay dính máu dưới gối như ai đó sáng hôm qua đâu, đội trưởng. Ngài lo giữ cái phổi của mình đừng ho sặc giữa phòng họp trước đi rồi hãy tính tới chuyện chấm tốc độ xỏ dép của tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nói xong cô đẩy mạnh cửa sở chỉ huy bước thẳng vào hành lang, không chừa cho Ren nửa khe hở để cãi lại. Ren đành ngậm miệng nuốt câu trả treo vừa định thốt ra, lặng lẽ bước theo sau."
         },
         {
           "type": "paragraph",
@@ -114,7 +118,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Sáng nay, Cục Tình báo — cụ thể là Ban Thẩm vấn và Ban Giải mã, hai bộ phận chuyên trách khai thác tù binh và bóc tách mật mã liên lạc — đã gửi bản ghi chi tiết từ bốn kẻ bị bắt ở kho gỗ Kuro. Kẻ đeo ống bạc khai thêm một chi tiết: trước đêm phục kích, người môi giới không chỉ đưa mô tả về mặt nạ nứt của Ren, mà còn đưa cho chúng một mảnh giấy nhỏ ghi giờ đổi ca của tổ khảo sát cầu đường."
+          "text": "— Sáng nay, Cục Tình báo — cụ thể là Ban Thẩm vấn và Ban Giải mã, hai bộ phận chuyên trách khai thác tù binh và bóc tách mật mã liên lạc — đã gửi bản ghi chi tiết từ hai kẻ bị bắt sống ở kho gỗ Kuro. Kẻ đeo ống bạc khai thêm một chi tiết: trước đêm phục kích, người môi giới không chỉ đưa mô tả về mặt nạ nứt của Ren, mà còn đưa cho chúng một mảnh giấy nhỏ ghi giờ đổi ca của tổ khảo sát cầu đường."
         },
         {
           "type": "paragraph",
@@ -158,7 +162,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Sổ tiết kiệm và phòng trọ của anh ta không có khoản tiền lớn bất thường, — Nha nói. — Ngược lại, trong ngăn kéo cuối cùng có ba giấy biên nhận nợ từ một sòng bạc chui ở thị trấn trạm dừng phía bắc — đúng nơi bốn tù binh khai đã nhận tiền cọc."
+          "text": "— Sổ tiết kiệm và phòng trọ của anh ta không có khoản tiền lớn bất thường, — Nha nói. — Ngược lại, trong ngăn kéo cuối cùng có ba giấy biên nhận nợ từ một sòng bạc chui ở thị trấn trạm dừng phía bắc — đúng nơi hai tù binh khai đã nhận tiền cọc."
         },
         {
           "type": "paragraph",
@@ -317,7 +321,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hayato khựng lại một giây rồi cúi đầu. — Rõ, đội trưởng."
+          "text": "Hayato gật đầu ngay lập tức, ánh mắt nghiêm túc: — Rõ, đội trưởng."
         }
       ]
     },
@@ -396,19 +400,31 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thống kê ba năm... Tội thật, lương của Ám Bộ trả cho ngươi để ngươi đi rình xem ta cứng đầu bao nhiêu lần trong năm à, Thạch? — Ren hỏi tỉnh bơ, tay trái phủi vụn bánh trên đầu gối. — Thế trong cái sổ thống kê quý báu ấy ngươi có ghi thêm mục “số lần y nhẫn tự ý đe dọa khâu áo bệnh nhân vào ga giường vì hết trò nghịch kim” không? Còn cô nữa, Miêu — cười cho lắm vào rồi sặc bánh bao chết ngay ở sân tập, lúc đó lại bắt ta viết báo cáo tử trận ghi nguyên nhân là “chết vì nghẹn thịt lợn” thì nhục mặt cả phân bộ."
+          "text": "— Lương Ám Bộ trả cho ngươi để ngươi đi rình xem ta cứng đầu bao nhiêu lần trong năm à, Thạch? — Ren hỏi tỉnh bơ, tay trái phủi vụn bánh trên đầu gối. — Thế trong sổ thống kê ấy ngươi có ghi thêm mục “y nhẫn tự ý đe dọa khâu áo bệnh nhân vào ga giường” không? Còn cô nữa, Miêu — cười cho lắm vào rồi sặc bánh bao ngay ở sân tập, lúc đó lại bắt ta viết báo cáo ghi nguyên nhân là “nghẹn thịt lợn” thì đẹp mặt cả đội."
         },
         {
           "type": "paragraph",
-          "text": "Miêu đang đưa bình nước lên miệng chợt nghẹn họng suýt sặc thêm lần nữa, còn Thạch đang cuộn dây băng cũng khựng tay im bặt không cãi nổi nửa lời. Vũ đứng bên cạnh khẽ quay mặt ra phía cổng sân sau để giấu khóe môi đang nhếch lên, rồi mới nhắc gọn:"
+          "text": "Miêu nuốt ngụm nước cái ực, chẳng hề lúng túng mà bẻ ngược lại ngay tắp lự:"
         },
         {
           "type": "paragraph",
-          "text": "— Tối nay ngài nhớ đừng đi tuần hành lang nữa là được."
+          "text": "— Tôi suýt sặc bánh bao còn hơn ai đó mới hai ngày trước còn phải nhờ người gọt cam với nấu cháo trắng nhạt nhẽo không hành vì sợ ho sặc máu đấy, đội trưởng! Mà cái mặt nhăn như nhai phải thuốc đắng sáng qua của ngài tôi còn nghe Thạch kể nguyên văn đấy nhé."
         },
         {
           "type": "paragraph",
-          "text": "— Yên tâm, ta không rảnh đi thử tài thợ may ga giường của thằng Thạch nữa đâu, — Ren nuốt nốt miếng bánh bao, đặt phần giấy gói xuống ghế."
+          "text": "— Chưa hết đâu, — Thạch vừa cuộn dây băng vừa bồi thêm một câu đều giọng như đọc sổ trực. — Bác sĩ trưởng khoa vẫn còn giữ đủ biên bản mấy lần ngài tự ý xuống giường đi dạo hành lang ban đêm trong tủ hồ sơ kia kìa. Ngài mà còn chọc tiếp, sáng mai tôi xin phép mượn bản sao lên đây dán trước bảng tin của sở chỉ huy cho cả phân bộ đọc chung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đứng bên cạnh khẽ nhếch nửa khóe môi rồi buông một câu chốt gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bị bóc sạch sổ rồi đấy. Tối nay ngài nhớ đừng đi tuần hành lang nữa là được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bị cả ba cấp dưới hợp sức phản đòn không trượt phát nào, Ren đành chịu thua gượng cười, nhét nốt miếng bánh bao vào miệng cho đỡ phải cãi tiếp: — Được rồi, ta nhận thua. Ta không rảnh đi thử tài thợ may ga giường của thằng Thạch nữa đâu."
         },
         {
           "type": "paragraph",
@@ -602,11 +618,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Ồ, khâu vạt áo vào ga giường cơ đấy, — Ren nheo mắt nhìn Thạch từ đầu đến chân bằng vẻ mặt nghiêm túc đến rợn người. — Thạch này, nếu bệnh viện dạo này ế ẩm tới mức ngươi phải chuyển sang nghề thợ may ga trải giường ban đêm, thì nhớ tự khâu cái mồm ngươi lại trước khi ra cửa, kẻo bệnh nhân tầng ba tưởng phòng này mở tiệm may đồ tang lễ."
+          "text": "— Khâu vạt áo vào ga giường cơ đấy, — Ren nheo mắt nhìn Thạch. — Nếu bệnh viện dạo này ế ẩm tới mức ngươi phải chuyển sang nghề thợ may ga trải giường ban đêm, thì nhớ tự khâu cái mồm ngươi lại trước khi ra cửa, kẻo bệnh nhân tầng ba tưởng phòng này mở tiệm may đồ tang lễ."
         },
         {
           "type": "paragraph",
-          "text": "Thạch khựng lại một nhịp, cổ họng như nghẹn mất nửa câu định nói tiếp, đành mím môi quay gót ra cửa: — À, lúc nãy đi ngang tầng hai, tôi nghe y tá trưởng nói sinh hiệu của Hatake Kakashi-sama vẫn ổn định, nhưng tổn thương tinh thần do ảo thuật nặng quá nên chưa có dấu hiệu tự tỉnh lại. Bác sĩ vẫn đang chờ người đủ trình độ y nhẫn cấp cao như Tsunade-sama về trực tiếp điều trị."
+          "text": "Thạch đứng yên ở ngưỡng cửa, không hề nao núng hay nghẹn lời nửa nhịp mà nhìn thẳng vào vai Ren đáp trả sắc lạnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không mở tiệm may đồ tang lễ, đội trưởng. Nhưng nếu sáng mai ngài lại để lộ vết sưng vai khi bác sĩ trưởng khoa kiểm tra, bà ấy sẽ chẳng cần kim chỉ của tôi đâu — bà ấy ký thẳng lệnh cách ly ngài trên giường tầng ba thêm hai tuần nữa cho khỏi đi lại lung tung. Tốt nhất là ngài nằm ngửa từ giờ tới sáng đi. — Nói rồi Thạch mới đổi sang giọng báo cáo bình thường: — À, lúc nãy đi ngang tầng hai, tôi nghe y tá trưởng nói sinh hiệu của Hatake Kakashi-sama vẫn ổn định, nhưng tổn thương tinh thần do ảo thuật nặng quá nên chưa có dấu hiệu tự tỉnh lại. Bác sĩ vẫn đang chờ người đủ trình độ y nhẫn cấp cao như Tsunade-sama về trực tiếp điều trị."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngậm miệng chẳng cãi thêm được nửa chữ, chỉ đành gật đầu khẽ."
         },
         {
           "type": "paragraph",

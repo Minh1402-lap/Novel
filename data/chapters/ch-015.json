@@ -5,7 +5,7 @@
   "title": "Những con quạ sau tang lễ",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6759,
+  "wordCount": 7814,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -67,15 +67,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren chớp mắt, trưng ra vẻ mặt vô tội pha chút thương cảm đầy chân thành:"
+          "text": "Ren chớp mắt, trưng ra vẻ mặt vô tội pha chút thương cảm giả tạo:"
         },
         {
           "type": "paragraph",
-          "text": "— Dạo này mái nhà ở Konoha hay tự dưng bốc cháy với phát nổ bất thình lình lắm, cô y tá. Nghề nghiệp rủi ro cao, tôi cũng muốn xin sang làm nhân viên quầy tiếp nhận ngồi máy lạnh giống cô cho nhàn thân mà bệnh viện có chịu tuyển đâu."
+          "text": "— Dạo này mái nhà ở Konoha hay tự dưng bốc cháy với phát nổ bất thình lình lắm, cô y tá. Nghề nghiệp rủi ro cao, tôi cũng muốn xin sang ngồi quầy tiếp nhận mát mẻ giống cô cho nhàn thân mà bệnh viện có chịu tuyển đâu."
         },
         {
           "type": "paragraph",
-          "text": "Cô y tá nghẹn họng mất hai giây, lườm hắn một cái sắc lẹm rồi cầm bút ghi tiếp."
+          "text": "Cô y tá chẳng hề nao núng, gõ cạch cây bút lên mặt quầy rồi liếc thẳng vào tờ bệnh án:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bộ phận tiếp nhận không tuyển người điếc một bên tai lại còn khai man nghề nghiệp trên hồ sơ quân vụ đâu, thưa jōnin. Khai thật là \"tác chiến đặc biệt\" hay để tôi gạch tên anh xuống cuối hàng chờ khám ngoại trú thường?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ tặc lưỡi, hết đường chọc ngoáy đành gật đầu nhận thua:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ghi \"nhiệm vụ phòng thủ nội đô\" là được rồi, cô y tá."
         },
         {
           "type": "paragraph",
@@ -95,7 +107,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch khựng lại nửa nhịp, hơi mím môi không đáp nổi câu nào. Cô y tá thở dài, đóng sầm dấu tiếp nhận lên tập bệnh án."
+          "text": "Thạch vẫn giữ nguyên giọng bác sĩ đều đều không chút gợn sóng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi trực cấp cứu là để cứu người thật, còn đội trưởng mà cứ cố giấu chấn thương xương sườn thì lát nữa người ký giấy chuyển ngài xuống phòng mổ gây mê toàn phần cũng chính là tôi đấy. Lúc đó ngài có cãi bằng mắt cũng vô ích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren mím chặt môi câm nín mất hai giây, liếc cậu y nhẫn rồi đành phẩy tay bỏ qua. Cô y tá thở dài, đóng sầm dấu tiếp nhận lên tập bệnh án."
         },
         {
           "type": "paragraph",
@@ -239,7 +259,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Thạch khựng mặt nửa giây vì bị úp sọt trắng trợn. Bác sĩ xoa trán, chỉ thẳng ra tấm rèm cửa."
+          "text": "Thạch chẳng hề bối rối trước cái liếc mắt ấy, thản nhiên quay sang bác sĩ nói gọn: — Thưa bác sĩ, theo ghi chép sáng nay thì bệnh nhân Kurose còn tự ý nuốt thuốc giảm đau khô không qua chỉ định nữa ạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bác sĩ ném cho Ren một ánh nhìn sắc lạnh rồi hất thẳng bút về phía cửa."
         },
         {
           "type": "paragraph",
@@ -685,7 +709,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Câu trả lời khiến người kia hơi khựng lại. Ren đặt hai tay lên mép bàn, tiếp tục nói bằng giọng trầm đều mà sắc lạnh: — Tôi không thử mấy phương án tự sát viển vông. Tôi đánh giá những phương án khả thi với lực lượng, thời gian và đầu óc còn tỉnh táo lúc đó. Nếu anh có phương án nào sáng suốt hơn, cứ ghi vào báo cáo đánh giá sau tác chiến. Tôi sẵn sàng chịu trách nhiệm về quyết định của mình."
+          "text": "Người kia nhíu mày định phản bác tiếp về phương án phân tán lực lượng, nhưng Ren đặt hai tay lên mép bàn, cắt ngang bằng giọng trầm đều mà sắc lạnh: — Tôi không thử mấy phương án tự sát viển vông. Tôi đánh giá những phương án khả thi với lực lượng, thời gian và đầu óc còn tỉnh táo lúc đó. Nếu anh có phương án nào sáng suốt hơn, cứ ghi vào báo cáo đánh giá sau tác chiến. Tôi sẵn sàng chịu trách nhiệm về quyết định của mình."
         },
         {
           "type": "paragraph",
@@ -697,11 +721,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren ngồi xuống. Không ai nói thêm. Ưng khép hồ sơ lại:"
+          "text": "Ren ngồi xuống. Không ai nói thêm. Ưng khép hồ sơ lại, chuyển sang tờ lệnh thanh trừng hậu chiến đặt góc bàn:"
         },
         {
           "type": "paragraph",
-          "text": "— Cuộc họp tạm dừng. Những đơn vị chưa có nhiệm vụ trực tiếp chuyển sang chế độ phòng thủ tăng cường. Hồ, ở lại."
+          "text": "— Ngoài ra, lệnh rà soát và bịt đầu mối hậu chiến đã được kích hoạt trên toàn tuyến tường thành. Đội Ô và các tổ phản ứng nhanh đang truy quét toàn bộ tàn quân Âm Ẩn, Sa Ẩn lẩn trốn cùng các tay môi giới buôn lậu đã bán lịch đổi ca cổng làng. Đối tượng nào lộ tin hoặc vô tình tiếp cận đường rút mật của Ám Bộ sẽ bị cắt gân cổ tay, tháo khớp hàm, moi tin nóng tại chỗ rồi diệt khẩu hủy xác bằng bột phân hủy, tuyệt đối không để lọt ra ngoài dưới dạng hồ sơ tòa án. Hồ, ở lại."
         },
         {
           "type": "paragraph",
@@ -765,7 +789,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đọc kỹ hơn, ánh mắt chợt khựng lại: — Tại sao lại báo cho tôi?"
+          "text": "Ren đọc kỹ hơn, ánh mắt chợt nheo lại: — Tại sao lại báo cho tôi?"
         },
         {
           "type": "paragraph",
@@ -896,6 +920,34 @@
         },
         {
           "type": "paragraph",
+          "text": "Cùng lúc ấy, tại tầng hầm đá ẩm thấp dưới trạm trực phía đông của Phân bộ Tác chiến đặc biệt, ánh đèn dầu hắt lên hai chiếc áo choàng đen có mũ cùng cặp mặt nạ sứ trắng vô cảm của Vũ và Thạch. Quỳ gục trên vũng nước đọng trước mặt họ là một gã phu xe ngoại quốc — mắt xích tiếp tế bí mật của Âm Ẩn vừa bị bắt sống khi tìm cách tuồn mảnh giấy chép mã tuần tra khu nam ra khỏi làng, đồng thời vô tình nhìn thấy gương mặt thật của một y nhẫn Ám Bộ lúc hỗn chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cổ tay hai bên của gã đã bị **cắt đứt gân** gọn ghẽ bằng một đường tantō sắc lẹm để triệt tiêu mọi khả năng kết ấn hay giấu ám khí. Thạch cúi xuống với dáng vẻ điềm tĩnh của một bác sĩ đang làm thủ thuật thường nhật, bóp mạnh hai bên quai hàm gã phu xe để **tháo trật khớp hàm**, dùng kẹp thép cậy phăng chiếc răng hàm rỗng chứa nang độc rồi cắm liên tiếp bốn cây **kim thần kinh kích đau** sâu vào đám rối dây chằng dưới xương đòn và kẽ móng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng giãy, — Thạch nói bằng giọng đều đều khô khốc. — Càng co cơ thì đầu kim càng cào sâu vào rễ thần kinh đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ quỳ một gối phía trước, đặt hai ngón tay bọc găng lên thái dương tên gián điệp và rót thẳng luồng **ảo thuật tần số cao** vào vỏ não đang rúng động vì cực hình. Gã đàn ông trợn ngược mắt, bọt mép lẫn máu tươi sùi ra qua kẽ môi trật khớp khi ký ức về đầu mối nhận tin ở trạm buôn phía tây cùng ba cái tên lính gác bị mua chuộc lần lượt bật ra thành những cử động ngón tay run rẩy theo bảng mã của Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ rồi, — Vũ thu tay về, đôi mắt sau khe mặt nạ không gợn chút dao động. — Hắn chỉ là mắt xích cấp thấp, nhưng đã nhìn thấy mặt người của trạm y liệu mật và biết tuyến rút ngầm khu nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô rút nhanh thanh tantō bên hông, đâm thẳng một nhát chuẩn xác **xuyên qua cuống họng và cắt đứt động mạch cổ** tên gián điệp. Không một tiếng kêu cuối cùng nào kịp thoát ra. Thạch lập tức mở túi hông rắc lớp **bột phân hủy** xám mịn phủ kín thi thể đang co giật; chỉ trong vài nhịp thở, xác chết, dây trói lẫn vũng máu trên sàn đá sôi sùng sục rồi tan biến sạch sẽ xuống rãnh thoát nước ngầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ dùng khăn thấm cồn lau sạch máu trên lưỡi thép, cởi bỏ chiếc áo choàng đen Ám Bộ cùng mặt nạ cất vào tủ khóa nội bộ rồi khoác lên chiếc áo khoác tối màu kín đáo, ghé trạm y liệu lấy gói thuốc trước khi rẽ vào con phố phía đông."
+        },
+        {
+          "type": "paragraph",
           "text": "Bên trong nhà, trên giá gỗ sát cửa ra vào có đặt thanh kiếm dài và thanh tantō vừa lau sạch. Ren ngồi trước chiếc bàn thấp, trên bàn đặt một bát mì đã nguội, chai rượu chưa mở và chiếc mặt nạ cáo đang được sửa bằng bộ dụng cụ nhỏ. Dưới ánh đèn, vết sẹo cổ tay trái và sẹo mờ bên má lộ rõ khi hắn cẩn thận ép hai mép vết nứt lại. Keo kết dính đã khô. Hắn thử kéo nhẹ. Vẫn chắc."
         },
         {
@@ -924,7 +976,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ khựng lại nửa nhịp, rồi đáp không chút dao động: — Ngài đánh giá bản thân chính xác quá rồi, thưa đội trưởng."
+          "text": "Vũ đáp ngay không chút dao động, đặt túi thuốc sát bên bát mì nguội: — Ngài đánh giá bản thân chính xác quá rồi, thưa đội trưởng. Và nếu ngài còn định ăn bát mì nguội trương phềnh này thay cho bữa tối thì ngày mai tôi thật sự phải viết đơn xin chuyển công tác đấy."
         },
         {
           "type": "paragraph",
@@ -957,6 +1009,34 @@
         {
           "type": "paragraph",
           "text": "Ren nhìn cô một lúc rồi gật đầu ra hiệu nói tiếp. Vũ hạ giọng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trước khi qua đây, tôi và Thạch đã dọn xong tên mắt xích buôn lậu ngoài luồng lọt lưới ở khu nam — kẻ giữ bản sao mã tuần tra và vô tình thấy mặt y nhẫn trạm mật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không chớp mắt, ngón tay đặt hờ trên cạnh bát mì nguội:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khai thác được gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ tọa độ điểm hẹn ngoài trạm buôn phía tây và ba tên gác cổng bị mua chuộc để chuyển lên Bộ phận Phản gián, — Vũ đáp rành mạch. — Sau khi cắt gân cổ tay, tháo khớp hàm và châm kim kích đau đối chiếu xong, chúng tôi đã cắt cổ diệt khẩu rồi hủy xác bằng bột phân hủy. Không còn nhân chứng sống nào ngoài luồng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật khẽ một cái lạnh nhạt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Đám gác cổng dính chàm kia giao thẳng cho Phản gián hốt xác trong đêm nay đi, đừng để chúng kịp ngửi thấy mùi mà trốn. Còn chuyện gì nữa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ tiếp tục báo cáo, giọng trầm hẳn xuống:"
         },
         {
           "type": "paragraph",
@@ -1048,7 +1128,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ khựng mắt nhìn hắn hai giây, không đáp nổi câu nào rồi mới bật cười rất nhẹ. Rồi nụ cười biến mất."
+          "text": "Vũ nhìn thẳng vào hắn, giọng tỉnh bơ không chớp mắt: — Ít ra mặt tôi không có vết sẹo nào do tự lao đầu vào tường lúc làm nhiệm vụ, thưa ngài. Nếu ngài muốn so sánh thì để hôm nào tôi mời Thạch sang chấm điểm chung cho công bằng. — Cô khẽ bật cười rất nhẹ trước vẻ mặt hậm hực của hắn. Rồi nụ cười biến mất."
         },
         {
           "type": "paragraph",

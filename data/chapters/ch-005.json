@@ -5,7 +5,7 @@
   "title": "Chó săn không sủa",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 9187,
+  "wordCount": 10924,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
@@ -833,7 +833,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren hơi khựng lại."
+          "text": "Ánh mắt Ren lập tức trầm xuống."
         },
         {
           "type": "paragraph",
@@ -1491,23 +1491,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Thanh kiếm của đối phương bị đẩy lệch."
+          "text": "Thanh kiếm của đối phương bị đẩy lệch hẳn sang bên."
         },
         {
           "type": "paragraph",
-          "text": "Ren tiếp tục tiến lên."
+          "text": "Ren không có ý định nương tay để lấy tù binh giữa lúc đồng đội còn đang giải cứu người bị thương. Hắn bước thẳng vào khoảng hở trước ngực đối phương, vung thanh tantō ngang cổ một đường lạnh buốt."
         },
         {
           "type": "paragraph",
-          "text": "Một tiếng động ngắn."
+          "text": "*Xoẹt.*"
         },
         {
           "type": "paragraph",
-          "text": "Tên kiếm sĩ mất khả năng chiến đấu, ngã xuống đất."
+          "text": "Lưỡi đao sắc lẹm cắt phăng khí quản và động mạch cảnh. Tên kiếm sĩ chỉ kịp phát ra một tiếng rít nghẹn đặc máu trước khi đổ sập xuống nền đất ẩm, hai chân giật nhẹ rồi tắt thở ngay tại chỗ."
         },
         {
           "type": "paragraph",
-          "text": "Ren không nhìn lại."
+          "text": "Ren không thèm liếc lại cái xác đang thấm đỏ mặt cỏ."
         },
         {
           "type": "paragraph",
@@ -1515,7 +1515,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đã rõ."
+          "text": "— Đã rõ — Thạch đáp gọn, lập tức lao tới đỡ Sugi."
         },
         {
           "type": "paragraph",
@@ -1531,23 +1531,31 @@
         },
         {
           "type": "paragraph",
-          "text": "Ngọn lửa phun ra."
+          "text": "Ngọn lửa phun ra dữ dội."
         },
         {
           "type": "paragraph",
-          "text": "Thổ độn của Nha chắn phía trước Thạch và nhân sự tình báo bị thương."
+          "text": "Thổ độn của Nha chắn phía trước Thạch và nhân sự tình báo bị thương. Ngay khoảnh khắc bức tường đất vừa chặn đứng luồng lửa, Vũ lập tức phóng một đợt ảo thuật nhiễu loạn thị giác qua khe hở. Tên sử dụng Hỏa độn loạng choạng nửa nhịp vì tầm nhìn đột ngột vặn xoắn. Chỉ cần từng ấy thời gian, Nha đã đạp lên đỉnh tường đất lao vọt xuống, vung thanh tantō đâm thẳng vào sau gáy đối phương."
         },
         {
           "type": "paragraph",
-          "text": "Vũ báo cáo:"
+          "text": "*Rắc.*"
         },
         {
           "type": "paragraph",
-          "text": "— Còn ba nguồn chakra bên trong. Một nguồn đang suy yếu!"
+          "text": "Mũi đao xuyên gọn qua đốt sống cổ, cắt đứt tủy sống trước khi tên kia kịp kết ấn lần hai. Hắn gục thẳng xuống ngưỡng cửa gỗ không kịp thốt nửa lời."
         },
         {
           "type": "paragraph",
-          "text": "Nha đưa ra mệnh lệnh."
+          "text": "Vũ báo cáo ngay lập tức:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn ba nguồn chakra bên trong! Một nguồn đang suy yếu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha rút phăng thanh đoản đao khỏi đốt sống cổ tên lính canh vừa chết, ra lệnh:"
         },
         {
           "type": "paragraph",
@@ -1559,7 +1567,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hai tên lính canh đối phương lập tức chắn ngang lối đi giữa những dãy thùng gỗ chất cao. Tên đứng đầu giơ ngang lưỡi kiếm, gằn giọng đe dọa:"
+          "text": "Hai tên lính canh còn lại của đối phương lập tức chắn ngang lối đi giữa những dãy thùng gỗ chất cao. Tên đứng đầu giơ ngang lưỡi kiếm, gằn giọng đe dọa:"
         },
         {
           "type": "paragraph",
@@ -1575,47 +1583,47 @@
         },
         {
           "type": "paragraph",
-          "text": "Không gian giữa các dãy thùng gỗ quá chật để vung thanh kiếm dài đeo sau lưng, nên Ren giữ chặt thanh tantō ngang hông, hơi nghiêng đầu sau lớp mặt nạ cáo với vẻ thương cảm giả tạo:"
+          "text": "Không gian giữa các dãy thùng gỗ quá chật để vung thanh kiếm dài đeo sau lưng, nên Ren giữ chặt thanh tantō ngang hông, giọng sau lớp mặt nạ cáo vẫn đều đều:"
         },
         {
           "type": "paragraph",
-          "text": "— Ôi dào, tự tìm chỗ chôn xương thì phiền phức lắm, nhưng nếu hai đứa mày chịu nằm im một chỗ thì bên tao có sẵn dịch vụ gói xác mang về miễn phí đấy. Còn vụ chém hỏng mặt nạ thì xin lỗi trước nhé, đồ quân nhu làng cấp phát, làm nứt lại phải viết giấy giải trình mệt bỏ mẹ."
+          "text": "— Tự tìm chỗ chôn xương thì phiền phức lắm, nhưng nếu hai đứa mày chịu nằm im một chỗ thì bên tao có sẵn dịch vụ tiêu hủy miễn phí tại chỗ đấy. Còn vụ chém hỏng mặt nạ thì xin lỗi trước nhé, làm nứt đồ quân nhu lại phải viết giấy giải trình mệt bỏ mẹ."
         },
         {
           "type": "paragraph",
-          "text": "Tên lính canh đứng đầu khựng mặt lại, cổ họng nghẹn cứng vì tức tối trước thái độ tỉnh bơ như đi dạo của đối phương. Chờ đúng nửa nhịp sơ hở ấy, Ren lách vào tầm gần."
+          "text": "Tên lính canh đứng đầu chẳng hề nao núng lấy nửa nhịp, ngược lại cười khẩy một tiếng lạnh tanh rồi đạp mạnh thùng gỗ lao thẳng vào tầm chém:"
         },
         {
           "type": "paragraph",
-          "text": "Tên kia vội vung kiếm chém xuống. Ren né được nhát đầu tiên rồi xoay người áp sát."
+          "text": "— Mồm chó săn Konoha lúc nào cũng dẻo hơn tay đao à? Cút xuống địa ngục mà viết giải trình với Diêm Vương!"
         },
         {
           "type": "paragraph",
-          "text": "Hắn vừa định thi triển nhẫn thuật tiếp theo thì một bức tường đất nhỏ xuất hiện, khiến khoảng cách giữa hai người đột ngột thay đổi."
+          "text": "Lưỡi kiếm dài vung ngang xé gió nhắm thẳng vào cổ họng Ren. Không có bất kỳ sơ hở nào từ đối phương, Ren buộc phải hạ thấp trọng tâm hết cỡ để tránh lưỡi thép sượt qua đỉnh mặt nạ cáo, rồi vung thanh tantō bọc lớp Phong độn mỏng như sợi chỉ gạt lệch mũi kiếm đang chém bồi xuống."
         },
         {
           "type": "paragraph",
-          "text": "Ren lập tức thu hẹp khoảng cách."
+          "text": "Gã lính canh xoay cổ tay đổi hướng đâm cực nhanh, ép Ren phải lùi nửa bước vào khe hẹp. Hắn vừa định giật lùi tiếp để kết ấn tầm trung thì một gờ đất nhỏ từ Thổ độn của Nha bất ngờ trồi lên ngay dưới gót chân, khiến trọng tâm của gã đột ngột đổ sụp về phía trước."
         },
         {
           "type": "paragraph",
-          "text": "Tên ninja chưa kịp hoàn thành đòn tấn công đã bị đánh bật xuống đất."
+          "text": "Ren lập tức khóa chặt vai đối phương, bẻ gập cổ gã xuống rồi thúc mũi tantō ngược từ dưới xương chẩm lên đốt sống cổ. Một tiếng *rắc* khô khốc vang lên, thân hình tên lính canh giật nảy một cái rồi mềm nhũn trượt xuống chân kệ gỗ."
         },
         {
           "type": "paragraph",
-          "text": "Hắn lăn sang bên, cố đứng dậy."
+          "text": "Tên thứ hai kinh hãi toan nhảy lùi lại, vừa giơ tay kết ấn triệu hồi tín hiệu thì mũi giày Ren đã đá phăng chiếc kunai khỏi tay hắn. Ren lao tới, bóp chặt cổ họng gã ép mạnh vào dãy thùng gỗ."
         },
         {
           "type": "paragraph",
-          "text": "Mũi tantō dừng ngay trước mặt."
+          "text": "Mũi tantō lạnh buốt kê sát ngay dưới mí mắt đối phương."
         },
         {
           "type": "paragraph",
-          "text": "— Nằm xuống."
+          "text": "— Nằm xuống với bạn mày đi — Ren nói khẽ sau lớp mặt nạ cáo."
         },
         {
           "type": "paragraph",
-          "text": "Tên ninja ngước nhìn chiếc mặt nạ cáo, gằn giọng:"
+          "text": "Tên lính canh run rẩy trừng mắt nhìn chiếc mặt nạ trắng lạnh lẽo, rít qua kẽ răng:"
         },
         {
           "type": "paragraph",
@@ -1623,15 +1631,15 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tao bảo mày nằm xuống. Chứ có bắt mày nằm đẻ đâu mà khó khăn thế? — Ren ép mũi tantō sát thêm nửa phân xuống trước mặt đối phương."
+          "text": "— Tao không thích khách khứa nói nhiều trong kho — Ren đáp tỉnh khô rồi dồn lực cổ tay, đâm ngập lưỡi tantō xuyên thẳng qua hốc mắt trái của đối phương."
         },
         {
           "type": "paragraph",
-          "text": "Tên kia cứng họng, buông thõng thanh kunai."
+          "text": "Máu nóng phun ngược ra khe mặt nạ đen của tên lính canh. Thân xác gã co giật hai nhịp ngắn rồi gục hẳn xuống sàn kho giữa vũng máu loang. Ren rút phăng lưỡi đao ra, vẩy sạch máu trên nền gỗ."
         },
         {
           "type": "paragraph",
-          "text": "Ren giữ đối phương dưới sự kiểm soát cho đến khi Vũ tiến vào hỗ trợ."
+          "text": "Không có một tên lính canh nào được giữ mạng."
         },
         {
           "type": "paragraph",
@@ -1743,7 +1751,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha lập tức ra lệnh niêm phong hiện trường."
+          "text": "Nha lập tức ra lệnh niêm phong hiện trường và tiêu hủy toàn bộ dấu vết tác chiến của đám lính canh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thạch, xử lý bốn cái xác bằng bột ăn mòn sinh học. Vũ, kiểm tra lại vòng ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ — Thạch đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau khi lột sạch giấy tờ tùy thân và nhẫn cụ trên người bốn tên lính canh đã chết, Thạch mở hai túi chì niêm phong từ đai lưng, rắc lớp bột ăn mòn sinh học màu xám tro phủ đều lên từng thi thể từ cửa kho vào đến hành lang thùng gỗ. Tiếng xèo xèo ghê rợn lập tức bùng lên kèm làn khói trắng hăng nồng. Chỉ trong vòng hơn mười nhịp thở, da thịt, gân cốt lẫn vải áo thấm máu của cả bốn tên ninja bị ăn mòn tan rã hoàn toàn thành thứ bùn lỏng sẫm màu thấm xuống kẽ đất và rãnh thoát nước, không để lại bất kỳ mẩu xương hay vết chém đặc trưng nào của vũ khí Konoha."
         },
         {
           "type": "paragraph",
@@ -1751,11 +1771,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn vừa giao chiến với hai ninja, hỗ trợ khống chế một người khác và vẫn còn phần lớn chakra. Không có vết thương mới, cũng chẳng cần y liệu ninja điều trị. Thế nhưng sâu trong lồng ngực bên phải, lá phổi mang di chứng mạn tính vẫn thắt nhẹ từng nhịp sau những pha di chuyển gấp gáp và dẫn khí Phong độn trong không gian ngột ngạt bụi gỗ, còn bắp chân phải cũng hơi tê mỏi. Hắn lặng lẽ điều hòa hơi thở chậm lại sau lớp mặt nạ cáo để giữ vẻ điềm tĩnh tuyệt đối."
+          "text": "Hắn vừa kết liễu gọn ghẽ bốn mục tiêu, hỗ trợ kiểm soát hiện trường và vẫn còn phần lớn chakra. Không có vết thương mới, cũng chẳng cần y liệu ninja điều trị. Thế nhưng sâu trong lồng ngực bên phải, lá phổi mang di chứng mạn tính vẫn thắt nhẹ từng nhịp sau những pha di chuyển gấp gáp và dẫn khí Phong độn trong không gian ngột ngạt mùi khói ăn mòn, còn bắp chân phải cũng hơi tê mỏi. Hắn lặng lẽ điều hòa hơi thở chậm lại sau lớp mặt nạ cáo để giữ vẻ điềm tĩnh tuyệt đối."
         },
         {
           "type": "paragraph",
-          "text": "Nhưng khi người làm công bên ngoài nhìn thấy hắn bước ra, người đó lập tức quỳ rạp xuống, hai tay đưa lên cao."
+          "text": "Khi Ren bước ra ngoài sân kho, gã làm công dân sự vừa chứng kiến những vũng bùn đen bốc khói nơi đám lính canh vừa đứng liền hồn bay phách lạc, quỳ rạp xuống đất, hai tay giơ cao run lẩy bẩy."
         },
         {
           "type": "paragraph",
@@ -1767,7 +1787,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi... tôi đầu hàng! — người đàn ông run rẩy."
+          "text": "— Tôi... tôi đầu hàng! — người đàn ông lắp bắp, nước mắt nước mũi giàn giụa."
         },
         {
           "type": "paragraph",
@@ -1779,7 +1799,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Xin đừng giết tôi! — gã làm công lắp bắp, không dám ngẩng đầu."
+          "text": "— Xin đừng biến tôi thành nước như bọn họ! — gã làm công run cầm cập, không dám ngẩng đầu."
         },
         {
           "type": "paragraph",
@@ -1791,19 +1811,19 @@
         },
         {
           "type": "paragraph",
-          "text": "Vũ liếc nhìn tên ninja đang nằm thẳng cẳng ngoài cửa rồi đáp tỉnh khô:"
+          "text": "Vũ liếc nhìn vũng bùn đen vừa tan khói ngoài ngưỡng cửa rồi đáp tỉnh khô:"
         },
         {
           "type": "paragraph",
-          "text": "— Không. Chủ yếu là tại thằng kia thôi."
+          "text": "— Không. Chủ yếu là tại đống bột của Thạch thôi."
         },
         {
           "type": "paragraph",
-          "text": "Ren gật đầu:"
+          "text": "— À. Cũng hợp lý — Ren gật đầu, rồi hất cằm ra hiệu cho Vũ. — Xử lý đi."
         },
         {
           "type": "paragraph",
-          "text": "— À. Cũng hợp lý."
+          "text": "Vũ xác nhận qua cảm nhận rằng gã này chỉ là dân thường làm thuê bốc vác không mang chakra ninja hay ấn chú ngầm, liền bước tới vung cạnh tay đánh ngất gã thật gọn vào huyệt gáy để giao lại cho bộ phận xóa ký ức xử lý đúng quy trình, không giết hại người vô can."
         }
       ]
     },
@@ -1990,27 +2010,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren hơi nghiêng đầu sau lớp mặt nạ cáo, giọng bỗng trở nên lễ phép đến mức sởn gai ốc:"
+          "text": "Ren nghiêng đầu sau lớp mặt nạ cáo, khẽ gõ đốt ngón tay lên cạnh chiếc thùng gỗ đã nứt nắp, để lộ hàng chục lọ thủy tinh xếp kín bên trong:"
         },
         {
           "type": "paragraph",
-          "text": "— Ôi, thất lễ quá. Ngài đã đóng thuế đầy đủ mà bên tôi lại vô duyên thế này thì đúng là đáng kiểm điểm thật. Chỉ có điều..."
+          "text": "— Đóng thuế đầy đủ mà lại khai báo đống mẫu sinh học này là \"dược liệu chữa cảm cúm\" à? Lát nữa sở thuế sờ gáy thì tôi e người đầu tiên phải giải trình chuyện buôn lậu đặc biệt không phải bọn tôi đâu, ngài thương nhân lương thiện ạ."
         },
         {
           "type": "paragraph",
-          "text": "Ren khẽ gõ đốt ngón tay lên cạnh chiếc thùng gỗ đã nứt nắp, để lộ hàng chục lọ thủy tinh xếp kín bên trong, giọng đầy vẻ thương cảm:"
+          "text": "Takeda đỏ bừng mặt vì hoảng lẫn tức, gân cổ cãi phắt lại ngay:"
         },
         {
           "type": "paragraph",
-          "text": "— ...nếu lát nữa sở thuế biết ngài khai báo đống mẫu sinh học này là \"dược liệu chữa cảm cúm\", tôi e rằng người đầu tiên phải giải trình chuyện trốn thuế đặc biệt không phải bọn tôi đâu, ngài thương nhân lương thiện ạ."
+          "text": "— Ta chỉ ký hợp đồng nhận chở kiện hàng đóng kín cho khách! Có giấy vận chuyển hợp pháp đóng dấu bến tàu đàng hoàng, ta tuyệt đối không hề biết bên trong thùng chứa thứ quái quỷ gì! Các ngươi dựa vào đâu mà vu khống ta buôn lậu?!"
         },
         {
           "type": "paragraph",
-          "text": "Takeda há miệng định cãi tiếp, rồi nhìn thấy ánh mắt lạnh lẽo sau hai khe mặt nạ cáo, cổ họng bỗng nghẹn ứ lại không nặn nổi nửa chữ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Thạch lên tiếng:"
+          "text": "Thạch lập tức cắt ngang bằng giọng lạnh tanh:"
         },
         {
           "type": "paragraph",
@@ -2170,35 +2186,119 @@
         },
         {
           "type": "paragraph",
-          "text": "Nha nhìn hắn."
+          "text": "Nha nhìn hắn hai giây, rồi khẽ hất cằm ra hiệu cho Ren."
         },
         {
           "type": "paragraph",
-          "text": "— Ai?"
+          "text": "— Không khai ở đây thì không cần để nguyên tay làm gì. Lấy khẩu cung nóng trước khi bàn giao cho Ibiki."
         },
         {
           "type": "paragraph",
-          "text": "Takeda không trả lời."
+          "text": "— Rõ — Ren đứng bật dậy khỏi thùng gỗ."
         },
         {
           "type": "paragraph",
-          "text": "Nhưng hắn bắt đầu khóc."
+          "text": "Takeda chưa kịp lùi lại thì bàn tay đeo găng của Ren đã túm chặt lấy gáy hắn, ấn sấp mặt gã xuống nắp thùng gỗ nứt vỡ, kéo thẳng hai cánh tay bị trói ra đặt lên mép gỗ."
         },
         {
           "type": "paragraph",
-          "text": "Ren thôi cười."
+          "text": "— Này! Các ngươi định làm gì?! Ta là công dân Hỏa Quốc—"
         },
         {
           "type": "paragraph",
-          "text": "Nha cho người kết thúc việc lấy lời khai tại hiện trường."
+          "text": "*Xoẹt. Xoẹt.*"
         },
         {
           "type": "paragraph",
-          "text": "Họ không có đủ thông tin, cũng không có chuyên môn cần thiết để xác định Takeda đang nói dối, bị đe dọa hay thực sự tin rằng một thế lực nào đó sắp giết mình."
+          "text": "Lưỡi tantō của Ren vung xuống hai đường ngắn ngủi và tàn nhẫn. Gân gấp ở cả hai cổ tay Takeda bị cắt đứt phăng tới tận xương. Máu tươi trào ướt mặt thùng gỗ, mười ngón tay gã thương nhân co giật rồi duỗi thẳng vô lực, vĩnh viễn mất khả năng cầm bút, kết ấn hay giấu vũ khí tự sát."
         },
         {
           "type": "paragraph",
-          "text": "Những việc ấy thuộc về Ibiki và Inoichi."
+          "text": "Takeda há mồm gào lên rít chửi trong cơn đau xé thịt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lũ khốn kiếp... Ám Bộ chúng mày không khá hơn đám buôn xác kia đâu... đồ chó—"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng chửi vừa bật ra nửa chừng thì bàn tay trái của Ren đã bóp chặt hai bên má hắn, ép thẳng hàm dưới trật nhẹ ra sau để kiểm tra kỹ hai hàng răng hàm xem có giấu độc dược hay không, trước khi nhét miếng vải khóa chakra chặn ngang miệng hắn lại cho bớt ồn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng gào to thế, ngài thương nhân — giọng Ren lạnh buốt sau lớp mặt nạ cáo. — Mấy thằng lính canh ngoài cửa lúc nãy cũng thích gào, giờ tan sạch thành nước hết rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch bước lại gần, vẻ mặt sau lớp mặt nạ điềm tĩnh và lạnh lùng như một bác sĩ đang mổ xẻ mẫu vật thí nghiệm. Anh mở hộp kim y cụ, rút bốn cây kim bạc chuyên dụng cho thẩm vấn thần kinh, dứt khoát đâm thẳng vào các hạch thần kinh dọc hai bên cổ, dưới xương đòn và ngay phía trên vết gân cổ tay vừa đứt của Takeda."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ — Thạch nói ngắn gọn, không chút gợn sóng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ khẽ kết một ấn đơn, truyền thẳng luồng ảo thuật xung kích vào thính giác và hệ thần kinh trung ương của gã thương nhân. Thạch xoay nhẹ hai cây kim bạc ở hạch cổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả thân người Takeda giật nảy lên bần bật như bị sét đánh xuyên dọc tủy sống. Mạch máu trên trán gã phồng rộp xanh tím, mồ hôi lạnh túa ra như tắm, tiếng rên nghẹn ứ bị chặn sau miếng vải nghe đặc quánh nỗi kinh hoàng tột độ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren túm tóc kéo ngửa đầu gã lên, rút phăng miếng vải khỏi miệng Takeda và dí sát mũi tantō trước hốc mắt gã:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mở miệng ra. Không nói rõ đống lọ thủy tinh kia chứa thứ gì và lấy từ đâu ra, tao để Thạch chọc thẳng kim vào tủy sống cho mày nằm liệt giường cả đời rồi ném nốt sang phòng Ibiki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa cơn đau thần kinh xé nát từng tế bào, Takeda không còn giữ nổi nửa mảnh lý trí để nói dối, nấc lên từng hơi đứt quãng qua kẽ răng đầy máu dãi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Máu... máu tinh chiết... tủy sống với mô tuyến chakra của ninja! Tất cả... tất cả đều là mẫu sinh học lấy từ xác ninja chết trận hoặc mất tích của các làng... chủ yếu là mã hồ sơ thời Đại chiến lần ba và các đội tuần tra biên giới gần đây của Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha lập tức bước lên nửa bước, giọng ép sát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người mua yêu cầu những loại mẫu nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phải còn nguyên vẹn cấu trúc chakra... không bị phân hủy! — Takeda gào khản đặc trong cơn co giật khi Thạch nhấn sâu đầu kim thêm nửa phân. — Người phụ nữ mặc áo choàng tối màu gặp tôi ở quán trọ ra giá bằng vàng ròng... ả yêu cầu tìm mẫu mô của những ninja từng biến đổi cơ thể trong chiến tranh, có sức bền bất thường hoặc mang dấu hiệu huyết kế! Tôi chỉ biết vận chuyển theo lịch hẹn ra trạm rìa biên giới... nếu để lộ một lọ, bọn chúng thề sẽ hòa tan xác cả vợ con tôi bằng dịch ăn mòn! Tôi thề tôi không biết tên thật của kẻ đứng sau!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch kiểm tra đồng tử giãn to và nhịp tim loạn nhịp của Takeda, rồi bình tĩnh rút kim bạc ra khỏi các hạch thần kinh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhịp tim vượt ngưỡng. Nếu ép tiếp hắn sẽ sốc tim trước khi đến tay Ban Thẩm vấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ rồi — Nha gật đầu dứt khoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch nắn lại khớp hàm cho Takeda, rắc bột cầm máu và quấn băng ép chặt hai cổ tay đã bị phế gân hoàn toàn của gã thương nhân, giữ cho hắn vừa đủ tỉnh táo và sống sót để giao cho Ibiki khai thác tiếp toàn bộ mạng lưới vận chuyển."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tra thanh tantō vào vỏ ngang hông, liếc xuống kẻ vừa bị bẻ gãy hoàn toàn ý chí đang rũ rượi dưới chân thùng gỗ, giọng trở lại vẻ khô khốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy chưa. Nói thẳng từ đầu có phải tiết kiệm được bao nhiêu tiền băng gạc y tế không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ đã moi được đầu mối sinh học nóng hổi ngay tại hiện trường. Phần việc phân tích mã số hồ sơ và truy sâu mạng lưới đứng sau thuộc về Ibiki và Inoichi."
         }
       ]
     },
@@ -2333,55 +2433,47 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren không nhúc nhích, chỉ nghiêng mặt nạ cáo nhìn gã chỉ huy đội kỹ thuật rồi bật ra giọng lễ phép giả tạo đến mức khó chịu:"
+          "text": "Ren khoanh tay đứng nguyên tại chỗ, nhếch mép sau lớp mặt nạ cáo:"
         },
         {
           "type": "paragraph",
-          "text": "— Xin lỗi, ban nãy đội tôi dọn ba tên ninja ở cửa kho hơi ồn nên chắc tai tôi hơi ù. Ý anh là đội vừa đổ mồ hôi giành lại đống thùng hàng này cho anh làm công việc khuân vác rồi... biến đi à?"
+          "text": "— Xin lỗi, ban nãy dọn sạch đám lính canh ở nhà kho hơi ồn nên chắc tai tôi hơi ù. Ý anh là đội vừa đổ mồ hôi giành lại đống thùng hàng này cho tổ kỹ thuật vào khuân vác rồi... biến đi à? Lần sau các anh tự vác dao ra tiền tuyến mà nhặt hàng nhé."
         },
         {
           "type": "paragraph",
-          "text": "Bàn tay Kiêu đang đặt trên nắp hòm bảo quản bỗng khựng lại."
+          "text": "Kiêu thậm chí chẳng thèm liếc mắt khỏi nắp hòm bảo quản, đẩy thẳng một tập biên bản niêm phong bằng giấy da sang trước ngực Ren, giọng lạnh băng như thép:"
         },
         {
           "type": "paragraph",
-          "text": "Ren vẫn khoanh tay đứng nguyên tại chỗ, giọng đều đều tỉnh bơ:"
+          "text": "— Được thôi. Ký tên vào bản cam kết trách nhiệm phơi nhiễm sinh học ba liên, tự lập sơ đồ phân rã chakra của bốn vũng dịch hủy xác ngoài cửa kho rồi tự gánh toàn bộ rủi ro pháp lý nếu mẫu vật hỏng trước khi về tới Cục Tình báo. Ký xong thì mời đội phó Hồ ở lại mà khuân hết đống này, tôi đi báo cáo Hokage luôn cho nhàn."
         },
         {
           "type": "paragraph",
-          "text": "— Nếu thế thì lần sau bên tổ kỹ thuật cứ tự vác dao ra tiền tuyến mà nhặt hàng nhé, đỡ phải phiền lũ không có chuyên môn y liệu như bọn tôi ra dọn đường hộ. Dù sao nhìn khí chất uy nghiêm của anh thế này, chắc mấy tên địch thấy mặt nạ chim cú cũng tự động ngất hết cả rồi."
+          "text": "Ren hạ tay xuống khỏi ngực, chưa kịp tìm câu cãi lại thì đã quay sang Thạch hòng kéo đồng minh:"
         },
         {
           "type": "paragraph",
-          "text": "Sau lớp mặt nạ chim cú, Kiêu đứng cứng đờ mất hai giây, không thốt nổi một lời phản bác nào."
+          "text": "— Này bác sĩ, đừng để tổ kỹ thuật lên mặt thế chứ. Ban nãy lúc mới thấy cái lọ thủy tinh mày cũng ngẩn mặt ra mất nửa phút mới rặn nổi hai chữ \"có thể\" còn gì."
         },
         {
           "type": "paragraph",
-          "text": "Thạch đứng cạnh khẽ ho khan một tiếng, cố giữ giọng bác sĩ điềm tĩnh để giảng hòa:"
+          "text": "Thạch vừa đóng nắp hộp y cụ cái *cạch*, chẳng hề nể nang mà vặn ngược lại ngay bằng giọng khô khốc:"
         },
         {
           "type": "paragraph",
-          "text": "— Thôi đừng chấp tổ kỹ thuật nữa, đội phó. Người làm chuyên môn như bọn tôi quen giữ kỷ luật bảo mật nghề nghiệp rồi, nói nhiều chỉ tốn nước bọt."
+          "text": "— Tôi nói \"có thể\" vì tôi là y nhẫn thực địa biết giữ đúng giới hạn chuyên môn, không phát ngôn bừa bãi khi chưa có máy xét nghiệm. Ít ra tôi cũng không phải cái thằng dẫn Phong độn ẩu đến mức làm rạn cả lưỡi tantō quân nhu rồi đứng giữa khói axit hít lấy hít để cho lá phổi phải lại lên cơn thở dốc như ống bễ đâu, đội phó ạ."
         },
         {
           "type": "paragraph",
-          "text": "Ren quay phắt sang nhìn Thạch từ đầu đến chân, gật gù đầy thương cảm:"
+          "text": "Ren mở miệng định đáp trả, rồi nhận ra cả hai thằng nói đều đúng mẹ nó hết từng chữ một. Hắn nghẹn họng mất hai giây, lẩm bẩm chửi thề một tiếng trong cổ họng rồi lẳng lặng cúi xuống thu dọn nốt túi đồ nghề, xoay lưng bước thẳng ra cửa kho."
         },
         {
           "type": "paragraph",
-          "text": "— Ừ, giữ bí mật kỹ quá nên ban nãy lúc thấy cái lọ thủy tinh mày cũng ngẩn mặt ra mất nửa phút mới rặn nổi hai chữ \"có thể\". Chuyên môn sâu rộng thật đấy, bác sĩ ạ."
+          "text": "Kiêu chẳng buồn nhìn theo bóng lưng đội phó đội Nha, chỉ phất tay ra hiệu cho thuộc cấp tiến hành đóng thùng bảo quản."
         },
         {
           "type": "paragraph",
-          "text": "Thạch nghẹn họng, ngậm chặt miệng rồi lẳng lặng cúi xuống thu dọn túi y cụ, chẳng dám vặn lại thêm câu nào."
-        },
-        {
-          "type": "paragraph",
-          "text": "Kiêu hít sâu một hơi nén cục tức rồi quay lưng ra hiệu cho thuộc cấp làm việc."
-        },
-        {
-          "type": "paragraph",
-          "text": "Những dấu vết chakra được kiểm tra. Vật chứng được tiếp nhận. Thi thể của ninja tử trận được chuyển giao dưới sự giám sát của nhân sự chuyên trách."
+          "text": "Những dấu vết chakra và các vũng ăn mòn sinh học tại chỗ hủy xác được kiểm tra triệt để. Vật chứng được tiếp nhận. Tên phụ khuân vác bị đánh ngất cùng Takeda — hai cổ tay đã bị phế gân quấn băng trắng xóa — được chuyển giao dưới sự giám sát của nhân sự chuyên trách."
         },
         {
           "type": "paragraph",
@@ -2552,7 +2644,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nhân sự tình báo được giải cứu. Ba đối tượng bị bắt sống, một người tử trận, một người thoát khỏi hiện trường."
+          "text": "— Nhân sự tình báo được giải cứu. Bốn lính canh vũ trang bị tiêu diệt và hủy xác tại chỗ bằng bột ăn mòn sinh học; Takeda cùng một phụ khuân vác bị bắt sống bàn giao Cục Tình báo, một tên thoát khỏi hiện trường."
         },
         {
           "type": "paragraph",
@@ -2584,7 +2676,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đối phương có ba người trực tiếp tham chiến — Ren báo cáo. — Hai người đầu tiên tôi tiếp xúc có trình độ khoảng chūnin. Người còn lại có phản ứng tốt hơn, nhưng chưa đủ thông tin để đánh giá toàn bộ năng lực."
+          "text": "— Đối phương có bốn người trực tiếp tham chiến và đều đã bị tiêu diệt — Ren báo cáo. — Hai tên đầu tiên ở vòng ngoài trình độ khoảng chūnin. Hai tên chặn trong kho phản ứng kém hơn một chút, đã xử lý gọn trong cự ly hẹp. Tên thứ năm ở cạnh Takeda đã dùng Thuấn Thân bỏ chạy trước khi giao chiến."
         },
         {
           "type": "paragraph",
@@ -2688,7 +2780,11 @@
         },
         {
           "type": "paragraph",
-          "text": "- **Đối tượng bắt sống:** 03"
+          "text": "- **Địch tiêu diệt & hủy xác:** 04"
+        },
+        {
+          "type": "paragraph",
+          "text": "- **Đối tượng bắt sống:** 02 (Takeda Osamu, 01 phụ khuân vác)"
         },
         {
           "type": "paragraph",
@@ -3126,7 +3222,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren khựng tay lại:"
+          "text": "Ren dừng hẳn tay đũa:"
         },
         {
           "type": "paragraph",
