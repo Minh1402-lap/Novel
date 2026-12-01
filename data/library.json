@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–35",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–36",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 35,
-      "nextChapter": 36,
-      "verifiedFullTextRange": "1–35",
+      "latestVerifiedChapter": 36,
+      "nextChapter": 37,
+      "verifiedFullTextRange": "1–36",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 35).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 36).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -78,7 +78,8 @@
             "ch-032",
             "ch-033",
             "ch-034",
-            "ch-035"
+            "ch-035",
+            "ch-036"
           ]
         }
       ],
@@ -432,6 +433,16 @@
           "sectionCount": 4,
           "wordCount": 8406,
           "dataPath": "data/chapters/ch-035.json"
+        },
+        {
+          "id": "ch-036",
+          "number": 36,
+          "title": "Lưới thép trong thung lũng sương",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6802,
+          "dataPath": "data/chapters/ch-036.json"
         }
       ]
     }
