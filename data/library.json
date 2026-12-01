@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 33). Chương 1–32 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 34). Chương 1–33 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–32",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–33",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 32,
-      "nextChapter": 33,
-      "verifiedFullTextRange": "1–32",
+      "latestVerifiedChapter": 33,
+      "nextChapter": 34,
+      "verifiedFullTextRange": "1–33",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 32).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 33).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -75,7 +75,8 @@
             "ch-029",
             "ch-030",
             "ch-031",
-            "ch-032"
+            "ch-032",
+            "ch-033"
           ]
         }
       ],
@@ -399,6 +400,16 @@
           "sectionCount": 5,
           "wordCount": 8915,
           "dataPath": "data/chapters/ch-032.json"
+        },
+        {
+          "id": "ch-033",
+          "number": 33,
+          "title": "Con dấu ở tháp đông bắc",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 8109,
+          "dataPath": "data/chapters/ch-033.json"
         }
       ]
     }
