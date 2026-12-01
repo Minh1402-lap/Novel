@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–36",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–37",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 36,
-      "nextChapter": 37,
-      "verifiedFullTextRange": "1–36",
+      "latestVerifiedChapter": 37,
+      "nextChapter": 38,
+      "verifiedFullTextRange": "1–37",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -80,6 +80,15 @@
             "ch-034",
             "ch-035",
             "ch-036"
+          ]
+        },
+        {
+          "id": "arc-04",
+          "order": 4,
+          "title": "Phần IV — Gió nổi sau năm gương mặt đá",
+          "note": "Giai đoạn timeskip theo chặng & các chiến dịch liên phân đội Ám Bộ (từ Chương 37).",
+          "chapterIds": [
+            "ch-037"
           ]
         }
       ],
@@ -443,6 +452,16 @@
           "sectionCount": 4,
           "wordCount": 6802,
           "dataPath": "data/chapters/ch-036.json"
+        },
+        {
+          "id": "ch-037",
+          "number": 37,
+          "title": "Năm gương mặt đá và hai mươi chiếc mặt nạ",
+          "arcId": "arc-04",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6596,
+          "dataPath": "data/chapters/ch-037.json"
         }
       ]
     }
