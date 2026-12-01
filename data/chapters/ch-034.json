@@ -1,0 +1,555 @@
+{
+  "id": "ch-034",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 34,
+  "title": "Dưới nền phòng cách ly",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6348,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-01"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Vệt giày trong ống gió số bốn",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch34-isolation-barrier.webp",
+          "alt": "Kết giới phong ấn nội bộ Konoha bảo vệ khu cách ly tối mật",
+          "caption": "Lớp kết giới phòng cách ly dưới tầng hầm bắc Bệnh viện Konoha — nơi một mẩu bùa đo nhịp đã âm thầm lắng nghe chu kỳ dao động suốt nhiều đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám rưỡi sáng ngày thứ hai của lệnh nghỉ dưỡng, tầng hầm phía bắc Bệnh viện Konoha lạnh hơn mặt đất phía trên gần một mùa. Ánh đèn ống trắng gắn dọc trần đá xám hắt thứ sáng nhợt xuống nền đá ẩm, nồng mùi thuốc sát trùng pha với hơi vữa mới trộn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurose Ren đứng cạnh cửa sắt gia cố của phòng cách ly số ba trong đầy đủ trang bị công vụ: áo choàng trắng ngà có mũ phủ kín vai, mặt nạ sứ trắng tiêu chuẩn che trọn gương mặt, giáp ngực xám bạc và bộ đai treo mềm bên hông trái giữ gọn thanh kiếm dài gần chín tấc dưới vạt áo không hề cộm lưng. Sau thắt lưng bên phải là thanh tantō hai tấc. Trước mặt nhân sự Đội Kết giới và các y nhẫn tầng hầm, hắn chỉ là đội trưởng Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách hắn ba bước, chuyên gia kết giới Arai ngồi xổm bên mép tường đá phía đông hành lang, một tay cầm tập bản vẽ, tay kia đẩy gọng kính nhìn hai chūnin dưới quyền đang xếp gạch phong ấn trước miệng đường ống bảo trì số bốn — một ô cửa sắt vuông rộng chừng bảy tấc nằm sát chân tường, bị khuất sau dãy tủ đựng bình khí dự phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tối qua tôi đã thay toàn bộ chuỗi mã khóa bảy tầng cho cả khu cách ly bắc rồi, — Arai không ngẩng đầu, giọng khô và tỉnh bơ. — Còn cái đường ống số bốn này thì trưa nay đổ vữa trộn bột chặn chakra bịt kín luôn. Cậu đứng đó nhìn chăm chăm vào vách đá thì cũng chẳng thấy thêm được cái bẫy nào đâu, đội trưởng Hồ. Đọc kết cấu đường ống với mạch kết giới không giống cầm kiếm chém người ngoài rừng đâu nhé."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghiêng nhẹ đầu sau lớp mặt nạ sứ trắng, đáp tỉnh rụi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuyên gia Arai tự tin sớm thế. Tối qua lúc bản vẽ vừa trải ra bàn, chẳng phải chính ngài khẳng định sáng sớm đã kiểm sạch bùa cảm ứng quanh mọi cửa thông gió tầng hầm bắc rồi sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Động tác vuốt mép bản vẽ của Arai khựng lại nửa giây. Ông ta ngẩng lên lườm sắc lẻm về phía lớp mặt nạ trắng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó là vì cái đường ống khỉ gió này bị gạt khỏi bản vẽ kỹ thuật lưu kho sau đợt tu sửa bệnh viện hồi xâm lược, tôi có ba đầu sáu tay cũng chẳng đi đục tường tìm ống không có trên hồ sơ! Còn cậu giỏi thế thì chui thử vào miệng ống xem có soi ra được con chuột nào không, hay sợ kéo rách chỉ khâu hông nên chỉ đứng khoanh tay nói móc người khác?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bị chọc trúng chỗ yếu ngay trước mặt hai chūnin Đội Kết giới, Ren im bặt một nhịp — hắn chịu thua lão già lắm mồm này thật sự, nhất là khi mấy năm trước chính Arai từng dạy hắn vỡ lòng cách đọc mạch *Tứ Trụ Hộ Giới*."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được rồi, tôi chịu, — Ren nhún vai ngắn gọn, kéo đèn pin nhỏ từ túi đùi rồi bước tới sát ô cửa sắt đã tháo bản lề. — Khoan đổ vữa vội. Cho tôi ba phút xem phía trong miệng ống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn quỳ một gối xuống nền đá — giữ thẳng trục lưng tránh gập hông trái — rọi luồng sáng vàng hẹp xuyên sâu vào lòng ống gạch tối om. Bên trong phủ một lớp bụi xám dày đóng mạng nhện nhiều năm, ẩm lạnh mùi rêu cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng mới quét đèn vào sâu chừng ba bước tay, ánh mắt Ren lập tức dừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên lớp bụi xám sát vách đá bên trái lòng ống, cách miệng cửa gió không đầy hai thước, có hai vệt trầy mờ rất ngắn nhưng mới tinh — vết cạnh dép shinobi bám chakra đạp nghiêng khi xoay người trong ống hẹp. Đáng ngại hơn, mũi vết trượt không hướng ra cửa gió ngoài hành lang, mà chỉ thẳng xuống một khe hở hình chữ nhật khuất sau đoạn gấp khúc cách đó năm bước: một nhánh cống thoát nước cổ chìm thấp hơn cả nền tầng hầm bệnh viện, hoàn toàn không xuất hiện trên tấm bản vẽ thu được đêm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nheo mắt, tiếp tục rà ánh đèn sát gờ đá ngay dưới thanh chắn lưới cửa thông gió. Kẹt sâu trong khe vữa nứt góc dưới bên phải là một mẩu giấy bùa mỏng nhỏ cỡ đầu ngón tay út, mép ngoài đã cháy đen xém góc thành than mịn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đeo găng vải, dùng đầu nhíp thép mảnh gắp lấy mẩu bùa tàn lùi ra khỏi miệng ống, đưa tới trước mặt Arai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sắc mặt vị chuyên gia kết giới lập tức đổi hẳn ngay khi nhìn qua lớp kính. Ông ta giật lấy đầu nhíp, cúi sát soi những nét mực tím nhạt còn sót lại giữa mảnh giấy nhỏ bằng móng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bùa cảm ứng đo nhịp, — giọng Arai trầm xuống, hết sạch vẻ cà khịa lúc nãy. — Loại này không dùng để phá kết giới. Nó dính sát vách tường để ghi lại chu kỳ làm mới dòng chakra của hệ thống kết giới phòng cách ly — mỗi mười hai giờ khi kíp trực đổi người, mạch kết giới tầng hầm sẽ có đúng hai giây giảm áp. Kẻ nào đó đã gài mẩu bùa này từ ít nhất hai ba ngày trước, rồi kích cháy tự hủy sau khi lấy đủ dữ liệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghĩa là tên phụ việc mang hồ sơ giả chuồn đi lúc sáu giờ năm mươi tối qua chỉ là người dẫn đường hoặc nhận hộp ngoài sáng, — Ren hạ giọng sau mặt nạ. — Còn kẻ khảo sát thật sự đã bò qua nhánh cống ngầm sâu hơn bên dưới đường ống số bốn này từ trước cả đêm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa kịp để Arai đáp lời, một tiếng *rẹt* khẽ như tĩnh điện đột ngột phát ra từ ô kính quan sát dày gia cố của phòng cách ly số ba ngay sau lưng họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả Ren lẫn Arai cùng quay phắt lại. Bên trong căn phòng sơn trắng kín mít, hai y nhẫn cấp cao đang vội vàng ấn tay tăng cường chakra lên dãy bùa *Phong Ấn: Tỏa Mạch* dán dọc cổ và vai tù nhân Takeda Goro. Dù đang bị gây mê sâu, thân thể gã đàn ông hai mươi tám tuổi vẫn khẽ giật lên từng cơn ngắn, và ngay dưới lớp băng trắng sau gáy gã, ba nét cong đen sẫm của Chú Ấn thô sơ đang tỏa ra những luồng khí tím mờ bất thường đập nhịp theo đúng chu kỳ dao động đèn kết giới ngoài hành lang!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một y nhẫn ấn nút máy truyền âm gắn tường, giọng căng thẳng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng Arai! Mỗi lần mạch kết giới tầng hầm chạy nhịp đồng bộ mới, dấu ấn trên gáy đối tượng lại kích ứng hút ngược chakra xung quanh mạnh hơn trước gần gấp đôi! Chúng tôi phải báo ngay cho cô Shizune xuống xem lại liều phong ấn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi bổ sung ngay lớp màng cách nhiễu xung quanh phòng số ba! — Arai lập tức quát gọn, vung tay ra hiệu cho hai chūnin ngừng đổ vữa quay sang hỗ trợ ổn định kết giới, đồng thời liếc nhanh sang Ren. — Hồ! Mảnh bùa đo nhịp này và nhánh cống chìm dưới đường ống số bốn vượt khỏi phạm vi Đội Kết giới rồi. Cậu báo ngay cho Ưng và Ibiki đi — trước khi lũ chuột đó kịp mò xuống lần nữa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật dứt khoát, cất gọn mẩu bùa cháy vào ống nghiệm bảo quản rồi quay bước đi thẳng về phía thang bộ dẫn sang khu nối ngầm của Cục Tình báo."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Bức tường trong vỏ não",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười một rưỡi trưa, phòng giao ban mật tầng hầm Cục Tình báo đặc quánh mùi mực in và trà đen nguội. Quanh chiếc bàn gỗ lớn trải đầy ảnh chụp hiện trường và hồ sơ khẩu cung là Morino Ibiki, chỉ huy Ưng (đeo mặt nạ chim ưng, áo choàng trắng ngà viền đen sẫm), Nha (áo choàng xám tro viền chỉ bạc), cùng Ren vẫn giữ nguyên mặt nạ sứ trắng và áo choàng trắng ngà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vừa đặt ống nghiệm đựng mảnh bùa đo nhịp và bản phác họa hướng chạy nhánh cống ngầm sâu dưới đường ống số bốn lên bàn, ánh mắt Ibiki đã tối lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhánh cống đó ăn khớp với thứ Ban Đối chiếu Hậu cần vừa đào ra sáng nay, — Ibiki nói trầm, giọng khàn đặc sau một đêm không ngủ. Ông ta đẩy hai tập biên bản thẩm vấn sang giữa bàn. — Nhưng trước hết, nghe tin xấu từ hai tên bắt sống đêm qua đã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki gõ nhẹ đốt ngón tay dày sẹo lên tập hồ sơ thứ nhất:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên sát thủ bịt mặt bắt sống trên nóc kho bãi gỗ — tên cậu tháo hàm cạy độc — chịu trọn nửa đêm nghiệp vụ ở tầng ba mà không hé nửa chữ. Sáu giờ sáng nay, tôi mời Yamanaka Inoichi đích thân xuống dò ký ức tầng nông. Kết quả: ngay sát ranh giới vỏ não ngắn hạn của gã có cài sẵn một tầng phong ấn tinh thần tự hủy cực tinh vi. Inoichi mới chạm nửa nhịp đã phải rút tay ra ngay — cố đẩy sâu thêm một tấc là vỡ mạch máu não chết tại chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả căn phòng im lặng hai giây. Ai ngồi ở đây cũng hiểu trình độ cài bẫy tự hủy trong vỏ não tù binh tốn kém và tàn nhẫn cỡ nào; thứ đó chỉ tồn tại trong những bộ phận đặc nhiệm kín tuyệt mật, tuyệt đối không phải đám sát thủ đánh thuê ngoài biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn chūnin Suda Shinji? — Ưng cất giọng khô khốc dưới lớp mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thằng đó thì khai sạch trong nửa tiếng vì sợ chết, — Ibiki lật sang tập thứ hai. — Nhưng bản thân nó cũng chỉ là con tốt mù. Hai tháng trước Suda lỡ làm thất lạc một tập chứng từ kho lưu trữ cũ, suýt bị kỷ luật tước cấp bậc. Một kẻ mặc thường phục giọng trầm gặp riêng nó trong hẻm tối, đưa tờ giấy đóng con dấu mực khoáng cũ xóa sạch án kỷ luật, đổi lại bắt nó và Morioka nghe lệnh đổi ca khi nhận ám hiệu. Đêm qua Suda nhận chiếc hộp bọc chì từ một hốc đá khoét sẵn dưới gầm sàn gỗ Tháp canh số bảy — hộp đã được ai đó nhét sẵn vào đó từ chiều trước ca trực, ngay cả mặt người giao hàng nó cũng chưa từng thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từng mắt xích đều cắt đứt sạch sẽ, — Ren trầm giọng sau mặt nạ. — Vậy còn đầu mối từ tên phụ việc mang hồ sơ giả ở bệnh viện?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha bước lên nửa bước, trải một tấm bản đồ hệ thống thoát nước cũ thời Chiến tranh Nhẫn giả lần thứ ba đè lên bản vẽ phác họa của Ren. Hai đường mực đỏ lập tức trùng khít vào nhau một cách lạnh gáy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sakamoto bên Ban Đối chiếu Hậu cần vừa đối chiếu mẫu giấy dùng để làm giả hồ sơ tên phụ việc bệnh viện với sổ xuất nhập giấy cũ trong mười năm qua, — Nha chỉ thẳng vào một ô vuông nhỏ nằm ở rìa khu hành chính cũ phía tây bắc Konoha. — Loại giấy đó chỉ còn tồn kho ở đúng một chỗ: dãy nhà kho lưu trữ giấy loại bỏ hoang phía tây bắc, vốn từng làm trạm phân loại hồ sơ chiến trường thời Chiến tranh lần thứ ba và đã khóa cửa sáu năm nay. Quan trọng nhất: nhánh cống thoát nước cổ cậu vừa phát hiện dưới đường ống số bốn của bệnh viện chạy ngầm ba trăm thước, dẫn thông thẳng lên hố ga sau dãy nhà kho giấy loại này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một đường hầm bí mật nối thẳng từ kho giấy cũ sang dưới nền phòng cách ly bệnh viện, — Ưng đặt hai tay ra sau lưng, giọng trầm nặng. — Không qua cổng kiểm soát, không qua mắt tuần tra đường phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đề nghị điều hai đội phản gián ập thẳng vào dãy nhà kho đó ngay bây giờ, — Ibiki đứng dậy, ánh mắt sắc lạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khoan đã, — Ưng giơ tay chặn lại. — Nếu điều quân rầm rộ ban ngày giữa khu hành chính cũ, kẻ đứng sau trong bộ máy sẽ nhận tin ngay lập tức rồi bỏ xác kho trống như tên phụ việc tối qua. Muốn tóm được chứng cứ sống hoặc kẻ dọn hiện trường, phải đánh kín từ hai đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ huy Phân bộ xoay mặt nạ chim ưng sang phía Ren:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta giao hai người thuộc Bộ phận Phản gián mặc thường phục ém sẵn khóa mặt tiền nhà kho giấy cũ từ xa. Còn Hồ và Vũ — vẫn nằm trong phạm vi nội vi tường làng — chiều nay lần theo đầu cống kỹ thuật phía sau nhà kho kiểm tra xem bên trong còn người hay hồ sơ gốc không. Nếu phát hiện kẻ đang tiêu hủy tài liệu mật thì được quyền ra tay khống chế và thu giữ chứng cứ. Nhưng ta nhắc lại hai điều: tuyệt đối không mở Phong độn cấp A, và trước ba giờ chiều cậu phải có mặt ở Bệnh viện Konoha thay băng đúng hẹn. Đừng để bà trưởng khoa ngoại ký giấy báo cáo lên bàn Tsunade-sama trước khi cậu kịp bước chân vào kho giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ thở hắt sau mặt nạ, gật gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa chỉ huy. Tôi ghé phòng khám sớm hơn hẹn mười lăm phút cho gọn nợ với bà bác sĩ, đúng ba giờ rưỡi chiều sẽ cùng Vũ vào miệng cống sau khu hành chính cũ."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Mùi ẩm mốc dưới gấu quần và lò lửa trong kho giấy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai giờ bốn mươi lăm phút chiều, Kurose Ren đẩy cửa bước vào phòng thay băng số bốn Bệnh viện Konoha trong bộ thường phục jōnin dài tay cổ lọ màu đen kín cổ, hai tay trống không — toàn bộ giáp, mặt nạ cùng thanh kiếm dài và tantō hắn đã gửi Vũ cầm chờ sẵn ngoài trạm giao liên gần cổng phụ phía tây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nữ bác sĩ trưởng khoa ngoại liếc đồng hồ treo tường rồi liếc xéo qua cặp kính gọng sắt nhìn hắn ngồi ngay ngắn xuống ghế đẩu kim loại:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay tự giác tới sớm mười lăm phút cơ đấy? Mặt trời mọc đằng tây hay cậu Kurose lại định giấu chuyện gì rồi chạy đi đâu sớm?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vén nửa vạt áo dài tay bên mạng sườn, giữ vẻ mặt bình thản hết sức:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người ta đi khám đúng hẹn bà cũng nghi, đi trễ bà cũng gõ sổ. Hay bà muốn tôi nằm luôn trên giường bệnh làm cảnh cho khoa ngoại đủ chỉ tiêu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngậm cái miệng lại, — bà bác sĩ hừ mũi, đeo găng bóc lớp băng cũ, đầu ngón tay ấn kiểm tra dọc vết khâu tự tiêu bên hông trái rồi đo mạch cổ tay hắn. Đôi mày bạc khẽ nhíu nhẹ vẻ hơi bất ngờ khi thấy đường chỉ phẳng phiu không hề sưng đỏ hay giãn mép, nhịp tim đều tăm tắp. — Kể ra vết khâu giữ được thế này là giỏi đấy. Chỉ có điều..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà bác sĩ bỗng dừng tay, mũi khẽ nhăn lại, ánh mắt sắc lẻm trượt thẳng xuống gấu quần đen của Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ...gấu quần cậu dính bụi vữa mới trộn với mùi rêu cống ẩm mốc từ đâu thế hả? Đừng bảo với tôi là sáng nay cậu đi dạo công viên giẫm phải vũng bùn nhé?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khựng cứng nửa giây, câu chống chế nghẹn lại giữa chừng. Lúc rời trạm giao liên vào phòng khám, hắn chỉ tháo giáp, áo choàng và vũ khí chứ vẫn mặc nguyên chiếc quần vải đen tác chiến từ sáng nên vệt bụi vữa với mùi rêu từ miệng đường ống số bốn bám thẳng vào gấu quần — mũi bà bác sĩ này tinh ngang mũi chó săn nhà Inuzuka mất rồi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chậc... ống thoát nước ngoài sân khu nhà trọ tôi sáng nay bị nghẹt, tôi cúi xuống khơi một chút thôi, — Ren cười gượng, giơ tay nhận thua sớm cho lành. — Bà cứ đóng dấu ngày thứ hai vào sổ đi, tối nay tôi hứa về nhà nằm thẳng cẳng đúng giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khơi cống mà dính cả bột đá vữa trắng của bệnh viện à? — Nữ bác sĩ trưởng khoa liếc hắn một cái lạnh sắc như dao mổ, nhưng cuối cùng cũng chỉ đặt bút ký roẹt xác nhận ngày hai ổn định lên tờ theo dõi rồi quăng sang gói băng dự phòng. — Liệu hồn đấy, cậu Kurose. Chỉ cần ngày mai tôi thấy vết khâu hơi tấy đỏ nửa ly là tôi gửi thẳng sổ phạt sang bàn cô Shizune không cần báo trước đâu. Biến khỏi mắt tôi đi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cúi đầu cảm ơn thật nhanh rồi chuồn thẳng khỏi hành lang tầng hai, thầm nhủ đối phó với đám sát thủ bịt mặt có khi còn dễ thở hơn nói dối trước mặt bà trưởng khoa này."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba giờ rưỡi chiều, mây thu xám đục kéo thấp ngang mái ngói khu hành chính cũ phía tây bắc Konoha. Dãy nhà kho lưu trữ giấy loại bỏ hoang nằm khuất sau một tường rào gạch mục bám đầy dây leo, cửa chính khóa xích sắt rỉ sét im lìm. Phía ngoài con phố cách một trăm bước, hai nhân sự phản gián thường phục đã ẩn vị trí khóa kín mặt tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong con hẻm cụt ẩm rêu ngay sát hông sau nhà kho, hai bóng Ám Bộ — Ren trong áo choàng trắng ngà và Vũ trong áo choàng đen tuyền, cả hai đều đeo mặt nạ sứ trắng tiêu chuẩn — lặng lẽ nhấc nắp hố ga sắt nặng trịch nằm khuất dưới bụi cỏ khô. Mùi ẩm mốc nồng nặc phả lên từ lòng cống đá chật hẹp chỉ vừa một người khom lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có bùa nổ quanh miệng cống, — Vũ hạ giọng sau khi khép nửa ấn cảm nhận, ánh mắt sau hốc mặt nạ chợt đanh lại. — Nhưng bên trong tầng trệt nhà kho ngay trên đầu chúng ta có ba nguồn chakra! Hai tên đứng sát góc tường phía đông, chakra nén rất thấp... còn một kẻ ở trên cao — sát xà gỗ áp mái — lượng chakra đặc và lạnh hơn hẳn đám đêm qua. Và có mùi khói giấy cháy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng đang đốt hồ sơ gốc, — Ren lạnh giọng, trượt người xuống bậc thang sắt vào lòng đường cống hẹp. — Đợi đội phản gián vòng vào cửa chính thì giấy hóa tro sạch. Tôi mở đường trước, cô bọc sườn cắt đường rút và canh tên trên xà nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người di chuyển không một tiếng động dọc đoạn ống đá hẹp dài hai mươi bước dẫn lên cửa sập gỗ mục thông thẳng vào gầm sàn nhà kho. Qua kẽ gỗ nứt, ánh lửa cam chập chờn hắt ra kèm mùi dầu đốt khét lẹt và tiếng giấy dầu cháy nổ lách tách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc Ren đưa hai ngón tay chạm nhẹ vào chốt cửa sập, nhịp chakra trên xà nhà đột ngột bùng lên sắc lạnh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cẩn thận! Nó phát hiện rồi! — Vũ cảnh báo ngắn gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "*RẦM!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một chùm tám thanh phi tiêu sắt đen phóng thẳng từ trên cao xuyên toạc tấm ván cửa sập lao xuống lòng cống hẹp, kèm theo hai ống trúc nhỏ vỡ tan tành phun ra làn khói mờ không màu mang mùi hăng nhạt — khí độc gây tê cơ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đường ống hẹp chưa đầy một thước vuông không đủ góc rút kiếm dài. Ren nín sâu một hơi bụng dưới khóa chặt đường thở, tay phải hạ gọn xuống thắt lưng sau bên phải rút ngang thanh tantō!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*KENG! KENG! KENG!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi lưỡi ngắn bọc lớp chakra Phong sắc gọn quay tròn trong phạm vi nửa cánh tay, gạt văng toàn bộ loạt phi tiêu cắm phập vào vách đá xung quanh. Cùng một nhịp đà, Ren đạp mạnh mũi giày lên thành cống bật vọt thẳng qua lỗ ván vỡ lên mặt sàn nhà kho!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay sát mép hố sập, một tên mặc đồ xám đen trơn không băng trán, bịt kín mặt bằng khăn vải tro đã lao sẵn tới với mũi đoản kiếm đâm thẳng vào mạng sườn trái hắn. Cự ly chỉ còn hơn hai gang tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghiêng hông trái né nửa tấc, sống lưỡi tantō tay phải ép lệch lưỡi đoản kiếm địch trượt sát vai áo choàng, đồng thời tay trái đánh thẳng một quyền đã bọc lớp đá mỏng của *Nham Giáp Thủ* vào giữa xương đòn phải đối thủ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*RẮC!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng xương gãy khô khốc vang lên. Tên dọn dẹp hộc máu văng ngược ba bước đập mạnh lưng vào kệ gỗ mục, bất tỉnh ngay tại chỗ. Vũ lập tức phóng từ lỗ sập lên theo, không dừng nửa giây mà ném liền ba thanh kunai cắt ngang tầm tay tên thứ hai đang đứng cạnh chiếc lò đốt sắt rực lửa góc kho, đồng thời khép ấn tung một đòn *ảo thuật ngắn* làm gã khựng bước loạng choạng trước kệ hồ sơ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngay trên đỉnh đầu Ren, không khí chợt rít lên tiếng điện chạy *xẹt xẹt* chói tai!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ xà gỗ áp mái cao bốn thước, kẻ thứ ba — tên chỉ huy đội dọn dẹp mặc bộ áo xám đen khít người, khăn vải che kín nửa mặt chỉ để lộ đôi mắt xám lạnh vô hồn — lao thẳng xuống như chim ưng săn mồi! Trong tay gã là một cây đoản thương cán sắt dài hơn một thước, đầu mũi thép bọc lớp chakra Lôi xanh nhạt rung lên bần bật!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trình độ nén chakra và tốc độ đổ đòn này vượt xa hoàn toàn mấy tên sát thủ bãi gỗ tối qua — ít nhất đã chạm ngưỡng jōnin thực chiến dày dạn. Không thể lấy thanh tantō đỡ trực diện cú bổ từ trên cao của cây đoản thương bọc Lôi độn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đạp mạnh *Phong Ảnh Bộ* bật lùi ba bước sang khoảng sàn trống đầy mảnh bàn gỗ vỡ ngay giữa nhà kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "*RẦM!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi đoản thương bọc điện tích xanh cắm phập đúng chỗ gạch nền hắn vừa đứng, xẻ nứt cả viên đá lát bắn tia lửa tung tóe! Không chờ đối thủ rút thương quay mũi, lợi dụng trọn vẹn khoảng trống vừa mở, tay phải Ren tra ngược thanh tantō vào vỏ thắt lưng sau — *cạch* — tay trái gạt nhẹ vạt áo choàng trắng ngà giữ miệng vỏ treo mềm bên hông trái, và tay phải rút trọn thanh kiếm dài vung chém vọt lên đón cú quét ngang tiếp nối của tên chỉ huy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*KENG — XOẸT!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia lửa điện xanh trắng nổ tóe tung giữa không gian mù khói giấy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi đoản thương bọc Lôi độn va thẳng vào sống kiếm dài của Ren với sức nặng khiến cả cổ tay hắn tê rần, nhưng lớp chakra Phong mỏng sắc bén dọc thân kiếm dài lập tức phát huy đúng bản chất khắc chế ngũ hành: luồng gió bén như dao cạo xé toạc lớp điện tích xanh bao quanh đầu mũi thương!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt xám lạnh của tên chỉ huy khẽ nheo lại khi cảm nhận lớp Lôi độn của mình bị áp chế rõ rệt. Không lùi, gã xoay cổ tay cực nhanh kéo cán thương quét vòng ngược vào mạng sườn trái của Ren — góc đánh cực hiểm nhắm đúng bên hông vừa khâu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren trượt ngang hai bước ra ngoài vòng quét rồi tận dụng trọn vẹn tầm với của thanh kiếm dài phản chém chéo ngược vào khuỷu tay cầm thương của địch! Tên chỉ huy buộc phải thu cán thương về gạt đỡ — *KENG! KENG!* — hai chuỗi va chạm tốc độ cao liên tiếp vang dội khắp căn kho rộng, mạt gỗ và giấy cháy bay mù mịt quanh hai bóng người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Góc phòng bên phải, Vũ đã áp sát hạ gục tên đốt hồ sơ thứ hai bằng một cú chém sống tay vào gáy sau khi làm lệch tầm nhìn gã bằng ảo thuật ngắn — nhưng vừa lúc cô cúi xuống định khóa tay tên bị Ren đánh gãy xương đòn gần cửa sập, gã kia đã kịp tỉnh lại trong cơn đau và cắn vỡ viên độc trong miệng tắt thở ngay tại chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên gần cửa sập tự sát rồi! Tên bên lò đốt tôi giữ sống được! — Vũ quát nhanh, rút kunai lao tới bọc sườn yểm trợ Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thấy thế trận hai đánh một sắp khép kín, tên chỉ huy không hề nao núng. Trong pha ép thương khóa kiếm giữa góc kho — nơi những viên gạch nền mục vỡ để lộ mảng đất nện bên dưới — Ren lập tức ấn mạnh gót giày xuống nền đất, tay trái rời chuôi kiếm khép bán ấn kích hoạt *Thổ Độn: Khởi Nham* đẩy gờ đất cứng đội lên ngay dưới mũi chân đối thủ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng kẻ này phản xạ ở một đẳng cấp hoàn toàn khác đám lính thường: vừa nghe tiếng đất rung dưới đế giày, gã lập tức dồn mạnh một dòng Lôi độn xuống gót chân giẫm nát gờ đất trước khi nó kịp đội cao quá nửa tấc! Mảnh đất vỡ văng rào rào dưới tia điện xanh lè!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lợi dụng đúng nửa nhịp Ren thu thế trước cú giẫm phá đất đó, tên chỉ huy không ham đánh tiếp — gã bật ngược người nhảy vọt lên khung xà gỗ phía trên, đồng thời tay trái ném thẳng một ống dầu cháy trắng xuống chiếc lò đốt sắt nơi chồng hồ sơ giấy dầu đang cháy dở!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*BÙM!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngọn lửa trắng bùng vọt cao gần chạm mái, nuốt chửng miệng lò sắt và liếm nhanh sang chồng tập hồ sơ đóng dấu mực khoáng còn xếp sát bên cạnh! Cùng tích tắc, tên chỉ huy đạp xà gỗ lao thẳng tới ô cửa sổ áp mái vỡ kính định cắt đuôi tẩu thoát!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ có đúng một giây để chọn: lao lên mái rượt giết một tên jōnin đang chạy trốn khi hông trái mới khâu và không được mở Phong độn cấp A, hay cứu bằng được tập hồ sơ gốc trước khi dầu cháy trắng biến toàn bộ thành tro bụi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurose Ren không mất quá nửa nhịp để chọn phương án thực dụng nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn xoay cổ tay phải cắm phập mũi kiếm dài vào mép lò sắt làm đòn bẩy, hất tung chồng hồ sơ đang bắt lửa văng mạnh sang khoảng sàn trống phía Vũ để cô lập tức vung vạt áo choàng đen phủ dập ngọn lửa — còn bàn tay trái Ren rảnh rỗi lập tức giơ thẳng lên ô cửa áp mái, dồn gọn một luồng gió nén thành mũi kim không tiếng động!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Châm Phong!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia gió mảnh vô hình xé không khí xuyên ngọt qua khoảng cách tám thước đúng khoảnh khắc hai tay tên chỉ huy vừa bám khung cửa sổ đu người lên chưa kịp vọt hẳn ra ngoài!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*PHẬP!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vệt máu đỏ thẫm bắn vọt lên mép gỗ mục. Tên chỉ huy khựng người rít khẽ một hơi qua kẽ răng; từ vết rách lớp áo giáp vai trái của gã, một vật kim loại nhỏ màu đen sẫm văng rơi ngược vào trong sàn kho, nảy lên hai tiếng *keng... keng* giòn tan ngay trước khi gã lộn mình qua khung cửa lao mất vào tầng mái nhà mờ sương phía tây bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không đuổi tiếp lên mái nhà. Hắn bước nhanh sang hỗ trợ Vũ dập tắt nốt mấy mép lửa còn âm ỉ trên tập hồ sơ cháy dở, rồi cúi xuống nhặt vật kim loại vừa rơi giữa nền gạch vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là một mảnh thẻ đồng đen nhỏ cỡ đồng xu, lạnh ngắt và nặng tay, bề mặt không hề khắc chữ hay số hiệu đơn vị nào của Konoha — chỉ có duy nhất một hình khắc chìm tinh xảo hình những đường rễ cây xoắn ngược đan chặt vào nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa chính nhà kho bị phá khóa xích đạp tung từ bên ngoài; hai nhân sự Phản gián lao vào cùng lúc Vũ vừa cắt xong gân hai cổ tay và tháo khớp hàm cạy ra viên nang độc xanh đen từ miệng tên dọn dẹp còn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng lặng giữa mùi khói giấy khét lẹt, siết chặt mảnh đồng đen lạnh buốt trong lòng bàn tay bọc găng vải, mắt nhìn lên khung cửa sổ áp mái đã vắng bóng người."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Bộ rễ dưới nền đá",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tám giờ tối, phòng họp kín tầng hầm Cục Tình báo yên ắng tới mức nghe rõ cả tiếng bóng đèn trắng rung khe khẽ trên trần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên chiếc bàn thép giữa phòng lúc này bày ra ba thứ: tập hồ sơ giấy dầu cháy rụi nửa đầu Ren vừa giật lại khỏi ngọn lửa, biên bản sơ bộ từ vụ nhà kho tây bắc, và mảnh đồng đen nhỏ đặt riêng trên tấm vải trắng. Quanh bàn chỉ có bốn người: Hokage Đệ Ngũ Tsunade, chỉ huy Ưng, Tham mưu Nha và Morino Ibiki — cùng Ren và Vũ đứng sát vách đá trong trang phục Ám Bộ đeo kín mặt nạ sứ trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki lật nhẹ hai tờ giấy dầu dày còn đọc rõ chữ nhất trong đống tài liệu cứu được, giọng trầm đặc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Toàn bộ danh sách tên nhân sự và chữ ký phê duyệt ở nửa đầu tập hồ sơ đã cháy rụi dưới dầu trắng, nhưng hai trang phụ lục phía sau vẫn giữ nguyên mã số BH-09 đề mốc hơn bốn năm trước — trước cả kỳ thi Chūnin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ta đọc gọn từng dòng ghi chép lạnh lẽo trên mặt giấy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nội dung ghi rõ: một nhánh dự án mật không nằm trong ngân sách công khai từng thu gom mẫu mô tế bào biến dị và bản sao dấu ấn thí nghiệm còn sót lại từ những hang ổ bỏ hoang của Orochimaru ngoài biên giới Hỏa Quốc, dưới danh nghĩa nghiên cứu năng lực phản chế phục vụ phòng thủ tối mật. Mốc cuối cùng trên trang phụ lục ghi nhận một lô mẫu mã BH-09 từng bị chuyển về niêm phong tại Kho vật chứng số ba sau khi dự án bị đình chỉ — và đó chính là lô hàng bị rút lậu dưới chữ ký khuyết người phê duyệt của Hayama Tetsu ngay mấy ngày trước cuộc xâm lược."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các mảnh ghép rời rạc kể từ sau tang lễ Đệ Tam cuối cùng cũng khép kín. Kẻ đứng sau chưa bao giờ buông bỏ dự án năm xưa; chúng rút tang vật cũ ở Kho số ba rồi bịt miệng Hayama Tetsu trước cả khi cuộc xâm lược nổ ra, lợi dụng việc quản lý kho tử trận cùng cảnh hỗn loạn hậu chiến để xóa dấu vết, và đêm qua định vươn tay vào tận tầng hầm bệnh viện lấy mẫu Chú Ấn tươi trên gáy Takeda Goro."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn thứ rơi ra từ áo tên chỉ huy thoát khỏi nhà kho tây bắc, — Ưng trầm giọng, dùng đầu bút đẩy tấm vải trắng đặt mảnh đồng đen cỡ đồng xu về phía trước mặt Tsunade. — Thưa Hokage-sama, tôi từng xem hầu hết ký hiệu nhận diện của các đơn vị từ thời Chiến tranh lần thứ ba, nhưng con dấu khắc rễ cây xoắn ngược này không nằm trong danh mục chính quy nào của Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mọi ánh mắt trong phòng cùng hướng về vị Hokage Đệ Ngũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi đôi mắt hổ phách của Tsunade rơi xuống hình khắc chìm hình những nhánh rễ cây đan xoắn ngược trên mặt đồng đen, đồng tử bà đột ngột co rút sắc lạnh. Không khí trong phòng như đông cứng lại. Bàn tay phải của Tsunade siết nhẹ mép bàn thép — không làm nứt bàn như tối hôm kia, nhưng các đốt ngón tay bà trắng bệch lên dưới ánh đèn trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà không thốt ra một cái tên nào. Không một lời buộc tội, không một câu giải thích. Trong sự im lặng kéo dài gần năm giây đó, ngay cả một kẻ không hề biết tới những tầng quyền lực khuất bóng phía sau Tòa nhà Hokage như Ren cũng lập tức nhận ra một sự thật lạnh sống lưng: chủ nhân của mảnh đồng đen này không phải một kẻ phản bội cấp trung hay một tay quan tham hậu cần nào cả — mà là một thế lực cũ đủ sức khiến chính Hokage Đệ Ngũ cũng phải cân đo từng bước trước khi động thủ giữa lúc làng vừa trải qua đại nạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade khép gọn lòng bàn tay, thu mảnh đồng đen cất thẳng vào túi áo khoác haori xanh lục, giọng lạnh buốt nhưng vững như đá tảng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vật chứng này ta đích thân giữ. Ibiki, Ưng — kể từ giờ phút này, toàn bộ hồ sơ liên quan tới mã BH-09, đường ống bệnh viện và nhà kho tây bắc khóa chặt ở cấp tối mật trực tiếp dưới tay Hokage. Tuyệt đối không chuyển nửa dòng báo cáo nào qua Hội đồng Cố vấn hay hành lang văn thư hành chính. Tiếp tục khai thác tên tù binh thứ hai vừa bắt ở nhà kho và giữ kín hệ thống giám sát quanh tầng hầm bệnh viện — cô Shizune chiều nay đã phối hợp với Arai gia cố lại hai lớp phong ấn ổn định Chú Ấn trên người Takeda Goro rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa Hokage-sama! — Ibiki và Ưng đồng thanh đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade ngẩng lên nhìn thẳng lớp mặt nạ sứ trắng của Ren, ánh mắt sâu thẳm dịu đi nửa phần nhưng vẫn đầy uy áp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhờ ngươi bỏ truy đuổi để cứu kịp hai trang phụ lục và giữ lại được thứ nằm trong túi áo ta lúc này. Nhưng tới đây là đủ rồi, Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ huy Ưng tiếp lời ngay lập tức, giọng dứt khoát không cho thương lượng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ tối nay, toàn bộ tuyến điều tra nội gián này chuyển sang nhánh Phản gián và tổ trực tiếp của ta cùng Ibiki theo dõi ngầm. Đội Hồ rút hẳn khỏi vụ án. Cậu còn đúng tám ngày lệnh nghỉ dưỡng — Vũ, Thạch, Miêu cũng vậy. Nếu hông trái cậu không lành hẳn và phổi phải không qua nổi kỳ kiểm tra của cô Shizune sau tám ngày nữa, thì đừng nói tới chuyện xuống tầng kho cũ, ngay cả lệnh ra biên giới mùa thu này ta cũng cắt luôn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng im một nhịp dưới ánh đèn trắng lạnh. Hắn hiểu rất rõ ý sau câu lệnh cắt tuyến đó: không chỉ vì vết khâu hông trái, mà vì thứ nằm sau mảnh đồng hình rễ cây kia là vùng nước sâu mà một đội trưởng Ám Bộ bình thường nếu lấn sâu quá lúc này sẽ bị nuốt chửng trước khi kịp biết mình chết dưới tay ai. Và hơn ai hết, hắn hiểu kẻ cầm đoản thương Lôi độn trên xà nhà chiều nay mới chỉ là một quân cờ gác kho — ở ngoài biên giới vẫn còn Akatsuki, sau dãy núi có Orochimaru, còn ngay dưới chân mình lại ẩn thêm một bóng tối lạnh lẽo khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã rõ, thưa Hokage-sama, thưa chỉ huy Ưng, — Ren cúi đầu đúng lễ nghi Ám Bộ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười giờ tối, gió thu thổi lồng lộng qua ban công gỗ căn hộ nhỏ ở cuối khu phố phía đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đã tháo sạch giáp và áo choàng, mặc bộ đồ vải rộng, đứng lặng bên khung cửa sổ nhìn lên vách núi xa xa — nơi bốn khuôn mặt đá Hokage tiền nhiệm trầm mặc dưới ánh trăng mờ cạnh dãy giàn giáo mới dựng bên sườn đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên chiếc bàn gỗ thấp phía sau lưng hắn, thanh kiếm dài và thanh tantō nằm song song ngay ngắn cạnh bộ đai treo mềm bên hông trái mới được bác Katsuo chỉnh trưa hôm qua. Cạnh hộp dầu lau kiếm là tấm thẻ gỗ lim viền đồng sẫm khắc chìm dòng chữ *Cấp độ tiếp cận 2 — Kho Lưu trữ Chiến thuật Di sản Thời chiến Konoha*."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai ngày nghỉ phép đã qua. Tám ngày nữa, khi đường chỉ khâu bên hông trái khép hẳn và lá phổi phải đủ sức chịu tải, cánh cửa tầng kho cũ thời Đệ Nhị sẽ chính thức mở ra. Giữa một ngôi làng mà kẻ địch không chỉ đứng bên kia biên giới mà còn ẩn mình ngay dưới nền đá dưới chân, một jōnin xuất thân dân thường muốn giữ mạng sống cho mình và ba đứa thuộc cấp sẽ không thể mãi chỉ trông chờ vào vài đường thép thường hay mấy thuật gió tầm trung được nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đóng cánh cửa sổ gỗ lại, chốt then cài gọn ghẽ rồi quay vào trong bóng tối tĩnh lặng."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 34."
+}
