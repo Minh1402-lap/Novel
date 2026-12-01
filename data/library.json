@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–37",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–38",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 37,
-      "nextChapter": 38,
-      "verifiedFullTextRange": "1–37",
+      "latestVerifiedChapter": 38,
+      "nextChapter": 39,
+      "verifiedFullTextRange": "1–38",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -88,7 +88,8 @@
           "title": "Phần IV — Gió nổi sau năm gương mặt đá",
           "note": "Giai đoạn timeskip theo chặng & các chiến dịch liên phân đội Ám Bộ (từ Chương 37).",
           "chapterIds": [
-            "ch-037"
+            "ch-037",
+            "ch-038"
           ]
         }
       ],
@@ -462,6 +463,16 @@
           "sectionCount": 4,
           "wordCount": 6596,
           "dataPath": "data/chapters/ch-037.json"
+        },
+        {
+          "id": "ch-038",
+          "number": 38,
+          "title": "Lưỡi thép mới trên con đường cát",
+          "arcId": "arc-04",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6662,
+          "dataPath": "data/chapters/ch-038.json"
         }
       ]
     }
