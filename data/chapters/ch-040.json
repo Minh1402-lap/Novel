@@ -1,0 +1,957 @@
+{
+  "id": "ch-040",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 40,
+  "title": "Chiếc áo viền đen và gió tuyết ở trạm số bốn",
+  "arcId": "arc-04",
+  "availability": "verified_prose",
+  "wordCount": 8912,
+  "source": {
+    "localPath": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-040.md",
+    "verifiedAt": "2026-12-02"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Cái tên mới trên tấm bia đá",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/ch40-memorial-stone.jpg",
+          "alt": "Bia Tưởng Niệm Konoha trong buổi sớm sương mù — nơi khắc tên Kajiyama Haru và Sato Kenji",
+          "caption": "Bia Tưởng Niệm Konoha sau khu luyện tập số ba — nơi chiếc áo Phó Chỉ huy viền đen mảnh bắt đầu bằng mùi mực ký lệnh và cái giá nặng hơn hai cánh cổng La Sinh Môn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bảy giờ sáng đầu tháng chín, sương sớm còn đọng trắng trên bãi cỏ sau khu luyện tập số ba của Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước tấm Bia Tưởng Niệm bằng đá đen cao quá đầu người, ba dòng chữ mới đục hãy còn sắc cạnh, nhạt màu hơn hẳn hàng trăm cái tên phủ rêu phía trên. Dòng cuối góc dưới bên phải chỉ có bốn chữ: *Kajiyama Haru*. Mười chín tuổi. Phân đội thứ tư thuộc Cánh Ba đêm Pháo đài Thạch Lâm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurose Ren đứng cách tấm bia ba bước chân, hai tay đút túi chiếc áo vải mỏng mặc ngoài lớp áo dài tay đen cổ lọ che kín hình xăm Ám Bộ bắp tay trái. Vết rách bên hông trái sau trận hang ngầm chiều hôm qua vừa được Thạch tháo băng ép và cắt chỉ, lớp da non còn hơi kéo căng mỗi lần hắn nghiêng vai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nửa tiếng trước, Ren vừa từ khu phố đông đi về. Hắn đã tự tay giao bọc vải nâu chứa chiếc lược gỗ cũ và tờ công thức hầm củ cải chép dở cho chị gái bán đậu phụ của Haru, tuyệt không có lấy một mảnh vải giáp lộ lai lịch, kèm lời tường trình giả dựng sẵn: *em trai chị tử nạn khi hộ tống thương đoàn biên giới gặp lở đá.* Người phụ nữ ấy không khóc ầm lên; chị chỉ ôm chặt bọc đồ vào ngực, hỏi đi hỏi lại xem trước lúc chết em mình có đau không, rồi cúi đầu cảm ơn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cái cảm ơn đó nặng hơn cả hai cánh cổng *La Sinh Môn*."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mới bảy giờ sáng đã đứng đây rồi à, Kurose? Trông cậu còn khó ở hơn hồi tôi kể lại câu nhận xét của ngài Jiraiya đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng lười nhác quen thuộc vang lên từ rặng tuyết tùng bên trái. Hatake Kakashi bước ra khỏi làn sương, băng trán kéo xéo che mắt trái, tay cầm cuốn sách bìa cam nhưng không mở. Ông dừng lại cạnh Ren, mắt phải nheo lại nửa cười nửa không, nhưng ánh nhìn lướt qua dòng tên mới trên mặt đá đen chợt trầm xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không quay đầu, hừ khẽ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy Kakashi nay dậy sớm thế? Hay lại định viện cớ đứng lạc đường ở nghĩa trang để cho học trò cũ chờ tới trưa? Mà quên, cậu nhóc áo cam nhà anh đi vắng gần hai năm rồi, chắc ở nhà rảnh quá nên ra đây đếm tên người quen à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi tới thăm bạn cũ thôi, — Kakashi đáp tỉnh rụi, nhét cuốn sách vào túi hông. — Còn cậu, mùi thuốc sát trùng trộn mùi đậu phụ rán bám tận gấu áo... mới đi đưa đồ của cậu nhóc mới khắc tên về phải không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vai Ren khẽ cứng lại nửa nhịp. Quanh bãi cỏ không bóng người, nhưng cả hai vẫn giữ nguyên sự ăn ý cũ: tuyệt đối không thốt ra hai chữ Ám Bộ hay mật danh ngoài trời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kajiyama Haru, mười chín tuổi, — Ren nói đều. — Lấy thân đè ống nổ giữ kho thuốc cho cả cánh trên sân không bị chôn sống. Giờ trên bia đá còn bốn chữ, còn chị gái nó tin em mình chết vì lở đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quy tắc dưới hầm từ thời Đệ Nhị tới giờ vẫn vậy mà, — Kakashi nghiêng đầu nhìn hắn. — Nghe nói chiều nay người đứng đầu dưới đó sẽ trao áo mới cho cậu. Ghế số hai... leo nhanh thật đấy, Kurose. Chưa đầy hai năm từ tiểu đội bốn người lên thẳng tầng chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhếch mép cười khẩy theo phản xạ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sao thế, cựu tiền bối thấy ngứa mắt vì tôi chẳng mang họ gia tộc lớn nào mà vẫn cạy được ghế à? Hay anh lo sắp tới tôi ngồi cao hơn thì mấy lần anh trốn họp đọc sách bậy sẽ bị tôi ghi thẳng vào sổ trực?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không cười nữa. Ông nhìn thẳng vào sườn mặt mang vết sẹo mờ của Ren, giọng chậm rãi mà từng chữ cứa sắc như dao:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồi tôi rời khỏi dưới hầm, tôi mừng hơn cả ngày lên jōnin. Cậu tưởng càng leo cao, càng nắm nhiều phân đội, cậu càng đỡ bị mấy lão cố vấn chèn ép và giữ được nhiều mạng đồng đội hơn à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ít nhất ngồi cao thì không phải cúi đầu nhận mấy tờ lệnh thí mạng vô lý, — Ren đáp lạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sai rồi, Kurose, — Kakashi lắc đầu, giọng điềm tĩnh đến tàn nhẫn. — Hồi cầm đội bốn người, cậu còn được quyền chạy lên chắn đòn, tự lấy cái phổi rách của mình đổi mạng cho đồng đội. Lên ghế số hai rồi, việc chính của cậu là ngồi trước bản đồ, ký tên vào góc giấy và chọn nhóm nào bước vào cửa chết để giữ đại cục. Cậu giết địch không ghê tay, nhưng tôi e cậu chưa quen mùi mực khi tự tay đẩy một thằng nhóc mười chín tuổi khác lên tấm đá này đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cổ họng Ren nghẹn cứng, không bật ra nổi nửa câu nói móc nào để vả lại. Từng chữ Kakashi vừa nói đều đâm trúng chỗ trống rỗng dưới lồng ngực hắn từ lúc rời cửa hàng đậu phụ sáng nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thấy đối phương im bặt, con mắt phải của Kakashi lại cong lên vẻ lười biếng cố hữu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dù sao cũng chúc mừng. Nhớ giữ cái mạng tới lúc thằng nhóc ồn ào nhà tôi về làng đấy — đợt tới chắc chắn không yên bình như hai năm qua đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi vẫy tay hờ hững rồi biến mất giữa rặng tuyết tùng bằng một nhịp *Thuấn Thân*, để Ren đứng lại một mình trước mặt đá lạnh ngắt."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai giờ chiều, dưới tầng hầm sâu nhất của Phân bộ Tác chiến đặc biệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không kèn trống, không diễn văn, chẳng có cố vấn trưởng lão nào đặt chân xuống nơi ẩm mùi đá lạnh này. Trong phòng làm việc của chỉ huy Phân bộ chỉ có Ưng, Tham mưu Nha, Tenzō và ba thành viên đội Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ huy Ưng — gương mặt trầm tĩnh với vết sẹo dài dọc gò má trái — đặt lên bàn một chiếc áo choàng có mũ màu trắng ngà chạy đường viền đen mảnh dọc mép vạt và cổ áo: dấu bậc của Phó Chỉ huy Phân bộ, dưới một nấc so với viền đen sẫm của chính Ưng. Kế bên là một chiếc áo trắng ngà trơn mới tinh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lệnh bổ nhiệm mang ấn Hokage Đệ Ngũ và đồng thuận của Thượng nhẫn Ban đã đóng sáng nay, — giọng Ưng trầm đều. — Từ giờ, Kurose Ren giữ chức Phó Chỉ huy Phân bộ Tác chiến đặc biệt, trực tiếp điều phối Cụm tác chiến số ba và quyền rà chéo hồ sơ mật tuyến biên giới. Vũ chính thức nhận áo trắng ngà, giữ chức Đội trưởng đội Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tham mưu Nha đứng khoanh tay trong chiếc áo xám tro viền bạc, nhếch môi nhìn Ren:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng tưởng khoác áo viền đen là oai lắm đâu, thằng ranh. Nửa chồng báo cáo hậu cần với đơn cấp bùa nổ của mười hai phân đội mà tôi phải thức tới hai giờ sáng duyệt sẽ chuyển sang bàn cậu từ ngày mai đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tham mưu Nha đừng có lợi dụng tôi lên chức mà đẩy giấy tờ rác sang chứ, — Ren vừa cầm chiếc áo mới vừa đáp tỉnh bơ. — Tôi tưởng tiền lương anh nhận hàng tháng là để ngồi bấm bút thay tôi đi chém người?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền lương của tôi là để dọn bãi chiến trường giấy tờ mỗi khi cậu đập nát một cái pháo đài đấy, — Nha vả ngược không chậm nửa nhịp, gõ cuộn lệnh lên vai Ren. — Giữ cái đầu cho tỉnh vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tenzō lúc này tháo mặt nạ mèo sọc nâu kẹp ngang hông khi ở trong nội bộ Phân bộ, bước tới bắt tay Ren rồi gật đầu chúc mừng Vũ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúc mừng hai người. Có một người xuất thân dân thường ngồi thẳng vào ghế Phó Chỉ huy, từ nay mấy cuộc họp với Hội đồng sẽ bớt ngột ngạt hơn một chút đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi bàn giao gói gọn trong mười phút. Khi chỉ còn bốn người cũ bước sang phòng nghỉ nhỏ cuối hành lang đá, cánh cửa vừa khép thì *BỘP* — Vũ ném thẳng một tập hồ sơ điều chuyển xuống giữa mặt bàn gỗ sờn cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ nữ ba mươi tư tuổi đặt chiếc áo trắng ngà mới nhận lên lưng ghế, khoanh tay nhìn thẳng vào Ren:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xong phần xã giao rồi thì tôi nói chuyện công việc với tư cách Đội trưởng đội Hồ. Từ Đèo Cát Đỏ tới Thạch Lâm, anh luôn giữ thói quen tự ôm phần chết rồi đuổi cả đội ra vòng ngoài. Trước kia anh là đội trưởng tôi còn nhịn; giờ anh là Phó Chỉ huy nắm cả cụm, nếu anh còn lặp lại kiểu đánh liều cá nhân đó một lần nữa, tôi sẽ đích thân gửi báo cáo đề nghị chỉ huy Ưng cắt quyền ra thực địa của anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bật cười nhạt, kéo ghế ngồi xuống:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vừa cầm áo trắng ngà năm phút đã đòi cắt quyền cấp trên rồi à? Hồi ở Đèo Cát Đỏ địa hình sườn nam hẹp gió, mang cả đội lên thì ai giữ hòm mật tịch dưới đèo cho anh Asuma? Tôi chọn nước đi tối ưu chứ có muốn làm anh hùng đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh tưởng che mắt được ai? — Miêu ngồi trên băng ghế sát tường, tay dừng lau lưỡi kunai ngẩng phắt đầu lên, giọng cô gái hai mươi bảy tuổi hôm nay sắc gọn hẳn ra. — Đội Hồ vốn vừa khít bốn chân: anh mũi nhọn, chị Vũ cảm nhận ảo thuật, anh Thạch y liệu phong ấn, tôi trinh sát Thủy độn. Giờ anh rút lên chỉ huy cụm, đội đang hổng nguyên một chân áp sát. Anh định mỗi lần xuất kích lại nhảy xuống lấp chỗ trống mãi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chưa kịp cãi thì Thạch — đang rót bốn chén trà xanh nhạt — đã đặt gọn một tờ phiếu đóng dấu đỏ của Bệnh viện Konoha ngay trước mũi hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trước khi cãi nhau về đội hình, Phó Chỉ huy giải thích hộ tôi tờ phiếu phạt y tá gửi về hòm thư nhà Kurose Ren mà tôi lấy hộ sáng nay đã, — Thạch nói giọng điềm đạm mà đầy sát khí. — Chiều qua vừa cắt chỉ hông trái dặn kiêng vận khí ba ngày, đêm qua ai chui xuống hố tập Arai thử ném kunai làm toác nửa phân da non để sáng nay bà bác sĩ trưởng khoa ngửi ra mùi bột cầm máu? Bà ấy nhắn trưa mai anh không vác xác lên khám lại thì tự cầm sổ sang gõ cửa văn phòng Hokage Đệ Ngũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng nghỉ im phăng phắc hai nhịp. Miêu bật cười khẽ, còn Vũ nhướn hẳn chân mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gãi gáy, mặt cứng đơ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ thử đúng hai nhát kunai hai thước thôi, ai dè da non mỏng thế... Mà sao bà bác sĩ mũi thính hơn cả chó nhà Inuzuka vậy? Tôi thay áo sạch rồi cơ mà!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại anh quên chùi vết bột cầm máu dính ngay móng tay trỏ phải đấy, thưa Phó Chỉ huy tài ba, — Thạch vả thẳng mặt, đẩy chén trà về phía hắn. — Uống đi rồi nhìn tập hồ sơ trên bàn. Chị Vũ chọn xong người lấp vị trí thứ tư rồi, chỉ chờ anh ký."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thu lại vẻ cà khịa, mở tập hồ sơ. Trang đầu dán tấm ảnh đen trắng một thanh niên hai mươi ba tuổi tóc nâu sẫm cắt ngắn, gương mặt vuông với đôi mắt căng cứng quá mức so với tuổi: *Sato Kenji — mật danh: Yến*. Con nhà thợ mộc rìa khu phố tây, không gia tộc; nguyên thành viên phân đội bốn từng đứng cách Kajiyama Haru đúng năm bước khi ống nổ phụ bật chốt ở ngách đông Thạch Lâm. Giỏi chạy địa hình rừng, bẫy dây thép, độc nhẹ và đoản kiếm cận chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thực chiến khá, chịu đòn lỳ, — Vũ gõ ngón tay lên mép ảnh, giọng nghiêm lại. — Nhưng tôi nói thẳng chỗ tôi ngại trước khi anh ký. Từ đêm Thạch Lâm về tới giờ, Kenji gần như không ngủ quá ba tiếng mỗi đêm. Cậu ta tự đổ lỗi mình chậm một nhịp nên Haru mới chết. Đưa một đứa còn mang tâm lý trả nợ người chết vào đội Hồ lúc này là con dao hai lưỡi. Tôi muốn đẩy cậu ta sang tuần tra hậu phương nửa năm cho nguôi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn chằm chằm đôi mắt căng cứng trong tấm ảnh. Mười sáu năm trước, khi hắn bước xuống tầng hầm sau trận phục kích mất trắng tiểu đội chūnin hồi Chiến tranh lần ba, đôi mắt hắn trong gương cũng y hệt như thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ cậu ta lại đội Hồ dưới tay cô đi, Vũ, — Ren chậm rãi cầm bút lông chấm mực. — Đẩy một thằng nhóc đang tự dằn vặt ra gác kho chỉ làm đầu nó mưng mủ thêm thôi. Hồi tôi bằng tuổi nó, chính Nha giữ tôi lại sát sườn, nện cho vài trận để biết mạng mình không phải thứ đem trả nợ người chết. Cô kèm kỷ luật đội hình, Thạch để mắt tâm lý, tôi chịu trách nhiệm duyệt cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ nhìn Ren rất lâu rồi gật gọn, giọng cứng như sắt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được. Tôi nhận Yến. Nhưng nhớ kỹ: đây là người anh tự ký giữ lại. Có chuyện gì trên chiến trường, đừng có im lặng nuốt một mình như hồi xưa nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không đáp, hạ bút ký gọn nét mật danh *Hồ* xuống góc giấy. Mực đen thấm sâu, lạnh và nặng."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Những tập hồ sơ bị khóa hai năm",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sáng hôm sau, trên cương vị Phó Chỉ huy Phân bộ, Ren theo chỉ huy Ưng lên văn phòng Hokage Đệ Ngũ mở ngăn tủ sắt niêm phong sau bàn làm việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng, Tsunade mặc áo khoác haori xanh lục nghe Shizune trải năm tập bìa xám lên mặt bàn. Góc cửa sổ có Morino Ibiki với gương mặt đầy sẹo và Arai của Đội Kết giới — vì có người của Cục ngoài, cả Ren lẫn Ưng đều đeo kín mặt nạ sứ trắng và dùng mật danh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngồi đi, Hồ, — Tsunade gõ tay lên xấp bìa xám. — Gần hai năm qua ta cố tình rút đội cậu khỏi vụ nội gián để cậu tích lũy công trạng đứng vững trước Hội đồng. Giờ cậu ngồi ghế Phó Chỉ huy rồi, đọc kỹ đi — các đầu mối cũ đang bắt đầu động đậy cùng lúc với tin báo Sa Ẩn đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lật từng tập hồ sơ, ghép lại những mảng tin gần như bị đóng băng suốt hai mươi ba tháng qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đầu mối thứ nhất: *Takeda Goro*, tù nhân mang Chú Ấn thô sơ từ Cứ điểm Cửu Khúc, nay ba mươi tuổi, vẫn nằm trong phòng cách ly số ba tầng hầm bắc bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hơn hai mươi tháng qua hắn bán hôn mê ổn định dưới hai lớp kết giới, — Arai đẩy kính báo cáo gọn. — Nhưng đúng sáu ngày trước, ngay sau đêm Thạch Lâm thất thủ, dấu ấn ba nét cong sau gáy hắn đột ngột lạnh ngắt rồi rung ba nhịp hướng thẳng về đông bắc. Haruno Sakura — người hiện theo dõi định kỳ khu cách ly dưới tay Shizune — phát hiện kịp và dùng y thuật khóa mạch thần kinh ngay tại chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shizune nối lời, giọng lo âu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sakura phản ứng rất sắc và giữ kín tuyệt đối, em ấy chỉ biết đó là ca nhiễm chú ấn đặc biệt chứ không hay dính dáng Ám Bộ. Nhưng nhịp cộng hưởng đột ngột ấy chứng tỏ kẻ nắm mẫu mô tương tự ngoài biên giới vừa có biến động lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lật sang tập thứ hai mang tên *Sakamoto* — người của Ban Đối chiếu Hậu cần từng lần ra dấu mực khoáng *BH-09* ở tháp số bảy hai năm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáu tháng sau đêm cậu nộp mảnh đồng đen rễ cây, — Tsunade nói trầm, — Văn phòng Hội đồng Cố vấn ký lệnh đề bạt điều chuyển Sakamoto khỏi Cục Tình báo ra làm trưởng kho kiểm kê tại Trạm tiếp vận số bốn ở rìa tây nam Hỏa Quốc giáp Xuyên Quốc. Danh nghĩa tăng ngạch bổng, thực chất là đá nhân chứng ra tận vùng biên khỏi tầm bảo vệ của Ibiki."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy sao không rút ông ấy về? — Ren hỏi qua lớp mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì chính Sakamoto nhắn kín xin ở lại, — Morino Ibiki khoanh tay, giọng khàn đục. — Gã mọt sách ấy lỳ hơn cậu tưởng nhiều, Hồ. Ra tới Trạm số bốn, hắn âm thầm đối chiếu sổ xuất kho từ thời Chiến tranh lần ba, và hai tuần trước gửi về mẩu giấy viết bằng mực chanh: có một mạng lưới giả thương đoàn đang rút giấy thông hành qua Xuyên Quốc hướng thẳng về Sa Ẩn bằng đúng loại dấu mực khoáng chịu ẩm cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki đẩy tiếp tập biên bản thẩm vấn bổ sung tên môi giới *Kuroda* — vẫn đang bị giam dài hạn dưới hầm Cục Tình báo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tung tích *Hayama Tetsu* và *Thi thể số mười chín* hai năm qua vẫn đứt dấu. Nhưng tháng trước khi tôi cùng Inoichi rà ký ức phụ lại Kuroda, hắn lỡ miệng khai ra một cái tên trước kia sợ chết khiếp không dám nhắc. Kẻ trực tiếp giao bạc, đổi lệnh mật và điều đám sát thủ mực khoáng ngoài biên giới không lộ mặt như phản nhẫn thường. Trong chợ đen tây nam, chúng gọi gã là *Kagiri*."
+        },
+        {
+          "type": "paragraph",
+          "text": "— *Kagiri*? — Ren lặp lại chậm rãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đàn ông ngoài bốn mươi, giọng cực kỳ điềm đạm lịch sự, chưa từng gào thét ra oai, — Ibiki đọc ngắn. — Đặc điểm duy nhất Kuroda thoáng thấy dưới đèn dầu: bàn tay trái cụt mất một đốt ngón út. Khi thực địa, gã đeo mặt nạ sứ trắng trơn có một vết nứt mảnh chéo sống mũi, dùng dây thép dẫn Lôi và thuần thục chú ấn tự hủy vỏ não bằng mực khoáng Chiến tranh lần ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một luồng gió lạnh chạy dọc sống lưng Ren. Hóa ra tên chỉ huy bị hắn bắn *Châm Phong* ở kho giấy tây bắc rồi chết cắn độc tại Đèo Cát Đỏ cũng chỉ là con tốt dưới tay kẻ này. Bóng ma phía sau mảnh đồng rễ cây cuối cùng đã lộ ra một khuôn mặt thực địa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngẩng nhìn Tsunade:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mảnh giấy từ Thạch Lâm cảnh báo Sa Ẩn gặp biến vào đầu mùa xuân, cộng tin của Sakamoto về giấy thông hành chạy qua Trạm số bốn sang Xuyên Quốc. Tôi đề nghị cho Cụm tác chiến số ba tiến thẳng qua biên giới Phong Quốc phối hợp mật với Sa Ẩn ngay tháng sau để bóc đường dây này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade đặt cốc trà xuống bàn đánh *cạch*, đôi mắt hổ phách trừng sắc lẹm vả thẳng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hơi nước hang đá Thạch Lâm làm úng não cậu rồi à, Hồ? Cậu tưởng Phong Quốc là sân sau nhà cậu muốn vác mười hai cái mặt nạ Ám Bộ sang đi dạo lúc nào cũng được sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khựng nửa giây sau lớp mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảnh báo từ Thạch Lâm ta đã cho chim ưng tuyệt mật chuyển thẳng tới Kazekage Đệ Ngũ Gaara từ bốn ngày trước rồi, — Tsunade gằn từng chữ. — Gaara đã hồi âm cảm ơn và siết cửa ải sa mạc. Nhưng Hội đồng Cố vấn Sa Ẩn vốn nghi kỵ Konoha, họ không bao giờ để Ám Bộ Hỏa Quốc vũ trang bước vào Phong Quốc khi chưa có bằng chứng rõ ràng. Cậu tự tiện vượt biên là tự tay đập vỡ liên minh hai làng trước khi đụng địch!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy lệnh cụ thể cho tôi từ giờ tới hết mùa đông là gì? — Ren thu giọng, nhận rõ chỗ hở chính trị của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai việc, — Tsunade gõ xuống chấm đỏ Trạm tiếp vận số bốn sát rìa tây nam bản đồ. — Một, không bước nửa bước sang đất Sa Ẩn nếu chưa có mật lệnh của ta hoặc thư cầu viện chính thức từ Kazekage. Hai, mượn cớ kiểm tra kho hậu cần biên giới định kỳ, dẫn tối đa hai phân đội xuống Trạm số bốn tiếp xúc kín với Sakamoto, thu toàn bộ sổ đối chiếu mực khoáng và rút ông ta về làng trước khi tên Kagiri kia đánh hơi ra. Rõ chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa Hokage Đệ Ngũ, — Ren cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade phất tay ra hiệu cho Morino Ibiki và Arai:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người có thể lui ra trước để tiếp tục theo dõi phòng cách ly và đối chiếu biên bản Kuroda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đợi cánh cửa gỗ nặng khép kín hẳn sau lưng hai vị khách Cục ngoài — trong phòng chỉ còn lại Tsunade, Shizune, chỉ huy Ưng và Ren — sắc mặt Hokage Đệ Ngũ chợt đổi sang nét sắc lạnh đầy mỉa mai:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— À, còn một việc riêng. Nghe nữ bác sĩ trưởng khoa ngoại vừa gửi giấy báo cậu mới cắt chỉ hông trái đã lén chạy xuống hố tập thử thuật làm rách mép da non hả, Ren? Trưa nay cậu mà không tự giác vác xác xuống khoa ngoại khâu lại và nộp đủ tiền phạt, ta ký giấy giáng cậu từ Phó Chỉ huy xuống đi quét kho vật chứng số ba một tháng cho bớt ngứa tay đấy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới lớp mặt nạ sứ trắng, mặt Ren nóng bừng lên trong khi chỉ huy Ưng đứng bên cạnh khẽ ho một tiếng che đi nụ cười mỉm lạnh tanh."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Đêm tuyết đầu mùa ở Trạm tiếp vận số bốn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai tháng rưỡi trôi nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuối tháng mười một năm thứ hai hậu timeskip — đã bước sang tháng thứ hai mươi sáu kể từ ngày Naruto rời Konoha, chỉ còn hơn ba tháng nữa tới đầu mùa xuân. Gió bắc đầu đông thổi tràn xuống dải đồi đá tây nam giáp Xuyên Quốc, cuốn theo những hạt tuyết khô lất phất qua tán thông đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ đêm, cách Trạm tiếp vận số bốn bốn trăm thước trên gờ đá khuất gió, tám bóng áo choàng Ám Bộ nằm ép giữa lớp lá thông phủ sương muối: Ren trong chiếc áo trắng ngà viền đen mảnh, đội Hồ đầy đủ bốn người gồm Vũ (áo trắng ngà), Thạch, Miêu và Sato Kenji (mật danh *Yến*, áo đen tuyền, mặt nạ sứ trắng), cùng phân đội cảnh giới bốn người của đội trưởng *Kỳ* khóa sườn nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tháng qua dưới tay Vũ, Kenji đã bớt vẻ nôn nóng ban đầu, đi hai chuyến tuần tra dọc sông Nam khá gọn — dù đêm nào cậu cũng ngồi mài đoản kiếm tới đỏ mắt mới chịu ngủ. Ngay lúc cả đội đang rà lại đồ nghề trên gờ đá, Kenji lặng lẽ đưa sang cho Miêu thêm hai cuộn dây thép cài chuông câm cậu tự buộc từ chiều, giọng hạ thấp qua lớp mặt nạ sứ trắng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em buộc sẵn đầu móc nhựa thông đỡ lạnh tay rồi đấy, tiền bối Miêu. Lát nữa xuống khe mương, để em đi đầu phá chốt cửa sau cho, anh Thạch với chị đi sau đỡ dính bẫy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu thoáng khựng lại rồi nhận cuộn dây, gật đầu khẽ. Nhưng Vũ đã lập tức gõ nhẹ sống tay lên vai Kenji, giọng lạnh mà dứt khoát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu đi bọc hậu cho Miêu đúng đội hình, Yến. Đội trưởng chưa đổi lệnh thì đừng tự xin đi mũi nhọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, đội trưởng, — Kenji cúi đầu đáp gọn, bàn tay đặt lên chuôi đoản kiếm hơi siết chặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ áp tay xuống rễ thông dò sâu thêm một nhịp rồi truyền tin qua ống liên lạc đeo tai, giọng trầm hẳn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trạm số bốn có chuyện rồi, chỉ huy Hồ. Bốn chòi gác của sáu chūnin hậu cần tối om không có dấu hiệu đi tuần, có sáu luồng chakra yếu tụ một chỗ bị khóa cứng ở nhà ăn góc tây bắc — nhiều khả năng bị đánh mê nhốt lại. Trong nhà kho lương thực phía đông chỉ có một luồng chakra yếu đang bị trói, hẳn là Sakamoto. Còn quanh nóc kho chính và dãy xe thồ... có đúng sáu luồng chakra sắc, lạnh cứng như đám sát thủ bãi gỗ năm xưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nheo mắt nhìn xuống cụm nhà kho gỗ lợp ngói xám im lìm dưới làn tuyết mờ. Đèn dầu trước cổng đung đưa chậm rãi như cái miệng bẫy đã giăng sẵn dây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng đánh hơi ra thư của Sakamoto rồi nhưng chưa giết ông ta, cũng chưa đốt kho, — Ren kết luận lạnh tanh. — Chúng dùng Sakamoto câu tổ thu hồi từ Konoha xuống để dọn gọn một mẻ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hay mình rút về báo chỉ huy Ưng xin tăng viện? — Miêu hỏi khẽ. — Trạm nằm ở vùng lõm, quanh kho toàn sàn gỗ với tuyết ướt, đánh mù trong đêm bất lợi cho Thổ độn của anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rút giờ thì nửa tiếng nữa cả Sakamoto lẫn sổ mực khoáng thành tro, — Ren đáp gọn. — Đội trưởng Kỳ chia bốn người khóa hai sườn rừng đông và tây, cấm để kẻ nào chạy thoát hay bắn pháo hiệu. Vũ dẫn Thạch, Miêu và Yến luồn khe mương thoát nước áp sát cửa sau nhà kho phía đông tách hẳn sân chính để moi Sakamoto và sổ sách ra. Yến bọc hậu cho Miêu, nghe lệnh rút của Vũ là rút ngay, cấm phá đội hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa Phó Chỉ huy! — Kenji đáp dứt khoát qua lớp mặt nạ sứ trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn anh? — Vũ xoay mặt nạ sang nhìn hắn, giọng sắc lên. — Lại định đi thẳng cổng chính hút hết sáu tên kia à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sân trước rộng gần ba mươi thước là nền đất nện đóng tuyết, không phải sàn gỗ, — Ren chỉnh gọn chốt đai mềm trường kiếm chín tấc bên hông trái và kiểm tra thanh tantō ngang thắt lưng sau bên phải. — Tôi ra trước ghìm chặt tên cầm đầu và đám sân ngoài trên đất thật mở khoảng trống sạch cho đội cô. Lấy được người với sổ thì thổi hai tiếng còi ngắn, tôi lập tức cắt đuôi rút theo. Hành động!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám bóng áo choàng tan vào màn tuyết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba phút sau, cánh cổng gỗ lớn của Trạm tiếp vận số bốn bật tung dưới cú đạp gọn gàng. Ren một mình bước thẳng vào giữa sân đất nện dưới ánh đèn dầu vàng vọt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy hai giây, sáu bóng người mặc y phục xám đen, mặt nạ trắng trơn, lặng lẽ đáp xuống từ các nóc kho khép thành vòng bán nguyệt cách hắn mười hai thước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đứng giữa cao gầy trong tấm áo choàng màu tro xám, mặt nạ sứ trắng chạy dọc một vết nứt mảnh chéo sống mũi. Bàn tay trái buông ngoài tay áo để lộ rõ ngón út cụt một đốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một mình bước thẳng vào giữa sân đất thật, — giọng *Kagiri* trầm đều, lịch sự và lạnh nhạt như một viên thư lại kiểm kho. — Đúng hệt hồ sơ. Chào tân Phó Chỉ huy Phân bộ, mật danh Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe nói anh hay đi đốt sổ kho lương lắm, — Ren đáp tỉnh rụi, tay trái đặt hờ vạt áo bên hông trái. — Ngón út tay trái kia tự chặt làm kỷ niệm, hay lần trước thò tay móc trộm giấy tờ bị ai chém cụt thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kagiri không đổi sắc mặt. Gã chỉ khẽ nâng tay, những sợi dây thép bọc lôi quang xanh nhạt lập tức buông ra từ cổ tay áo gã và bốn tên đứng sát hai bên, còn tên thứ năm lùi nhẹ ra giữ cửa cổng sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ khoảng cách sáu thước, — Kagiri ra lệnh gọn lỏn. — Giết."
+        },
+        {
+          "type": "paragraph",
+          "text": "*VÚT! VÚT! VÚT!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn tên sát thủ phóng vọt tới từ bốn góc. Hai tên trái quét hàng chục sợi dây thép dẫn Lôi ngang cổ, hai tên phải ném sáu lá bùa nổ cài hướng nhằm ép Ren nhảy lên nóc kho gỗ mất thế Thổ độn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không nhảy. Hai bàn tay khép chuỗi ấn gọn gàng rồi vỗ mạnh xuống nền đất đóng tuyết, dựng thẳng một bức *Thổ Độn: Thổ Lưu Bích* dày nửa thước, cao hơn ba thước chắn kín trước mặt chỉ trong nửa nhịp thở!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*ĐOÀNG! XÈO!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Loạt bùa nổ cùng dây thép sét đập ầm vào vách đất, khoét rỗng mấy mảng bùn nóng nhưng không xuyên nổi. Lợi dụng màn khói vừa bùng lên che mắt địch, Ren nối liền ấn thứ hai dồn lực xuống lòng đất dưới chân bốn kẻ đang lao tới — *Thổ Độn: Thổ Lưu Đại Hà*!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nền sân tuyết lập tức hóa mềm dâng trào thành dòng bùn đặc chảy siết ngược về phía cổng. Hai tên cầm dây thép bên trái hụt gót trượt dài mất trụ; hai tên bên phải buộc phải đạp bật lên không tránh bị cuốn ngã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lách gọn khỏi mép bức tường đất, miệng phồng lên phóng liền *Thổ Độn: Thổ Long Đạn*! Đầu rồng đất trồi lên từ rìa dòng bùn bắn vọt ba khối đạn đất nén rắn như đá núi xé gió đón đầu ba góc rơi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*BÙM! BÙM! BÙM!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tên giữa không trung không kịp trở tay ăn trọn viên đạn đất vào mạn sườn, tiếng xương gãy vang khô khốc trước khi gã đập ầm vào dãy xe thồ tắt thở. Một tên khác vung đoản đao chém vỡ đạn rồi lộn ngược lên nóc kho gỗ — vừa chạm ngói bỗng khựng người nửa nhịp như trúng ảo thuật, ngay sau đó ba tia *Thủy Nha Đạn* sắc lạnh từ góc tối hông kho phía đông phóng vọt lên xuyên ngực quật gục hắn xuống mái!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên còn lại đáp xuống rìa bùn, còn tên thứ năm giữ cổng lập tức bị bóng áo choàng của phân đội đội trưởng Kỳ từ sườn rừng đổ xuống khóa chặt góc rút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kagiri thậm chí chẳng liếc nhìn hai thuộc hạ vừa chết. Bàn tay trái cụt ngón út của gã vẩy gọn hai ống trụ xuống lớp bùn tuyết."
+        },
+        {
+          "type": "paragraph",
+          "text": "*XÌ — PHỤT!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Làn khói xám đặc quánh sặc mùi thảo dược hăng nồng bung tỏa phủ kín hai mươi thước sân — bột gây tê thần kinh hạng nặng! Từ trong màn khói, hàng chục mũi châm thép đen bọc Lôi rít gió bắn tới từ ba hướng bất định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nín thở nửa nhịp, hít sâu qua lớp khăn lót cổ áo rồi dựng hai bàn tay trước ngực quét ngang một đường *Phong Độn: Chân Không Ba*!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*VÙ — XOẸT!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Luồng gió nén sắc lẹm rộng hơn mười thước xé thẳng ra trước, không ép ngược vào vết sẹo phổi phải nhưng đủ sức thổi dạt toàn bộ màn khói độc sang một bên, đánh văng sạch châm thép và cắt đứt phựt hai sợi dây thép tàng hình Kagiri vừa giăng ngầm ngang cổ chân hắn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khói vừa tan, Kagiri đã áp tới khoảng cách năm thước, tay phải cầm đoản kiếm thép đen bọc lôi quang, tay trái cụt ngón giữ ba sợi dây thép nối hai viên đá nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "*CỐP — CỐP!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng hai viên đá va cực khẽ vang lên bên sườn phải Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tai phải còn thính bắt ngay âm thanh đó — đúng lúc mũi đoản kiếm bọc Lôi của Kagiri lướt câm lặng như bóng ma từ góc mù bên tai trái vốn bị ù mờ của Ren đâm thẳng vào mạng sườn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Gã nắm cả bệnh án tai trái của mình!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười sáu năm trong bóng tối không cần nghe mới kịp đỡ: khi đối thủ cố tình gõ động bên tai tốt của một kẻ bán điếc, nhát dao thật chắc chắn tới từ phía ngược lại! Tay trái Ren gạt phắt vạt áo choàng giữ miệng vỏ đai mềm bên hông trái, tay phải rút thanh trường kiếm chín tấc thép già lửa vung vòng ngược sau lưng trái chặn đúng mũi đâm trí mạng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*KENG!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia sét xanh nổ lách tách dọc sống kiếm làm cổ tay Ren tê rần. Cùng khoảnh khắc hai lưỡi thép ghìm nhau, hai tên sát thủ còn lại ngoài sân đã vòng lưng lao tới khép gọng kìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phản xạ tốt hơn trên hồ sơ, — giọng Kagiri trầm tĩnh sát bên tai Ren khi gã chủ động thu lực nhảy lùi hai bước, không cho Ren áp sát đóng *Tỏa Khí Chú Ấn*. — Nhưng *Khởi Nham* vô dụng trên sàn gỗ kia, còn trên sân bùn này cậu không đuổi kịp dây thép của tôi đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng nổ nhỏ bật lên từ kho đông — đội Vũ đã mở xong cửa hậu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khép đúng một ấn đơn *Ảnh Phân Thân Chi Thuật*. Đúng một bản thể duy nhất tách ra giữa màn tuyết mờ, lao thẳng vào góc quét của sợi dây thép dẫn Lôi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*XOẸT — BỤP!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sợi dây sét chém toạc vai phân thân bung thành đám khói trắng dày ngay trước mũi Kagiri. Chớp đúng nửa giây che mắt đó, bản thể thật của Ren đạp *Phong Ảnh Bộ* xuyên thẳng màn khói, trường kiếm bọc lớp gió mỏng quét ngang chặt đứt hai sợi dây thép còn lại và hất bật mũi đoản kiếm của Kagiri sang trái!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kagiri khẽ nheo mắt nhảy lùi, nhưng đã chậm hơn sải tay Ren đúng một tấc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hất ngược chuôi trường kiếm sang tay trái ghìm giữ góc rút, tay phải hạ nhanh xuống ngang thắt lưng sau bên phải rút phắt thanh tantō thép dẫn chakra chém xéo thẳng vào yết hầu đối thủ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*RẮC!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kagiri ngửa cổ tránh trong đường tơ kẽ tóc — mũi tantō chém vỡ toác nửa dưới chiếc mặt nạ sứ trắng có vết nứt, đồng thời rạch sâu tóe máu dọc bắp tay phải gã!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mảnh sứ vỡ rơi lộp bộp xuống bùn. Dưới ánh đèn dầu hắt nghiêng, nửa gương mặt dưới của Kagiri lộ rõ: làn da tái gầy của người đàn ông ngoài bốn mươi, khóe miệng bình thản không chút co rúm, dưới cằm trái vắt ngang một vết sẹo trắng mảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đạp chân trái chuẩn bị dồn nhịp khóa cổ tay gã—"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Lựa chọn không thể chọn cả hai",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "*ĐOÀNG!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng nổ nặng chịch bất ngờ dội rung mặt đất từ nhà kho lương thực phía đông, kèm ánh lửa trắng lòa bùng lên qua khe cửa gỗ cùng mùi dầu cháy khét lẹt nồng nặc!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Dầu cháy trắng!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ huy Hồ! Bẫy hai lớp trong kho đông! — Giọng Vũ gấp gáp lẫn tiếng gỗ sập ầm ầm vang qua đường liên lạc đeo tai. — Tên thứ bảy ém dưới hầm sàn vừa phóng dầu cháy trắng rồi nhảy ngược lỗ thoát hiểm đánh sập khung sắt khóa cửa hậu! Tôi và Thạch bật kịp ra khe mái, nhưng Miêu, Yến và ông Sakamoto vẫn kẹt sát mép cửa sắt bên trong!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tim Ren như bị bàn tay băng giá bóp nghẹt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước mặt hắn sáu bước chân, Kagiri đang chảy máu ròng ròng cánh tay phải, cuộn dây thép chính đã đứt; hai tên thuộc hạ ngoài sân đang bị phân đội đội trưởng Kỳ từ sườn rừng đổ xuống ép cứng đường về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ hai giây nữa thôi — một nhịp *Phong Ảnh Bộ* kèm *Vô Thanh Đoạn Không*, Ren thừa sức chặt gãy hai tay hạ gục Kagiri ngay giữa bãi bùn này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng sau lưng hắn ba mươi thước, lửa dầu cháy trắng đã liếm rừng rực lên khung mái gỗ, xà nhà kêu *răng rắc* sắp đổ ập trong chưa đầy năm giây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng giữa làn tuyết rơi trắng xóa, Kagiri không vội bỏ chạy. Gã giữ nguyên tay trái cụt ngón ngang bụng, khóe miệng bên dưới nửa mặt nạ vỡ nhếch lên đường cười cực nhạt, lạnh như người lật quân cờ chiếu tướng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phó Chỉ huy Phân bộ Kurose Ren... à không, Hồ. Bốn giây trước khi trần kho sập. Chọn đi — cắt cổ tôi, hay chạy về dọn đống tro kia? Ám Bộ chưa bao giờ có quyền chọn cả hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn thân Ren cứng đờ nửa nhịp. Kẻ đứng giữa vùng biên xa xôi này gọi thẳng cả chức vụ mới lẫn họ thật *Kurose Ren* — lỗ hổng nằm ngay trong tầng quản trị Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu lao lên: kẻ địch đã cài sẵn chú ấn tự hủy vỏ não mực khoáng như mọi lần, bắt sống cũng khó moi nổi nửa lời, đổi lại là mạng Sakamoto, nửa cuốn sổ và cả Miêu lẫn cậu nhóc hai mươi ba tuổi chính tay hắn ký giữ lại. Còn quay lưng... hắn thua trắng ván cờ này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giây cân đo tàn nhẫn cắt nát lồng ngực. Ren nghiến răng bật tiếng ken két, tra phắt thanh tantō về lại ngang thắt lưng sau bên phải, chuyển gọn trường kiếm sang tay phải rồi đạp bùn quay lưng phóng vọt về phía nhà kho đang cháy rực!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau lưng hắn chỉ còn tiếng cười khẽ lịch sự của Kagiri trước khi đạn khói nổ *bụp*, nuốt chửng bóng áo tro xám vào rặng thông tuyết phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới sát cửa hậu kho đông giữa hơi nóng táp rát xuyên mặt nạ, Ren thấy Vũ và Thạch đang điên cuồng chém vào thanh xà sắt cháy đỏ kẹt ngang bản lề. Hắn kẹp tạm chuôi trường kiếm vào nách trái, đập mạnh hai lòng bàn tay xuống đất sát ngưỡng cửa quát gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— *Thổ Lưu Bích!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vách đất nghiêng bật lên ép bạt lưỡi lửa dầu cháy trắng sang trái, mở đúng một khe thở hai thước. Ren giật trường kiếm bọc gió chém phăng chốt bản lề sắt đang nóng rực!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*KENG — RẦM!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa sắt đổ ập xuống tuyết. Trong màn khói trắng cay xè, Miêu gục một gối sát ngưỡng cửa, một mảnh xà gỗ găm sâu bả vai trái thấm đẫm máu, tay phải vẫn ghì cổ áo Sakamoto — người đã ngất lịm với vai phải bỏng nặng nhưng hai tay vẫn ôm cứng nửa cuốn sổ da cháy xém."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và chắn ngay trên đầu hai người họ — hai bàn tay cháy đen, tấm lưng khoác áo choàng đen đang bắt lửa rừng rực dùng cả thân người lẫn thanh đoản kiếm chống ngược thanh xà ngang đang sụp xuống — là Sato Kenji."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kéo Miêu với Sakamoto ra! — Ren gầm lên, lao vào khe lửa cùng Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ giật cổ áo Miêu kéo vọt ra nền tuyết, Thạch đón Sakamoto trượt nhanh sang bên trái. Ren chém gãy nửa thanh xà ngang, xốc ngược lưng áo Kenji lôi bật ra ngoài đúng khoảnh khắc cả mái gỗ nhà kho đổ sụp thành biển lửa trắng rực trời!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*RẦM!!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lăn hai vòng trên tuyết dập lửa trên lưng Kenji rồi gào gọi Thạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch lao tới giật chiếc mặt nạ sứ trắng nứt toác khỏi mặt Kenji, xé phăng lớp giáp ngực cháy đen. Thế nhưng vừa bật ánh sáng xanh lục của y thuật lên lòng bàn tay, bàn tay vị y nhẫn lâu năm bỗng khựng lại, đôi vai anh chùng hẳn xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dầu cháy trắng pha bột độc khoáng đã hắt thẳng vào ngực và cổ họng Kenji ngay giây cậu quay ngược vào giữ thanh xà không đè nát chân Miêu. Lớp da ngực xém trắng bợt, khí quản bỏng rát khiến từng hơi thở của cậu rít lên ục ục."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chị Vũ... — Miêu nén cơn đau rách vai lết tới bên cạnh, giọng run bắn. — Em hét bảo cậu ấy chạy ra trước rồi... lúc thanh xà sập xuống chân em... cậu ấy lại quay ngược vào..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gương mặt trẻ măng dính đầy muội than của Sato Kenji mở lớn đôi mắt nâu đã mờ đục, nhìn thẳng lên chiếc mặt nạ sứ trắng của Ren. Môi cậu nứt toác mấp máy đứt quãng giữa gió tuyết:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng... à không... Phó Chỉ huy..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tháo phăng chiếc mặt nạ xuống, hai bàn tay run nhẹ siết chặt lấy bàn tay đã lạnh ngắt của cậu thuộc hạ hai mươi ba tuổi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng nói nữa, Thạch đang xử lý đây rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kenji khẽ lắc đầu gần như không nhúc nhích, khóe môi rỉ máu gắng gượng nhếch lên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Miêu... với ông kia... ra hết rồi đúng không? Lần này... em không bị chậm một bước... như ở ngách đông với thằng Haru nữa... đúng không, anh?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cổ họng Ren như bị nhét đầy thủy tinh vỡ. Hắn siết chặt những ngón tay đang cứng dần của cậu nhóc, gật mạnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không chậm. Cậu giữ được mạng cả hai người họ rồi, Kenji. Giỏi lắm... ngủ đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi mắt nâu của Sato Kenji khẽ dịu xuống một thoáng rồi dừng hẳn, mở trừng nhìn lên bầu trời tuyết xám đen. Ánh sáng xanh trên tay Thạch tắt lịm; anh cúi đầu nhẹ nhàng vuốt khép hai mí mắt cậu thanh niên trẻ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hít một hơi lạnh buốt, nhặt chiếc mặt nạ sứ trắng đeo kín lại lên mặt ngay trước khi đội trưởng Kỳ dẫn ba người từ bìa rừng chạy tới báo cáo trong tiếng thở dốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Phó Chỉ huy Hồ: sáu chūnin trạm bị châm mê trói trong nhà ăn tây bắc, cả sáu còn sống. Năm tên sân ngoài chết hai, hai tên bị đội tôi khống chế đã tự hủy vỏ não chết tại chỗ. Tên còn lại cùng kẻ phá kho đông theo gã cụt ngón út cắt dấu thoát lên núi bắc, chỉ sót mảnh sứ nứt này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lặng lẽ đón mảnh sứ trắng vỡ, nắm chặt vào lòng bàn tay. Trong đan điền hắn lúc này vẫn còn dư hơn nửa bình chakra — nhưng trên nền tuyết trước mặt lại là một cái xác hai mươi ba tuổi và ván cờ đầu tiên thua trắng tay trên ghế Phó Chỉ huy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Gió đầu xuân trên năm gương mặt đá",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn ngày sau, tuyết đầu tháng mười hai phủ lất phất trên mái ngói đỏ Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong văn phòng Hokage Đệ Ngũ hôm nay không có Đại Hội Nghị, không có bản ghi công hạng nhất của Nara Shikaku. Chỉ có Tsunade ngồi sau bàn gỗ, chỉ huy Ưng đứng bên cạnh và Ren tự tay đặt lên bàn tập báo cáo đóng dấu đen: *Bản kiểm điểm thất bại chiến thuật tại Trạm tiếp vận số bốn.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mục tiêu Kagiri cùng hai thuộc hạ trốn thoát, bốn tên còn lại chết hoặc tự hủy không thu được khẩu cung, — Ren báo gọn không biện minh. — Sáu chūnin trạm an toàn, đã đưa Sakamoto bị bỏng nặng cùng nửa cuốn sổ cháy dở về cho Ibiki và Inoichi phục chế. Phía ta mất Sato Kenji, Miêu rách vai nghỉ ba tuần. Toàn bộ trách nhiệm sai tầng bẫy và xếp đội hình thuộc về tôi. Đề nghị xử lý kỷ luật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn phòng im lặng rất lâu. Mắt Tsunade dừng hồi lâu ở dòng ghi việc Kagiri gọi thẳng chức vụ mới cùng họ thật *Kurose Ren*; ngón tay bà siết chặt mép bàn làm thớ gỗ khẽ nứt một đường mảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên Kagiri biết họ thật lẫn ghế mới của cậu chỉ sau hai tháng, — giọng Tsunade lạnh xuống như băng. — Lỗ hổng ngay trong tầng quản trị làng còn sâu hơn ta và Ưng tưởng. Còn chuyện kỷ luật..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà ngẩng lên nhìn chiếc mặt nạ sứ trắng của Ren, không quát mắng như mọi ngày mà trầm giọng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu giữ được Sakamoto, giữ được nửa cuốn sổ và kéo được Miêu ra khỏi biển lửa — đó không phải thua sạch. Nhưng cậu đã thua Kagiri một nước cờ đấu trí và trả giá bằng một mạng người. Ta không cách chức cậu, bởi gạt cậu lúc này chỉ làm kẻ trong bóng tối kia cười tới sáng mai. Giữ nguyên cái ghế đó, mang vết thua này mà thắng lại ván sau cho ta. Lui ra đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều hôm đó, sau khi khắc thêm bốn chữ *Sato Kenji* lên tấm Bia Tưởng Niệm — sát ngay dưới dòng tên *Kajiyama Haru* mới đục ba tháng trước — Ren bước xuống hành lang đá Phân bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ đã đứng chờ sẵn ở khúc cua vắng người, hai tay khoanh chặt dưới tấm áo trắng ngà đội trưởng, mặt nạ kẹp dưới tay. Gương mặt cô tái nhợt, không một giọt nước mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi vừa từ viện thăm Miêu về, — Vũ nói khẽ mà sắc. — Vết vai không phạm gân, ba tuần nữa cầm lại được kunai. Nhưng con bé cứ ngồi nhìn chằm chằm đôi găng tay dính muội than suốt từ sáng tới giờ không nói một câu nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng bước cách cô hai thước, im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồi ở Đá Đen hay Thạch Lâm, anh là đội trưởng cầm kiếm đi trước, sai thì tự mình ăn đao, — Vũ nhìn thẳng vào mắt hắn. — Bây giờ anh mặc áo viền đen. Chính anh gạt lời tôi để ký giữ Kenji lại khi nó chưa thoát khỏi cái bóng của Haru. Và giữa bãi tuyết hôm đó, khi đứng giữa việc cắt cổ Kagiri hay quay lại kho đông, anh đã khựng lại đúng một giây. Một giây đó đủ cho lửa nuốt trọn cửa sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàm Ren siết cứng, nhưng hắn không cãi lấy nửa lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chọn cho rõ ràng đi, Kurose Ren, — giọng Vũ hạ thấp hẳn, đau đáu đến lạnh người. — Hoặc anh là lưỡi dao lạnh tuyệt đối như lời anh dạy bọn tôi, hoặc đừng bao giờ ký giấy đẩy một đứa trẻ chưa sẵn sàng vào giữa bầy sói nữa. Người tiếp theo nằm cạnh Haru và Kenji trên tấm đá kia... sẽ không chỉ là lính mới đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ xoay lưng bước thẳng về khu phòng trực, tiếng bước chân xa dần trong hành lang tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chập tối, khi tuyết rơi nặng hạt, Ren thay áo dài tay đen cổ lọ che kín hình xăm, buộc thanh trường kiếm có chốt vỏ cháy sém vì dây sét bên hông trái rồi lững thững xuống khu phố phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lò rèn bác Katsuo đã hạ nửa cửa gỗ, ánh than hồng hắt ra sân lát đá một vệt sáng ấm hiếm hoi. Nghe tiếng bước chân, lão thợ rèn ngoài sáu mươi tuổi không mở miệng chửi chuyện phá kiếm hay giục lấy vợ như mọi khi. Lão chỉ liếc qua vết cháy đen trên chốt da bọc vỏ, rồi liếc lên quầng mắt trũng sâu của Ren, khẽ hừ nhỏ một tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bác Katsuo đặt vỏ kiếm lên bàn, xoay người rót từ ấm đất bên bếp than một chén trà rang bốc khói, đẩy cạch sang trước mặt hắn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngồi xuống uống đi, mặt mũi như vừa đi chôn người thân về thế kia. Chốt da bị sét quất cháy chứ lưỡi thép bên trong vẫn nguyên, chứng tỏ tay cầm kiếm chưa run đâu. Đời thợ rèn nung mười thanh thép cũng có lúc vỡ mất một thanh vì lửa quá tay, chẳng ai rèn cả đời không vết nứt cả. Uống cho ấm phổi rồi mai quay lại lấy vỏ. Đứng trơ ra đó làm tượng đá cho khách sợ à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren áp hai lòng bàn tay tê lạnh quanh chén trà nóng. Mùi than củi và hơi ấm bình dị khiến nút thắt cứng đơ trong lồng ngực hắn giãn ra được nửa phân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu tưởng bác lại chửi cháu phá sắt rồi đuổi cổ về chứ, — Ren nhếch mép, nụ cười mệt mỏi mà thật lòng. — Mà trà bác pha nay sao đắng nghét thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đắng cho tỉnh cái đầu gỗ của cháu ra, — bác Katsuo lườm sắc lẹm, cầm búa gõ nhẹ lên đe. — Tiền sửa chốt da lần này bác tính gấp đôi, coi như tiền trà! Uống xong biến đi ngủ sớm đi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bật cười khẽ, uống cạn chén trà đắng nóng hổi rồi cúi đầu chào lão thợ rèn bước ra đêm tuyết. Sâu trong túi áo trong, nửa mảnh mặt nạ sứ có vết nứt của Kagiri vẫn áp lạnh vào ngực trái như một món nợ chưa trả."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba tháng mùa đông trôi qua trong tĩnh lặng căng như dây cung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đầu tháng ba — sắp tròn hai năm rưỡi kể từ buổi chiều nắng vàng nhạt đầu thu năm nào Uzumaki Naruto rời cổng chính Konoha cùng Jiraiya."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nắng xuân đầu mùa làm tan sạch những vệt tuyết cuối cùng trên năm gương mặt đá Hokage, con phố chính lại rộn sắc hoa anh đào mới hé nụ. Trong phòng làm việc Phó Chỉ huy dưới tầng hầm, Ren — nay sắp sang tuổi ba mươi bảy — tỉ mỉ lau dầu thanh trường kiếm chín tấc đặt cạnh thanh tantō. Qua mùa đông dài, Miêu đã bình phục hẳn và tập gắt hơn trước cùng Vũ và Thạch; nửa cuốn sổ của Sakamoto giúp Ibiki khoanh ra ba điểm trung chuyển bạc tại Xuyên Quốc; còn Ren đã mài nhuyễn bộ tầng trung cấp B và ép độ trễ kunai *Tọa Độ Sơ Khai* dưới hố tập Arai xuống gần một phần ba giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng mười giờ sáng, cửa phòng gõ gọn hai tiếng. Tham mưu Nha bước vào với sắc mặt nghiêm trọng, tay cầm cùng lúc hai ống lệnh niêm phong — một ống sáp xanh từ cổng chính, một ống sáp đỏ rực gắn lông chim ưng đường dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai tin cùng đổ về trong mười phút, Hồ, — Nha đặt cả hai ống lệnh lên bàn, giọng trầm nặng. — Tin thứ nhất từ trạm gác ngoài cùng phía tây nam: đội tuần tra xác nhận ngài Jiraiya cùng Uzumaki Naruto vừa đi qua chốt ngoại vi. Trưa mai, cậu nhóc đó sẽ đặt chân về tới cổng chính Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ nhướn mày, đặt mảnh vải dầu xuống bàn. Cậu nhóc áo cam từng bị hắn dọa tái mặt trước cổng phụ bệnh viện năm xưa cuối cùng cũng về rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn ống sáp đỏ kia? — ánh mắt Ren lập tức rơi xuống con dấu hình hồ lô cát của Phong Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha bóp vỡ sáp đỏ, trải tờ mật thư viết tay cực gấp mang ấn trực tiếp của Kazekage Đệ Ngũ Gaara:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Điện chim ưng khẩn cấp từ Sa Ẩn gửi thẳng Hokage Đệ Ngũ. Nhờ cảnh báo sớm từ mùa thu năm ngoái, Sa Ẩn đã rải thêm hai lớp trinh sát ngầm ngoài vành đai đá phía bắc sa mạc. Sáng hôm qua, chốt vòng ngoài của họ vừa phát hiện hai bóng người mặc áo khoác đen viền mây đỏ xuất hiện ngay trước cửa ải chính Sa Ẩn. Đáng sợ nhất là... chúng không hề lén phá kết giới, mà đi thẳng vào giữa ban ngày như thể đã có kẻ nội ứng ngay trong đội gác cổng mở đường sẵn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí căn phòng đá lập tức lạnh ngắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn dòng chữ gấp gáp của Gaara, rồi ánh mắt lướt sang mảnh sứ trắng có vết nứt chéo nằm chặn góc tập hồ sơ *Kagiri* trên mặt bàn. Cảnh báo từ Pháo đài Thạch Lâm đã ứng nghiệm sớm hơn dự tính nửa tháng — ngay đúng lúc Naruto sắp bước chân qua cổng làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng dậy, khoác chiếc áo choàng trắng ngà viền đen mảnh lên vai, gài chặt thanh trường kiếm chín tấc bên hông trái và kiểm tra thanh tantō ngang thắt lưng sau bên phải rồi cầm chiếc mặt nạ sứ trắng lên tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo Vũ tập hợp đội Hồ và Cụm tác chiến số ba sẵn sàng xuất kích trong vòng hai giờ, — giọng Ren bình thản mà sắc lạnh như lưỡi thép vừa ra khỏi lò tôi. — Tôi lên thẳng văn phòng Hokage Đệ Ngũ ngay bây giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gió đầu xuân thổi qua năm gương mặt đá của Konoha. Cơn bão thực sự của cả nhẫn giới vừa chính thức nổi lên."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 40."
+}

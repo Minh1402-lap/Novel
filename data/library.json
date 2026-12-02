@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 35). Chương 1–34 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 41). Chương 1–40 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–39",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–40",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 39,
-      "nextChapter": 40,
-      "verifiedFullTextRange": "1–39",
+      "latestVerifiedChapter": 40,
+      "nextChapter": 41,
+      "verifiedFullTextRange": "1–40",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -90,7 +90,8 @@
           "chapterIds": [
             "ch-037",
             "ch-038",
-            "ch-039"
+            "ch-039",
+            "ch-040"
           ]
         }
       ],
@@ -484,6 +485,16 @@
           "sectionCount": 4,
           "wordCount": 6414,
           "dataPath": "data/chapters/ch-039.json"
+        },
+        {
+          "id": "ch-040",
+          "number": 40,
+          "title": "Chiếc áo viền đen và gió tuyết ở trạm số bốn",
+          "arcId": "arc-04",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 8912,
+          "dataPath": "data/chapters/ch-040.json"
         }
       ]
     }
