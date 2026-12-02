@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–38",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–39",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 38,
-      "nextChapter": 39,
-      "verifiedFullTextRange": "1–38",
+      "latestVerifiedChapter": 39,
+      "nextChapter": 40,
+      "verifiedFullTextRange": "1–39",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -89,7 +89,8 @@
           "note": "Giai đoạn timeskip theo chặng & các chiến dịch liên phân đội Ám Bộ (từ Chương 37).",
           "chapterIds": [
             "ch-037",
-            "ch-038"
+            "ch-038",
+            "ch-039"
           ]
         }
       ],
@@ -473,9 +474,19 @@
           "sectionCount": 4,
           "wordCount": 6662,
           "dataPath": "data/chapters/ch-038.json"
+        },
+        {
+          "id": "ch-039",
+          "number": 39,
+          "title": "Mười hai phân đội ở cửa ải phía bắc",
+          "arcId": "arc-04",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6414,
+          "dataPath": "data/chapters/ch-039.json"
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-01"
+  "generatedAt": "2026-12-02"
 }
