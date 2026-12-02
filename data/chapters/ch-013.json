@@ -5,17 +5,17 @@
   "title": "Phía ngoài ngọn lửa",
   "arcId": "arc-02",
   "availability": "verified_prose",
-  "wordCount": 5444,
+  "wordCount": 3519,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
-    "verifiedAt": "2026-11-30"
+    "verifiedAt": "2026-12-03"
   },
   "sections": [
     {
       "id": "sec-1",
       "order": 1,
-      "heading": "I. Lớp lửa tím",
+      "heading": null,
       "blocks": [
         {
           "type": "paragraph",
@@ -27,19 +27,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Miêu, đừng chạm vào người đó. Cũng đừng chạm vào mái nhà sát vách lửa, — Ren nhắc nhanh, mắt vẫn dán chặt vào ranh giới màu tím đang bốc nhiệt."
+          "text": "— Miêu, đừng chạm vào người đó. Cũng đừng chạm vào mái nhà sát vách lửa."
         },
         {
           "type": "paragraph",
-          "text": "Miêu đáp gọn trong lúc quỳ thấp bên mép ngói:"
+          "text": "— Tôi chưa ngu đến mức ấy."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi chưa ngu đến mức tự đi nướng tay mình đâu, đội trưởng."
+          "text": "— Ta đang nói cho những người đến sau nghe."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đang nói cho đám chạy sau nghe, không phải nói cô, — Ren khẽ hít một hơi qua kẽ răng, đặt bàn tay lên tâm cuộn giấy."
+          "text": "Hắn đặt bàn tay lên tâm cuộn giấy."
         },
         {
           "type": "paragraph",
@@ -47,7 +47,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thạch! Có đường tiếp cận từ phía bắc. Cần hai người đưa cáng. Không ai được bước vào khoảng giữa tôi và cột thứ hai."
+          "text": "— Thạch! Có đường tiếp cận từ phía bắc. Cần hai người đưa cáng. Không ai được bước vào khoảng giữa ta và cột thứ hai."
         },
         {
           "type": "paragraph",
@@ -107,10 +107,6 @@
         },
         {
           "type": "paragraph",
-          "text": "— Mẹ kiếp… Thằng khốn Orochimaru đào cả mồ mả nhà người ta lên thật rồi, — Ren rít khẽ qua kẽ răng sau lớp mặt nạ sứ trắng."
-        },
-        {
-          "type": "paragraph",
           "text": "Ren quay lại với cuộn giấy."
         },
         {
@@ -131,7 +127,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Không. Bộ phận Chỉ huy cần biết. Dân dưới kia cần biết đường thoát."
+          "text": "— Không. Đơn vị chỉ huy cần biết. Dân dưới kia cần biết đường thoát."
         },
         {
           "type": "paragraph",
@@ -140,14 +136,11 @@
         {
           "type": "paragraph",
           "text": "Hắn ép chakra vào bốn nét mực, giữ khoảng trống đủ lâu cho Thạch đến."
-        }
-      ]
-    },
-    {
-      "id": "sec-2",
-      "order": 2,
-      "heading": "II. Đường thoát phía đông",
-      "blocks": [
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
         {
           "type": "paragraph",
           "text": "Trên khán đài phía đông, một người đàn bà quỳ cạnh con gái. Đứa bé vẫn ngủ vì ảo thuật, dù người mẹ đã tát nhẹ vào hai má nó đến đỏ cả tay."
@@ -162,7 +155,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Một lưỡi dao khác bay từ trên cao xuống, **đâm xuyên cuống họng** tên Âm Ẩn trước khi lưỡi thép của hắn kịp chạm xuống cổ áo người dân. Hắn ôm cổ khục khặc rồi đổ gục xuống bậc thềm giữa vũng máu loang."
+          "text": "Một lưỡi dao khác bay từ trên cao xuống, cắm xuyên cổ tay hắn. Người ninja rú lên, đánh rơi vũ khí."
         },
         {
           "type": "paragraph",
@@ -194,11 +187,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Một thanh niên quay lại, kéo ông già đứng dậy. Người đàn bà bế con bước qua. Lúc ấy cô mới thấy chiếc mặt nạ cú của nữ Ám Bộ đã vỡ mất một góc bên má, để lộ vệt máu thấm ướt xuống cổ áo."
+          "text": "Một thanh niên quay lại, kéo ông già đứng dậy. Người đàn bà bế con bước qua. Lúc ấy cô mới thấy một chiếc mặt nạ cú trên vai nữ Ám Bộ đã vỡ mất một góc, máu thấm xuống cổ áo."
         },
         {
           "type": "paragraph",
           "text": "Không ai ở đây được chuẩn bị cho chiến tranh. Những người mặc mặt nạ cũng vậy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
         },
         {
           "type": "paragraph",
@@ -238,26 +235,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Dùng làm vật chứng. Hoặc mang về nhóm bếp nướng cá."
-        }
-      ]
-    },
-    {
-      "id": "sec-3",
-      "order": 3,
-      "heading": "III. Người của kết giới",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Một người đàn ông tóc đã bạc xuất hiện ở đầu mái bên kia, đi cùng hai thành viên của Đội Kết giới — đơn vị chuyên trách nghiên cứu, gia cố và phá giải các thuật thức phòng thủ của Konoha. Arai không mặc áo choàng. Ông cầm một hộp dụng cụ buộc bằng dây vào thắt lưng."
+          "text": "— Dùng làm vật chứng. Hoặc nhóm bếp."
         },
         {
           "type": "paragraph",
-          "text": "— Hồ, cậu gọi tôi đến để xem màn biểu diễn nướng người này à? — Arai hỏi, mắt nheo lại trước màn lửa tím."
+          "text": "Một người đàn ông tóc đã bạc xuất hiện ở đầu mái bên kia, đi cùng hai thành viên của bộ phận kết giới. Arai không mặc áo choàng. Ông cầm một hộp dụng cụ buộc bằng dây vào thắt lưng."
         },
         {
           "type": "paragraph",
-          "text": "— Nếu ông phá được cái lồng lửa chết tiệt này, tôi bao ông ăn cả tháng, — Ren đáp gọn."
+          "text": "— Ngươi gọi ta đến để xem màn biểu diễn này à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu phá được nó, ta mời ông ăn cả tháng."
         },
         {
           "type": "paragraph",
@@ -265,31 +255,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cậu còn nợ tôi tiền bữa nhậu lần trước đấy, đừng có mồm mép."
+          "text": "— Ngươi nợ ta tiền bữa trước."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi cố tình giữ lại món nợ đó làm động lực cho ông sống dai mà đòi đấy, ông lão, — Ren đáp tỉnh bơ, mắt không rời bốn góc lửa tím. — Giờ lo nhìn cái tường lửa giùm cái, đừng để tôi phải mang tiền đi mua hương viếng thay vì trả nợ nhậu."
+          "text": "Ông lấy một lá giấy nhỏ, gắn vào đầu một thanh sắt dài. Người đi cùng giữ thanh sắt từ phía sau. Arai đẩy nó tới sát vách lửa. Trước khi giấy chạm vào, mực trên mặt giấy đã bốc khói."
         },
         {
           "type": "paragraph",
-          "text": "Arai chẳng buồn ngẩng mặt khỏi hộp dụng cụ, đáp sỗ sàng không chút nể nang:"
+          "text": "— Đừng thử lần hai — Ren nói."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu lo giữ cái mạng rách của cậu trước khi lo tiền mua hương cho tôi đi. Đứng sát vách lửa mà còn thở phì phò như ống bễ thủng thế kia, khéo tôi chưa kịp đòi nợ nhậu thì đã phải đi khiêng xác cậu về rồi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren khẽ hừ một tiếng dưới lớp mặt nạ cáo rồi quay lại quan sát bốn góc lửa, không đáp thêm câu nào. Ông lão lấy một lá giấy nhỏ, gắn vào đầu một thanh sắt dài. Người đi cùng giữ thanh sắt từ phía sau. Arai đẩy nó tới sát vách lửa. Trước khi giấy chạm vào, mực trên mặt giấy đã bốc khói."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Đừng thử lần hai, cháy mẹ hết đồ nghề bây giờ, — Ren nói."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi cũng đâu có rảnh đi nướng lính của mình để làm cậu vừa mắt."
+          "text": "— Ta cũng không định nướng người của mình để làm ngươi hài lòng."
         },
         {
           "type": "paragraph",
@@ -297,7 +275,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Bốn người duy trì chung một vòng. Nguồn chakra ổn định. Chỗ cậu thấy lửa thấp hơn là do mái nhà dốc, không phải khe hở."
+          "text": "— Bốn người duy trì chung một vòng. Nguồn chakra ổn định. Chỗ ngươi thấy lửa thấp hơn là do mái nhà dốc, không phải khe hở."
         },
         {
           "type": "paragraph",
@@ -313,31 +291,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Câu trả lời vừa đốt của tôi một viên đá khắc chú. Ai còn thắc mắc ngu nữa thì nộp vật tư trước rồi hẵng mở miệng."
+          "text": "— Câu trả lời đã tốn của ta một viên đá. Ai còn thắc mắc cần nộp vật tư trước."
         },
         {
           "type": "paragraph",
-          "text": "— Tốt nhất là nộp bằng tiền mặt, — Ren liếc sang cậu Ám Bộ vừa hỏi, giọng đều đều. — Cậu ta mới vào biên chế, tiền lương tháng này chưa đủ đền nổi nửa viên đá khắc chú của ông đâu."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người Ám Bộ phía sau đứng thẳng người đáp gọn:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi đã ghi nhận, thưa đội trưởng."
-        },
-        {
-          "type": "paragraph",
-          "text": "Arai liếc xéo sang Ren một cái sắc lẹm qua gọng kính:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi cần mắt của cậu ta nhìn điểm mù, không cần cậu ngồi đây tính lương hộ phòng tài vụ. Im hết đi để tôi đo tiếp."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren nhún vai thu tay về, nhìn hai ninja Âm Ẩn gần mình nhất. Một người nhấc mắt nhìn lại, khóe miệng nhếch lên sau lớp mặt nạ."
+          "text": "Ren không cười. Hắn nhìn hai ninja Âm Ẩn gần mình nhất. Một người nhấc mắt nhìn lại, khóe miệng nhếch lên sau lớp mặt nạ."
         },
         {
           "type": "paragraph",
@@ -345,7 +303,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thử góc bắn, — Arai đáp. — Từ xa. Không đặt người vào tầm lửa."
+          "text": "— Thử góc bắn — Arai đáp. — Từ xa. Không đặt người vào tầm lửa."
         },
         {
           "type": "paragraph",
@@ -373,7 +331,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Muốn tìm điểm yếu, cần thời gian. Muốn ép nó bằng sức, cần một lượng chakra mà ở đây chúng ta không có. Trong lúc đó, nếu mái này sập, phải tính cả người bên dưới."
+          "text": "— Muốn tìm điểm yếu, cần thời gian. Muốn ép nó bằng sức, cần một lượng chakra mà ở đây ta không có. Trong lúc đó, nếu mái này sập, chúng ta phải tính cả người bên dưới."
         },
         {
           "type": "paragraph",
@@ -381,7 +339,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn bấm ống truyền tin, giọng dứt khoát:"
+          "text": "Hắn bấm ống truyền tin."
         },
         {
           "type": "paragraph",
@@ -389,15 +347,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Giọng Vũ lập tức dội lại qua kênh liên lạc, lẫn tiếng binh khí va nhau:"
-        },
-        {
-          "type": "paragraph",
           "text": "— Cửa đông đang có giao chiến."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi tới ngay, — Ren đáp ngắn, quay người chuẩn bị phóng xuống."
+          "text": "— Ta tới."
         },
         {
           "type": "paragraph",
@@ -413,7 +367,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Arai ở đây. Tôi rời đi một đoạn, quay lại khi đường thoát mở. Nếu ông ấy tìm được lối vào, báo ngay."
+          "text": "— Arai ở đây. Ta rời đi một đoạn, quay lại khi đường thoát mở. Nếu ông ấy tìm được lối vào, báo ngay."
         },
         {
           "type": "paragraph",
@@ -422,6 +376,10 @@
         {
           "type": "paragraph",
           "text": "Ren cũng không yêu cầu ông hứa."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
         },
         {
           "type": "paragraph",
@@ -442,14 +400,11 @@
         {
           "type": "paragraph",
           "text": "Naruto quay đầu nhìn khán đài danh dự lần cuối, rồi chạy theo."
-        }
-      ]
-    },
-    {
-      "id": "sec-4",
-      "order": 4,
-      "heading": "IV. Cửa bảo trì",
-      "blocks": [
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
         {
           "type": "paragraph",
           "text": "Cửa bảo trì phía đông không phải cửa dành cho một đám đông."
@@ -468,7 +423,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn lao từ lan can xuống. Hành lang quá hẹp để xoay thanh kiếm dài đeo sau lưng, hắn rút phăng thanh tantō ngang hông gạt dây thép lên mái hiên. Cú kéo cắt sâu vào găng tay. Hắn chém đứt đầu dây, gầm khẽ một tiếng chửi thề sau lớp mặt nạ rồi đá tung chiếc thùng đầu tiên về phía mấy tên Âm Ẩn."
+          "text": "Hắn lao từ lan can xuống, thanh tantō gạt dây thép lên mái hiên. Cú kéo cắt sâu vào găng tay. Hắn chém đứt đầu dây, đá tung chiếc thùng đầu tiên về phía đối thủ."
         },
         {
           "type": "paragraph",
@@ -488,7 +443,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Giọng Vũ vang lên từ hành lang. Cô xuất hiện với hai chūnin, dùng một ảo thuật ngắn khiến tên ninja bên trái nhìn nhầm vị trí của chiếc thùng đang lăn. Hắn vung kunai vào khoảng không. Một chūnin lập tức lao lên **cắt phăng động mạch cổ** đối phương trước khi thuật tan, không chừa cơ hội cho hắn giật chốt bùa nổ trong tay áo."
+          "text": "Giọng Vũ vang lên từ hành lang. Cô xuất hiện với hai chūnin, dùng một ảo thuật ngắn khiến tên ninja bên trái nhìn nhầm vị trí của chiếc thùng đang lăn. Hắn vung kunai vào khoảng không. Một chūnin đánh ngã hắn trước khi thuật tan."
         },
         {
           "type": "paragraph",
@@ -496,31 +451,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Không có cú đánh ngất giữ tù binh thừa thãi. Ren đè gối lên lưng kẻ địch, hai nhát tantō nhanh như chớp **cắt đứt gân cổ tay** hai bên để phế hoàn toàn khả năng kết ấn, tiếp đó chém dọc **phế nốt gân khoeo chân** khiến hắn liệt hẳn tứ chi. Hắn xoay ngược cổ kẻ địch, **tháo trật khớp hàm** rồi giật phăng chiếc răng hàm giấu nang độc ném sang bên."
+          "text": "Một nhát tanto vào cánh tay. Một cú đánh vào thái dương. Hắn ngã, vẫn còn thở."
         },
         {
           "type": "paragraph",
-          "text": "— Vũ, ép thông tin, — Ren nói lạnh qua mặt nạ cáo, mũi tantō gí thẳng vào đám rối thần kinh dưới xương đòn đối phương. — Còn bao nhiêu tổ Âm Ẩn gài bẫy dưới tầng hầm?"
+          "text": "Tên cuối cùng bỏ chạy vào lối kho hàng. Ren ra hiệu cho chūnin ở gần nhất đuổi theo cùng một đồng đội, không truy kích một mình."
         },
         {
           "type": "paragraph",
-          "text": "Vũ cúi xuống đặt hai ngón tay lên thái dương tên Âm Nhẫn, tung luồng **ảo thuật tần số cao** dội thẳng vào vỏ não giữa lúc Ren xoay nhẹ mũi thép trong vết thương. Tên gián điệp giật bắn người như cá mắc cạn, máu mũi trào ướt mặt nạ vải, rên ứ ứ qua khuôn hàm trật khớp để lộ hai dấu tay run rẩy chỉ xuống kho bắc trước khi lịm đi."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Hai tổ ở hành lang kho, mang theo bùa nổ kích hoạt dây, — Vũ xác nhận gọn."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren không chớp mắt. Cổ tay hắn xoay xuống, **đâm xuyên lưỡi tantō qua cuống họng** tên Âm Ẩn, ghim chặt đầu hắn xuống nền đá cho tới khi mạch cổ ngừng hẳn mới rút đao ra."
-        },
-        {
-          "type": "paragraph",
-          "text": "Tên cuối cùng hoảng loạn định tháo chạy vào lối kho hàng. Chưa kịp lách qua góc tường, hắn đã bị Miêu phóng một mũi kunai **chém đứt gân gót chân trái**. Kẻ xâm nhập ngã sấp mặt xuống nền gạch, vừa định lật người lấy bùa nổ tự sát đã bị Miêu nhảy tới giẫm lên ngực, dùng lưỡi kunai **đâm xuyên hốc mắt** kết liễu gọn ghẽ trong một nhịp thở. Cô lập tức lục soát túi đùi xác chết thu giữ hai cuộn bùa nổ còn sót rồi báo tin cho hai chūnin rà soát dọc lối kho bắc."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Kiểm tra thùng gỗ, — Ren nói, vẩy sạch máu trên lưỡi thép trước khi bước tới cửa bảo trì. — Đừng mở nếu có dây."
+          "text": "— Kiểm tra thùng gỗ — hắn nói. — Đừng mở nếu có dây."
         },
         {
           "type": "paragraph",
@@ -572,7 +511,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren nhận ra bàn tay cầm tantō của mình đã bắt đầu run. Trước đây hắn có thể vin vào một vết thương để giải thích. Lần này không có gì cao quý cả: hắn đã dùng chakra quá nhanh, rồi chạy quá gấp trên lá phổi phải chưa từng lành hẳn và đầu gối phải bắt đầu nhức buốt."
+          "text": "Ren nhận ra bàn tay cầm tantō của mình đã bắt đầu run. Trước đây hắn có thể vin vào một vết thương để giải thích. Lần này không có gì cao quý cả: hắn đã dùng chakra quá nhanh, rồi chạy quá gấp trên những lá phổi chưa từng lành hẳn."
         },
         {
           "type": "paragraph",
@@ -580,19 +519,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đội trưởng, — Miêu gọi, bước lại gần cửa bảo trì."
+          "text": "— Đội trưởng — Miêu gọi."
         },
         {
           "type": "paragraph",
-          "text": "Ren giữ tay trên chuôi đao, đáp mà không quay mặt:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi chưa điếc, vẫn nghe được."
-        },
-        {
-          "type": "paragraph",
-          "text": "Miêu nhìn thẳng vào vệt máu thấm bên mép găng tay trái của hắn:"
+          "text": "— Ta vẫn nghe được."
         },
         {
           "type": "paragraph",
@@ -600,23 +531,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren tra tantō vào vỏ ngang hông, liếc cô qua khe mặt nạ với giọng thương cảm tỉnh bơ:"
+          "text": "Ren tra tantō vào vỏ."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy thì cất cái lòng trắc ẩn thừa thãi đó về mà viết báo cáo y tế sau trận. Tôi mới rách miếng da tay chứ chưa liệt nửa người, chưa tới lượt cô làm bảo mẫu dìu tôi về đâu."
+          "text": "— Vậy đừng hỏi câu kế tiếp."
         },
         {
           "type": "paragraph",
-          "text": "Miêu chẳng hề nao núng, gạt thẳng mẩu dây cháy dở sang bên rồi đáp trả sòng phẳng qua lớp mặt nạ mèo:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi không làm bảo mẫu cho ai cả, đội trưởng. Nhưng nếu ngài gục giữa cầu thang lúc dẫn dân thì tôi mới là đứa phải vác thêm tám mươi cân thịt chết lên lưng chạy nạn đấy. Đừng có tự đánh giá cao cái mạng già của mình quá."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren nhíu mày dưới lớp mặt nạ cáo, chưa kịp mở miệng mắng lại thì ống truyền tin của hắn đã rè lên."
+          "text": "Miêu định đáp thì ống truyền tin của hắn kêu."
         },
         {
           "type": "paragraph",
@@ -632,11 +555,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Hokage bị cô lập. Đội Kết giới đang khảo sát, chưa có đường vào. Chúng tôi đã đưa một người bị bỏng tới trạm y liệu và mở lối sơ tán đông. Dưới khán đài có bùa nổ; cần rà hết các cửa còn lại."
+          "text": "— Hokage bị cô lập. Chuyên gia kết giới đang khảo sát, chưa có đường vào. Chúng tôi đã đưa một người bị bỏng tới trạm y liệu và mở lối sơ tán đông. Dưới khán đài có bùa nổ; cần rà hết các cửa còn lại."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi điều thêm người, — Ưng đáp dứt khoát. — Đơn vị phía nam báo có vật triệu hồi lớn xuất hiện gần tường ngoài. Lệnh của Hokage vẫn giữ: bảo vệ làng."
+          "text": "— Ta điều thêm người. Đơn vị phía nam báo có vật triệu hồi lớn xuất hiện gần tường ngoài. Lệnh của Hokage vẫn giữ: bảo vệ làng."
         },
         {
           "type": "paragraph",
@@ -656,106 +579,71 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cô giữ tuyến sơ tán này, Vũ. Miêu theo tôi lên mái. Thạch ở trạm y liệu, đừng gọi cậu ta đi trừ khi mái nhà đổ."
+          "text": "— Ngươi giữ tuyến sơ tán này. Miêu theo ta lên mái. Thạch ở trạm y liệu, đừng gọi anh ta đi trừ khi mái nhà đổ."
         },
         {
           "type": "paragraph",
-          "text": "— Đội trưởng cần nghỉ một phút, — Vũ nói, ánh mắt sau lớp mặt nạ dừng lại trên vai phải đang hơi nghiêng của hắn."
+          "text": "— Ngươi cần nghỉ một phút — Vũ nói."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn hàng người đang lần lượt rời cửa."
+          "text": "Ren nhìn hàng người đang rời cửa."
         },
         {
           "type": "paragraph",
-          "text": "— Khi nào người cuối qua đây, nhắc tôi."
+          "text": "— Khi nào người cuối qua đây, nhắc ta."
         },
         {
           "type": "paragraph",
-          "text": "Vũ bước lên đỡ một cụ bà vừa khập khiễng tiến tới khe cửa, đáp không cần quay lại:"
+          "text": "— Ta sẽ nhắc. Và nếu ngươi gục trước, ta sẽ ghi vào báo cáo là ngươi làm vướng lối."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi sẽ nhắc. Và nếu ngài lăn ra ngất trước lúc đó, tôi sẽ ghi thẳng vào báo cáo là đội trưởng tự làm vướng lối thoát hiểm."
+          "text": "— Đội phó kiểu gì vậy?"
         },
         {
           "type": "paragraph",
-          "text": "Ren khẽ bật ra một tiếng thở cụt ngủn sau lớp mặt nạ:"
+          "text": "— Do ngươi bổ nhiệm."
         },
         {
           "type": "paragraph",
-          "text": "— Cô học đâu ra cái kiểu nói chuyện mất dạy với cấp trên thế?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Do chính ngài dạy dỗ, thưa đội trưởng, — Vũ đáp gọn."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren tặc lưỡi một tiếng rồi xoay người hướng lên mái nhà:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Thế thì về sau tôi phải trừ bớt tiền học phí vào phụ cấp quý của cô mới được."
-        },
-        {
-          "type": "paragraph",
-          "text": "Vũ quay lại dìu cụ bà vừa bước qua khe cửa, đáp vọng lại chẳng chút khách sáo:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Quy chế phân bộ không cho đội trưởng trừ phụ cấp vì tội cấp dưới nói đúng sự thật đâu, ngài lo mà giữ hơi leo lên mái đi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren lắc đầu chẳng buồn cãi thêm, phóng thẳng lên mái ngói. Sau lưng, Vũ lại cất giọng hướng dẫn hai người khiêng một chiếc cáng. Chỉ đến khi tiếng cô lẫn vào đám đông, Ren mới cho phép mình dựa vai vào tường, đếm bốn nhịp thở."
+          "text": "Hắn quay đi. Sau lưng, Vũ lại cất giọng hướng dẫn hai người khiêng một chiếc cáng. Chỉ đến khi tiếng cô lẫn vào đám đông, Ren mới cho phép mình dựa vai vào tường, đếm bốn nhịp thở."
         },
         {
           "type": "paragraph",
           "text": "Rồi hắn trèo lên."
-        }
-      ]
-    },
-    {
-      "id": "sec-5",
-      "order": 5,
-      "heading": "V. Xà gỗ dưới ngọn lửa",
-      "blocks": [
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
         {
           "type": "paragraph",
           "text": "Arai vẫn ở chỗ cũ. Một trong hai người đi cùng ông đang quỳ trên mái, vẽ sơ đồ các điểm dao động lên một mảnh gỗ. Người kia đã được cử xuống kiểm tra các cột chống của khán đài."
         },
         {
           "type": "paragraph",
-          "text": "— Có gì mới? — Ren hỏi, bước chân phải vừa chạm mép ngói đã nhói lên một nhịp."
+          "text": "— Có gì mới? — Ren hỏi."
         },
         {
           "type": "paragraph",
-          "text": "Arai không quay đầu, ngón tay gõ lên mép tấm gỗ vẽ sơ đồ:"
+          "text": "— Có. Mái này xây tệ."
         },
         {
           "type": "paragraph",
-          "text": "— Có. Cái mái đấu trường này xây như đồ bỏ."
+          "text": "— Về kết giới."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đang hỏi về cái kết giới chết tiệt kia, — Ren nhắc gọn, liếc hai thanh xà rung bần bật dưới chân. — Còn nếu ông rảnh đến mức đi chấm điểm kiến trúc giữa lúc Hokage đang đánh nhau trong lò thiêu, lát xong việc tôi giới thiệu ông sang đội thợ mộc lĩnh lương hai đầu luôn nhé?"
+          "text": "— Nó vẫn đứng đó."
         },
         {
           "type": "paragraph",
-          "text": "Ông lão chuyên gia chẳng buồn ngẩng mặt khỏi tấm sơ đồ, ngón tay gõ cành cạch xuống thanh xà gỗ:"
+          "text": "Arai đưa mảnh gỗ cho hắn. Bốn điểm sáng được đánh dấu ở bốn góc; những nét đứt bên ngoài ghi vị trí mà họ đã thử tiếp cận. Không một nét nào đi vào trong."
         },
         {
           "type": "paragraph",
-          "text": "— Còn cậu rảnh đến mức leo lên đây khua môi múa mép thay cho thằng phụ tá thì xuống dưới mà vác cáng đi. Bốn cái cột lửa vẫn đứng trơ trơ kia kìa, có giỏi thì cậu dùng cái mồm sắc của cậu thổi tắt nó xem nào?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren nuốt ngược câu đùa định nói vào trong, khẽ tặc lưỡi nhận lấy mảnh gỗ từ tay ông. Bốn điểm sáng được đánh dấu ở bốn góc; những nét đứt bên ngoài ghi vị trí mà họ đã thử tiếp cận. Không một nét nào đi vào trong."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Nếu một trong bốn người ngừng duy trì, cấu trúc sẽ đổi, — Arai nói. — Nhưng muốn khiến điều ấy xảy ra, trước tiên phải chạm được tới họ. Cậu có thể ném người của mình vào lửa cho đến khi có may mắn. Tôi không gọi đó là phương án."
+          "text": "— Nếu một trong bốn người ngừng duy trì, cấu trúc sẽ đổi — Arai nói. — Nhưng muốn khiến điều ấy xảy ra, trước tiên phải chạm được tới họ. Ngươi có thể ném người của mình vào lửa cho đến khi có may mắn. Ta không gọi đó là phương án."
         },
         {
           "type": "paragraph",
@@ -763,7 +651,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi cũng không."
+          "text": "— Ta cũng không."
         },
         {
           "type": "paragraph",
@@ -775,43 +663,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Arai đưa một tấm khăn ướt che miệng, ánh mắt liếc qua thế đứng hơi chúi về phía trước của Ren:"
+          "text": "Arai đưa một tấm khăn ướt che miệng."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu đang nghĩ đến việc dùng Liên Không Nhận."
+          "text": "— Ngươi đang nghĩ đến việc dùng Liên Không Nhận."
         },
         {
           "type": "paragraph",
-          "text": "Ren cầm tấm khăn, không rời mắt khỏi vách lửa tím:"
+          "text": "— Đang nghĩ xem nó đập vào vách sẽ quay về kiểu gì."
         },
         {
           "type": "paragraph",
-          "text": "— Đang nghĩ xem nó đập vào bức tường tím kia sẽ dội ngược lại kiểu gì."
+          "text": "— Đủ giết người đứng sau ngươi, nếu may mắn."
         },
         {
           "type": "paragraph",
-          "text": "— Đủ chém bay đầu thằng đứng ngay sau lưng cậu, nếu cậu đủ may mắn, — Arai đáp cụt lủn."
+          "text": "Ren nhận khăn."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhích nhẹ bàn chân sang trái một bước, đưa tấm khăn lau nhanh lớp bụi nóng trên gáy:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Thế thì tôi phải đứng dịch sang bên để lỡ có chém thì nó phạt bay mỗi cái kính lão của ông thôi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Arai chẳng thèm liếc sang, đáp lạnh tanh:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Cậu cứ thử rút đao ra mà chém xem mảnh kính vỡ bắn vào mắt ai trước."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren im miệng ngay, quay lại nhìn về phía vòng lửa. Một bóng người trong kết giới xoay lại. Hiruzen đứng giữa khói và nước, cây thiết bảng chống xuống mái. Từ khoảng cách ấy Ren không nhìn rõ mắt ông. Hắn chỉ thấy Hiruzen giơ một bàn tay ra phía ngoài, lòng bàn tay hướng xuống."
+          "text": "Một bóng người trong kết giới xoay lại. Hiruzen đứng giữa khói và nước, cây thiết bảng chống xuống mái. Từ khoảng cách ấy Ren không nhìn rõ mắt ông. Hắn chỉ thấy Hiruzen giơ một bàn tay ra phía ngoài, lòng bàn tay hướng xuống."
         },
         {
           "type": "paragraph",
@@ -843,7 +715,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Miêu, báo Vũ chặn cầu thang bắc. Arai-san, đưa người xuống kiểm tra đường chống. Tôi cần biết còn bao lâu."
+          "text": "— Miêu, báo Vũ chặn cầu thang bắc. Arai, đưa người xuống kiểm tra đường chống. Ta cần biết còn bao lâu."
         },
         {
           "type": "paragraph",
@@ -851,11 +723,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Cậu không biết tôi sẽ trả lời gì đâu."
+          "text": "— Ngươi không biết ta sẽ trả lời gì đâu."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy nên tôi mới hỏi."
+          "text": "— Vậy nên ta mới hỏi."
         },
         {
           "type": "paragraph",
@@ -875,7 +747,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi biết, — Arai nói. — Đây là lần đầu cậu bảo tôi làm đúng nghề của mình."
+          "text": "— Ta biết — Arai nói. — Đây là lần đầu ngươi bảo ta làm đúng nghề của mình."
         },
         {
           "type": "paragraph",
@@ -883,7 +755,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Trong kết giới, Orochimaru nói gì đó. Hiruzen đáp lại. Họ ở quá xa để hắn nghe rõ, nhưng giọng người học trò cũ có một vẻ khoan khoái khiến hắn chỉ muốn chửi thề và đập vỡ từng viên ngói dưới chân."
+          "text": "Trong kết giới, Orochimaru nói gì đó. Hiruzen đáp lại. Họ ở quá xa để hắn nghe rõ, nhưng giọng người học trò cũ có một vẻ khoan khoái khiến hắn muốn đập vỡ từng viên ngói dưới chân."
         },
         {
           "type": "paragraph",
@@ -903,7 +775,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi sẽ tiếp tục tìm cách vào, — ông nói. — Nhưng nếu cậu cần một mệnh lệnh rõ ràng: đừng lấy thân mình thử vách lửa. Người bị bỏng ban nãy đã làm giúp chúng ta rồi."
+          "text": "— Ta sẽ tiếp tục tìm cách vào — ông nói. — Nhưng nếu ngươi cần một mệnh lệnh rõ ràng: đừng lấy thân mình thử vách lửa. Người bị bỏng ban nãy đã làm giúp chúng ta rồi."
         },
         {
           "type": "paragraph",
@@ -911,7 +783,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi nghe rồi."
+          "text": "— Ta nghe rồi."
         },
         {
           "type": "paragraph",
@@ -919,7 +791,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đến chiếu nghỉ, một chūnin đang cõng đồng đội bị thương lên theo hướng ngược lại. Ren dẫn họ qua lối bên, chỉnh lại góc thanh kiếm dài sau lưng khỏi mắc vào thành gỗ, rồi dùng vai giữ cánh cửa kẹt bản lề để cáng phía sau đi lọt."
+          "text": "Đến chiếu nghỉ, một chūnin đang cõng đồng đội bị thương lên theo hướng ngược lại. Ren dẫn họ qua lối bên, nhường đoạn hẹp, rồi dùng vai giữ cánh cửa kẹt bản lề để cáng phía sau đi lọt."
         },
         {
           "type": "paragraph",
@@ -932,49 +804,9 @@
         {
           "type": "paragraph",
           "text": "Ren giữ cửa cho đến khi chiếc cáng cuối cùng qua khỏi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ngay khoảnh khắc mép vải cáng trượt khỏi khung gỗ, một tiếng nổ trầm đục như xé toạc bầu không khí dội thẳng từ phía trên mái danh dự xuống. Kết cấu đá quanh cầu thang bắc rung lên dữ dội. Một mảng vữa trần phía trên khung cửa tách rơi xuống thành từng tảng lớn, kéo theo luồng sóng ép dồn thẳng qua lối hẹp."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren vội dùng vai húc đóng sập cánh cửa kẹt bản lề lại làm khiên chắn tạm, đồng thời xoay đầu tránh mảnh gạch văng. Một mảnh đá sượt qua rìa mũ trùm, đập lệch vào phần thái dương bên trái của chiếc mặt nạ cáo rồi dội áp lực xung kích thẳng vào bên tai trái của hắn."
-        },
-        {
-          "type": "paragraph",
-          "text": "Bên trong màng nhĩ lập tức dội lên một tiếng ù rền nặng nề không dứt."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren chao đảo nửa bước trước khi chống mạnh tay lên vách tường để giữ thăng bằng. Đám bụi vữa cuộn lên dày đặc khiến lồng ngực phải của hắn lập tức co thắt, kéo theo một cơn ho khô rát họng. Hắn nuốt khan, cảm nhận rõ nhịp tim đập thình thịch ngay bên dưới thái dương trái và nguồn chakra trong người đang tụt xuống dưới một nửa sau liên tiếp hai lần giữ *Tứ Trụ Hộ Giới* cùng những chặng chạy hết tốc lực."
-        },
-        {
-          "type": "paragraph",
-          "text": "Thanh kiếm dài sau lưng vẫn còn nguyên trong vỏ, nặng trĩu qua lớp giáp ngực xám bạc đẫm mồ hôi; thanh tantō ngang hông đã dính đầy bụi đất, đầu ngón tay trái vẫn còn tê rát từ những nét mực cháy trên cuộn thuật thức."
-        },
-        {
-          "type": "paragraph",
-          "text": "Đúng lúc ấy, chiếc ống truyền tin bên tai phải khẽ rè lên giữa tiếng ù đặc bên tai còn lại. Giọng Vũ dội qua màn nhiễu, gấp gáp hơn hẳn thường lệ:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Đội trưởng! Một Ám Bộ thuộc đội bảo vệ vừa cố lao sát ranh giới lửa tím trên mái danh dự và bị bỏng nặng! Hai hình bóng trong giáp cổ đang ép Hokage-sama lùi sát góc mái!"
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren đặt hai ngón tay lên bên tai trái vẫn còn ong ong như vừa bị chuông đồng gõ sát bên cạnh, rít khẽ một tiếng chửi thề qua kẽ răng dính bụi vữa, rồi từ từ buông xuống. Hắn kéo nhẹ vành mũ chiếc áo choàng trắng ngà che kín vết xước mới trên mặt nạ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Chưa có ai ở đây được phép nghỉ."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Báo Thạch mang theo cáng và cuộn phong ấn dự phòng lên thẳng hướng bắc mái danh dự, — Ren nói khàn qua ống truyền tin, đẩy chân phải vượt qua cơn đau âm ỉ để phóng ngược trở lên cầu thang đầy khói lửa. — Miêu, theo tôi chặn vòng ngoài."
         }
       ]
     }
   ],
-  "endingLine": "Hết chương 13 — Phía ngoài ngọn lửa."
+  "endingLine": null
 }
