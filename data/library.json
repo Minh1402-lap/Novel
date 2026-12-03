@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 42). Chương 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 12–41 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 43). Chương 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 42–42 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 12–41",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 42–42",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 41,
-      "nextChapter": 42,
-      "verifiedFullTextRange": "12–41",
+      "latestVerifiedChapter": 42,
+      "nextChapter": 43,
+      "verifiedFullTextRange": "42–42",
       "summaryOnlyRange": "01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11",
       "tags": [
         "Naruto",
@@ -56,18 +56,9 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 41).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 42).",
           "chapterIds": [
-            "ch-032",
-            "ch-033",
-            "ch-034",
-            "ch-035",
-            "ch-036",
-            "ch-037",
-            "ch-038",
-            "ch-039",
-            "ch-040",
-            "ch-041"
+            "ch-042"
           ]
         }
       ],
@@ -183,124 +174,14 @@
           "dataPath": null
         },
         {
-          "id": "ch-012",
-          "number": 12,
-          "title": "Vị khách của kỳ thi Chūnin",
-          "arcId": "arc-02",
-          "availability": "verified_prose",
-          "sectionCount": 11,
-          "wordCount": 6422,
-          "dataPath": "data/chapters/ch-012.json"
-        },
-        {
-          "id": "ch-013",
-          "number": 13,
-          "title": "Phía ngoài ngọn lửa",
-          "arcId": "arc-02",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 3519,
-          "dataPath": "data/chapters/ch-013.json"
-        },
-        {
-          "id": "ch-032",
-          "number": 32,
-          "title": "Cây cầu không người gác",
+          "id": "ch-042",
+          "number": 42,
+          "title": "Hẻm đá vôi năm ấn và gã thư lại trong sương",
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 8915,
-          "dataPath": "data/chapters/ch-032.json"
-        },
-        {
-          "id": "ch-033",
-          "number": 33,
-          "title": "Con dấu ở tháp đông bắc",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 5,
-          "wordCount": 8228,
-          "dataPath": "data/chapters/ch-033.json"
-        },
-        {
-          "id": "ch-034",
-          "number": 34,
-          "title": "Dưới nền phòng cách ly",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6348,
-          "dataPath": "data/chapters/ch-034.json"
-        },
-        {
-          "id": "ch-035",
-          "number": 35,
-          "title": "Tầng kho không ghi trên bản đồ",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 8406,
-          "dataPath": "data/chapters/ch-035.json"
-        },
-        {
-          "id": "ch-036",
-          "number": 36,
-          "title": "Lưới thép trong thung lũng sương",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6802,
-          "dataPath": "data/chapters/ch-036.json"
-        },
-        {
-          "id": "ch-037",
-          "number": 37,
-          "title": "Năm gương mặt đá và hai mươi chiếc mặt nạ",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6596,
-          "dataPath": "data/chapters/ch-037.json"
-        },
-        {
-          "id": "ch-038",
-          "number": 38,
-          "title": "Lưỡi thép mới trên con đường cát",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6662,
-          "dataPath": "data/chapters/ch-038.json"
-        },
-        {
-          "id": "ch-039",
-          "number": 39,
-          "title": "Mười hai phân đội ở cửa ải phía bắc",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6414,
-          "dataPath": "data/chapters/ch-039.json"
-        },
-        {
-          "id": "ch-040",
-          "number": 40,
-          "title": "Chiếc áo viền đen và gió tuyết ở trạm số bốn",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 5,
-          "wordCount": 8912,
-          "dataPath": "data/chapters/ch-040.json"
-        },
-        {
-          "id": "ch-041",
-          "number": 41,
-          "title": "Nắng xuân qua cổng chính và trạm bạc Xuyên Quốc",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 5,
-          "wordCount": 8631,
-          "dataPath": "data/chapters/ch-041.json"
+          "wordCount": 8685,
+          "dataPath": "data/chapters/ch-042.json"
         }
       ]
     }
