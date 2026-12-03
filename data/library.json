@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 43). Chương 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11 hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; Chương 42–42 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 43). Chương 1–42 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 42–42",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–42",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
       "latestVerifiedChapter": 42,
       "nextChapter": 43,
-      "verifiedFullTextRange": "42–42",
-      "summaryOnlyRange": "01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11",
+      "verifiedFullTextRange": "1–42",
+      "summaryOnlyRange": null,
       "tags": [
         "Naruto",
         "ANBU",
@@ -26,7 +26,7 @@
           "id": "arc-01",
           "order": 1,
           "title": "Phần I — Những kẻ không có tên",
-          "note": "Chương 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11 hiện mới có hồ sơ tóm tắt; các chương còn lại đã có nguyên văn đầy đủ.",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc.",
           "chapterIds": [
             "ch-001",
             "ch-002",
@@ -58,6 +58,29 @@
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
           "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 42).",
           "chapterIds": [
+            "ch-015",
+            "ch-016",
+            "ch-017",
+            "ch-018",
+            "ch-019",
+            "ch-020",
+            "ch-021",
+            "ch-022",
+            "ch-023",
+            "ch-024",
+            "ch-025",
+            "ch-026",
+            "ch-027",
+            "ch-028",
+            "ch-029",
+            "ch-030",
+            "ch-031",
+            "ch-032",
+            "ch-033",
+            "ch-034",
+            "ch-035",
+            "ch-036",
+            "ch-041",
             "ch-042"
           ]
         }
@@ -68,110 +91,410 @@
           "number": 1,
           "title": "Người chết không cần tên",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 10,
+          "wordCount": 12274,
+          "dataPath": "data/chapters/ch-001.json"
         },
         {
           "id": "ch-002",
           "number": 2,
           "title": "Bốn tuần không có nhiệm vụ",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 10,
+          "wordCount": 13064,
+          "dataPath": "data/chapters/ch-002.json"
         },
         {
           "id": "ch-003",
           "number": 3,
           "title": "Nơi trời không bao giờ tạnh mưa",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 12,
+          "wordCount": 14678,
+          "dataPath": "data/chapters/ch-003.json"
         },
         {
           "id": "ch-004",
           "number": 4,
           "title": "Người được phép nói dối",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 12,
+          "wordCount": 12198,
+          "dataPath": "data/chapters/ch-004.json"
         },
         {
           "id": "ch-005",
           "number": 5,
           "title": "Chó săn không sủa",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 11,
+          "wordCount": 10962,
+          "dataPath": "data/chapters/ch-005.json"
         },
         {
           "id": "ch-006",
           "number": 6,
           "title": "Mệnh lệnh loại bỏ",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 12,
+          "wordCount": 10642,
+          "dataPath": "data/chapters/ch-006.json"
         },
         {
           "id": "ch-007",
           "number": 7,
           "title": "Bài học đầu tiên của Ám Bộ",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 7638,
+          "dataPath": "data/chapters/ch-007.json"
         },
         {
           "id": "ch-008",
           "number": 8,
           "title": "Chiến thắng không thuộc về kẻ mạnh nhất",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 11,
+          "wordCount": 13109,
+          "dataPath": "data/chapters/ch-008.json"
         },
         {
           "id": "ch-009",
           "number": 9,
           "title": "Đừng chạm vào mặt nạ của ta",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 9,
+          "wordCount": 9485,
+          "dataPath": "data/chapters/ch-009.json"
         },
         {
           "id": "ch-010",
           "number": 10,
           "title": "Những người không được tha thứ",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 6893,
+          "dataPath": "data/chapters/ch-010.json"
         },
         {
           "id": "ch-011",
           "number": 11,
           "title": "Một thế hệ mới",
           "arcId": "arc-01",
-          "availability": "summary_only",
-          "sectionCount": 0,
-          "wordCount": 0,
-          "dataPath": null
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 7506,
+          "dataPath": "data/chapters/ch-011.json"
+        },
+        {
+          "id": "ch-012",
+          "number": 12,
+          "title": "Vị khách của kỳ thi Chūnin",
+          "arcId": "arc-02",
+          "availability": "verified_prose",
+          "sectionCount": 11,
+          "wordCount": 11010,
+          "dataPath": "data/chapters/ch-012.json"
+        },
+        {
+          "id": "ch-013",
+          "number": 13,
+          "title": "Phía ngoài ngọn lửa",
+          "arcId": "arc-02",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 5444,
+          "dataPath": "data/chapters/ch-013.json"
+        },
+        {
+          "id": "ch-014",
+          "number": 14,
+          "title": "Mệnh lệnh cuối cùng",
+          "arcId": "arc-02",
+          "availability": "verified_prose",
+          "sectionCount": 10,
+          "wordCount": 7947,
+          "dataPath": "data/chapters/ch-014.json"
+        },
+        {
+          "id": "ch-015",
+          "number": 15,
+          "title": "Những con quạ sau tang lễ",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 7829,
+          "dataPath": "data/chapters/ch-015.json"
+        },
+        {
+          "id": "ch-016",
+          "number": 16,
+          "title": "Những cái tên trong danh sách người chết",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 8,
+          "wordCount": 9362,
+          "dataPath": "data/chapters/ch-016.json"
+        },
+        {
+          "id": "ch-017",
+          "number": 17,
+          "title": "Khi bóng tối khoác áo mây đỏ",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 8268,
+          "dataPath": "data/chapters/ch-017.json"
+        },
+        {
+          "id": "ch-018",
+          "number": 18,
+          "title": "Đường đi của người ở lại",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 8316,
+          "dataPath": "data/chapters/ch-018.json"
+        },
+        {
+          "id": "ch-019",
+          "number": 19,
+          "title": "Máu dưới móng tay",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 7905,
+          "dataPath": "data/chapters/ch-019.json"
+        },
+        {
+          "id": "ch-020",
+          "number": 20,
+          "title": "Những mảnh sứ không ghép lại",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 6358,
+          "dataPath": "data/chapters/ch-020.json"
+        },
+        {
+          "id": "ch-021",
+          "number": 21,
+          "title": "Dấu mực trên bản sao",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 6730,
+          "dataPath": "data/chapters/ch-021.json"
+        },
+        {
+          "id": "ch-022",
+          "number": 22,
+          "title": "Đường về cửa nam",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 7553,
+          "dataPath": "data/chapters/ch-022.json"
+        },
+        {
+          "id": "ch-023",
+          "number": 23,
+          "title": "Khi người bệnh mở mắt",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 6090,
+          "dataPath": "data/chapters/ch-023.json"
+        },
+        {
+          "id": "ch-024",
+          "number": 24,
+          "title": "Hẻm đá máu",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 6883,
+          "dataPath": "data/chapters/ch-024.json"
+        },
+        {
+          "id": "ch-025",
+          "number": 25,
+          "title": "Túi mật mã đẫm máu",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 5431,
+          "dataPath": "data/chapters/ch-025.json"
+        },
+        {
+          "id": "ch-026",
+          "number": 26,
+          "title": "Kim gió trong hành lang tối",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 6490,
+          "dataPath": "data/chapters/ch-026.json"
+        },
+        {
+          "id": "ch-027",
+          "number": 27,
+          "title": "Bóng trong rừng sương",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 5929,
+          "dataPath": "data/chapters/ch-027.json"
+        },
+        {
+          "id": "ch-028",
+          "number": 28,
+          "title": "Cái giá của một cái tên",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 5568,
+          "dataPath": "data/chapters/ch-028.json"
+        },
+        {
+          "id": "ch-029",
+          "number": 29,
+          "title": "Ranh giới không bản đồ",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 8367,
+          "dataPath": "data/chapters/ch-029.json"
+        },
+        {
+          "id": "ch-030",
+          "number": 30,
+          "title": "Khoảng lặng dưới vách đá",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 5151,
+          "dataPath": "data/chapters/ch-030.json"
+        },
+        {
+          "id": "ch-031",
+          "number": 31,
+          "title": "Ngã ba Cửu Khúc",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 7083,
+          "dataPath": "data/chapters/ch-031.json"
+        },
+        {
+          "id": "ch-032",
+          "number": 32,
+          "title": "Cây cầu không người gác",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 8915,
+          "dataPath": "data/chapters/ch-032.json"
+        },
+        {
+          "id": "ch-033",
+          "number": 33,
+          "title": "Con dấu ở tháp đông bắc",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 8228,
+          "dataPath": "data/chapters/ch-033.json"
+        },
+        {
+          "id": "ch-034",
+          "number": 34,
+          "title": "Dưới nền phòng cách ly",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6348,
+          "dataPath": "data/chapters/ch-034.json"
+        },
+        {
+          "id": "ch-035",
+          "number": 35,
+          "title": "Tầng kho không ghi trên bản đồ",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 8406,
+          "dataPath": "data/chapters/ch-035.json"
+        },
+        {
+          "id": "ch-036",
+          "number": 36,
+          "title": "Lưới thép trong thung lũng sương",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6802,
+          "dataPath": "data/chapters/ch-036.json"
+        },
+        {
+          "id": "ch-037",
+          "number": 37,
+          "title": "Năm gương mặt đá và hai mươi chiếc mặt nạ",
+          "arcId": "arc-04",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6596,
+          "dataPath": "data/chapters/ch-037.json"
+        },
+        {
+          "id": "ch-038",
+          "number": 38,
+          "title": "Lưỡi thép mới trên con đường cát",
+          "arcId": "arc-04",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6662,
+          "dataPath": "data/chapters/ch-038.json"
+        },
+        {
+          "id": "ch-039",
+          "number": 39,
+          "title": "Mười hai phân đội ở cửa ải phía bắc",
+          "arcId": "arc-04",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6414,
+          "dataPath": "data/chapters/ch-039.json"
+        },
+        {
+          "id": "ch-040",
+          "number": 40,
+          "title": "Chiếc áo viền đen và gió tuyết ở trạm số bốn",
+          "arcId": "arc-04",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 8912,
+          "dataPath": "data/chapters/ch-040.json"
+        },
+        {
+          "id": "ch-041",
+          "number": 41,
+          "title": "Nắng xuân qua cổng chính và trạm bạc Xuyên Quốc",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 8631,
+          "dataPath": "data/chapters/ch-041.json"
         },
         {
           "id": "ch-042",

@@ -172,26 +172,21 @@ def main():
     if not specs:
         raise RuntimeError("Không tìm thấy chương nguyên văn nào trong Chapter Archive.")
 
-    full_nums = {spec["number"] for spec in specs}
-    missing_summary_nums = [num for num, _, _ in SUMMARY_CHAPTERS if num not in full_nums]
-    chapters_meta = []
+    # When syncing from a local --input file (e.g., a single new chapter),
+    # preload existing verified chapter JSONs on disk so older chapters are preserved.
     chapters_bundle = {}
+    if args.input:
+        for fname in sorted(os.listdir(CH_DIR)):
+            if re.match(r"^ch-\d{3}\.json$", fname):
+                fpath = os.path.join(CH_DIR, fname)
+                try:
+                    with open(fpath, "r", encoding="utf-8") as ef:
+                        edata = json.load(ef)
+                    if edata.get("id") and edata.get("number"):
+                        chapters_bundle[edata["id"]] = edata
+                except Exception:
+                    pass
 
-    for num, title, arc_id in SUMMARY_CHAPTERS:
-        if num in full_nums:
-            continue
-        chapters_meta.append({
-            "id": f"ch-{num:03d}",
-            "number": num,
-            "title": title,
-            "arcId": arc_id,
-            "availability": "summary_only",
-            "sectionCount": 0,
-            "wordCount": 0,
-            "dataPath": None,
-        })
-
-    arc3_ids = []
     for spec in specs:
         ch_data = parse_chapter(lines, spec)
         ch_id = ch_data["id"]
@@ -214,6 +209,30 @@ def main():
             json.dump(ch_data, f, ensure_ascii=False, indent=2)
 
         chapters_bundle[ch_id] = ch_data
+
+    ordered_chapters = sorted(chapters_bundle.values(), key=lambda c: c["number"])
+    chapters_bundle = {c["id"]: c for c in ordered_chapters}
+    full_nums = {c["number"] for c in ordered_chapters}
+    missing_summary_nums = [num for num, _, _ in SUMMARY_CHAPTERS if num not in full_nums]
+    chapters_meta = []
+    arc3_ids = []
+
+    for num, title, arc_id in SUMMARY_CHAPTERS:
+        if num in full_nums:
+            continue
+        chapters_meta.append({
+            "id": f"ch-{num:03d}",
+            "number": num,
+            "title": title,
+            "arcId": arc_id,
+            "availability": "summary_only",
+            "sectionCount": 0,
+            "wordCount": 0,
+            "dataPath": None,
+        })
+
+    for ch_data in ordered_chapters:
+        ch_id = ch_data["id"]
         chapters_meta.append({
             "id": ch_id,
             "number": ch_data["number"],
@@ -229,8 +248,8 @@ def main():
 
     chapters_meta.sort(key=lambda c: c["number"])
 
-    first_num = specs[0]["number"]
-    latest_num = specs[-1]["number"]
+    first_num = ordered_chapters[0]["number"]
+    latest_num = ordered_chapters[-1]["number"]
     next_num = latest_num + 1
     summary_note = (
         f"Chương {', '.join(f'{n:02d}' for n in missing_summary_nums)} hiện chỉ có hồ sơ tóm tắt trong Google Doc, chưa có nguyên văn; "

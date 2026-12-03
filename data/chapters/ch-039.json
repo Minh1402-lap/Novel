@@ -3,13 +3,12 @@
   "storyId": "hoa-anh-nhung-ke-khong-co-ten",
   "number": 39,
   "title": "Mười hai phân đội ở cửa ải phía bắc",
-  "arcId": "arc-03",
+  "arcId": "arc-04",
   "availability": "verified_prose",
   "wordCount": 6414,
   "source": {
-    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
-    "tabId": "t.0",
-    "verifiedAt": "2026-12-03"
+    "localPath": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-039.md",
+    "verifiedAt": "2026-12-02"
   },
   "sections": [
     {
