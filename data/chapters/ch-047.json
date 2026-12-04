@@ -5,11 +5,11 @@
   "title": "Mũi thép lò nam, sáng sớm sân số bảy và mật lệnh dưới tháp Hỏa Ảnh",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 8524,
+  "wordCount": 8314,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
-    "verifiedAt": "2026-12-04"
+    "verifiedAt": "2026-12-05"
   },
   "sections": [
     {
@@ -551,11 +551,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Toàn bộ ba Phân bộ Ám Bộ đêm nay điều động mười hai phân đội tinh nhuệ, tổng cộng bốn mươi tám người trong các tiểu đội, gồm cả đội trưởng và phó tiểu đội; các chỉ huy điều phối độc lập tính riêng, đánh gọng kìm tuyệt đối theo đúng chức năng từng nhánh:"
+          "text": "— Đêm nay ba phân bộ điều động mười hai tiểu đội, tổng cộng bốn mươi tám đội viên; chỉ huy điều phối tính riêng. Nhiệm vụ từng phân bộ như sau:"
         },
         {
           "type": "paragraph",
-          "text": "— Thứ nhất, *Phân bộ Tác chiến đặc biệt* — nhánh chủ công hiện có ba cụm gồm mười hai tiểu đội, bốn mươi tám quân trong các tiểu đội, chưa tính bộ chỉ huy và tham mưu — xuất sáu phân đội gồm hai mươi bốn người. Cánh tác chiến do Phó Chỉ huy Hồ chỉ huy đánh mục tiêu cứng nhất tại Khu phố Tây gồm *Thương điếm Hắc Tùng* và hai kho phụ: vì đội Kỳ và đội Diều vẫn đang giữ chốt tuyến tây nam giáp Xuyên Quốc, đội Vũ đã đủ bốn người sau khi nhận Chốt, do đội trưởng Vũ tự chỉ huy mũi đột kích, phối hợp cùng đội Lang có Bạch Nhãn và khuyển trinh sát, cộng thêm đội Trùng nhà Aburame và đội Ảnh nhà Nara–Yamanaka được Ưng duyệt rút từ Cụm hai tăng cường; Hùng phối hợp chỉ huy cụm bàn giao đủ quân — tổng mười sáu đội viên, ngoài ra có Hồ giữ quyền điều phối toàn cánh và cơ động dự bị. Sơn, Chỉ huy Cụm ba, giữ phòng điều phối phân bộ, theo dõi Kỳ và Diều ở tuyến tây nam. Hai đội ấy tiếp tục nhận tiếp tế và lịch thay chốt qua Sơn. Chỉ huy Ưng cùng Phó Chỉ huy Hạc trực tiếp dẫn hai phân đội đột kích của Cụm một đánh thẳng vào đầu mối chính *Kho Gỗ Bờ Sông* ngoài quốc lộ, hai phân đội còn lại của Cụm một tiếp tục giữ vòng trong Tháp Hokage."
+          "text": "— Thứ nhất, *Phân bộ Tác chiến đặc biệt* xuất sáu tiểu đội, hai mươi bốn người, tiến công *Thương điếm Hắc Tùng*, hai kho phụ tại Khu phố Tây và *Kho Gỗ Bờ Sông* ngoài quốc lộ. Ưng chịu trách nhiệm tổ chức thực hiện."
         },
         {
           "type": "paragraph",
@@ -563,7 +563,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thứ hai, *Phân bộ Truy bắt và Thu hồi* của Chỉ huy Cú — lực lượng Oinin tinh gọn hai cụm chuyên truy sát, khóa đường rút và xử lý thi thể — xuất bốn phân đội gồm mười sáu người, trong đó có đội Ô. Hai phân đội rải kín miệng cống ngầm, bờ suối và lối rừng bọc sau Khu phố Tây bịt sạch đường đào tẩu khỏi vòng vây của Hồ; hai phân đội còn lại vây quét dứt điểm *Trạm Nghỉ Gió Bắc* và *Trạm Đổi Ngựa Cầu Đá* ngoài quốc lộ, cấm để lọt một tin hay một bóng người chạy về biên giới."
+          "text": "— Thứ hai, *Phân bộ Truy bắt và Thu hồi* xuất bốn tiểu đội, mười sáu người, khóa đường thoát ngầm quanh Khu phố Tây và vây bắt tại *Trạm Nghỉ Gió Bắc*, *Trạm Đổi Ngựa Cầu Đá*. Cú chịu trách nhiệm chặn người và tin thoát ra biên giới."
         },
         {
           "type": "paragraph",
@@ -571,19 +571,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thứ ba, *Phân bộ Phản gián và Thẩm vấn nội bộ* của Chỉ huy Báo — hai cụm chuyên khoanh tay trong và niêm phong hiện trường — xuất hai phân đội gồm tám chuyên viên chia đều hai mũi, bám sát cánh của Hồ tại Khu phố Tây và cánh của Ưng ngoài quốc lộ. Ưu tiên tuyệt đối: dập bẫy đốt sổ sách, dán bùa chế áp ngăn chú ấn khóa lưỡi tự hủy và áp giải tù binh sống giao thẳng cho Morino Ibiki cùng đội dò ký ức của Yamanaka Inoichi đang chờ sẵn tại Cục Tình báo."
+          "text": "— Thứ ba, *Phân bộ Phản gián và Thẩm vấn nội bộ* xuất hai tiểu đội, tám người, phối hợp cả hai địa bàn. Báo chịu trách nhiệm bảo toàn sổ sách, khống chế bẫy và chú ấn tự hủy, niêm phong hiện trường, bàn giao tù binh sống cho Cục Tình báo."
         },
         {
           "type": "paragraph",
-          "text": "Bộ trưởng đặt hai phiếu điều động cạnh nhau, gọi Ưng xác nhận lần cuối:"
+          "text": "Bộ trưởng đặt các phiếu điều động cạnh nhau:"
         },
         {
           "type": "paragraph",
-          "text": "— Trùng và Ảnh đã bàn giao chốt cho người của Hùng từ chiều; không tính một đội ở hai mặt trận. Anh ra Kho Gỗ, sở trực nhận báo cáo toàn Phân bộ thay anh. Hồ xử lý tại Khu phố Tây; Cú và Báo giữ kênh riêng về tôi. Muốn lấy quân từ mũi khác phải qua sở chỉ huy, không tự gọi nhau bỏ mục tiêu."
+          "text": "— Các chỉ huy phân bộ tự bố trí lực lượng trong phần được giao, xác nhận đủ quân và giờ bàn giao trước khi xuất phát. Báo cáo toàn tuyến về sở chỉ huy. Điều quân giữa các phân bộ phải qua tôi."
         },
         {
           "type": "paragraph",
-          "text": "Ưng đọc lại giờ bàn giao. Bộ trưởng đánh dấu lên sổ, để trống cột giờ kết thúc bên cạnh sáu địa điểm."
+          "text": "Ưng, Cú và Báo lần lượt xác nhận. Bộ trưởng đánh dấu lên sổ, để trống cột giờ kết thúc bên cạnh sáu địa điểm."
         },
         {
           "type": "paragraph",
@@ -595,7 +595,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Báo đi sau mũi Hồ, giữ người biết khóa bẫy tại chỗ. Cú giữ vành cống phía tây, các đội trưởng ngoài quốc lộ tự xử lý địa bàn và báo về. Chúng biết cách đánh của tiểu đội ta. Nếu có người đủ sức xé vòng vây, ba người chúng ta phải chặn, không đưa lính vào đổi mạng trước rồi mới tới."
+          "text": "— Báo giữ chuyên viên xử lý bẫy đi cùng lực lượng tiến công; Cú thống nhất ranh chặn với Ưng trước giờ vào vị trí. Chúng biết cách đánh của tiểu đội ta. Nếu có người đủ sức xé vòng vây, ba người chúng ta phải chặn, không đưa lính vào đổi mạng trước rồi mới tới."
         },
         {
           "type": "paragraph",
@@ -647,7 +647,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Báo cáo ngài Đệ Ngũ, Bộ trưởng và Ban trưởng Shikaku. Cánh quân được giao cho tôi đủ sức dập tắt *Thương điếm Hắc Tùng* và hai kho phụ trong mười phút đầu. Nhưng thương điếm nằm sát vách Khu Văn phòng Hành chính Cũ — nếu giữa lúc phá khóa tầng hầm có người mang giấy lệnh đóng dấu hành chính cũ hoặc nhân vật có chức vị trong làng tự ý bước ra yêu cầu dừng khám xét, quy chuẩn xử lý thế nào?"
+          "text": "— Báo cáo ngài Đệ Ngũ, Bộ trưởng và Ban trưởng Shikaku. *Thương điếm Hắc Tùng* nằm sát Khu Văn phòng Hành chính Cũ. Nếu lúc khám xét có người mang giấy lệnh đóng dấu hành chính cũ hoặc nhân vật có chức vị trong làng yêu cầu dừng, quy chuẩn xử lý thế nào?"
         },
         {
           "type": "paragraph",
@@ -676,6 +676,26 @@
         {
           "type": "paragraph",
           "text": "— Đồng bộ đồng hồ, — Bộ trưởng Ám Bộ ra lệnh ngắn. — Hai mươi hai giờ ba mươi vào vị trí ẩn. Hai mươi ba giờ không không phút, *Khóa Vòng Kín* đóng nắp, toàn tuyến đồng loạt khai hỏa. Giải tán!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ra khỏi phòng họp chung, Ưng giữ Hạc, Hồ và Nha lại ở phòng triển khai của phân bộ. Ông mở bản đồ, đặt bốn thẻ tiểu đội tại Khu phố Tây, hai thẻ ở Kho Gỗ Bờ Sông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hồ nhận Vũ, Lang, Trùng và Ảnh, chỉ huy cánh Hắc Tùng cùng hai kho phụ. Vũ dẫn tiểu đội của mình; anh giữ điều phối và cơ động dự bị. Trùng, Ảnh tăng cường từ Cụm hai, đã bàn giao chốt từ chiều theo xác nhận Hùng chuyển về. Tôi cùng Hạc dẫn hai tiểu đội Cụm một đánh Kho Gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hạc nhận bản đồ tuyến quốc lộ. Ưng giao Nha chuyển phần lệnh còn lại tới các chỉ huy cụm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai tiểu đội còn lại của Cụm một giữ vòng trong Tháp. Sơn ở phòng điều phối, giữ phần liên lạc và tiếp tế của Kỳ, Diều tại tuyến tây nam. Báo cáo toàn phân bộ về sở trực khi tôi ra ngoài. Nha ghép ranh phối hợp với Cú và Báo theo bố trí của họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận bốn thẻ, đánh dấu các hướng tiếp cận rồi gọi đội trưởng tới triển khai phần việc của cánh mình."
         },
         {
           "type": "paragraph",
