@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đã xác minh tới Chương 48.",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 48).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -503,7 +503,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 8934,
+          "wordCount": 9673,
           "dataPath": "data/chapters/ch-041.json"
         },
         {
@@ -513,7 +513,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 9168,
+          "wordCount": 9170,
           "dataPath": "data/chapters/ch-042.json"
         },
         {
@@ -533,7 +533,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8810,
+          "wordCount": 8815,
           "dataPath": "data/chapters/ch-044.json"
         },
         {
@@ -553,7 +553,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 6714,
+          "wordCount": 6717,
           "dataPath": "data/chapters/ch-046.json"
         },
         {
@@ -563,7 +563,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 7804,
+          "wordCount": 7903,
           "dataPath": "data/chapters/ch-047.json"
         },
         {
@@ -573,7 +573,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 9492,
+          "wordCount": 9496,
           "dataPath": "data/chapters/ch-048.json"
         }
       ]
