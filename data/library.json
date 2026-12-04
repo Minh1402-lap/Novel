@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 49). Chương 1–48 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 50). Chương 1–49 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–48",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–49",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 48,
-      "nextChapter": 49,
-      "verifiedFullTextRange": "1–48",
+      "latestVerifiedChapter": 49,
+      "nextChapter": 50,
+      "verifiedFullTextRange": "1–49",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 48).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 49).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -91,7 +91,8 @@
             "ch-045",
             "ch-046",
             "ch-047",
-            "ch-048"
+            "ch-048",
+            "ch-049"
           ]
         }
       ],
@@ -503,7 +504,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 10870,
+          "wordCount": 10873,
           "dataPath": "data/chapters/ch-041.json"
         },
         {
@@ -513,7 +514,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 9373,
+          "wordCount": 9384,
           "dataPath": "data/chapters/ch-042.json"
         },
         {
@@ -543,7 +544,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8831,
+          "wordCount": 8837,
           "dataPath": "data/chapters/ch-045.json"
         },
         {
@@ -553,7 +554,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 7746,
+          "wordCount": 7758,
           "dataPath": "data/chapters/ch-046.json"
         },
         {
@@ -575,6 +576,16 @@
           "sectionCount": 1,
           "wordCount": 11972,
           "dataPath": "data/chapters/ch-048.json"
+        },
+        {
+          "id": "ch-049",
+          "number": 49,
+          "title": "Chuyến xe trước bình minh",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 8059,
+          "dataPath": "data/chapters/ch-049.json"
         }
       ]
     }
