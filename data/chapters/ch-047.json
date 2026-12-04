@@ -5,7 +5,7 @@
   "title": "Mũi thép lò nam, sáng sớm sân số bảy và mật lệnh dưới tháp Hỏa Ảnh",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 8310,
+  "wordCount": 8467,
   "source": {
     "type": "local_file",
     "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-047.md",
@@ -584,6 +584,22 @@
         {
           "type": "paragraph",
           "text": "Ưng đọc lại giờ bàn giao. Tổng chỉ huy đánh dấu lên sổ, để trống cột giờ kết thúc bên cạnh sáu địa điểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi giữ lực lượng chỉ huy cơ động trong làng. Nếu phải rời sở trực, Nha nhận bàn thông tin, tiếp tục các lệnh đã duyệt; đổi lực lượng giữa các phân bộ vẫn phải gọi tôi xác nhận. Mất liên lạc với tôi thì trình Đệ Ngũ, không tự rút quân từ ngoài quốc lộ về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn sang Báo và Cú."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo đi sau mũi Hồ, giữ người biết khóa bẫy tại chỗ. Cú giữ vành cống phía tây, các đội trưởng ngoài quốc lộ tự xử lý địa bàn và báo về. Chúng biết cách đánh của tiểu đội ta. Nếu có người đủ sức xé vòng vây, ba người chúng ta phải chặn, không đưa lính vào đổi mạng trước rồi mới tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo kiểm lại hộp bùa bên hông. Cú gập bản đồ các cửa thoát nước, đưa một bản cho người trực tin. Không ai xin thêm phân đội."
         },
         {
           "type": "paragraph",

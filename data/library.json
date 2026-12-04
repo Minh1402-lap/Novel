@@ -563,7 +563,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8310,
+          "wordCount": 8467,
           "dataPath": "data/chapters/ch-047.json"
         },
         {
@@ -573,7 +573,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 10197,
+          "wordCount": 11968,
           "dataPath": "data/chapters/ch-048.json"
         }
       ]
