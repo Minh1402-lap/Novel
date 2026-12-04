@@ -5,10 +5,10 @@
   "title": "Mũi thép lò nam, sáng sớm sân số bảy và mật lệnh dưới tháp Hỏa Ảnh",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 7903,
+  "wordCount": 8189,
   "source": {
-    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
-    "tabId": "t.0",
+    "type": "local_file",
+    "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-047.md",
     "verifiedAt": "2026-12-04"
   },
   "sections": [
@@ -331,7 +331,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren cởi áo khoác ngoài ngồi trên bậc đá, mặc kệ Thạch chấm hũ cao tan máu bầm miết mạnh không chút nương tay lên bả vai bầm tím. Cả ba thành viên của đội Vũ đều mặc thường phục nội bộ, không đeo mặt nạ."
+          "text": "Ren cởi áo khoác ngoài ngồi trên bậc đá, mặc kệ Thạch chấm hũ cao tan máu bầm miết mạnh không chút nương tay lên bả vai bầm tím. Vũ, Thạch và Miêu đều mặc thường phục nội bộ, không đeo mặt nạ."
         },
         {
           "type": "paragraph",
@@ -455,6 +455,18 @@
         },
         {
           "type": "paragraph",
+          "text": "Chốt trở về từ phòng liên lạc cạnh hố tập, đưa Vũ tờ ghi giờ ba lượt diễn tập trong tuần. Trên giấy có một lần đường cáng bị chặn, hai lần đội phải đổi tín hiệu vì tiếng nước át giọng. Ren nhìn dấu sửa của Vũ ở lề, hỏi về thời gian mở đường rút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn chậm hai nhịp, — Vũ trả lời. — Tôi giữ anh ấy tập thêm bọc hậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật đầu, trả giấy cho cô. Chốt nhận lệnh mang bảng tần số lên bàn trực trước, không đứng lại chờ Phó Chỉ huy phân việc hộ."
+        },
+        {
+          "type": "paragraph",
           "text": "Cánh cửa sắt trên đỉnh cầu thang đá bỗng bật mở. Tham mưu Nha trong bộ áo choàng xám tro viền chỉ bạc bước xuống bậc thang trên cùng, tay cầm một ống tre niêm phong hai vòng sáp đen. Nụ cười nhẹ trên mặt cả bốn người lập tức tắt lịm."
         },
         {
@@ -539,11 +551,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Toàn bộ ba Phân bộ Ám Bộ đêm nay điều động mười hai phân đội tinh nhuệ, tổng cộng bốn mươi tám người, đánh gọng kìm tuyệt đối theo đúng chức năng từng nhánh:"
+          "text": "— Toàn bộ ba Phân bộ Ám Bộ đêm nay điều động mười hai phân đội tinh nhuệ, tổng cộng bốn mươi tám đội viên, không tính các chỉ huy điều phối độc lập, đánh gọng kìm tuyệt đối theo đúng chức năng từng nhánh:"
         },
         {
           "type": "paragraph",
-          "text": "— Thứ nhất, *Phân bộ Tác chiến đặc biệt* — nhánh chủ công biên chế ba cụm gồm mười hai phân đội bốn mươi tám quân dưới ba Phó Chỉ huy — xuất sáu phân đội gồm hai mươi bốn người. Cụm tác chiến số ba do Phó Chỉ huy Hồ trực tiếp chỉ huy đánh mục tiêu cứng nhất tại Khu phố Tây gồm *Thương điếm Hắc Tùng* và hai kho phụ: vì đội Kỳ và đội Diều vẫn đang giữ chốt tuyến tây nam giáp Xuyên Quốc, đội Vũ ba người có Phó Chỉ huy Hồ trực tiếp nhập mũi làm đủ đội hình bốn người, phối hợp cùng đội Lang có Bạch Nhãn và khuyển trinh sát, cộng thêm đội Trùng nhà Aburame và đội Ảnh nhà Nara–Yamanaka được Cụm hai của Phó Chỉ huy Hùng điều tăng cường — tổng mười sáu tinh nhuệ. Chỉ huy Ưng cùng Phó Chỉ huy Hạc trực tiếp dẫn hai phân đội đột kích của Cụm một đánh thẳng vào đầu mối chính *Kho Gỗ Bờ Sông* ngoài quốc lộ, hai phân đội còn lại của Cụm một tiếp tục giữ vòng trong Tháp Hokage."
+          "text": "— Thứ nhất, *Phân bộ Tác chiến đặc biệt* — nhánh chủ công biên chế ba cụm gồm mười hai phân đội bốn mươi tám quân dưới ba Phó Chỉ huy — xuất sáu phân đội gồm hai mươi bốn người. Cụm tác chiến số ba do Phó Chỉ huy Hồ trực tiếp chỉ huy đánh mục tiêu cứng nhất tại Khu phố Tây gồm *Thương điếm Hắc Tùng* và hai kho phụ: vì đội Kỳ và đội Diều vẫn đang giữ chốt tuyến tây nam giáp Xuyên Quốc, đội Vũ đã đủ bốn người sau khi nhận Chốt, do đội trưởng Vũ tự chỉ huy mũi đột kích, phối hợp cùng đội Lang có Bạch Nhãn và khuyển trinh sát, cộng thêm đội Trùng nhà Aburame và đội Ảnh nhà Nara–Yamanaka được Cụm hai của Phó Chỉ huy Hùng điều tăng cường — tổng mười sáu đội viên, ngoài ra có Hồ giữ quyền điều phối cụm và cơ động dự bị. Chỉ huy Ưng cùng Phó Chỉ huy Hạc trực tiếp dẫn hai phân đội đột kích của Cụm một đánh thẳng vào đầu mối chính *Kho Gỗ Bờ Sông* ngoài quốc lộ, hai phân đội còn lại của Cụm một tiếp tục giữ vòng trong Tháp Hokage."
         },
         {
           "type": "paragraph",
@@ -655,7 +667,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Trên nóc tháp nước gỗ cách *Thương điếm Hắc Tùng* đúng sáu mươi thước, Ren quỳ một gối sát mép ngói lạnh, tay đặt hờ lên chuôi kiếm. Trải kín bốn mái nhà tối bao quanh tòa thương điếm gỗ hai tầng cổ kỹ là toàn bộ mười sáu người của Cụm tác chiến số ba: Vũ, Thạch, Miêu án ngữ mũi trung tâm cùng hai chuyên viên Phân bộ Phản gián kẹp sẵn bùa chế áp ấn chú phía sau; hai chuyên viên Phản gián còn lại bám sát đội Lang và đội Trùng phía sườn hai kho phụ; đội Ảnh nép gọn trong bóng đổ dài của hai cây tùng lớn trước cổng chính. Xa hơn trăm thước dọc các miệng cống đá và rặng cây rìa suối, những bóng áo choàng của hai phân đội Oinin đã bịt kín hoàn toàn lối thoát ngầm."
+          "text": "Trên nóc tháp nước gỗ cách *Thương điếm Hắc Tùng* đúng sáu mươi thước, Ren quỳ một gối sát mép ngói lạnh, tay đặt hờ lên chuôi kiếm. Trải kín bốn mái nhà tối bao quanh tòa thương điếm gỗ hai tầng cổ kỹ là bốn phân đội được giao cho Hồ: Vũ, Thạch, Miêu và Chốt án ngữ mũi trung tâm cùng hai chuyên viên Phân bộ Phản gián kẹp sẵn bùa chế áp ấn chú phía sau; hai chuyên viên Phản gián còn lại bám sát đội Lang và đội Trùng phía sườn hai kho phụ; hai người đội Ảnh nép trong bóng hai cây tùng trước cổng, hai người còn lại ở chân tháp nước làm dự bị dưới quyền đội trưởng Ảnh. Ren giữ vị trí trên tháp để nhìn cả ba điểm đột kích; anh không tính mình vào quân số đội Vũ. Xa hơn trăm thước dọc các miệng cống đá và rặng cây rìa suối, những bóng áo choàng của hai phân đội Oinin đã bịt kín hoàn toàn lối thoát ngầm."
         },
         {
           "type": "paragraph",
@@ -671,7 +683,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— *Ưu tiên bắt sống ít nhất hai kẻ giữ sổ. Cấm nổ làm cháy tầng hầm. Đội Ảnh giữ góc hành lang khóa ấn tự sát ngay giây đầu tiên; đội Trùng bịt cửa thông gió và miệng cống phụ phía đông; đội Lang đánh sườn hai kho phụ; đội Vũ theo tôi phá thẳng nắp hầm trung tâm.*"
+          "text": "— *Ưu tiên bắt sống ít nhất hai kẻ giữ sổ. Cấm nổ làm cháy tầng hầm. Đội Ảnh giữ góc hành lang khóa ấn tự sát ngay giây đầu tiên; đội Trùng bịt cửa thông gió và miệng cống phụ phía đông; đội Lang đánh sườn hai kho phụ; Vũ tự chọn đường vào, Chốt giữ lối rút và truyền dấu khi mất tai nghe. Tôi ở tháp nước với dự bị. Cần thêm người thì báo rõ mục tiêu và đường đưa người vào; đừng kéo cả đội Ảnh bỏ hành lang.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chuyển riêng sang kênh đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai kho phụ báo riêng, không gộp một tiếng sạch. Lang giữ kho phía bắc, Trùng giữ kho phía đông. Oinin nhận người chạy ra cống; không ai tự bỏ cửa để đuổi. Nếu tôi xuống hỗ trợ, đội trưởng Ảnh nhận điều phối khu phố từ tháp nước. Các mũi tiếp tục báo cùng kênh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh để từng người nhắc lại phần việc. Một mũi vào sớm sẽ khiến hai kho còn lại đủ thời gian đốt sổ."
         },
         {
           "type": "paragraph",
@@ -727,7 +751,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Từ bốn phía màn đêm tĩnh mịch của Khu phố Tây Konoha, mười sáu bóng Ám Bộ của Cụm ba đồng loạt rời mái ngói lao vút xuống như một đàn quạ không tiếng động — chính thức khai màn Đêm Thanh Trừng trong lòng Làng Lá."
+          "text": "Từ bốn phía màn đêm tĩnh mịch của Khu phố Tây Konoha, mười bốn bóng Ám Bộ của bốn phân đội rời mái ngói, lao xuống như một đàn quạ không tiếng động. Hồ cùng hai người đội Ảnh giữ tháp nước và đường tăng viện. Đêm Thanh Trừng bắt đầu trong lòng Làng Lá."
         }
       ]
     }

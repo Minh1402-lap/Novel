@@ -5,10 +5,10 @@
   "title": "Trăm rối tàn hang, đôi mắt xoáy trời và đóa hoa trên trảng cỏ",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 8615,
+  "wordCount": 8745,
   "source": {
-    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
-    "tabId": "t.0",
+    "type": "local_file",
+    "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-045.md",
     "verifiedAt": "2026-12-04"
   },
   "sections": [
@@ -480,6 +480,30 @@
         {
           "type": "paragraph",
           "text": "— Làm rất tốt, Lang! — Ren đáp đanh gọn. — Ép gã cụt tay đó về rừng đông bắc chỗ Vũ và Miêu giữ sườn cao. Trận trong hang sắp dứt rồi — ngay khi xong, tôi và Thạch sẽ cắt sườn nam khép kín vòng vây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren giữ nút truyền thêm một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lang, người cơ động của anh giữ cửa rừng làm dự bị, chỉ xuống khi Vũ báo mục tiêu lọt qua sườn. Vũ chọn đường ép, không đuổi vào chỗ mất tầm nhìn của Bạch Nhãn. Thạch ở cửa với tôi, giữ vật chứng và đường đón người trong hang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu hắn bỏ chạy khỏi vòng? — Vũ hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn lớp độc còn bám trên đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo hướng, không đổi mạng lấy dấu chân. Ta còn người bên trong phải đưa về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh gạt dấu khép vây cũ sang bên trên bản đồ. Người dự bị vừa giữ lại khiến vòng vây mỏng hơn; nếu kẻ địch chọc đúng khoảng trống ấy, quyết định này sẽ mang tên anh."
         },
         {
           "type": "scene_break",

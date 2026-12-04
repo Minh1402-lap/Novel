@@ -5,10 +5,10 @@
   "title": "Nắng xuân qua cổng chính và trạm bạc Xuyên Quốc",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 9673,
+  "wordCount": 10204,
   "source": {
-    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
-    "tabId": "t.0",
+    "type": "local_file",
+    "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-041.md",
     "verifiedAt": "2026-12-04"
   },
   "sections": [
@@ -80,6 +80,30 @@
         {
           "type": "paragraph",
           "text": "— Ai bảo ngồi im? — Morino Ibiki cười khàn, trải tấm bản đồ Xuyên Quốc đầy chấm đỏ đè cạnh mật thư. — Ban Giải mã đã khớp xong nửa cuốn sổ cháy dở cậu kéo về cùng Sakamoto ở Trạm bốn với mạng bạc Hoán Kim Sở. Ba điểm trung chuyển nằm gọn trong vùng đệm trung lập Xuyên Quốc; gần nhất là lò gốm bỏ hoang Bến Đá Bạc, cách rìa tây nam Konoha một ngày rưỡi chạy gắt. Giấy thông hành mực khoáng từ Trạm bốn chảy thẳng qua đó. Muốn bóp cổ tuyến hậu cần mà không giẫm đất Phong Quốc, chỉ có chỗ đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt ba quân cờ lên bản đồ: Lang lấy tầm nhìn, Kỳ dò bẫy và khóa cửa hậu, Diều giữ đường về. Anh đề nghị giữ hai người Kỳ ngoài tầm nổ lò gốm làm dự bị thay vì dồn cả vào cuộc đột kích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku không trả lời ngay. Ông dịch điểm chốt của Diều khỏi ngã ba, sát một con suối cạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ở đường lớn thì lộ trước khi đón được thương binh. Dời tới đây, cậu mất thêm nửa canh giờ tiếp viện. Chịu được không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đo lại đường men bờ suối bằng cạnh ngón tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được, nếu Kỳ giữ hai người khỏe tại chỗ đến khi mũi bắt giữ rút. Tôi sẽ đặt mốc gọi dự bị trước khi vào lò."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng kiểm lại khoảng cách rồi gật đầu. Tsunade đóng dấu lên phương án, giao Shikaku khớp giờ với các tuyến chính quy."
         },
         {
           "type": "paragraph",
@@ -219,7 +243,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ba vị đội trưởng đồng loạt chào chuẩn rồi dẫn mười hai thành viên rời hầm. Đúng mười hai giờ trưa, tiếng giày chạy đều của đội Kỳ, đội Lang và đội Diều khuất hẳn lên lối hầm tây nam, trong phòng chuẩn bị cuối dãy chỉ còn lại bốn người cũ."
+          "text": "Ba vị đội trưởng đồng loạt chào chuẩn rồi cùng chín thành viên rời hầm, đủ mười hai người của ba phân đội. Đúng mười hai giờ trưa, tiếng giày chạy đều của đội Kỳ, đội Lang và đội Diều khuất hẳn lên lối hầm tây nam, trong phòng chuẩn bị cuối dãy chỉ còn lại bốn người cũ."
         },
         {
           "type": "paragraph",
@@ -231,11 +255,35 @@
         },
         {
           "type": "paragraph",
-          "text": "— Còn phần của chúng ta. Trưa mai giữ an ninh vòng ngoài cổng chính phối hợp cùng Cụm một của Hạc ở vòng trong, năm giờ chiều xuất kích hội quân cùng Kỳ và Lang ở Bến Đá Bạc. Tiện đây chốt luôn cho rõ quân kỷ: từ hôm Vũ nhận áo trắng ngà làm đội trưởng, sổ biên chế Phân bộ đã đổi phiên hiệu chính thức thành đội Vũ rồi, không gọi quen miệng đội Hồ nữa. Tôi đã báo Chỉ huy Ưng giữ tạm biên chế đội Vũ ba người gồm Vũ, Thạch, Miêu, chưa vội điền chân thứ tư."
+          "text": "— Còn phần của chúng ta. Trưa mai giữ an ninh vòng ngoài cổng chính phối hợp cùng Cụm một của Hạc ở vòng trong, năm giờ chiều xuất kích hội quân cùng Kỳ và Lang ở Bến Đá Bạc. Tiện đây chốt luôn cho rõ quân kỷ: từ hôm Vũ nhận áo trắng ngà làm đội trưởng, sổ biên chế Phân bộ đã đổi phiên hiệu chính thức thành đội Vũ rồi, không gọi quen miệng đội Hồ nữa. Vị trí thứ tư phải bổ sung. Tôi đã xin Ưng điều một người từ quân số luân phiên của Phân bộ, không rút người của Lang hay Diều để vá đội này."
         },
         {
           "type": "paragraph",
           "text": "Bàn tay xoay kunai của Miêu khựng lại nửa nhịp. Góc tường từng treo chiếc áo của Sato Kenji vẫn trống trơn lạnh ngắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lấy phiếu điều chuyển đã có dấu của Ưng đặt trước mặt Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mật danh Chốt, hai mươi chín tuổi, từng giữ đường tiếp tế và dẫn tổ cáng thương. Sở trường Thổ độn che chắn, giữ đường rút, truyền lệnh khi tai nghe mất tác dụng. Đang bàn giao trạm tiếp sóng ngoài biên; người thay đã đi nhưng chưa tới. Xong lượt Xuyên Quốc này mới nhận đội. Tôi không kéo anh ta bỏ một trạm đang có người phụ thuộc vào nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ mở hồ sơ, đọc hai dòng nhận xét cuối rồi giữ lại phiếu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ kiểm tra phối hợp. Người mới nhận lệnh từ tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Cô thấy không phù hợp thì trả hồ sơ cùng lý do. Ghế trống của Kenji không thể khiến ba người làm việc của bốn người mãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miêu hạ mắt xuống con dấu trên giấy. Cô chưa nói gì, nhưng lần này không quay mặt đi."
         },
         {
           "type": "paragraph",
@@ -592,6 +640,18 @@
         },
         {
           "type": "paragraph",
+          "text": "Ren giữ Lang lại một nhịp, chỉ khe tường ngoài khu lò."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người dự bị của Kỳ giữ ở đó. Vũ báo cửa chính sạch mới đưa một người vào hỗ trợ gỡ bẫy; người còn lại giữ đường cáng. Khi tôi khóa tên chỉ huy, anh nhận báo cáo vòng ngoài. Kẻ giữ sổ có thể mang ấn tự hủy. Nếu cần khóa chakra để bắt sống, tôi vào dùng Tỏa Khí Chú Ấn; khi ấy anh giữ vòng ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lang nhìn cửa hậu rồi đổi vị trí nhẫn khuyển sang bờ sông thấp hơn. Anh không cần Ren chọn hộ từng chỗ nấp."
+        },
+        {
+          "type": "paragraph",
           "text": "Đội Kỳ và đội Lang chia hai mũi chìm vào sương trắng."
         },
         {
@@ -904,6 +964,10 @@
         {
           "type": "paragraph",
           "text": "— Rõ! — Đội trưởng Kỳ chào chuẩn rồi cùng hai thuộc hạ dìu người bị thương bắp chân rời bến sông, biến mất về phía rừng đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đã ghi thêm thời hạn lên giấy giao Kỳ: tới chốt Diều thì bàn giao thương binh và vật chứng, hai người khỏe giữ trạng thái sẵn sàng cơ động theo lệnh Ưng. Nếu mũi trinh sát mất hai lượt báo cáo, Diều chuyển tọa độ cuối về làng, không tự kéo hết quân đi tìm. Anh nhìn theo phân đội rút vào rừng, bỏ ý định gọi họ quay lại. Một hộp sổ tới được tay Ibiki và đường về còn mở đáng giá hơn bốn lưỡi kiếm đứng sát vai mình."
         },
         {
           "type": "paragraph",

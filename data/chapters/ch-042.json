@@ -5,10 +5,10 @@
   "title": "Hẻm đá vôi năm ấn và gã thư lại trong sương",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 9170,
+  "wordCount": 9253,
   "source": {
-    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
-    "tabId": "t.0",
+    "type": "local_file",
+    "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-042.md",
     "verifiedAt": "2026-12-04"
   },
   "sections": [
@@ -148,6 +148,18 @@
         {
           "type": "paragraph",
           "text": "— Tấm bùa đông bắc nằm ngay trục mòn nối từ Bến Đá Bạc vào đây. Gã thư lại cụt ngón cố tình dẫn ta tới nơi chắc chắn đang ém quanh mỏm đá tổ ong chờ xem ta có ngu ngốc lao vào hang không, hoặc chờ nhặt thứ hắn cần. Đợi quá trưa sương tan và gió đổi sang đông, Bạch Nhãn soi sạch khe nứt quanh mỏm đá đó rồi ta mới áp sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vạch một giới hạn ngang khe suối trên bản đồ, đưa Vũ xem."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mũi bám Kagiri do cô nắm. Quá đường này, hoặc mất hai lượt liên lạc với chốt Lang, thì bỏ truy đuổi. Không vì bắt được một tên mà mất mắt nhìn cửa hang. Lang giữ nguyên chốt dù tôi đang giao chiến ở dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ gấp mép bản đồ, nhắc lại mốc rút cho Thạch và Miêu. Ren đợi đủ hai người xác nhận mới thu tay."
         },
         {
           "type": "paragraph",

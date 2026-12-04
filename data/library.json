@@ -503,7 +503,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 9673,
+          "wordCount": 10204,
           "dataPath": "data/chapters/ch-041.json"
         },
         {
@@ -513,7 +513,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 9170,
+          "wordCount": 9253,
           "dataPath": "data/chapters/ch-042.json"
         },
         {
@@ -523,7 +523,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 8598,
+          "wordCount": 8651,
           "dataPath": "data/chapters/ch-043.json"
         },
         {
@@ -533,7 +533,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8815,
+          "wordCount": 8868,
           "dataPath": "data/chapters/ch-044.json"
         },
         {
@@ -543,7 +543,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8615,
+          "wordCount": 8745,
           "dataPath": "data/chapters/ch-045.json"
         },
         {
@@ -553,7 +553,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 6717,
+          "wordCount": 7409,
           "dataPath": "data/chapters/ch-046.json"
         },
         {
@@ -563,7 +563,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 7903,
+          "wordCount": 8189,
           "dataPath": "data/chapters/ch-047.json"
         },
         {
@@ -573,7 +573,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 9496,
+          "wordCount": 9967,
           "dataPath": "data/chapters/ch-048.json"
         }
       ]
