@@ -5,7 +5,7 @@
   "title": "Hẻm đá vôi năm ấn và gã thư lại trong sương",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 9253,
+  "wordCount": 9373,
   "source": {
     "type": "local_file",
     "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-042.md",
@@ -182,6 +182,10 @@
         },
         {
           "type": "paragraph",
+          "text": "Tổng chỉ huy Ám Bộ bước vào ngay sau người trực tin, nhận bản ghi giờ chim tới từ Ưng. Ông đối chiếu mật hiệu trên ống tre rồi đặt nó trước Hokage."
+        },
+        {
+          "type": "paragraph",
           "text": "Tsunade bẻ lớp sáp, trải mảnh giấy mỏng ra bàn gỗ. Mới liếc ba dòng, lông mày mảnh của bà đã nhíu chặt."
         },
         {
@@ -223,6 +227,18 @@
         {
           "type": "paragraph",
           "text": "— Chỉ có một đội ở làng đủ cả ba thứ đó. Shizune, gọi đội Might Guy lên ngay!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy xoay bản đồ về phía Ưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gửi chim xác nhận cho Hồ: tiếp tục quan sát, không áp sát cửa hang. Diều giữ đường đón thương binh; người Kỳ khỏe còn lại tại chốt chờ lệnh. Tôi giao Cú rà đường vòng phía bắc, không đẩy thêm người vào cùng một cửa đá. Khớp dấu nhận nhau với Shikaku trước khi đội Guy tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng ghi giờ phát lệnh vào bản sao mật báo, để người trực tin đọc lại tuyến tiếp sóng."
         },
         {
           "type": "paragraph",
