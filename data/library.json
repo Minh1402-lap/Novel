@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 52). Chương 1–51 là nguyên văn đã xác minh.",
+  "previewNotice": "Thư viện truyện đang cập nhật. Chọn một bộ truyện để đọc các chương nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
@@ -608,6 +608,48 @@
           "sectionCount": 6,
           "wordCount": 6923,
           "dataPath": "data/chapters/ch-051.json"
+        }
+      ]
+    },
+    {
+      "id": "hoa_anh_menh_lenh_cuoi_cung",
+      "title": "Hỏa Ảnh: Mệnh lệnh cuối cùng",
+      "subtitle": "Kurogane Jin — Hắc Lang",
+      "status": "ongoing",
+      "statusLabel": "Đang cập nhật · Đã có 1 chương",
+      "sourceDocUrl": null,
+      "latestVerifiedChapter": 1,
+      "nextChapter": 2,
+      "verifiedFullTextRange": "1–1",
+      "summaryOnlyRange": null,
+      "tags": [
+        "Naruto",
+        "ANBU",
+        "Chiến tranh",
+        "Hài hước đen"
+      ],
+      "synopsis": "Kurogane Jin, cựu chỉ huy ANBU đã chết trong Đại chiến III, bị triệu hồi giữa Đại chiến IV. Người lính trở về vẫn phải nghe lệnh — kể cả khi mệnh lệnh đến từ kẻ thù.",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "order": 1,
+          "title": "Phần I · Người chết trở về",
+          "note": "Nguyên văn đã xác minh từ bản thảo.",
+          "chapterIds": [
+            "hoa_anh_menh_lenh_cuoi_cung-ch-001"
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "id": "hoa_anh_menh_lenh_cuoi_cung-ch-001",
+          "number": 1,
+          "title": "Người chết không nhận lệnh nghỉ",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 5062,
+          "dataPath": "data/chapters/hoa_anh_menh_lenh_cuoi_cung-ch-001.json"
         }
       ]
     }

@@ -6,6 +6,12 @@ import shutil
 import subprocess
 from datetime import date
 
+DEFAULT_NOVEL = "hoa-anh-nhung-ke-khong-co-ten"
+NEW_NOVEL = "hoa_anh_menh_lenh_cuoi_cung"
+
+def chapter_id(novel, number):
+    return f"ch-{number:03d}" if novel == DEFAULT_NOVEL else f"{novel}-ch-{number:03d}"
+
 DOC_ID = "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg"
 READER_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(READER_DIR, "data")
@@ -84,9 +90,9 @@ def detect_full_chapters(lines: list[str]) -> list[dict]:
     return found
 
 
-def parse_chapter(lines: list[str], spec: dict) -> dict:
+def parse_chapter(lines: list[str], spec: dict, novel: str = DEFAULT_NOVEL) -> dict:
     num = spec["number"]
-    ch_id = f"ch-{num:03d}"
+    ch_id = chapter_id(novel, num)
     slice_lines = lines[spec["start_idx"] : spec["end_idx"]]
 
     sections = []
@@ -140,15 +146,15 @@ def parse_chapter(lines: list[str], spec: dict) -> dict:
 
     return {
         "id": ch_id,
-        "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+        "storyId": novel,
         "number": num,
         "title": spec["title"],
-        "arcId": spec["arcId"],
+        "arcId": spec["arcId"] if novel == DEFAULT_NOVEL else "arc-01",
         "availability": "verified_prose",
         "wordCount": word_count,
         "source": {
-            "docId": DOC_ID,
-            "tabId": "t.0",
+            "docId": DOC_ID if novel == DEFAULT_NOVEL else None,
+            "tabId": "t.0" if novel == DEFAULT_NOVEL else None,
             "verifiedAt": date.today().isoformat(),
         },
         "sections": sections,
@@ -158,6 +164,7 @@ def parse_chapter(lines: list[str], spec: dict) -> dict:
 
 def main():
     parser = argparse.ArgumentParser(description="Sync verified chapters from Google Doc into reader JSON.")
+    parser.add_argument("--novel", choices=[DEFAULT_NOVEL, NEW_NOVEL], default=DEFAULT_NOVEL)
     parser.add_argument("--input", help="Optional local Chapter Archive text export path.")
     args = parser.parse_args()
 
@@ -166,6 +173,8 @@ def main():
         with open(args.input, "r", encoding="utf-8") as f:
             lines = [l.rstrip("\r\n") for l in f]
     else:
+        if args.novel != DEFAULT_NOVEL:
+            parser.error("This novel requires a local --input file")
         lines = fetch_archive_text()
 
     specs = detect_full_chapters(lines)
@@ -174,21 +183,23 @@ def main():
 
     # When syncing from a local --input file (e.g., a single new chapter),
     # preload existing verified chapter JSONs on disk so older chapters are preserved.
+    library_path = os.path.join(DATA_DIR, "library.json")
+    with open(library_path, encoding="utf-8") as existing_file:
+        previous_library = json.load(existing_file)
     chapters_bundle = {}
-    if args.input:
-        for fname in sorted(os.listdir(CH_DIR)):
-            if re.match(r"^ch-\d{3}\.json$", fname):
-                fpath = os.path.join(CH_DIR, fname)
-                try:
-                    with open(fpath, "r", encoding="utf-8") as ef:
-                        edata = json.load(ef)
-                    if edata.get("id") and edata.get("number"):
-                        chapters_bundle[edata["id"]] = edata
-                except Exception:
-                    pass
+    for fname in sorted(os.listdir(CH_DIR)):
+        if fname.endswith(".json"):
+            fpath = os.path.join(CH_DIR, fname)
+            try:
+                with open(fpath, "r", encoding="utf-8") as ef:
+                    edata = json.load(ef)
+                if edata.get("id") and edata.get("number"):
+                    chapters_bundle[edata["id"]] = edata
+            except Exception:
+                pass
 
     for spec in specs:
-        ch_data = parse_chapter(lines, spec)
+        ch_data = parse_chapter(lines, spec, args.novel)
         ch_id = ch_data["id"]
         ch_path = os.path.join(CH_DIR, f"{ch_id}.json")
         if os.path.exists(ch_path):
@@ -210,14 +221,13 @@ def main():
 
         chapters_bundle[ch_id] = ch_data
 
-    ordered_chapters = sorted(chapters_bundle.values(), key=lambda c: c["number"])
-    chapters_bundle = {c["id"]: c for c in ordered_chapters}
+    ordered_chapters = sorted((c for c in chapters_bundle.values() if c["storyId"] == args.novel), key=lambda c: c["number"])
     full_nums = {c["number"] for c in ordered_chapters}
     missing_summary_nums = [num for num, _, _ in SUMMARY_CHAPTERS if num not in full_nums]
     chapters_meta = []
     arc3_ids = []
 
-    for num, title, arc_id in SUMMARY_CHAPTERS:
+    for num, title, arc_id in (SUMMARY_CHAPTERS if args.novel == DEFAULT_NOVEL else []):
         if num in full_nums:
             continue
         chapters_meta.append({
@@ -315,6 +325,35 @@ def main():
         ],
     }
 
+    if args.novel != DEFAULT_NOVEL:
+        story = {
+            "id": args.novel,
+            "title": "Hỏa Ảnh: Mệnh lệnh cuối cùng",
+            "subtitle": "Kurogane Jin — Hắc Lang",
+            "status": "ongoing",
+            "statusLabel": f"Đang cập nhật · Đã có {len(ordered_chapters)} chương",
+            "sourceDocUrl": None,
+            "latestVerifiedChapter": latest_num,
+            "nextChapter": next_num,
+            "verifiedFullTextRange": f"{first_num}–{latest_num}",
+            "summaryOnlyRange": None,
+            "tags": ["Naruto", "ANBU", "Chiến tranh", "Hài hước đen"],
+            "synopsis": "Kurogane Jin, cựu chỉ huy ANBU đã chết trong Đại chiến III, bị triệu hồi giữa Đại chiến IV. Người lính trở về vẫn phải nghe lệnh — kể cả khi mệnh lệnh đến từ kẻ thù.",
+            "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Người chết trở về", "note": "Nguyên văn đã xác minh từ bản thảo.", "chapterIds": [c["id"] for c in ordered_chapters]}],
+            "chapters": chapters_meta,
+        }
+        for chapter in ordered_chapters:
+            chapter["arcId"] = "arc-01"
+        for meta in chapters_meta:
+            meta["arcId"] = "arc-01"
+    else:
+        story = library_data["stories"][0]
+    stories = previous_library["stories"]
+    library_data["stories"] = [story if item["id"] == args.novel else item for item in stories]
+    if not any(item["id"] == args.novel for item in stories):
+        library_data["stories"].append(story)
+    library_data["previewNotice"] = "Thư viện truyện đang cập nhật. Chọn một bộ truyện để đọc các chương nguyên văn đã xác minh."
+
     with open(os.path.join(DATA_DIR, "library.json"), "w", encoding="utf-8") as f:
         json.dump(library_data, f, ensure_ascii=False, indent=2)
 
@@ -324,7 +363,8 @@ def main():
         f.write(";\n")
 
     print(f"Synced Ch.{first_num}-{latest_num} ({len(specs)} full chapters):")
-    for ch_id, d in chapters_bundle.items():
+    for d in ordered_chapters:
+        ch_id = d["id"]
         print(f"  {ch_id}: {d['title']} | sections={len(d['sections'])} | words={d['wordCount']} | ending={d['endingLine']!r}")
 
 

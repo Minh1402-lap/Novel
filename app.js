@@ -175,6 +175,9 @@ function applySettings() {
 // ---------------- View Routing ----------------
 function switchView(viewName) {
   state.currentView = viewName;
+  const storyPath = state.currentStory ? `#/story/${encodeURIComponent(state.currentStory.id)}` : "#/";
+  const route = viewName === "library" ? "#/" : viewName === "reader" ? `${storyPath}/chapter/${encodeURIComponent(state.currentChapter.id)}` : storyPath;
+  history.replaceState(null, "", route);
   els.viewLibrary.classList.toggle("hidden", viewName !== "library");
   els.viewToc.classList.toggle("hidden", viewName !== "toc");
   els.viewReader.classList.toggle("hidden", viewName !== "reader");
@@ -717,14 +720,29 @@ function bindEvents() {
   });
 }
 
+async function openRoute(hash) {
+  const match = /^#\/story\/([^/]+)(?:\/chapter\/([^/]+))?$/.exec(hash);
+  if (!match) return;
+  const storyId = decodeURIComponent(match[1]);
+  if (!state.library.stories.some((story) => story.id === storyId)) return;
+  openStoryToc(storyId);
+  if (match[2]) await openChapter(decodeURIComponent(match[2]));
+}
+
 // ---------------- Init ----------------
 async function init() {
   applySettings();
   bindEvents();
   try {
+    const initialHash = location.hash;
     state.library = await loadLibrary();
     renderLibrary();
     switchView("library");
+    await openRoute(initialHash);
+    window.addEventListener("hashchange", () => {
+      if (location.hash === "#/") { renderLibrary(); switchView("library"); }
+      else openRoute(location.hash);
+    });
   } catch (err) {
     els.libraryGrid.innerHTML = `<p style="color:var(--accent-text)">${escapeHtml(err.message)}</p>`;
   }
