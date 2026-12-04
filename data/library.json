@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–53",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–54",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 53,
-      "nextChapter": 54,
-      "verifiedFullTextRange": "1–53",
+      "latestVerifiedChapter": 54,
+      "nextChapter": 55,
+      "verifiedFullTextRange": "1–54",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 53).",
+          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 54).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -96,7 +96,8 @@
             "ch-050",
             "ch-051",
             "ch-052",
-            "ch-053"
+            "ch-053",
+            "ch-054"
           ]
         }
       ],
@@ -630,6 +631,16 @@
           "sectionCount": 1,
           "wordCount": 7731,
           "dataPath": "data/chapters/ch-053.json"
+        },
+        {
+          "id": "ch-054",
+          "number": 54,
+          "title": "Những trang không có tên",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 7256,
+          "dataPath": "data/chapters/ch-054.json"
         }
       ]
     },
