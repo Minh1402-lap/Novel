@@ -5,10 +5,10 @@
   "title": "Mũi thép lò nam, sáng sớm sân số bảy và mật lệnh dưới tháp Hỏa Ảnh",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 8467,
+  "wordCount": 8524,
   "source": {
-    "type": "local_file",
-    "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-047.md",
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
     "verifiedAt": "2026-12-04"
   },
   "sections": [
@@ -483,7 +483,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tổng chỉ huy toàn Ám Bộ, đủ chỉ huy ba Phân bộ, Morino Ibiki, Arai của Đội Kết giới... và Thượng nhẫn Ban trưởng Nara Shikaku, — Nha dừng nửa nhịp, ánh mắt sắc lạnh nhìn sâu vào Ren. — Ngài Đệ Ngũ vừa ký lệnh giới nghiêm Khu phố Tây và khóa bốn cổng làng từ hai mươi ba giờ đêm nay. Mẻ lưới khép rồi, Ren."
+          "text": "— Bộ trưởng Cục Ám Bộ, đủ chỉ huy ba Phân bộ, Morino Ibiki, Arai của Đội Kết giới... và Thượng nhẫn Ban trưởng Nara Shikaku, — Nha dừng nửa nhịp, ánh mắt sắc lạnh nhìn sâu vào Ren. — Ngài Đệ Ngũ vừa ký lệnh giới nghiêm Khu phố Tây và khóa bốn cổng làng từ hai mươi ba giờ đêm nay. Mẻ lưới khép rồi, Ren."
         },
         {
           "type": "paragraph",
@@ -499,11 +499,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Vì có đại diện ba Cục ngang hàng ngoài Ám Bộ tham dự, toàn bộ nhân sự Ám Bộ bên trái bàn đều mặc đủ quân phục tác chiến và đeo kín mặt nạ. Đứng đầu hàng sát ghế chủ tọa là Tổng chỉ huy toàn Ám Bộ Konoha — bóng người cao gầy khoác chiếc áo choàng đen thẫm viền chỉ đỏ hỏa ấn, đeo chiếc mặt nạ sứ trắng tối giản chỉ có hai nét sơn đỏ mảnh như vết rạch ngang mí mắt. Cuốn sổ điều quân Ren từng thấy đầu tháng nằm mở trước mặt ông. Bên cạnh là các phiếu xác nhận quân số; ông trả cho Báo một phiếu chưa ghi giờ bàn giao tù binh, chờ điền đủ mới nhận."
+          "text": "Vì có đại diện ba Cục ngang hàng ngoài Ám Bộ tham dự, toàn bộ nhân sự Ám Bộ bên trái bàn đều mặc đủ quân phục tác chiến và đeo kín mặt nạ. Đứng đầu hàng sát ghế chủ tọa là Bộ trưởng Cục Ám Bộ Konoha — bóng người cao gầy khoác chiếc áo choàng đen thẫm viền chỉ đỏ hỏa ấn, đeo chiếc mặt nạ sứ trắng tối giản chỉ có hai nét sơn đỏ mảnh như vết rạch ngang mí mắt. Cuốn sổ điều quân Ren từng thấy đầu tháng nằm mở trước mặt ông. Bên cạnh là các phiếu xác nhận quân số; ông trả cho Báo một phiếu chưa ghi giờ bàn giao tù binh, chờ điền đủ mới nhận."
         },
         {
           "type": "paragraph",
-          "text": "Lùi sau Tổng chỉ huy nửa bước là đầy đủ ba vị Chỉ huy Phân bộ trong áo choàng trắng ngà viền đen sẫm: Ưng của *Phân bộ Tác chiến đặc biệt*, Cú vóc dáng mảnh như bóng đêm của *Phân bộ Truy bắt và Thu hồi*, và Báo trầm lặng sắc bén của *Phân bộ Phản gián và Thẩm vấn nội bộ*. Đứng ngay sau vai Ưng là hai Phó Chỉ huy Phân bộ khoác áo trắng ngà viền đen mảnh — Hạc của Cụm một và Hồ (Ren) của Cụm ba — cùng Tham mưu Nha; riêng Phó Chỉ huy Hùng của Cụm hai vẫn đang giữ chốt biên giới bắc–đông để không hở biên."
+          "text": "Lùi sau Bộ trưởng nửa bước là đầy đủ ba vị Chỉ huy Phân bộ trong áo choàng trắng ngà viền đen sẫm: Ưng của *Phân bộ Tác chiến đặc biệt*, Cú vóc dáng mảnh như bóng đêm của *Phân bộ Truy bắt và Thu hồi*, và Báo trầm lặng sắc bén của *Phân bộ Phản gián và Thẩm vấn nội bộ*. Đứng ngay sau vai Ưng là hai Phó Chỉ huy Phân bộ khoác áo trắng ngà viền đen mảnh — Hạc và Hồ (Ren) — cùng Tham mưu Nha; riêng Phó Chỉ huy Hùng vẫn đang giữ chốt biên giới bắc–đông để không hở biên."
         },
         {
           "type": "paragraph",
@@ -543,19 +543,19 @@
         },
         {
           "type": "paragraph",
-          "text": "— Vì vậy hôm nay cả ba Phân bộ Ám Bộ lẫn Thượng nhẫn Ban trưởng mới ngồi chung bàn, — giọng Tsunade lạnh như thép nguội. — Tổng chỉ huy, triển khai tuyến ngầm."
+          "text": "— Vì vậy hôm nay cả ba Phân bộ Ám Bộ lẫn Thượng nhẫn Ban trưởng mới ngồi chung bàn, — giọng Tsunade lạnh như thép nguội. — Bộ trưởng, triển khai tuyến ngầm."
         },
         {
           "type": "paragraph",
-          "text": "Tổng chỉ huy toàn Ám Bộ đặt ngón tay bọc găng đen lên bản đồ, từng câu rơi sắc gọn như quân lệnh:"
+          "text": "Bộ trưởng Cục Ám Bộ đặt ngón tay bọc găng đen lên bản đồ, từng câu rơi sắc gọn như quân lệnh:"
         },
         {
           "type": "paragraph",
-          "text": "— Toàn bộ ba Phân bộ Ám Bộ đêm nay điều động mười hai phân đội tinh nhuệ, tổng cộng bốn mươi tám đội viên, không tính các chỉ huy điều phối độc lập, đánh gọng kìm tuyệt đối theo đúng chức năng từng nhánh:"
+          "text": "— Toàn bộ ba Phân bộ Ám Bộ đêm nay điều động mười hai phân đội tinh nhuệ, tổng cộng bốn mươi tám người trong các tiểu đội, gồm cả đội trưởng và phó tiểu đội; các chỉ huy điều phối độc lập tính riêng, đánh gọng kìm tuyệt đối theo đúng chức năng từng nhánh:"
         },
         {
           "type": "paragraph",
-          "text": "— Thứ nhất, *Phân bộ Tác chiến đặc biệt* — nhánh chủ công biên chế ba cụm gồm mười hai phân đội bốn mươi tám quân dưới ba Phó Chỉ huy — xuất sáu phân đội gồm hai mươi bốn người. Cụm tác chiến số ba do Phó Chỉ huy Hồ trực tiếp chỉ huy đánh mục tiêu cứng nhất tại Khu phố Tây gồm *Thương điếm Hắc Tùng* và hai kho phụ: vì đội Kỳ và đội Diều vẫn đang giữ chốt tuyến tây nam giáp Xuyên Quốc, đội Vũ đã đủ bốn người sau khi nhận Chốt, do đội trưởng Vũ tự chỉ huy mũi đột kích, phối hợp cùng đội Lang có Bạch Nhãn và khuyển trinh sát, cộng thêm đội Trùng nhà Aburame và đội Ảnh nhà Nara–Yamanaka được Cụm hai của Phó Chỉ huy Hùng điều tăng cường — tổng mười sáu đội viên, ngoài ra có Hồ giữ quyền điều phối cụm và cơ động dự bị. Chỉ huy Ưng cùng Phó Chỉ huy Hạc trực tiếp dẫn hai phân đội đột kích của Cụm một đánh thẳng vào đầu mối chính *Kho Gỗ Bờ Sông* ngoài quốc lộ, hai phân đội còn lại của Cụm một tiếp tục giữ vòng trong Tháp Hokage."
+          "text": "— Thứ nhất, *Phân bộ Tác chiến đặc biệt* — nhánh chủ công hiện có ba cụm gồm mười hai tiểu đội, bốn mươi tám quân trong các tiểu đội, chưa tính bộ chỉ huy và tham mưu — xuất sáu phân đội gồm hai mươi bốn người. Cánh tác chiến do Phó Chỉ huy Hồ chỉ huy đánh mục tiêu cứng nhất tại Khu phố Tây gồm *Thương điếm Hắc Tùng* và hai kho phụ: vì đội Kỳ và đội Diều vẫn đang giữ chốt tuyến tây nam giáp Xuyên Quốc, đội Vũ đã đủ bốn người sau khi nhận Chốt, do đội trưởng Vũ tự chỉ huy mũi đột kích, phối hợp cùng đội Lang có Bạch Nhãn và khuyển trinh sát, cộng thêm đội Trùng nhà Aburame và đội Ảnh nhà Nara–Yamanaka được Ưng duyệt rút từ Cụm hai tăng cường; Hùng phối hợp chỉ huy cụm bàn giao đủ quân — tổng mười sáu đội viên, ngoài ra có Hồ giữ quyền điều phối toàn cánh và cơ động dự bị. Sơn, Chỉ huy Cụm ba, giữ phòng điều phối phân bộ, theo dõi Kỳ và Diều ở tuyến tây nam. Hai đội ấy tiếp tục nhận tiếp tế và lịch thay chốt qua Sơn. Chỉ huy Ưng cùng Phó Chỉ huy Hạc trực tiếp dẫn hai phân đội đột kích của Cụm một đánh thẳng vào đầu mối chính *Kho Gỗ Bờ Sông* ngoài quốc lộ, hai phân đội còn lại của Cụm một tiếp tục giữ vòng trong Tháp Hokage."
         },
         {
           "type": "paragraph",
@@ -571,11 +571,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Thứ ba, *Phân bộ Phản gián và Thẩm vấn nội bộ* của Chỉ huy Báo — hai cụm chuyên khoanh tay trong và niêm phong hiện trường — xuất hai phân đội gồm tám chuyên viên chia đều hai mũi, bám sát ngay sau Cụm ba tại Khu phố Tây và Cụm một ngoài quốc lộ. Ưu tiên tuyệt đối: dập bẫy đốt sổ sách, dán bùa chế áp ngăn chú ấn khóa lưỡi tự hủy và áp giải tù binh sống giao thẳng cho Morino Ibiki cùng đội dò ký ức của Yamanaka Inoichi đang chờ sẵn tại Cục Tình báo."
+          "text": "— Thứ ba, *Phân bộ Phản gián và Thẩm vấn nội bộ* của Chỉ huy Báo — hai cụm chuyên khoanh tay trong và niêm phong hiện trường — xuất hai phân đội gồm tám chuyên viên chia đều hai mũi, bám sát cánh của Hồ tại Khu phố Tây và cánh của Ưng ngoài quốc lộ. Ưu tiên tuyệt đối: dập bẫy đốt sổ sách, dán bùa chế áp ngăn chú ấn khóa lưỡi tự hủy và áp giải tù binh sống giao thẳng cho Morino Ibiki cùng đội dò ký ức của Yamanaka Inoichi đang chờ sẵn tại Cục Tình báo."
         },
         {
           "type": "paragraph",
-          "text": "Tổng chỉ huy đặt hai phiếu điều động cạnh nhau, gọi Ưng xác nhận lần cuối:"
+          "text": "Bộ trưởng đặt hai phiếu điều động cạnh nhau, gọi Ưng xác nhận lần cuối:"
         },
         {
           "type": "paragraph",
@@ -583,7 +583,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ưng đọc lại giờ bàn giao. Tổng chỉ huy đánh dấu lên sổ, để trống cột giờ kết thúc bên cạnh sáu địa điểm."
+          "text": "Ưng đọc lại giờ bàn giao. Bộ trưởng đánh dấu lên sổ, để trống cột giờ kết thúc bên cạnh sáu địa điểm."
         },
         {
           "type": "paragraph",
@@ -647,7 +647,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Báo cáo ngài Đệ Ngũ, Tổng chỉ huy và Ban trưởng Shikaku. Cụm ba đủ sức dập tắt *Thương điếm Hắc Tùng* và hai kho phụ trong mười phút đầu. Nhưng thương điếm nằm sát vách Khu Văn phòng Hành chính Cũ — nếu giữa lúc phá khóa tầng hầm có người mang giấy lệnh đóng dấu hành chính cũ hoặc nhân vật có chức vị trong làng tự ý bước ra yêu cầu dừng khám xét, quy chuẩn xử lý thế nào?"
+          "text": "— Báo cáo ngài Đệ Ngũ, Bộ trưởng và Ban trưởng Shikaku. Cánh quân được giao cho tôi đủ sức dập tắt *Thương điếm Hắc Tùng* và hai kho phụ trong mười phút đầu. Nhưng thương điếm nằm sát vách Khu Văn phòng Hành chính Cũ — nếu giữa lúc phá khóa tầng hầm có người mang giấy lệnh đóng dấu hành chính cũ hoặc nhân vật có chức vị trong làng tự ý bước ra yêu cầu dừng khám xét, quy chuẩn xử lý thế nào?"
         },
         {
           "type": "paragraph",
@@ -675,7 +675,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đồng bộ đồng hồ, — Tổng chỉ huy Ám Bộ ra lệnh ngắn. — Hai mươi hai giờ ba mươi vào vị trí ẩn. Hai mươi ba giờ không không phút, *Khóa Vòng Kín* đóng nắp, toàn tuyến đồng loạt khai hỏa. Giải tán!"
+          "text": "— Đồng bộ đồng hồ, — Bộ trưởng Ám Bộ ra lệnh ngắn. — Hai mươi hai giờ ba mươi vào vị trí ẩn. Hai mươi ba giờ không không phút, *Khóa Vòng Kín* đóng nắp, toàn tuyến đồng loạt khai hỏa. Giải tán!"
         },
         {
           "type": "paragraph",
@@ -707,11 +707,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren khẽ gật đầu, bấm nhẹ nút truyền tín hiệu bên vành tai ra lệnh ngắn cho cả Cụm ba:"
+          "text": "Ren khẽ gật đầu, bấm nhẹ nút truyền tín hiệu bên vành tai ra lệnh ngắn cho toàn cánh:"
         },
         {
           "type": "paragraph",
-          "text": "— *Ưu tiên bắt sống ít nhất hai kẻ giữ sổ. Cấm nổ làm cháy tầng hầm. Đội Ảnh giữ góc hành lang khóa ấn tự sát ngay giây đầu tiên; đội Trùng bịt cửa thông gió và miệng cống phụ phía đông; đội Lang đánh sườn hai kho phụ; Vũ tự chọn đường vào, Chốt giữ lối rút và truyền dấu khi mất tai nghe. Tôi ở tháp nước với dự bị. Cần thêm người thì báo rõ mục tiêu và đường đưa người vào; đừng kéo cả đội Ảnh bỏ hành lang.*"
+          "text": "— *Ưu tiên bắt sống ít nhất hai kẻ giữ sổ. Cấm nổ làm cháy tầng hầm. Đội Ảnh giữ góc hành lang khóa ấn tự sát ngay giây đầu tiên; đội Trùng bịt cửa thông gió và miệng cống phụ phía đông; đội Lang đánh sườn hai kho phụ; Vũ tự chọn đường vào, Thạch nhận quyền chỉ huy tiểu đội nếu Vũ mất liên lạc hoặc phải tách mũi, Chốt giữ lối rút và truyền dấu khi mất tai nghe. Tôi ở tháp nước với dự bị. Cần thêm người thì báo rõ mục tiêu và đường đưa người vào; đừng kéo cả đội Ảnh bỏ hành lang.*"
         },
         {
           "type": "paragraph",
@@ -767,7 +767,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Trong cùng tích tắc ấy, từ kênh liên lạc mật, giọng nói trầm lạnh của Tổng chỉ huy toàn Ám Bộ vang lên vỏn vẹn đúng hai chữ:"
+          "text": "Trong cùng tích tắc ấy, từ kênh liên lạc mật, giọng nói trầm lạnh của Bộ trưởng Cục Ám Bộ vang lên vỏn vẹn đúng hai chữ:"
         },
         {
           "type": "paragraph",

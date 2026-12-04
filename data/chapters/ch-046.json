@@ -5,10 +5,10 @@
   "title": "Hộp sắt trên bàn Đệ Ngũ, bảy chữ ký và ca mổ dưới ánh đèn lục",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 7715,
+  "wordCount": 7746,
   "source": {
-    "type": "local_file",
-    "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-046.md",
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
     "verifiedAt": "2026-12-04"
   },
   "sections": [
@@ -23,11 +23,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Hai ngày đêm cắt rừng tốc lực từ rìa Xuyên Quốc đã phải hãm nhịp lại đôi chút để giữ ổn định cánh tay khâu năm mũi của cậu thương binh đội Lang. Vừa chạm sân trong Phân bộ, Ren tách đội hình gọn gàng: đội trưởng Lang đưa thương binh sang khu y liệu nội bộ rồi cho phân đội về nghỉ; Miêu nộp bản đồ năm tấm bùa vào tủ lưu trữ; còn Ren, Vũ và Thạch giữ nguyên mặt nạ, nhận phiếu triệu tập từ người trực sở chỉ huy. Tổng chỉ huy đã duyệt đề nghị của Ưng và xin Hokage tiếp nhận vật chứng ngay sáng nay; cả ba theo lối cầu thang mật lên phòng làm việc tầng cao nhất Tháp."
+          "text": "Hai ngày đêm cắt rừng tốc lực từ rìa Xuyên Quốc đã phải hãm nhịp lại đôi chút để giữ ổn định cánh tay khâu năm mũi của cậu thương binh đội Lang. Vừa chạm sân trong Phân bộ, Ren tách đội hình gọn gàng: đội trưởng Lang đưa thương binh sang khu y liệu nội bộ rồi cho phân đội về nghỉ; Miêu nộp bản đồ năm tấm bùa vào tủ lưu trữ; còn Ren, Vũ và Thạch giữ nguyên mặt nạ, nhận phiếu triệu tập từ người trực sở chỉ huy. Bộ trưởng đã duyệt đề nghị của Ưng và xin Hokage tiếp nhận vật chứng ngay sáng nay; cả ba theo lối cầu thang mật lên phòng làm việc tầng cao nhất Tháp."
         },
         {
           "type": "paragraph",
-          "text": "Sau cánh cửa gỗ sồi dày, Hokage Đệ Ngũ Tsunade khoác haori xanh lục đã ngồi sẵn sau bàn làm việc cạnh Shizune. Tổng chỉ huy Ám Bộ đứng cạnh bàn, trước mặt có bản tin rút quân và sổ tiếp nhận. Phía kệ sách là Chỉ huy Phân bộ Ưng và Cục trưởng Cục Thẩm vấn Morino Ibiki với gương mặt chằng chịt sẹo dọc ngang. Có mặt người đứng đầu Cục Tình báo, cả ba Ám Bộ giữ nghiêm kỷ luật mặt nạ và mật danh."
+          "text": "Sau cánh cửa gỗ sồi dày, Hokage Đệ Ngũ Tsunade khoác haori xanh lục đã ngồi sẵn sau bàn làm việc cạnh Shizune. Bộ trưởng Ám Bộ đứng cạnh bàn, trước mặt có bản tin rút quân và sổ tiếp nhận. Phía kệ sách là Chỉ huy Phân bộ Ưng và Cục trưởng Cục Thẩm vấn Morino Ibiki với gương mặt chằng chịt sẹo dọc ngang. Có mặt người đứng đầu Cục Tình báo, cả ba Ám Bộ giữ nghiêm kỷ luật mặt nạ và mật danh."
         },
         {
           "type": "paragraph",
@@ -35,7 +35,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tổng chỉ huy đối chiếu số niêm với bản tin gửi về, để Thạch đọc lại từng lượt chuyển tay rồi ký nhận tình trạng hộp trước mặt Ibiki."
+          "text": "Bộ trưởng đối chiếu số niêm với bản tin gửi về, để Thạch đọc lại từng lượt chuyển tay rồi ký nhận tình trạng hộp trước mặt Ibiki."
         },
         {
           "type": "paragraph",
@@ -87,7 +87,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tổng chỉ huy kéo bản phác thảo tới gần nhưng không chạm vào vật chứng."
+          "text": "Bộ trưởng kéo bản phác thảo tới gần nhưng không chạm vào vật chứng."
         },
         {
           "type": "paragraph",
@@ -135,7 +135,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tổng chỉ huy giữ lại bản ghi tiếp nhận, quay sang Ưng:"
+          "text": "Bộ trưởng giữ lại bản ghi tiếp nhận, quay sang Ưng:"
         },
         {
           "type": "paragraph",
@@ -203,7 +203,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tới tận ngày hai mươi bốn sao?! — Ren thu hẳn vẻ đùa cợt, nhíu chặt mày. — Thưa ngài Đệ Ngũ, tuyến *Kho Tây — 04* đang nóng, hẹn biên giới tây bắc chỉ còn khoảng tám ngày nữa, nhốt tôi ở nhà hơn hai tuần thì ai phụ Chỉ huy Ưng điều phối Cụm ba?"
+          "text": "— Tới tận ngày hai mươi bốn sao?! — Ren thu hẳn vẻ đùa cợt, nhíu chặt mày. — Thưa ngài Đệ Ngũ, tuyến *Kho Tây — 04* đang nóng, hẹn biên giới tây bắc chỉ còn khoảng tám ngày nữa, nhốt tôi ở nhà hơn hai tuần thì ai phụ Chỉ huy Ưng điều phối các cụm?"
         },
         {
           "type": "paragraph",
@@ -315,7 +315,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Anh giữ vị trí bọc hậu và đường rút. Khi truyền lệnh bằng dấu, đứng nơi cả đội thấy được. Lệnh Phó Chỉ huy giao riêng cũng phải báo tôi."
+          "text": "— Anh giữ vị trí bọc hậu và đường rút. Khi truyền lệnh bằng dấu, đứng nơi cả đội thấy được. Thạch là phó tiểu đội; khi tôi tách khỏi đội, anh nhận lệnh từ anh ấy. Lệnh Phó Chỉ huy Phân bộ giao riêng cũng phải báo tôi."
         },
         {
           "type": "paragraph",
@@ -327,7 +327,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Trong thời gian tôi nằm viện, báo cáo cơ động của Kỳ, Lang, Diều chuyển thẳng cho Chỉ huy qua Nha. Vũ nhận nhiệm vụ cấp đội từ ông; việc đổi quân giữa các đội phải có lệnh của ông. Tôi không điều quân từ giường bệnh."
+          "text": "— Trong thời gian tôi nằm viện, Sơn tiếp tục nhận báo cáo và giao nhiệm vụ cho bốn đội Cụm ba theo phương án của ông; việc vượt phạm vi cụm trình ông quyết định qua Nha. Các cụm khác vẫn theo chỉ huy cụm của mình. Phần tác chiến cần Phó phụ trách, ông phân công Hạc hoặc Hùng. Tôi không điều quân từ giường bệnh."
         },
         {
           "type": "paragraph",
@@ -784,7 +784,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi chỉ không cản thôi, — Ưng đáp tỉnh bơ, quay người bước ra cổng rồi dừng lại nửa bước ngoái đầu, toàn bộ nét đùa cợt trên gương mặt ông tắt lịm trong tích tắc. — Và tin chính đây: sáng nay Báo và Ibiki vừa đối chiếu mật báo tại sở Tổng chỉ huy. Ông đã kiểm lại với tuyến trạm của Cú rồi trình Đệ Ngũ. Từ đầu mối *Kho Tây — 04* và xấp chứng từ thu được, họ đã lần ra mắt xích sống đầu tiên nằm ngay khu phố tây Konoha nối dài ra ba trạm thương đoàn dọc quốc lộ Hỏa Quốc."
+          "text": "— Tôi chỉ không cản thôi, — Ưng đáp tỉnh bơ, quay người bước ra cổng rồi dừng lại nửa bước ngoái đầu, toàn bộ nét đùa cợt trên gương mặt ông tắt lịm trong tích tắc. — Và tin chính đây: sáng nay Báo và Ibiki vừa đối chiếu mật báo tại sở Bộ trưởng. Ông đã kiểm lại với tuyến trạm của Cú rồi trình Đệ Ngũ. Từ đầu mối *Kho Tây — 04* và xấp chứng từ thu được, họ đã lần ra mắt xích sống đầu tiên nằm ngay khu phố tây Konoha nối dài ra ba trạm thương đoàn dọc quốc lộ Hỏa Quốc."
         },
         {
           "type": "paragraph",
@@ -796,7 +796,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nhanh vì Kagiri chết bất ngờ khiến bọn chúng đứt mất mắt xích xóa dấu vết ngoài biên giới, — ánh mắt Ưng sắc như lưỡi đao vừa tuốt vỏ. — Ngài Tsunade đã lệnh ém im thêm đúng một tuần nữa để Ibiki và Phản gián khoanh kín trọn mẻ lưới không sót một tên. Vừa hết tám ngày hồi phục của cậu, ngài Đệ Ngũ sẽ triệu tập họp kín Tổng chỉ huy Ám Bộ, ba chỉ huy Phân bộ và Thượng nhẫn Ban trưởng Nara Shikaku."
+          "text": "— Nhanh vì Kagiri chết bất ngờ khiến bọn chúng đứt mất mắt xích xóa dấu vết ngoài biên giới, — ánh mắt Ưng sắc như lưỡi đao vừa tuốt vỏ. — Ngài Tsunade đã lệnh ém im thêm đúng một tuần nữa để Ibiki và Phản gián khoanh kín trọn mẻ lưới không sót một tên. Vừa hết tám ngày hồi phục của cậu, ngài Đệ Ngũ sẽ triệu tập họp kín Bộ trưởng Ám Bộ, ba chỉ huy Phân bộ và Thượng nhẫn Ban trưởng Nara Shikaku."
         },
         {
           "type": "paragraph",

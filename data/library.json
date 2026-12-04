@@ -493,7 +493,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 9047,
+          "wordCount": 9359,
           "dataPath": "data/chapters/ch-040.json"
         },
         {
@@ -503,7 +503,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 10619,
+          "wordCount": 10870,
           "dataPath": "data/chapters/ch-041.json"
         },
         {
@@ -523,7 +523,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 5,
-          "wordCount": 8662,
+          "wordCount": 8665,
           "dataPath": "data/chapters/ch-043.json"
         },
         {
@@ -533,7 +533,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8868,
+          "wordCount": 8882,
           "dataPath": "data/chapters/ch-044.json"
         },
         {
@@ -543,7 +543,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8819,
+          "wordCount": 8831,
           "dataPath": "data/chapters/ch-045.json"
         },
         {
@@ -553,7 +553,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 7715,
+          "wordCount": 7746,
           "dataPath": "data/chapters/ch-046.json"
         },
         {
@@ -563,7 +563,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8467,
+          "wordCount": 8524,
           "dataPath": "data/chapters/ch-047.json"
         },
         {
@@ -573,7 +573,7 @@
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 11968,
+          "wordCount": 11972,
           "dataPath": "data/chapters/ch-048.json"
         }
       ]

@@ -5,10 +5,10 @@
   "title": "Nắng xuân qua cổng chính và trạm bạc Xuyên Quốc",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 10619,
+  "wordCount": 10870,
   "source": {
-    "type": "local_file",
-    "path": "novels/hoa-anh-nhung-ke-khong-co-ten/chapters/CH-041.md",
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
     "verifiedAt": "2026-12-04"
   },
   "sections": [
@@ -31,7 +31,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Sát đầu bàn, Tổng chỉ huy toàn Ám Bộ đã mở sẵn sổ điều quân. Ông cao gầy, khoác áo đen thẫm viền chỉ đỏ hỏa ấn; mặt nạ trắng chỉ có hai nét đỏ mảnh ngang mí mắt. Ren vừa dừng chân, ông đặt ngón tay lên ô quân số Cụm ba, đợi báo cáo."
+          "text": "Sát đầu bàn, Bộ trưởng Cục Ám Bộ đã mở sẵn sổ điều quân. Các phân bộ nhận lệnh triển khai từ ông; Ưng chịu trách nhiệm tổ chức lực lượng Tác chiến đặc biệt, còn các Phó ra thực địa theo từng nhiệm vụ được giao. Ông cao gầy, khoác áo đen thẫm viền chỉ đỏ hỏa ấn; mặt nạ trắng chỉ có hai nét đỏ mảnh ngang mí mắt. Ren vừa dừng chân, ông đặt ngón tay lên ô quân số Cụm ba, đợi báo cáo."
         },
         {
           "type": "paragraph",
@@ -51,7 +51,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nghe hai người này nói xong đã rồi hãy tính vượt biên, Hồ. Ta cần giữ làng và biên giới trong lúc hỗ trợ Sa Ẩn. Tổng chỉ huy, cho Hồ biết phần quân đã bố trí."
+          "text": "— Nghe hai người này nói xong đã rồi hãy tính vượt biên, Hồ. Ta cần giữ làng và biên giới trong lúc hỗ trợ Sa Ẩn. Bộ trưởng, cho Hồ biết phần quân đã bố trí."
         },
         {
           "type": "paragraph",
@@ -59,7 +59,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đã duyệt phương án của Ưng từ sáng. Phó Chỉ huy Hạc dẫn Cụm một khóa chặt vòng trong nội thành và Tháp Hokage để đón đoàn về trưa mai; Phó Chỉ huy Hùng đưa Cụm hai cùng các đội Tenzō, Trùng và Ảnh siết cứng tuyến biên giới bắc–đông phòng Nham Ẩn với tàn dư Âm Ẩn thừa nước đục thả câu. Cả tuyến tây nam sang Xuyên Quốc chỉ trông vào Cụm ba của cậu thôi, đừng nóng đầu đánh hỏng bàn cờ."
+          "text": "— Tôi đã duyệt phương án của Ưng từ sáng. Phó Chỉ huy Hạc phụ trách mặt trận nội thành, sử dụng lực lượng Cụm một khóa chặt vòng trong nội thành và Tháp Hokage để đón đoàn về trưa mai; Phó Chỉ huy Hùng phụ trách mặt trận bắc–đông, sử dụng lực lượng Cụm hai, gồm các đội Tenzō, Trùng và Ảnh, để siết cứng tuyến biên giới bắc–đông phòng Nham Ẩn với tàn dư Âm Ẩn thừa nước đục thả câu. Tuyến tây nam sang Xuyên Quốc giao Hồ chỉ huy, sử dụng lực lượng Cụm ba; Sơn chịu trách nhiệm chuẩn bị và duy trì liên lạc phía sau, đừng nóng đầu đánh hỏng bàn cờ."
         },
         {
           "type": "paragraph",
@@ -119,11 +119,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ưng kiểm lại khoảng cách rồi gật đầu. Tsunade đóng dấu phê chuẩn phạm vi hoạt động. Tổng chỉ huy nhận lại phương án, ký lệnh điều động gửi Ưng rồi đặt bản sao trước Shikaku để khớp giờ với các tuyến chính quy."
+          "text": "Ưng kiểm lại khoảng cách rồi gật đầu. Tsunade đóng dấu phê chuẩn phạm vi hoạt động. Bộ trưởng nhận lại phương án, ký lệnh điều động gửi Ưng rồi đặt bản sao trước Shikaku để khớp giờ với các tuyến chính quy."
         },
         {
           "type": "paragraph",
-          "text": "Tổng chỉ huy chốt giờ điều quân:"
+          "text": "Bộ trưởng chốt giờ điều quân:"
         },
         {
           "type": "paragraph",
@@ -139,7 +139,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Các cậu ở lại làng khoảng ba mươi tiếng, năm giờ chiều mai mới xuất kích hội quân, — Tsunade quyết gọn. — Trưa mai thầy Jiraiya đưa Uzumaki Naruto về cổng chính; ông ấy nắm mạng lưới tổ chức mây đỏ suốt hai năm rưỡi, ta cần Phó Chỉ huy giữ hồ sơ Hoán Kim Sở trực tiếp nghe báo cáo mật. Hơn nữa cặp mây đỏ từng mò tận Konoha săn thằng nhóc đó; không ai chắc ngày mai cặp khác hay chính Kagiri không lợi dụng lúc cổng làng đông người để thăm dò. Trưa mai Cụm một của Hạc giữ vòng trong, cậu trực vòng ngoài dưới vỏ bọc thường quy, đội Vũ rà từ trên cao. Xong họp chiều với Jiraiya thì lên đường ngay."
+          "text": "— Các cậu ở lại làng khoảng ba mươi tiếng, năm giờ chiều mai mới xuất kích hội quân, — Tsunade quyết gọn. — Trưa mai thầy Jiraiya đưa Uzumaki Naruto về cổng chính; ông ấy nắm mạng lưới tổ chức mây đỏ suốt hai năm rưỡi, ta cần Phó Chỉ huy giữ hồ sơ Hoán Kim Sở trực tiếp nghe báo cáo mật. Hơn nữa cặp mây đỏ từng mò tận Konoha săn thằng nhóc đó; không ai chắc ngày mai cặp khác hay chính Kagiri không lợi dụng lúc cổng làng đông người để thăm dò. Trưa mai Hạc chỉ huy lực lượng Cụm một giữ vòng trong, cậu trực vòng ngoài dưới vỏ bọc thường quy, đội Vũ rà từ trên cao. Xong họp chiều với Jiraiya thì lên đường ngay."
         },
         {
           "type": "paragraph",
@@ -151,7 +151,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tổng chỉ huy khép sổ, giữ lại bản có dấu phê chuẩn."
+          "text": "Bộ trưởng khép sổ, giữ lại bản có dấu phê chuẩn."
         },
         {
           "type": "paragraph",
@@ -219,7 +219,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Mười một giờ ba mươi trưa, tại phòng điều phối Cụm tác chiến số ba dưới hành lang đá Phân bộ, cả bốn vị đội trưởng khoác áo trắng ngà dưới quyền Ren đều đã có mặt quanh chiếc bàn sắt trải rộng bản đồ vùng đệm Xuyên Quốc."
+          "text": "Mười một giờ ba mươi trưa, tại phòng điều phối Cụm tác chiến số ba dưới hành lang đá Phân bộ, Chỉ huy Cụm ba Sơn cùng bốn đội trưởng khoác áo trắng ngà đều đã có mặt quanh chiếc bàn sắt trải rộng bản đồ vùng đệm Xuyên Quốc."
         },
         {
           "type": "paragraph",
@@ -227,7 +227,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Ren đặt tấm bản đồ Bến Đá Bạc xuống mặt bàn sắt, gõ gọn ba điểm bằng cán bút:"
+          "text": "Sơn đặt bảng quân số trước Ren. Lệnh của Ưng giao ba Phó phụ trách ba mặt trận trong đợt này; các cụm vẫn có chỉ huy riêng, không chuyển thành quân riêng của từng Phó. Anh đã nhận các điều kiện xuất quân từ Nha, kiểm lại từng đội và để riêng một bản tuyến tiếp tế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba đội Lang, Kỳ, Diều đủ quân; đội Vũ còn thiếu một người, đúng như bảng điều động. Tôi giữ phòng điều phối, theo dõi chốt Diều và tiếp nhận yêu cầu tăng viện từ mặt trận. Các đội báo quân số về tôi; tin tiếp địch gửi thẳng Phó Chỉ huy, đồng báo phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren kiểm lần cuối rồi đặt tấm bản đồ Bến Đá Bạc xuống mặt bàn sắt, gõ gọn ba điểm bằng cán bút:"
         },
         {
           "type": "paragraph",
@@ -271,7 +279,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ba vị đội trưởng đồng loạt chào chuẩn rồi cùng chín thành viên rời hầm, đủ mười hai người của ba phân đội. Đúng mười hai giờ trưa, tiếng giày chạy đều của đội Kỳ, đội Lang và đội Diều khuất hẳn lên lối hầm tây nam, trong phòng chuẩn bị cuối dãy chỉ còn lại bốn người cũ."
+          "text": "Ba vị đội trưởng kiểm lại phó tiểu đội và hai đội viên của mình rồi chào, dẫn đủ mười hai người rời hầm. Đúng mười hai giờ trưa, tiếng giày chạy đều của đội Kỳ, đội Lang và đội Diều khuất hẳn lên lối hầm tây nam, trong phòng chuẩn bị cuối dãy chỉ còn lại bốn người cũ."
         },
         {
           "type": "paragraph",
@@ -283,7 +291,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Còn phần của chúng ta. Trưa mai giữ an ninh vòng ngoài cổng chính phối hợp cùng Cụm một của Hạc ở vòng trong, năm giờ chiều xuất kích hội quân cùng Kỳ và Lang ở Bến Đá Bạc. Tiện đây chốt luôn cho rõ quân kỷ: từ hôm Vũ nhận áo trắng ngà làm đội trưởng, sổ biên chế Phân bộ đã đổi phiên hiệu chính thức thành đội Vũ rồi, không gọi quen miệng đội Hồ nữa. Vị trí thứ tư phải bổ sung. Tôi đã xin Ưng điều một người từ quân số luân phiên của Phân bộ, không rút người của Lang hay Diều để vá đội này."
+          "text": "— Còn phần của chúng ta. Trưa mai giữ an ninh vòng ngoài cổng chính phối hợp cùng lực lượng Cụm một do Hạc chỉ huy ở vòng trong, năm giờ chiều xuất kích hội quân cùng Kỳ và Lang ở Bến Đá Bạc. Tiện đây chốt luôn cho rõ quân kỷ: từ hôm Vũ nhận áo trắng ngà làm đội trưởng, sổ biên chế Phân bộ đã đổi phiên hiệu chính thức thành đội Vũ rồi, không gọi quen miệng đội Hồ nữa. Thạch nhận nhiệm vụ phó tiểu đội, thay Vũ giữ nhịp đội khi cô ấy tách ra hoặc mất khả năng chỉ huy. Miêu giữ phần trinh sát và đột nhập. Vị trí thứ tư phải bổ sung. Tôi đã xin Ưng điều một người từ quân số luân phiên của Phân bộ, không rút người của Lang hay Diều để vá đội này."
         },
         {
           "type": "paragraph",
@@ -315,7 +323,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Và từ chuyến này, — Ren nhìn thẳng mắt Vũ, — tôi đi với tư cách Phó Chỉ huy nắm mặt trận Cụm ba. Toàn bộ nhịp cắt đội hình, cận chiến và đường rút của đội Vũ do đội trưởng Vũ quyết định. Tôi không chen ngang lệnh đội hay ôm hết phần chết đẩy các người ra ngoài như hồi Trạm bốn nữa."
+          "text": "— Và từ chuyến này, — Ren nhìn thẳng mắt Vũ, — tôi đi với tư cách Phó Chỉ huy được giao chỉ huy mặt trận tây nam, không nhận lại chức Chỉ huy Cụm ba. Sơn phụ trách cụm và hậu tuyến; tôi quyết định phối hợp các mũi tại chiến trường. Toàn bộ nhịp cắt đội hình, cận chiến và đường rút của đội Vũ do đội trưởng Vũ quyết định. Tôi không chen ngang lệnh đội hay ôm hết phần chết đẩy các người ra ngoài như hồi Trạm bốn nữa."
         },
         {
           "type": "paragraph",
@@ -529,7 +537,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Mười bốn giờ chiều cùng ngày, phòng họp tuyệt mật tầng cao nhất Tháp Hokage đóng kín hai lớp chốt cách âm. Chỉ có sáu người: Tsunade, Shizune, Tổng chỉ huy Ám Bộ, chỉ huy Ưng, Jiraiya và Ren — lúc này đã mặc quân phục Ám Bộ đen, khoác áo trắng ngà viền đen mảnh và đeo kín mặt nạ sứ trắng."
+          "text": "Mười bốn giờ chiều cùng ngày, phòng họp tuyệt mật tầng cao nhất Tháp Hokage đóng kín hai lớp chốt cách âm. Chỉ có sáu người: Tsunade, Shizune, Bộ trưởng Ám Bộ, chỉ huy Ưng, Jiraiya và Ren — lúc này đã mặc quân phục Ám Bộ đen, khoác áo trắng ngà viền đen mảnh và đeo kín mặt nạ sứ trắng."
         },
         {
           "type": "paragraph",
@@ -565,7 +573,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tổng chỉ huy ghi cảnh báo Jinchūriki vào bản lưu rồi chuyển lệnh cho Ưng."
+          "text": "Bộ trưởng ghi cảnh báo Jinchūriki vào bản lưu rồi chuyển lệnh cho Ưng."
         },
         {
           "type": "paragraph",
@@ -597,7 +605,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hắn bóp vỡ sáp đỏ mang ấn Ưng. Bên trong là lệnh triển khai của Tổng chỉ huy Ám Bộ, dẫn số công hàm cầu viện và phê chuẩn mới của Tsunade; Ưng đã ghi riêng tuyến hành quân Cụm ba ở mép dưới. Vũ, Thạch và Miêu lập tức dừng trên ba cành cây quanh đó."
+          "text": "Hắn bóp vỡ sáp đỏ mang ấn Ưng. Bên trong là lệnh triển khai của Bộ trưởng Ám Bộ, dẫn số công hàm cầu viện và phê chuẩn mới của Tsunade; Ưng đã ghi riêng tuyến hành quân Cụm ba ở mép dưới. Vũ, Thạch và Miêu lập tức dừng trên ba cành cây quanh đó."
         },
         {
           "type": "paragraph",
@@ -644,7 +652,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Trong hốc đá trên triền đồi, tám Ám Bộ đã vào vị trí: đội trưởng Kỳ áo trắng ngà cùng ba thành viên áo đen bên trái; đội trưởng Lang áo trắng ngà cùng ba thành viên áo đen nhà Inuzuka và Hyūga phân gia bên phải, cạnh con nhẫn khuyển xám nằm im như đá. Hai phân đội chốt ẩn ngoài vành đai rừng đông từ tối hôm qua để tránh lộ ban ngày, tới mười bảy giờ ba mươi chiều nay mới bò vào hốc đá áp sát mục tiêu."
+          "text": "Trong hốc đá trên triền đồi, tám Ám Bộ đã vào vị trí: đội trưởng Kỳ áo trắng ngà cùng phó tiểu đội và hai đội viên áo đen bên trái; đội trưởng Lang áo trắng ngà cùng phó tiểu đội Hyūga và hai đội viên áo đen bên phải, cạnh con nhẫn khuyển xám nằm im như đá. Hai phân đội chốt ẩn ngoài vành đai rừng đông từ tối hôm qua để tránh lộ ban ngày, tới mười bảy giờ ba mươi chiều nay mới bò vào hốc đá áp sát mục tiêu."
         },
         {
           "type": "paragraph",
@@ -1007,7 +1015,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Trên bãi đá lúc này chỉ còn lại đúng tám Ám Bộ tinh nhuệ của Cụm ba: Phó Chỉ huy Hồ, đội Vũ và đội Lang."
+          "text": "Trên bãi đá lúc này chỉ còn lại đúng tám Ám Bộ của cánh tác chiến: Phó Chỉ huy Hồ cùng bảy đội viên của đội Vũ và đội Lang."
         },
         {
           "type": "paragraph",
