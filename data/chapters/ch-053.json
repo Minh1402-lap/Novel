@@ -1,0 +1,1388 @@
+{
+  "id": "ch-053",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 53,
+  "title": "Người đến nhận tiền",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 7731,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-05"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/ch053-soroban.jpg",
+          "alt": "Bàn tính gỗ Nhật Bản, ảnh minh họa chủ đề đối sổ và quầy đổi bạc.",
+          "caption": "Sau những khoản nhận và trả. Ảnh hiện vật minh họa, không phải nhẫn cụ hay đạo cụ được xác nhận trong truyện.",
+          "source": "Dr. Bernd Gross — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Soroban-Japan.jpg",
+          "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông ở quầy đổi bạc đếm thiếu một đồng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ta đẩy cả chồng về phía khách, ngón trỏ vẫn đặt trên đồng trên cùng, chờ bàn tay kia rời mép quầy. Khách không lấy. Một người đàn bà mang giày vải bẩn đứng cạnh cửa, nhìn qua nhìn lại giữa hai người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thiếu, — khách nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phí chuyển."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trên bảng ghi hai đồng. Ông đã lấy hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người giữ quầy nhấc mắt khỏi tiền. Người khách có một bên mặt bị mảnh vải sẫm che, lưng hơi còng dưới túi vải đựng mẫu gỗ. Ông ta đặt thêm đồng thứ ba lên bàn, đẩy tới bằng móng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn bà cạnh cửa thở ra. Tới lượt mình, bà lấy một tờ phiếu gấp làm tư, vuốt phẳng bằng lòng bàn tay đầy vết kim."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền may áo của tổ phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người giữ quầy lật phiếu, dừng ở dấu nhận công rồi trả lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa có tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm qua bảo sáng nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường hàng sập rồi. Chủ hàng chưa thu được thì tôi lấy đâu trả?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người khách mang túi gỗ đã tới cửa. Anh dừng lại tránh một thanh niên đẩy xe lăn đi vào, đứng thêm một lúc để buộc lại dây dép."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi may xong từ tuần trước, — người đàn bà nói. — Áo vẫn nằm trong kho của họ. Nó đâu có đi trên con đường ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chủ quầy không trả lời. Ông xếp thẻ số thành một chồng mới, làm như tờ phiếu đã rời khỏi tầm mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người khách buộc xong dây dép, đi tiếp qua phố. Tại hàng bán gáo, anh dừng trước một chồng hàng treo thấp. Ren bước từ trong cửa ra, trao đổi với anh một cái nhìn rồi đi theo, cách nhau vừa đủ để người đi giữa không thấy họ thành một đôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qua góc phố, Kakashi kéo túi gỗ cao hơn trên vai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn trả được tiền mặt, — ông nói. — Và đang giữ lại tiền công."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn đồng bạc vừa đổi nằm giữa hai ngón tay ông. Nó được lau sạch nhưng vành còn một chỗ đen, nơi ai đó đã nung thử bạc bằng than."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên Hase Sōji do tù binh ở đường núi khai chiều qua đã được đối chiếu với hai người từng lĩnh công đục đá. Cả hai cùng chỉ tới quầy này. Hase không đứng quầy; người đếm tiền là anh vợ hắn. Hắn thường tới lấy túi khóa đồng vào cuối buổi, sau khi những người được hẹn trả công đã đi hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chủ quầy đã biết đường sập. Tin đó không khó kiếm. Nhưng sáng nay hắn vẫn nhận tiền gửi hàng, chỉ từ chối phần phải trả ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tờ phiếu của bà ấy có dấu gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một vết ép ở mép. Tôi không nhìn rõ hình. Bên dưới có số bó áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ dừng trước quán mì có hai lối ra. Một người bán than đẩy xe đi qua, bánh bên phải lăn thành tiếng cọt kẹt. Khi xe khuất, Ren vào cửa chính, Kakashi vòng ra sân sau. Đến chiếc bàn sát bếp, hai người lại ngồi đối diện như vừa được chủ quán ghép chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt giấy nhận của nha chi trả xuống mặt bàn, che bằng đĩa dưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu hắn đợi giá tăng mới trả tiền phá đường, chúng ta có thể giữ hắn ngay khi tới quầy, — Kakashi nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cú đã xin lệnh bắt. Phần tôi muốn giữ là chỗ tiền đi tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay còn mấy người đến lĩnh công như bà ấy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn sang cửa. Người đàn bà đi từ quầy ra, ngồi xuống bậc đá bên giếng. Bà mở phiếu lần nữa rồi gấp lại, cất vào trong áo để khỏi ướt khi rửa tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang cho người hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi để đồng bạc xuống cạnh đĩa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỏi xong trước khi anh thả hắn đi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước lúc tới quầy đổi bạc cùng Kakashi, Ren đã nhận tin ngay sau khi rời kho công vụ buổi sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tin đối chiếu tên Hase tới khi anh đang giao phần sao tài liệu cho người trực tiếp nhận. Ibiki cho biết sổ nhận công của hai tốp đục đá có cùng một người làm chứng. Người ấy không làm ở công trường; hắn bảo đảm tiền công và thu lại thẻ đã lĩnh, ăn phần chênh giữa người thuê và người làm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một trong ba tù binh đã nhận mặt hắn qua bản vẽ cũ của người giữ chốt thuế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến giờ thứ hai sau buổi tập sáng, Ưng giao Hồ phối hợp Phản gián kiểm điểm đổi bạc; Cú nhận phần truy bắt và tiền vật chứng. Kakashi được Hokage giao đi cùng để kiểm những lối giao nhận mà ông từng rà sau đêm đóng làng. Đội bảy có lịch riêng, không ai được kéo Naruto khỏi bài tập để làm người khuân túi mồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở quán mì, hai tô nước nóng được đặt xuống trước họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh mang được bao nhiêu người? — Kakashi hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trùng giữ khu phố, Ảnh theo người giao. Cả hai qua chỉ huy Cụm hai. Một tiểu đội Phản gián nhận quầy và các phiếu, Thu hồi chờ ngoài điểm giao. Tôi không tính họ vào người đuổi theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi gắp một miếng củ cải, hỏi tiếp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu hắn tách làm hai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ảnh chọn người theo. Trùng giữ đường về quầy. Tôi ở khoảng giữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu có thứ đáng theo hơn hắn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhấc đĩa dưa, nhìn tờ giấy bên dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh chọn thứ ấy. Báo cho tôi trước khi ra khỏi tầm hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi gật. Ngoài phố, chiếc xe than quay lại, bánh vẫn kêu ở đúng chỗ cũ. Ren để hai đồng tiền dưới đáy bát, đi ra lối bếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong sân có một phụ nữ đang giũ tấm màn bụi. Khi anh tới, nàng thu tay, để lộ dải chỉ màu buộc ở cổ tay trong: hiệu của Kén cho lượt công vụ hôm nay. Không có chim trên vai. Nàng đang giữ đường nhìn vào cửa sau quầy đổi bạc bằng một khe giữa các tấm phên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng hỏi nếu người ấy đưa tiền cho dân thường mang đi, — Kén nói nhỏ, — chúng tôi theo người hay giữ túi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Theo người đến điểm giao, không giật túi giữa phố. Nếu họ bỏ túi lại, giữ người trong tầm mắt, báo vị trí vật. Không ai cầm cả hai phần cùng lúc thì đừng cố."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể phải chia đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cho tôi biết hướng. Đừng chia đội vào chỗ kín khi chưa nhìn được lối ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kén kéo lại màn. Ren đi tiếp tới khoảng sân cách hai nhà, nơi một nhân viên Phản gián đang viết đơn sửa mái cho người chủ thực sự của căn nhà. Anh trao thông tin về người đàn bà lĩnh tiền may áo, nhờ họ tìm hiểu riêng số người bị giữ công và nguồn hàng đó. Rồi anh thay áo ngoài, đeo mặt nạ ở trong phòng không có cửa nhìn ra phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ lên mái từ chiếc thang phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía dưới, những người từng ngồi cạnh Kurose trong quán đã đi khỏi. Hồ theo mép tường lên phía không có cửa sổ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase tới trước giờ thường lệ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không ăn mặc như người mang tiền. Áo khoác vải thô, vạt dính bột gạo, tay xách một chiếc lồng tre không có chim. Tới quầy, hắn trao lồng cho anh vợ rồi đi thẳng vào phòng trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đếm đủ hai người vào cửa sau. Một người mang sổ, người còn lại vác bó chiếu. Kén đánh hiệu từ dưới sân: người mang sổ ở lại, người vác chiếu đi ra tay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase xuất hiện sau đó với túi khóa đồng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn tới giếng, múc một gáo nước đổ vào lồng rồi cọ nan tre bằng một nắm cỏ. Trong lúc cọ, hắn nhìn bóng người phản trong mặt nước. Ren nằm sát mép mái, giữ nguyên tư thế khi ánh nhìn đi qua. Kén cũng không rời sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người vác chiếu quay về. Hắn lấy túi khóa, đi về phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase vẫn cọ lồng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận được hiệu của Ảnh từ góc đường. Đội trưởng theo túi cùng hai đội viên; Kén ở lại giữ Hase và chuyển hiệu về quầy. Hồ gõ một lần lên thanh xà bằng chuôi dao, đáp đã nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không xuất hiện ở bất kỳ góc nhìn nào anh giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase đặt lồng xuống, xách thùng nước về phòng. Người anh vợ đẩy một cửa sổ ra. Trên bệ cửa có một chiếc cân nhỏ, bên cạnh đặt ba chồng phiếu. Hắn gom hai chồng bỏ vào hộp, chồng thứ ba đưa người mang sổ đếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở đầu phố, người đàn bà may áo quay lại cùng hai người nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn bóng họ dừng trước cửa. Một người dùng bàn tay trái giữ cổ tay phải đang sưng. Người còn lại không bước lên bậc, chỉ đưa phiếu cho người đàn bà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng cãi vọng qua mái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không ai nói bỏ công của các người. Cuối tháng đối sổ rồi trả."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay đã là cuối tháng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bàn tay nện xuống quầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase bước từ trong ra, đưa mỗi người một phần tiền. Chưa đủ. Nhưng đủ khiến người bị đau cổ tay cất phiếu, quay đi trước. Người đàn bà vẫn đứng, chỉ cột số trên giấy cho hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase nghiêng đầu nghe, gật, nhận phiếu từ bà và bỏ lên chồng thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thấy người mang sổ gạch một dòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà bước ra với tiền trong tay, không còn phiếu. Hase đợi bà đi khỏi rồi cầm cả chồng thứ ba vào phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tín hiệu mới hiện ở cửa sân: túi khóa đã được đổi cho một người gánh giỏ gần hàng cá. Ảnh tiếp tục theo, chưa mở. Hướng đi vẫn trong khu vực đã bố trí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase không biết hoặc không quan tâm tới chiếc túi ấy nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đang thu những tờ giấy có thể khiến người khác tới đòi hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chuyển người trên mái, đưa hiệu xuống cho Trùng: giữ người mang sổ nếu rời quầy, chưa động trong nhà. Rồi anh gọi Kén bằng tiếng gõ đã định, chỉ vào phòng trong và kéo hai ngón tay xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đưa Phản gián vào sát."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Túi khóa đồng dừng ở một hiệu mua da cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi thấy nó trước khi người gánh giỏ đặt xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đã bỏ túi mẫu gỗ tại điểm đợi, đi cùng một nhóm thợ cưa từ ngã tây sang. Người vác chiếu không có mùi dầu dùng cho vải chống ẩm, cũng không có vết vai tì tương ứng với bó hàng vừa mang. Nhưng trên bàn tay hắn có những chỗ chai giữa các ngón, không nằm ở phần người khuân thường chịu lực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhìn chiếc túi được đổi tay, không đổi bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở hiệu mua da, người gánh giỏ lấy ba mảnh bạc trong túi đặt trước mặt chủ. Chủ không kiểm bạc. Ông ta gom chúng bỏ lại túi, mở một ngăn phía dưới quầy, cho vào đó cả túi lẫn tấm giấy gói cá rồi khép lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người gánh đi tiếp tới một giếng khác, ngồi xổm nhặt rau úa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi dừng trước tấm da trâu treo sát cửa. Phần bụng da có nhiều lỗ nhỏ, rải rất đều, do vật nhọn châm chứ không phải vết côn trùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chạm hai ngón tay vào một lỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tấm này bán theo cân hay theo số chỗ rách?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chủ hiệu ngước nhìn ông, chưa kịp đáp thì người gánh giỏ đứng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một Ám Bộ trong bóng mái đối diện khẽ chuyển cổ tay. Kakashi nhận ra hiệu của Ảnh, giơ ngón cái về phía giếng rồi dùng hai ngón còn lại chạm vào ngực mình. Ông giữ hiệu mua da; đội tiếp tục giữ người ngoài đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong ngăn quầy có tiếng kim loại chạm nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi rút bàn tay khỏi tấm da, bước vào gần hơn như muốn xem vết mặt sau. Bên dưới quầy, người chủ đang kéo sợi dây gắn ở chốt ngăn kéo. Ngón tay ông ta di chuyển rất chậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng, — Kakashi nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt người chủ đổi sắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nắm cổ tay ông ta, ép lên mặt quầy. Không có đòn phản công. Người đàn ông run tới mức hai chiếc vòng trên tay va nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải của tôi, — ông ta thì thào. — Tôi chỉ mở ngăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có gì trong đó?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không được xem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi giữ nguyên tay ông ta, dùng chân gạt chiếc ghế ra khỏi cửa. Một phụ nữ ngồi sau vách giật mình ngẩng đầu khỏi chậu da ngâm. Ông ra hiệu cho bà ra khoảng thoáng sau sân, tránh cả cửa trước và ngăn kéo, rồi nhìn vào khe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một sợi dây thép nối miệng túi tới vật gắn dưới mặt gỗ. Không đủ chỗ nhìn rõ phần còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhấc chiếc cân trên bàn đặt vào tay chủ hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ tay trên này. Đừng cúi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông thả khớp cổ tay đã khóa, lùi một bước. Phía giếng, người gánh giỏ đã bỏ cả rau, đang đi nhanh về phía lối giữa hai kho da. Ảnh để một người giữ đầu hiệu, cùng đội viên còn lại chuyển hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi kết ấn chéo. Hai phân thân xuất hiện: một giữ chốt ngăn kéo, một giữ cửa trước; bản thể đi ra chỗ sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ gờ tường, ông ném một viên sỏi qua mái thấp: hiệu dừng đường, có bẫy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người gánh giỏ lập tức chạy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren thấy hiệu ở phía bắc cùng lúc cửa sổ phòng Hase đóng sập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kén vừa đưa hai nhân viên Phản gián tới sân sau. Một người trong số họ nhìn phiếu gốc do người đàn bà may áo giữ lại từ lần lĩnh trước, chỉ cho Ren vệt ép ở mép: dấu nhận công của kho nằm trong hồ sơ đang bị khóa chi trả. Họ đã có lệnh giữ người và quầy, đang đợi mặt sau được che kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng đồ gỗ đổ trong phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lao khỏi mái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không vào cửa chính nơi người lĩnh công còn đứng. Chân chạm bậu sau, anh rút tantō cắt chốt cửa sổ rồi đạp bật cánh gỗ vào trong. Cánh đập trúng người mang sổ đang kéo một chiếc chậu than."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase đã tới cửa thông sân, tay cầm một tập phiếu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quăng con dao ngắn thu trên bệ cửa qua sát đầu hắn. Dao cắm vào khung, Hase giật mình dừng nửa bước. Đủ để Kén đẩy cửa từ bên ngoài, chặn hắn ngay giữa hai hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mang sổ hất chậu than."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dùng vạt áo cuộn nó lại, ép than vào nền gạch. Những tàn đỏ văng dưới bàn. Hase ném tập phiếu qua cửa khác rồi rút một lưỡi thép mỏng từ ống tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kén lùi khỏi tầm cắt, quấn tay áo ngoài quanh cổ tay hắn. Hắn kéo mạnh, định đưa nàng qua ngưỡng. Nàng thả áo ngay, để hắn giật một nắm vải rỗng rồi đánh khuỷu vào tay cầm thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi dao rơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tới từ bên sườn, đập Hase vào cạnh bàn, ghì đầu hắn xuống bằng cẳng tay. Anh nghe tiếng người mang sổ vùng dậy phía sau nhưng không quay lưng đổi mục tiêu. Một nhân viên Phản gián đã lướt qua cửa sổ, đạp cổ chân người ấy khỏi chân bàn, khóa tay vào thanh ghế còn nguyên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cửa trước có tiếng hét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người anh vợ chạy qua quầy, không tìm đường thoát mà chụp vào chồng phiếu cuối. Trùng bắt cổ áo hắn trước bậc, kéo lùi khỏi ba người khách. Hai đội viên đưa khách ra khỏi cửa, người còn lại cúi nhặt những đồng tiền rơi, giữ họ khỏi quay lại giữa lối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase xoay mặt dưới cẳng tay Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các ngươi vừa đánh người của nha chi trả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren siết thêm đủ để hắn không quay được đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy lát nữa khai đúng nơi lĩnh lương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh khóa tay hắn, giao Kén giữ rồi dùng chân dập miếng than cháy sát thúng giấy. Đợt khói đầu đã lọt ra khe mái. Trong phòng có mùi giấy sém, nhưng chồng phiếu bị ném còn nằm dưới chân vách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lật bàn chân lên. Dưới đế có một mảnh vải lưới rất mỏng, đen ở mép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ngẩng lên nhìn chiếc lồng tre để trên xà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa các nan còn những mẩu lưới tương tự."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mở cửa, — anh nói. — Bỏ chậu than ra sân. Tất cả ra khỏi phòng này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kén kéo Hase đi. Người Phản gián dừng tay trước một lọ nhỏ dưới bàn, dùng vải bọc lại mà không bật nắp. Trên thành lọ có lớp bột xanh nhạt, một phần đang dính ở miệng chậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lùi tới cửa, hất tấm màn ướt từ sân vào phủ thúng giấy. Không lấy phổi mình làm cách thử thứ vừa cháy, anh giữ mọi người ở phía gió thổi vào, báo cần y liệu kiểm hít phải chất lạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase ngồi giữa sân, mặt xám đi khi nhìn chiếc lồng tre bị hạ xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chưa kịp nói thêm thì tiếng nổ dội từ khu hiệu da."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mái kho bật lên ở phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nó không bay cả mảng. Một luồng bụi trắng phụt qua khe giữa hai mái, kéo theo tiếng người la và tiếng ngói rơi liên tiếp. Ren nhìn hướng gió, nhìn cửa sân đang mở rồi chỉ Kén."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội cô còn ở đó. Giữ kênh hiệu. Tôi đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nàng gật, đẩy Hase về phía nhân viên Phản gián. Trùng nhận đường trước quầy; người phụ trách Phản gián đưa khách bị khói ra sân thoáng phía đông. Ren lên mái, bỏ quầy đổi bạc lại cho những người đang giữ được nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa hai nhà kho, Kakashi đã kéo người chủ hiệu ra sau một tấm vách đá thấp. Phân thân giữ cửa bị đánh tan, phân thân bên ngăn kéo vẫn khuất sau quầy. Bụi từ kho da làm mọi bề mặt phủ một màu vàng đục, mùi vôi sống cắn vào mũi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ảnh đứng ở đầu con ngõ dẫn ra giếng, bóng của anh ta chạm tới bóng một người bị giữ giữa lối. Người ấy vẫn mang hai đòn gánh trống, toàn thân cứng trong tư thế xoay người. Một đội viên của Ảnh bám trên mái, giữ tầm nhìn qua dãy kho, người cuối đang kéo người phụ nữ khỏi chậu ngâm da."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kén còn ở quầy, Ren đếm đủ những vị trí mình cần biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi chỉ lên dãy mái phía tây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người vác chiếu. Hắn cắt xà từ trước. Có dây ở lối sát giếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Túi khóa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dưới quầy, bẫy chưa nổ. Hắn phá chỗ khác để kéo người tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lưỡi thép bật qua màn bụi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren giơ tantō, gạt lệch nó vào tường. Dây mảnh kéo căng sau chuôi, biến đường thép thành một vệt ngang ngang cổ người đứng. Anh cúi, chém dây sát mép gạch, để đầu dao quay nửa vòng rồi rơi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mái, một người chạy lùi tới đống da phơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không đuổi thẳng. Ông ném kunai vào tấm phên bên phải, ghim phần dây vừa thấy vào xà. Một chùm ngói đổ ở lối khác, rơi đúng chỗ chân họ sẽ tới nếu bám theo bóng người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn đang kéo mình qua kho, — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đã chuyển hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cho hắn về phía giếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren xuống đầu ngõ, nhìn qua vai Ảnh. Năm người thợ và người nhà đang tụ lại phía ngoài; vài người chưa hiểu tại sao không được tới lấy đồ trong hiệu. Sau họ là giếng, hai xe chở da và con ngựa đang giật cương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh kết sáu ấn, hạ tay xuống khoảng đất lộ giữa hai hàng gạch. Một đoạn Thổ Lưu Bích trồi lên, che đường nhìn từ kho tới đám đông, chừa lối khuất phía sau để họ rút. Những người ngoài ngõ cúi rạp khi nền rung. Đội viên Ảnh trên mái đổi chỗ, chỉ họ đi theo mép tường thay vì ùa ra đường giữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe một tiếng xước ở phía trong bức tường vừa dựng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có đòn nào tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không bước qua kiểm. Anh ra hiệu cho Ảnh kéo tù binh ra khỏi đường sáng, nhận lại phần giữ ngõ rồi chuyển lên mép thấp của kho. Bóng người vác chiếu đã biến khỏi dãy phơi. Kakashi cũng không còn ở vị trí ban đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía sau lớp khói, có tiếng ai đó ho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng ho vang thêm lần nữa, từ gian kho không có cửa sổ. Người phụ nữ đã được đưa ra nói chồng mình không thuê ai ở gian ấy. Ren nhìn dãy dây chạy qua mái, thấy một sợi rung nhẹ mà không có ngói rơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhặt một mảnh ngói, ném vào cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cửa bật trong tiếng kim loại quất. Ba mũi nhọn từ khung rơi chéo xuống lối vào, nối nhau bằng dây dẫn mảnh. Trong kho không có tiếng người chạy tránh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trên cao, người vác chiếu bổ xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lùi nửa bước, tantō đỡ cạnh dao trượt qua vai. Bàn tay đối phương nắm sợi dây còn lại, chờ anh mắc chân vào đoạn chạy ngang mắt cá. Anh nhấc gót vừa đủ, đạp lên dây sát điểm buộc rồi áp thân tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ kia không đấu lực. Hắn buông dao, đập lòng bàn tay đang cuộn một vật nhỏ vào cạnh cổ Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bàn tay khác nắm cổ tay hắn trước khi chạm đích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi hiện sau lưng, kéo tay đối phương xoắn lên. Ren đánh vào khuỷu còn lại, kéo hắn rời khỏi mảng nền có dây. Hai người dồn hắn xuống giữa khoảng sân trống vừa khuất tầm nhìn ngoài phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vật nhỏ rơi ra: một mảnh kim loại cong, mép bôi thứ đen bóng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người ấy nện gót xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe tiếng lách cách dưới dép, lập tức thả tay đang ghì vai và đẩy Kakashi sang trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vệt lửa lóe dưới ống quần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đạp đầu gối đối phương, ép chân ấy nằm ngang thay vì ghì thẳng xuống. Ren chém qua dây buộc vật trong ống chân, hất cả mảnh da bọc ra cuối sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng nổ nhỏ nhưng sắc. Những mảnh sắt găm dày vào cửa kho đã sập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khoảng trống sau tiếng nổ, kẻ vác chiếu ngậm chặt miệng, đầu nghiêng về vai như tìm một vật giấu khác. Kakashi chặn hàm, Ren cắt cổ áo bằng một đường ngắn rồi khóa hai bàn tay ra sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không còn tiếng ho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở vách đối diện có một ống sáo gỗ nối túi da. Khi gió từ khe mái ép vào, nó phát ra thứ âm thanh khàn đứt quãng vừa kéo Ren tới cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhìn nó một lần, rồi quay lại người đang nằm dưới gối mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tìm hết những thứ làm hắn chết trước, — anh nói với người Phản gián vừa tới đầu sân. — Tên để sau."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khói từ khu da được dập trước khi cháy lan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần kho bị phá chứa bột vôi và những tấm da chưa thuộc hết. Người thợ ở nhà bên bị ngói rạch cẳng tay khi chạy ra, đang ngồi cho đồng nghiệp ép vải lên vết thương. Một con ngựa đứt dây, giẫm gãy càng xe rồi lao qua giếng. Đội viên Trùng nhận tin từ chốt phía nam, chặn nó ở đoạn đường trống trước khi nó tới chợ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghe báo từng việc ở cuối sân. Anh cho giữ khoảng cách quanh kho bột, chuyển người ho tới phía gió sạch và nhờ người giữ chốt gọi thêm bình nước. Phần đuổi bắt đã hết, nhưng tiếng người gọi nhau giữa các mái nhà vẫn không ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi ngồi cạnh tù binh, hai tay giữ cổ và vai hắn theo hướng người Phản gián chỉ. Bên trong răng hàm có một mảnh kim loại nhỏ gắn bằng lớp sáp màu thịt. Người chuyên xử bẫy không cạy ngay. Anh ta chèn miếng gỗ giữ hàm, nhìn kỹ đường nối rồi mới dùng kẹp mảnh tháo vật ấy ra cùng chân sáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tù binh thở bật, mắt mở trừng trừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không buông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người Phản gián kiểm nốt miệng áo và những chỗ vừa cắt, bọc riêng mảnh kim loại, nhắc cần chuyên viên phong ấn khám tiếp trước khi thẩm vấn. Không ai trong sân thử kích thứ vừa lấy ra để xem nó làm được gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn bàn chân đối phương. Dưới ống quần cháy có một vòng vải buộc rất chắc, vừa để giấu mảnh nổ vừa ép gân khỏi rung khi chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người dạy hắn chuẩn bị, — anh nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và hắn đã tập tháo cả thứ của mình trong lúc đánh, — Kakashi đáp. — Đừng để hai người đứng cùng một phía lúc khám tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ảnh đưa người gánh giỏ tới đầu sân. Hắn đã thôi vùng, cứ nhìn đòn gánh bị bỏ lại ngoài ngõ. Đội trưởng báo cả bốn người còn nguyên, Kén vẫn giữ đường liên lạc tại quầy. Lúc bóng hắn bắt được mục tiêu, người ấy đã định xé một miếng giấy dán dưới quai giỏ. Tờ giấy được giữ riêng, chưa mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cho đội đưa hắn tới điểm tiếp nhận thay vì kéo qua khu bụi. Tiểu đội Thu hồi đang chờ ở đường lớn, dùng xe có rèm che từng khoang. Họ nhận người sau khi kiểm dây và tình trạng cơ thể; người vác chiếu được đưa trong tư thế không ép chân bị đạp, có người giữ hàm đúng hướng chuyên viên yêu cầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đứng dậy chậm hơn bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cẳng tay trái của ông có một đường xước do mảnh thép. Ông đã buộc vải phía trên để khỏi máu rơi xuống cổ tay. Ren nhìn nó, rồi nhìn mảnh kim loại bôi đen nằm trong hộp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cùng lưỡi ấy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không. Mảnh từ cửa kho. Tôi vẫn sẽ đi kiểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren giữ hộ cuộn dây trên vai ông trong lúc một người y liệu rửa vết thương. Kakashi trả lời đủ những gì đã chạm và thứ tự bị thương, không đợi có dấu tê mới kể. Người y liệu thu một mảnh sắt còn bám vào mép tay áo, bọc lại và nhắc người đi cùng theo dõi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ phía hiệu da, ông chủ khóc vì chiếc ngăn kéo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phân thân Kakashi đã giữ nguyên chốt bẫy cho tới khi người chuyên xử tới thay. Họ phải cắt một phần đáy quầy để lấy túi khóa ra mà không kéo dây. Chiếc ngăn dùng hơn mười năm bị tháo thành ba mảnh, tiền lẻ và kim khâu rơi lẫn vào bụi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren tới đứng cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông biết trong đó có bẫy không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người chủ hiệu chùi nước mắt bằng cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ bảo giữ nguyên. Mỗi lần tôi mở đúng giờ thì được tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai ở lại trong nhà khi ông mở?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ta nhìn sang vợ. Bà đứng bên giếng, tay ôm chiếc tạp dề vắt chưa ráo. Từ lúc được đưa ra, bà chưa trở vào hiệu lần nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không biết có thứ ấy, — ông nói nhỏ hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren yêu cầu ghi đúng lời khai, kể cả khoản nhận giữ ngăn. Ông chủ được đưa ra ngoài để kiểm bụi hít phải, vợ ông đi sau, giữ khoảng cách bằng một sải tay. Chiếc hiệu đã bị đóng để khám; họ không thể ngủ ở đó trong đêm nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người công vụ hỏi ghi họ vào phần người cần chỗ tạm hay phần người phải giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cả hai nếu cần, — Ren đáp. — Chỗ tạm riêng, người lấy lời khai sẽ tới đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh bước khỏi quầy. Chiếc ngăn kéo vẫn nằm dưới chân, một nửa đáy dính kín những hạt kim loại nhỏ, quay mặt vào đúng chỗ người ngồi đếm tiền thường đặt đầu gối."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase chờ họ trong sân quầy đổi bạc, cổ tay buộc trước người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đã được đưa ra khỏi khói, áo mở ở cổ cho dễ thở. Người Phản gián thu được giấy ghi cách pha bột xông từ một hộp đựng trà dưới bếp, đang cho y liệu đối chiếu với lọ xanh. Kén không phải người mang thuốc tới. Nàng giữ hắn từ phía sau chiếc bàn thấp, một chân gác ngang chặn đường hắn có thể bất ngờ lao ra cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người ở hiệu da là ai? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase nhìn Kakashi, dừng ở mảnh vải che mặt rồi nhìn trở lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi thuê người giao tiền. Người bảo vệ họ tự thu xếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt chiếc lồng lên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn thứ này?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ để giữ bếp không bắt lửa vào giấy. Các ngài đạp cửa, than mới đổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mang sổ ở góc sân ngẩng phắt đầu. Hắn nhìn Hase, môi hé ra nhưng chưa nói. Người phụ trách Phản gián chuyển hắn sang khoảng sân kế bên trước khi lời cãi có thể đi tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không ngồi xuống hỏi thêm. Anh cho niêm cửa, dẫn người tới điểm giữ. Hase vừa đứng dậy đã hỏi ai chịu trách nhiệm trả lại tiền mặt, tiền gửi và số bạc khách mua da đang nợ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người đối sổ, — Ren nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các người lấy tiền của cả người ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn bà may áo nghe thấy từ bên giếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà đã quay lại sau khi được gọi làm chứng, trên tay cầm chiếc phiếu cũ mà nhân viên Phản gián hỏi mượn. Bà nhìn Hase đi qua, hỏi hắn một câu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền của chúng tôi để ở đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn tránh mắt bà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà không chửi. Bà quay tờ phiếu cho người tiếp nhận nhìn dòng số bó áo, nhờ ghi thêm tên ba người may cùng mình. Một người bị đau cổ tay nên không đến được; hai người khác đã đi nhận công ở chỗ khác vì không thể tiếp tục chờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng lại bên người đang ghi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tách phần xác nhận công khỏi lời khai vụ phá đường. Đừng để họ phải thuộc tên ba kẻ trên núi mới đòi được tiền may."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi kéo chiếc ghế còn nguyên cho bà. Rồi ông ngồi xuống mép bậc, mở túi vật vừa nhận từ bên hiệu da dưới mắt người giữ niêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong không có bạc đủ trả một tốp đục đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ có ba đồng thật đặt trên cùng, bên dưới là những miếng chì cắt thô và một thẻ nhận bằng gỗ. Chữ khắc trên thẻ chỉ tới một kho gửi hàng cách khu da hai dãy phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Túi không dẫn tới người giữ tiền. Nó dẫn tới nơi người theo sẽ muốn đi tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nghiêng chiếc túi để Ren nhìn đáy. Một lớp bột mịn dính vào đường may trong, không giống bột vôi bên kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn định dùng cả người theo dấu, — ông nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hỏi lại đường đi của túi. Kén ở quầy suốt lượt theo dõi; Ảnh và hai đội viên chỉ giữ khoảng cách qua những lần đổi tay. Những người đã vào hiệu da, kể cả chủ và người gánh giỏ, được y liệu kiểm phần bột bám trên da áo. Thẻ gỗ nằm lại trong hộp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đội viên của Trùng đem tin tới: kho gửi hàng ấy đã được người chủ dẫn công vụ tới mở từ đầu buổi. Hàng của Hase ở đó bị rút đi hôm trước, chỉ còn ba kiện vải thấm nước. Trùng đã cho người ngừng khuân và giữ cửa khi nghe tin bẫy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ghi thời điểm bên mép biên nhận. Hase tới quầy sớm sau khi người của hắn mất liên lạc từ đường núi. Hắn thu phiếu, xông khói trong phòng và thả một túi dẫn đường. Phần tiền thật không ở nơi mà hắn muốn họ tìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh vợ hắn đặt quả cân xuống ba lần lúc đếm phiếu, — Kakashi nói. — Không có hàng trên đĩa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhớ cửa sổ mở, chồng phiếu thứ ba và bàn tay gạch sổ. Anh quay lại phòng trong, lần này đi sau người đã kiểm khói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chân bàn có một vệt mòn thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía trên vệt ấy, bức tường chia quầy với phòng viết hơi dày hơn chiều bệ cửa. Ren không đập tường. Anh gọi chủ nhà đối diện tới xem, hỏi nơi này có ngăn cũ nào từng dùng để cất tiền hoặc giấu thuế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người ấy chỉ chân chiếc cân bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngày trước quầy là cửa thông hai nhà. Sau họ xây lại. Cái cân chưa chuyển bao giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ nhấc cân, thấy một lỗ tròn trát bằng sáp lẫn bột đá. Quanh chân đế có vệt nứt mới. Người xử bẫy kiểm phần đáy rồi gạt từng lớp sáp ra; dưới đó là đầu trục gỗ, mòn nhẵn ở chỗ ăn vào một chốt sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi lấy một thanh gỗ chặn khe, chỉ cho Ren vết cong dưới đế cân. Mỗi lần đặt quả cân lên chiếc móc bên phải, chân đế sẽ kéo chốt. Họ cho người sang phòng trong giữ trục, tháo chốt từng nấc. Một tiếng cộc nhỏ vọng lên từ dưới nền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hộc gỗ hạ xuống. Qua khe tường vừa mở, Ren thấy một gói vải buộc lỏng, những đồng bạc đè sát mép. Họ gỡ gói ấy ra trước khi tháo phần trục còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vệt bạc xước trên thành hộc nằm đúng dưới khe thả sát bệ cửa. Ren đặt thử một viên sỏi vào khe; nó rơi tới nơi gói tiền vừa nằm, tiếng lách cách chìm dưới tiếng quả cân người giữ bẫy đặt xuống bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi chống gối xem khe, dùng gương nhỏ soi trước khi cho tháo gạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này họ tìm được tiền thật."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến chiều, sân quầy đổi bạc đầy những hộp không còn khóa chung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiền mặt được đếm riêng theo từng hộc, giấy nhận theo từng người nộp. Người của Cú chịu phần thu giữ; Phản gián đối chiếu các tuyến giao nhận. Hase không được đứng nghe họ đọc sổ rồi sửa lời mình theo số vừa thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đợi ở căn nhà đối diện. Tấm màn che cửa vẫn còn vệt bụi Kén chưa kịp giũ hết. Anh đặt trước mặt hai bản đồ của ba điểm đường trong giấy cháy dở, đánh dấu nơi đã kiểm xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một điểm chưa bị động tới. Ở điểm thứ hai, công dịch tìm được cọc khoét trước nhưng chưa đặt bùa. Họ đã tháo cọc, giữ lại vết đục để người đối chiếu dụng cụ xem. Đoạn sạt hôm qua là điểm thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hase không có đủ người giỏi để đánh cả ba nơi cùng lúc. Hắn thuê thợ đi trước, bố trí người canh sau và trông vào việc một tuyến đứt sẽ dồn hàng sang tuyến còn lại. Những phiếu nhận công trong quầy ghi cả khoản đục đá lẫn khoản may áo, mang những cách viết tránh nhau mà cuối cùng vẫn về cùng một hộc tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi xem khoảng cách giữa ba điểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu anh chỉ mở lại một đường, hắn vẫn bán được phần chờ ở hai đường kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đánh dấu các trạm phải nhận tin đổi lịch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ để Sơn làm với công dịch trên tuyến tây nam. Các kho trong làng thuộc phần kiểm của Phản gián. Trước tối phải cho người chở hàng biết chỗ nào đã mở, chỗ nào chưa được đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng gửi kèm giờ xuất của từng chuyến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gạch phần giờ khỏi bản thông báo công khai. Lịch chi tiết được chuyển riêng cho các chốt nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ sân bên kia có tiếng đập bàn. Người mang sổ đã khai rằng Hase bảo dùng bột để làm phiếu khó đọc nếu gặp ẩm, không nói lúc cháy sẽ làm ai ngạt. Hắn vẫn giữ phần lời ấy khi được hỏi riêng lần nữa. Anh vợ Hase khai hộc tiền có từ trước, mình chỉ biết thả gói, không biết ai lấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiền trong tường trả lời được một phần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những tờ giấy phía dưới nó khó đọc hơn nhiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đối sổ đặt lên bàn một tập bọc vải xanh. Phần ngoài ghi chi phí bảo quản hàng, không có số lượng hàng tương ứng. Người nộp không nhận bạc; họ gửi bạc đi, và đổi lấy một phiếu đã có chữ xác nhận ở trạm xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren lật một tờ, ngón tay dừng trước ba chữ nhỏ ở cột cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mẫu mười chín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không chạm tiếp vào giấy. Anh hỏi nó được lấy ở hộc nào, ai thấy đầu tiên và có bị chuyển qua túi mồi không. Người đối sổ chỉ ngay trên bản vẽ phần tường: hộc sát phòng viết, bên dưới gói tiền công của tốp đục đá. Giấy ở nguyên trong lớp vải, chưa qua tay tù binh sau lúc bắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhìn mặt nạ hồ ly."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh đã thấy số đó ở đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren mời người đối sổ ra, đợi cửa đóng rồi trả lời:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong một hồ sơ cũ tôi được giao. Tôi cần đối với bản gốc trước khi gọi nó cùng một việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cần tôi ở lại?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có. Tôi muốn anh xem tuyến nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi kéo bản đồ gần hơn. Những ký hiệu ở cột trạm được viết tắt theo đường bưu vận, không theo mã Ám Bộ. Ông nhận ra hai trạm từng đi qua trong chuyến công vụ, nhưng không đọc tên trạm thứ ba chỉ từ hai nét còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gửi yêu cầu đối chiếu tới Ibiki bằng người đang giữ niêm. Anh để nguyên tờ giấy trên bàn, không mang nó chạy qua phố khi những người thu phiếu còn chưa được kiểm hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần đầu trong ngày, anh thấy căn nhà quá yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở sân có người đang hỏi trả lại chiếc kim bạc của bà thợ may. Bên ngoài, chủ quán mì đòi một người đi đường đừng đổ nước bẩn sát cửa mình. Mọi thứ đều ở rất gần, trong khi một dòng số cũ đã kéo Ren về căn hầm có người nằm hơn hai năm không tỉnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đứng dậy mở cửa cho gió vào."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki tới sau khi các hộp tiền đã chuyển khỏi quầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không mang theo cả hồ sơ BH-09. Chỉ có một tờ đối chiếu niêm bên trong phong bì, mở trước mặt Ren và người giữ vật chứng. Dãy mã phía trên phiếu bảo quản khớp với một dãy từng ghi cùng việc chuyển thi thể số mười chín. Từ “mẫu” đứng riêng chưa đủ; những số tuyến phía trước mới khiến họ phải giữ nó trong cùng hồ sơ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giấy này gửi trước lúc khóa chi trả ở Hắc Tùng, — Ibiki nói. — Dấu trạm được đóng sau đó. Tiền còn đi ngay cả khi Ueda không ký được nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn phần ngày. Một lượt xác nhận mới, nhưng nội dung trả cho công việc đã có từ trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lệnh chi định kỳ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể. Hase giữ nơi đổi bạc, không nhất thiết biết vật được trả để giữ là gì. Tôi sẽ hỏi riêng phần của hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki đưa tờ giấy tiếp theo. Đó là bảng quy đổi những dấu viết tắt do người của ban đối chiếu đọc từ phiếu. Trạm thứ ba hiện ra đủ tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trạm tiếp vận số bốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhớ Sakamoto ngay lập tức, rồi nhớ tới phần kho đông cháy và lớp tuyết dính dưới gối khi anh giữ Kenji lần cuối. Sakamoto đã được đưa về Konoha với những vết bỏng nặng; nửa cuốn sổ cứu được qua mùa đông đã giúp Ibiki khoanh ba điểm chuyển bạc ở Xuyên Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trạm này là nơi Kagiri từng thoát khỏi tay anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sakamoto đọc phiếu mới chưa? — Ren hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki khép phong bì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi vừa cho người đem bản sao tới khu bảo vệ. Ông ấy nhận ra cách đánh dấu khoản giữ hàng và xin được tới kho hồ sơ ở trạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông lấy một tờ giấy từ ngăn riêng. Sakamoto ghi tên ba quyển sổ, đều thuộc gian hành chính không cháy cùng kho đông. Cuối trang là đề nghị được trực tiếp đối số và chỉ các ngăn lưu cũ. Ông chưa rời nơi bảo vệ từ khi được cứu về."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sức ông ấy đi được chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác sĩ cho phép đi đường nếu có xe và người chăm sóc. Phải có đánh giá lại trước khi khởi hành. Ông ấy vẫn cần bôi thuốc, không tự mang hành lý được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đọc tờ đề nghị lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại sao cần đi ngay?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đứng cạnh cửa, nhìn phần ngày trên phiếu bảo quản, hỏi có lịch kiểm kho nào sắp tới không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki gật. Trạm đã hoạt động trở lại dưới người phụ trách mới sau vụ cháy, các gian còn nguyên tiếp tục nhận hàng. Hai ngày nữa tới lượt kiểm kê, phần sổ hết hạn lưu ở kho sẽ được đóng gói chuyển về một nơi khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sakamoto nói số trên gáy không khớp hết nội dung. Có quyển bị đóng lại bìa từ trước khi ông ấy được điều tới. Nếu chỉ nhờ người rút theo tên, có thể nhận đúng bìa mà thiếu đúng trang, — Ibiki nói. — Tôi không để ông ấy đi một mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gập hai bản đồ đường núi lại. Anh đã định dành buổi chiều mai cho ô đất bằng chiếc bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi xin đi cùng ông ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki không đồng ý ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Điểm nhận sổ nằm trong trạm vẫn đang hoạt động. Có lính Konoha, người công dịch và hàng dân sự. Cậu không được biến nghi ngờ thành lệnh đánh trạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hộ tống người đối chiếu và thu sổ theo lệnh kiểm tra. Nếu bị ngăn bằng giấy tờ, tôi cần quyền đối chiếu tại chỗ. Nếu bị đánh, tôi đưa ông ấy ra trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đặt cuộn dây đã tháo khỏi vai lên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã đi qua tuyến ngoài đó. Nếu Hokage giao, tôi có thể dẫn một hướng tiếp cận khác đường xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tay anh?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Y liệu chưa thấy dấu bất thường. Tôi sẽ kiểm lại trước lúc đi. Anh cũng đừng tính tôi là cả một đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki cất giấy, bảo Ren gửi phương án qua Ưng ngay tối nay. Ông sẽ xin Bộ trưởng thống nhất quyền kiểm tra và thu sổ với Cú, Báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở ngoài, tiếng chìa khóa lần lượt vang qua các hòm đã đủ người chứng kiến niêm. Quầy đổi bạc đóng cửa. Hase bị đưa khỏi sân, không được quay lại nhìn nơi tiền giấu nữa."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Ren rời khu phố, người đàn bà may áo vẫn ngồi chờ ở nhà tiếp nhận dân sự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này bà có giấy xác nhận phần công đã được hai người khác làm chứng. Nó chưa phải tiền. Người tiếp nhận ghi rõ thời điểm phải quay lại, giữ một bản cho việc đối sổ và trao bản còn lại cho bà. Bà đọc kỹ dòng tên, yêu cầu sửa thiếu một nét rồi mới chịu gấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi dừng để người y liệu xem lại cẳng tay. Ren đứng ngoài hiên, nhìn đội Trùng đưa những người cuối ra khỏi khoảng phố còn bị giữ. Quầy đổi bạc đã treo bảng niêm, hiệu da có người ở lại giữ vì phần bẫy chưa tháo hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ảnh cho Kén nhận ca ghi đồ thu, hai đội viên còn lại rửa bụi ở giếng bên ngoài vùng cấm. Khi đội trưởng tới báo giờ kết thúc phần theo dõi, Ren cho họ về điểm bàn giao, không nhận thêm chuyến đi đêm. Danh sách người tiếp quản được chuyển qua chỉ huy Cụm hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phương án gửi Ưng, Ren để phần quân nhận nhiệm vụ mới chờ chỉ huy các cụm báo sức. Anh gửi riêng Sơn giờ dự kiến cần người, kèm yêu cầu thay Lang trước khi xét một lượt điều động khác. Diều vẫn giữ phần y liệu ở trạm đường núi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi bước ra, vết băng đã gọn hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi ghé gặp đội bảy trước, — ông nói. — Khi có lệnh, gửi tới nhà tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gật, định quay vào nội khu thì Kakashi gọi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lúc nghe tiếng ho, anh dừng trước cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cửa kín. Người trong đó vẫn ho mà không chạy khỏi bụi. Tôi thấy lạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần sau có thể là người thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn những mái kho đã mất một góc sau lưng họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi vẫn sẽ mở. Chỉ tìm cách khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không nói thêm. Ông kéo tay áo xuống che mép băng rồi đi về phía bãi tập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng lại một lúc để nhường chiếc xe chở hộp tiền qua. Trên xe, những chiếc khóa đồng giống nhau rung thành một chuỗi tiếng ngắn; dưới mỗi khóa có một thẻ ghi nơi thu, người nhận và giờ niêm. Người đánh xe hỏi anh có đi cùng không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh lắc đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong túi áo còn bản mặt cắt nền chưa kịp xem hết. Ren lấy nó ra, gấp lại theo nếp cũ rồi cất sâu hơn để dành chỗ cho phong bì nhiệm vụ sẽ tới tối nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khu bảo vệ, Sakamoto đang chuẩn bị những gì đôi tay bỏng chưa thể tự xếp vào túi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren sẽ tới gặp ông trước khi đi, mang theo cả phần đường trở về trên bản đồ."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 53."
+}
