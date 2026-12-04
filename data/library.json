@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 48). Chương 1–47 là nguyên văn đã xác minh.",
+  "previewNotice": "Bản xem trước giao diện đọc truyện. Bộ truyện đang cập nhật (chương tiếp theo: 49). Chương 1–48 là nguyên văn đã xác minh.",
   "stories": [
     {
       "id": "hoa-anh-nhung-ke-khong-co-ten",
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–47",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–48",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 47,
-      "nextChapter": 48,
-      "verifiedFullTextRange": "1–47",
+      "latestVerifiedChapter": 48,
+      "nextChapter": 49,
+      "verifiedFullTextRange": "1–48",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương 47).",
+          "note": "Nguyên văn đã xác minh tới Chương 48.",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -90,7 +90,8 @@
             "ch-044",
             "ch-045",
             "ch-046",
-            "ch-047"
+            "ch-047",
+            "ch-048"
           ]
         }
       ],
@@ -564,6 +565,16 @@
           "sectionCount": 1,
           "wordCount": 7804,
           "dataPath": "data/chapters/ch-047.json"
+        },
+        {
+          "id": "ch-048",
+          "number": 48,
+          "title": "Người ký nhận",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 9492,
+          "dataPath": "data/chapters/ch-048.json"
         }
       ]
     }
