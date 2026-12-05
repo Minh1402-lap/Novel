@@ -1,0 +1,1536 @@
+{
+  "id": "hoa_anh_menh_lenh_cuoi_cung-ch-002",
+  "storyId": "hoa_anh_menh_lenh_cuoi_cung",
+  "number": 2,
+  "title": "Phần dành cho người sống",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 5205,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-05"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/mlcc-ch02-streambed.jpg",
+          "alt": "Lòng suối ít nước với đá nổi, dương xỉ và sườn đồi xanh.",
+          "caption": "Đá nổi và lối nước cạn — ảnh tham khảo địa hình cho chương.",
+          "source": "David Medcalf, An almost-dry stream bed, Geograph / Wikimedia Commons: https://commons.wikimedia.org/wiki/File:An_almost-dry_stream_bed_-_geograph.org.uk_-_8399373.jpg",
+          "license": "CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/ . Bản thu nhỏ từ Wikimedia, giữ nguyên nội dung ảnh.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda ngã trước khi nghe tiếng đá vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riku đã túm cổ áo ông, giật về phía mình. Hai người đập xuống lòng suối. Một đường nứt chạy qua chỗ chân Genda vừa đứng, ngoặt sang trái rồi biến mất dưới đám rễ thông."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Bờ trái!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lời cảnh báo của cậu cảm tri bị tiếng đất trượt nuốt mất nửa cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maki đang đi trên chính bờ ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô quỳ xuống, ôm ngang ngực thương binh trên cáng. Người khiêng phía trước buông một đầu tay đòn để nhảy; người phía sau không kịp. Cả tấm cáng nghiêng theo một mảng đất lớn, tuột xuống dốc trong tiếng gỗ va đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Giữ đầu!” Maki hét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai giữ được bờ suối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng người khiêng phía trước kịp lao trở lại, chộp dây buộc ở góc cáng. Anh ta bị kéo sấp, hai chân cày qua đất. Một người khác đè lên bắp chân anh. Maki trượt cùng thương binh cho đến khi lưng đập vào gốc cây bật khỏi bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đất vẫn đổ xuống quanh họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía đối diện, vách đá thứ hai bắt đầu dựng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn thấy cả ba phần của đòn đánh mở đúng thứ tự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phá chỗ bám. Ép người sang một bên. Đóng cửa phía trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có người chạy nhanh nào phải dùng hết ba phần ấy. Họ sẽ vượt ra ngoài trước khi vòng cung hoàn chỉnh. Nhưng đoàn cáng thì cần từng nhịp đặt chân. Cần người đằng trước chờ người đằng sau. Cần quay cả một thân người ở những chỗ ninja đơn độc chỉ việc nhảy qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thân thể hắn đã chọn đúng tốc độ để giết những người ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cố mở miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàm không nhúc nhích."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Phía trước nữa!” Riku chống tay dậy. “Nó đang khép dưới sỏi!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda không nhìn lên bờ. Ông nhìn đầu cáng còn mắc ở đám rễ, rồi nhìn khoảng lòng suối chưa bị đá đẩy lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Bỏ bờ! Xuống giữa! Chuyền người qua, đừng kéo cáng!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thương binh đang được buộc cố định lập tức bị cắt dây ngang hông. Maki giữ gáy anh, để hai người dưới suối nhận vai và đầu gối. Người khiêng mắc lại trên dốc lăn xuống sau cùng, một chiếc giày mất giữa đám đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tessei đứng ở chỗ ngoặt, hai bàn tay run đến mức không áp được vào nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda thấy anh định thử."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không dựng tường! Kéo dây!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tessei chửi một tiếng, quấn sợi dây cáng quanh cẳng tay thay vì các ngón đã cứng. Anh chạy qua khoảng hở. Hai người phía sau kéo theo, dùng dây làm tay vịn cho những người đang lội trên sỏi trượt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gờ đá đầu tiên trồi lên ngay dưới dây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tessei bị hất khỏi chân, nghiến răng ghì bằng cả khuỷu. Riku lao tới đỡ vai anh. Genda đẩy người cuối qua chỗ ngoặt rồi nhảy theo, sườn đau đến mức mắt tối lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau lưng họ, đá khép vào nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đầu cáng bỏ lại bị kẹp gãy. Thanh gỗ bật lên, quay một vòng trên đỉnh vách rồi rơi về phía Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không tránh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gỗ xuyên qua phần má dưới mặt nạ, mắc lại ở đó một thoáng trước khi những mảnh bụi xám tràn ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đã trông thấy Maki ở bên kia chỗ ngoặt. Cô còn đứng được. Người mất giày đang bò. Một thương binh ho ra tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không biết có ai bị vùi trong phần bờ vừa sập hay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có cách đếm từ chỗ này."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Họ học nhanh,” Kabuto nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngón tay Jin duỗi ra. Những khớp đá phía dưới ngừng ép. Cơ thể hắn chuyển từ tư thế giữ thuật sang tư thế di chuyển."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đòn vừa rồi đã tốn sức, dù thân xác này không chịu thở dốc như người sống. Chakra phân tán trong lòng suối cần được thu lại và phân phối; hai chân hắn không lao đi ngay khi vách cuối cùng dựng xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng ngừng ấy ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin mong người ở dưới biết dùng nó."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Maki đếm bằng cách chạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vai. Trán. Cổ tay. Người vừa được chuyền khỏi cáng có máu ở tóc, nhưng vẫn trả lời khi cô hỏi tên. Người khiêng mất giày bị rách lòng bàn chân. Cô không có thời gian rửa, chỉ bảo anh quấn vải rồi đi cùng một người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Còn ai sau vách?” Genda hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tiếng đáp đến từ hai phía."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đủ nhóm cuối!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Maki nhìn lại một lần rồi tiếp tục bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thi thể Hatsu nằm trên tấm bạt ngắn, được hai người mang bằng những vòng dây quấn ở đầu và chân. Mỗi lần vòng dây chùng xuống, tấm bạt lại cọ sỏi. Một quân y đã che kín mặt anh bằng vạt áo; đến giờ nó vẫn nằm yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda kéo chặt nút buộc cánh tay mình. Máu lại thấm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cho tôi biết trước khi ông ngất,” Maki nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi sẽ viết đơn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng. Tôi không có người đọc.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông gật, như vừa nhận được một hướng dẫn hợp lý, rồi quay sang Riku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu cảm tri đang chống một tay lên đá. Mỗi lần dừng, cậu lại nhìn lên bờ, cố nghe thứ chuyển động không ai khác nghe được."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng rà cả khu rừng. Chỉ hướng hắn tới.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vâng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuộn giấy trong tay áo Genda ấm lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông mở nó trong lúc đi. Nét mực hiện rồi nhòe vì giọt nước từ khuỷu áo. Người truyền tin ở sở chỉ huy chỉ ghi những từ cần thiết: qua nhánh đông; dấu hai vạch thấp; tổ đón tiếp cận bờ đối diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có lời hứa rằng cứ đi là sẽ tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda đưa cuộn giấy cho Riku xem, che nó bằng thân mình khỏi hướng bờ cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu gật một lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía sau vách mới mọc, một bóng xám xuất hiện giữa hai ngọn thông."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hắn lên bờ rồi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda nhìn chiều dài đoàn người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến khúc rẽ phía trước, người đầu sẽ ra khỏi tầm mắt người cuối. Nếu cứ chạy theo từng tiếng cảnh báo, họ sẽ bị cắt làm hai ngay ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông kéo một ninja có băng quanh trán lại, chỉ về phía Maki."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đưa lệnh lên. Qua nhánh đông, gặp người đón vẫn tiếp tục chuyển thương binh. Không tụ lại đợi tôi. Maki giữ đoàn cáng. Cậu quay về với tôi sau khi giao.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia chạy đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda lấy ba tấm bùa nổ cuối trong túi ra, kiểm tra mép giấy đã ướt rồi nhét trở lại hai tấm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riku nhìn động tác ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không ném vào hắn,” Genda nói. “Tôi nhớ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi chưa nói gì.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Mặt cậu nói rất to.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Riku quay mặt về bờ suối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, khi bóng xám chuyển hướng, cậu không gọi cả đoàn dừng. Cậu chạm hai ngón vào cánh tay Genda, chỉ về phía một mảng đá thấp ở đầu khúc rẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chakra đang tới đó trước người."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hắn không theo đường xe.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku dịch một viên đánh dấu trên bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi giữ mắt nhắm. Tin tuyến Chín gửi lên bị cắt bởi nhịp chạy và những đoạn người cầm cuộn giấy phải dùng cả hai tay; ông chờ đủ một ý rồi mới chuyển lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vượt bờ. Đang cắt đầu khúc rẽ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade nhìn hai đường chì trên tờ giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hắn thấy được đường rút.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đúng.” Shikaku xóa một mũi tên. “Đường xe chỉ còn giúp chúng ta giữ một lối đưa quân y ra. Không thể trông chờ một người quen truy đuổi bỏ qua dấu cáng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một liên lạc viên khác báo tổ phong ấn đã tới khe thấp bên nhánh đông. Người phụ trách tổ có thể đón thương binh, nhưng cần biết nên chờ hay tiến lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku đặt ngón tay lên chỗ hẹp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu đưa họ ngược lên suối, họ sẽ phải trải dụng cụ ngay trước một đối thủ nhìn thấu cách bố trí. Nếu bắt tuyến Chín đứng lại chờ một trận địa hoàn chỉnh, ông sẽ dùng thương binh làm vật chèn cho đồng hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cho người của tổ đón nhận cáng trước. Nhóm phong ấn ở lại chỗ hẹp, chuẩn bị giữ chân rồi rút. Chưa buộc phải phong ấn xong mới được rời vị trí.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi cần địa hình thực. Độ cao hai bờ, đá liền hay đất vụn. Không dùng bản đồ này để đo chỗ đặt chân.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi chuyển yêu cầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade kéo tập hồ sơ Jin về phía mình, mở lại trang có ghi chuyên môn. Ngón tay bà dừng ở hai chữ phong ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nhắc người phụ trách,” bà nói. “Hắn biết thứ họ định làm.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Họ đã được báo.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nhắc cả việc hắn có thể chống lại nó trong lúc muốn được cứu.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi im một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi ông gật."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin rút kiếm khi còn trên cành cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda không kịp nhìn đường chém, chỉ thấy một vệt sáng mỏng lướt qua lá. Ông đẩy Riku vào sau mỏm đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lớp vỏ thông phía trên đầu hai người tách ra thành một đường xiên. Nhánh cây rơi xuống trước, thân cây nghiêng theo sau, chặn ngang lòng suối phía trước nhóm cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không cần chém trúng ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những người đang khiêng Hatsu phải dừng. Đầu tấm bạt hạ xuống. Một quân y phía sau vấp vào vai người mang, ngã quỵ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Qua bên rễ!” Genda gọi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai cố nâng cả thân cây. Hai người luồn bạt qua khe giữa rễ bật và bờ đá, cúi thấp đến mức đầu gối gần chạm nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đáp xuống phía họ phải đi qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong đầu hắn, Kabuto không nói gì nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thân thể tự làm phần việc nó đã học suốt nhiều năm: giữ mũi kiếm thấp, ép đối phương lộ tay khi đỡ, bước sang phía người bị thương cần đồng đội che nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ninja tuyến Chín ném kunai. Jin gạt bằng sống kiếm, không quay đầu đuổi. Người kia vẫn phải tránh khi hắn xoay cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda lao tới từ bên sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không đánh vào ngực. Bùa nổ được áp lên chính mảng đá bên cạnh gót Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhận ra ý định khi tay Genda còn cách đá một gang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chân hắn đổi trụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không đủ tốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng nổ đập vào hai bờ suối. Genda lăn sau mỏm đá, bị sức ép hất thêm nửa vòng. Mảng nền dưới Jin tung lên, bụi lẫn nước phủ kín khoảng hẹp. Một cẳng chân xám vỡ ra, rồi dòng bụi bắt đầu kéo về phía nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đi!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Riku lôi quân y vừa ngã lên. Genda cố đứng, chân phải khuỵu một nhịp vì cú va bên sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qua màn bụi, Jin đang chống mũi kiếm xuống đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn sẽ đứng lại trước khi vết thương trông giống vết thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda chụp một khúc gỗ gãy, ném thẳng vào cổ tay cầm kiếm. Khúc gỗ bị chém đôi. Chính lúc ấy Riku quay lại, đỡ Genda chạy qua rễ cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông muốn bảo cậu đừng quay lại lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng câu đó sẽ chỉ thành một mệnh lệnh không thực hiện nổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Lần sau kéo bên tay lành,” ông nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riku đổi bên, không đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đầu tấm bạt phía trước bỗng tụt hẳn xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mang Hatsu ở đằng sau khuỵu hai đầu gối. Không phải vì đòn đánh. Anh ta đã đi quá xa bằng đôi chân hết sức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người còn lại quay lại nhìn Genda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai hỏi, nhưng câu hỏi nằm ngay giữa họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda nhìn qua thân cây đổ. Bụi xám vẫn xoáy ở phía bên kia. Ông không biết được bao nhiêu nhịp nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đổi tôi vào. Riku, lên với người sống. Gọi người khỏe ở chỗ đón xuống nhận.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sườn ông—”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi nghe thấy. Nó ở khá gần.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chui cẳng tay lành vào vòng dây. Người vừa khuỵu được Riku dìu dậy, phải bỏ lại một chiếc túi mới đứng nổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda nâng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tấm bạt cọ qua sỏi một lần nữa rồi rời đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không tự nhủ rằng sẽ mang tất cả mọi người về bằng mọi giá. Đằng trước vẫn còn những người đang mất máu. Nếu phải chọn, ông sẽ chọn họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng lúc này tay ông còn nâng được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông bước."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena nhìn đoàn cáng xuất hiện ở khúc cong, rồi nhìn người mang ống dụng cụ bên cạnh mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa trải.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia dừng tay ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người hộ tống của tổ đón đã chạy xuống nhận đầu cáng. Họ không hỏi ai chỉ huy cho đến khi tìm thấy Maki ở giữa đoàn. Cô chỉ lên bờ phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đường nào không bắt chúng tôi bò?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sườn bên kia. Có dây vịn. Sau bụi tre rẽ theo người cột vải trắng ở khuỷu.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đưa người xuống nhận. Cáng này gãy một thanh.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người hộ tống quay đi gọi thêm quân y ở điểm sơ cứu mới. Người còn lại luồn vai vào dưới thanh gỗ, cùng cô nâng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena tránh hẳn đường cáng. Cô mang băng trán Konoha, tay áo bên trái cuộn tới khuỷu, cổ tay có những vệt mực chưa rửa. Sau lưng là hai đồng đội phụ trách các điểm neo. Ba người họ đủ dựng một thế giữ ngắn, nếu có người cản đối tượng cho đến lúc khóa được vòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu không, ba người cũng có thể chết cạnh ba cuộn giấy rất ngay ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chỗ này,” cô bảo, chỉ xuống khe thấp giữa hai phiến đá. “Đừng dùng bờ đất. Neo vào đá, chừa đường giữa cho cáng qua.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đồng đội sờ nền, lắc đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Phiến bên kia nứt dưới chân.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena ngồi xuống nhìn vết nứt, rồi dời điểm ấy lùi gần một bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy thu vòng lại.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Diện giữ hẹp hơn. Người bị nhốt sẽ gần họ hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô mở ống, kiểm đầu giấy, đặt nó vào bóng khuất của phiến đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có gì ở đây giống những lần luyện trong sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riku tới trước Genda. Cậu báo đối tượng đang vượt cây đổ, mắt nhìn xuống nền khe giữa chừng như vừa nhận một âm thanh ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena đợi cậu ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi chỉ cần biết lúc hắn vào khoảng hai phiến đá. Không cần cậu đứng lại nhìn tận mặt.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chakra hắn vào trước.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy báo cái vào trước. Tôi nhìn cái còn lại.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda tới cùng thi thể Hatsu. Một người hộ tống vừa trở xuống lập tức thay ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Được rút tay khỏi dây, Genda phải dùng mỏm đá để khỏi ngồi phịch xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena chỉ vào vòng vải ở cổ tay mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tổ phong ấn được lệnh trì hoãn. Tôi giữ chỗ này. Ông đưa người ra.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đối tượng đánh xuống đất trước khi vào gần. Kiếm có tầm cắt xa hơn lưỡi. Cơ thể vỡ rồi nối lại rất nhanh.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có còn nói được không?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không. Nhưng nghe được.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena nhìn qua vai ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ngọn thông rung lệch khỏi những cây còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy đừng nói thêm kế hoạch ở đây.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda nuốt nốt câu định hỏi về đường rút của cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông kéo Riku đi. Tới chỗ khuất sau phiến đá, ông mới chạm vào cuộn giấy truyền tin, báo nhóm cuối đã gặp tổ đón."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không báo đã an toàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía trước, Maki vẫn đang chửi người muốn tự đi dù vừa ngã hai lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng ấy giúp ông tìm đúng đường."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin thấy Ena trước khi thấy cuộn giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải vì cô giấu vụng. Cô đứng sai chỗ đối với một người chỉ tới nhận cáng: không nắm đầu khiêng, không đưa thuốc, giữ hai tay sạch khỏi máu. Mắt cô thỉnh thoảng lướt về chân đồng đội bên trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một điểm neo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai phiến đá, một khoảng nền hẹp, giấy giấu dưới mép khuất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỗ đủ tốt để giữ một người đang đuổi theo đoàn thương binh. Chỗ quá gần nhau nếu người ấy biết phá từ bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin muốn cô rút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn cũng muốn cô làm được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai điều ấy cùng ở trong đầu khi bàn tay trái hắn ép xuống một thân cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chakra truyền qua rễ, tìm vào nền khe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở bên kia, cậu cảm tri quay phắt lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Dưới đá bên trái!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena giật cuộn giấy ra khỏi bóng khuất, ném cho đồng đội trước khi chỗ đặt nó trồi lên. Một tiếng rắc khô vang giữa hai phiến đá. Điểm neo chưa kịp dựng đã thành một miệng nứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô không chạy theo cuộn giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tay phải rút sợi dây có gắn thẻ, quăng vòng qua phần đá còn liền. Người nhận cuộn hiểu ý, trải một đoạn ngắn ở vị trí mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thay nền trong lúc đối tượng đã tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giỏi đấy, Jin nghĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhảy xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi kiếm quét qua đúng chỗ sợi dây vừa căng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tấm khiên đất nhỏ bật lên từ bên sườn, hứng đường chém. Nó không chịu nổi, vỡ làm đôi. Nhưng Ena có đủ thời gian giật dây xuống thấp, khiến mũi kiếm chỉ cắt đứt một đoạn vải rời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tessei đứng trên bờ, cẳng tay tì vào đầu gối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đã theo đoàn qua khe, được người của tổ đón thay cáng, rồi quay lại vừa đủ gần để chặn một đòn. Máu rỉ từ khớp ngón giữa. Anh không cố dựng thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Một lần thôi!” anh nói, không rõ báo cho Ena hay cho chính mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đủ rồi. Đi!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đồng đội Ena quăng cuộn thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giấy chạy là là mặt đất, vòng qua cẳng chân Jin. Hắn bước lên trên thay vì lùi; mép giấy bị ghim dưới gót giày. Trước khi hắn dồn lực xé, sợi dây thấp đã kéo căng từ bên phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai mảnh thẻ chạm nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những nét mực sáng lên, nối qua phần giấy dưới chân thành một vòng xiết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin khựng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải toàn thân. Đầu gối trái bị giữ ở tư thế đang bước, hông không xoay hết, nhưng vai và cánh tay phải vẫn chuyển động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena trông thấy ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa khóa trên!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thứ ba kéo dải giấy cuối lên. Khoảng trống trước ngực Jin thu hẹp. Hắn nghe tiếng giấy căng, nghe nhịp thở của những người đang cố hoàn thành nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ cần cánh tay hạ xuống, để họ khép vòng giấy. Jin muốn được giữ lại ở đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không hạ được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi kiếm rời tay phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong một phần nhịp, Jin tưởng cơ thể đã đánh rơi nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi bàn tay trái bắt được chuôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiếm chém ngược từ dưới lên, cắt dải giấy chưa chạm ngực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mảnh giấy đứt bay qua vai hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena lùi tránh đường kiếm, không buông thế giữ ở chân. Một vệt đỏ mở trên cánh tay cô. Người đồng đội chụp phần giấy còn lại, định nối vòng theo hướng khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Bỏ khóa trên!” cô quát. “Giữ chân! Cho người qua hết!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đứng giữa khe, một chân không nhấc được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên sườn dốc phía sau họ, người cuối của tuyến Chín đang được kéo lên bằng dây vịn. Cậu cảm tri quay lại một lần, rồi bị Genda đẩy đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai hò reo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena không nhìn xem được bao nhiêu người. Cô nhìn vai Jin, nhìn góc kiếm đổi khi cánh tay trái kéo về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đã hiểu mình không thể giữ lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Lùi theo tôi. Đến dấu thì buông.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba người dịch ra khỏi khe, từng bước ngắn. Vòng mực xiết sát hơn vào giày Jin. Một phần bàn chân vỡ, bụi xám lượn quanh đường sáng mà chưa ghép lại được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cảm giác ấy không phải đau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đây là lần đầu từ khi tỉnh dậy, một phần cơ thể hắn bị chặn khỏi việc tự phục hồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đừng buông sớm, hắn nghĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tay trái hắn cắm kiếm vào vết nứt vừa mở dưới đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không chạm tới giấy. Chỉ luồn mũi thép vào sâu, rồi bẻ ngang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi kiếm kêu lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng lúc đó, bàn tay phải đã áp xuống nền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đá không nổ tung. Cả phiến nơi hai đầu dây bám vào nhích lên, chậm đến mức thoạt đầu tưởng chỉ là đất vụn trôi khỏi mép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi vết nứt chạy dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đồng đội bên trái trượt một chân. Ena kéo anh khỏi chỗ sụt, thế giữ lập tức giãn ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi kiếm gãy trong đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin rút phần thép còn lại, cắt vào sợi dây vừa mất độ căng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Buông!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena quăng đầu thẻ khỏi tay, chụp vai đồng đội và nhảy khỏi mép khe. Người thứ ba đã tới dấu rút, kéo một sợi dây nằm lẫn trong sỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bùa nổ trên sườn đất phía trước Jin bùng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng không đủ sức phá phiến đá liền. Nhưng khoảng dốc đất vụn nằm trên đó sạt xuống, đem theo rễ cây và sỏi, lấp đường giữa hai bờ trong một tiếng rào kéo dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chân trái Jin ghép lại giữa đám đất tràn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lệnh lao tới vẫn còn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn bước lên một tảng đá đang lăn, bật qua lớp bụi, vung nửa lưỡi kiếm về phía sườn đối diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gió cắt đứt sợi dây vịn cuối cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đầu dây quất vào đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng không còn bàn tay nào bám trên đó."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda không nhớ mình ngồi xuống lúc nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhớ đã qua bụi tre. Nhớ một người cầm vai ông, hỏi gì đó. Nhớ mình đẩy người ấy về phía sau vì Maki chưa lên hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến khi nhìn lại, ông đang ngồi trên một hòm thuốc có dấu Konoha. Tay áo bị cắt dọc. Một quân y lạ mặt nhấc miếng băng cũ khỏi cánh tay ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đằng xa vẫn có tiếng đá lăn, nhưng gần hơn là tiếng người gọi cáng và một cái cốc rơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riku đứng cạnh hòm, nhìn về phía đường xuống khe."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đủ ba,” cậu nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena vừa xuất hiện sau bụi tre, một tay ôm cánh tay bên kia. Hai đồng đội theo sát. Tessei ngồi cách lối lên vài bước, đang bị một quân y giữ cổ tay trong khi cố giải thích rằng tay mình vốn đã khó coi như vậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Người cuối tới rồi,” Genda bảo người truyền tin của điểm sơ cứu. “Báo sở chỉ huy.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đã phong ấn đối tượng?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa. Hắn vẫn ở dưới.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia lập tức quay đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tiếng thở phào tập thể. Lệnh dời tiếp các cáng nặng được chuyển xuống. Một xe trống chờ sau hàng cây, không ở ngay cạnh mép đường lộ ra suối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ena ngồi xuống cạnh Genda, để đồng đội băng cánh tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Giữ được bao lâu?” ông hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đủ để ông lên.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi hỏi để báo.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô nghĩ một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi đếm đến tám nhịp thở. Sau đó quên đếm.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi sẽ không viết thành một phút.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cảm ơn. Lần sau người ta sẽ bắt tôi làm lại.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một quân y kéo vai Genda về phía trước. Ông hít mạnh qua răng khi ngón tay chạm vùng sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maki đi qua, nhìn xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đơn đâu?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa ngất.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy ký trước đi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đặt lên đùi ông một mảnh giấy không phải đơn xin nghỉ. Đó là danh sách những người vừa nhận vào điểm sơ cứu, còn chỗ trống cạnh vài cái tên chưa hỏi được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda cầm bút bằng tay lành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đọc từ trên xuống, chậm hơn thường lệ. Những người mất liên lạc với đơn vị vẫn phải được tách khỏi danh sách thương binh ban đầu để khỏi báo trùng. Người mang cáng bị rách chân đã ngồi ở góc lều. Cậu truyền tin có tay áo dính máu đang giúp giữ một chai dịch, mắt không còn nhìn tay áo nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maki chờ ông đọc hết mới chỉ vào hai dòng ở cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thương binh mất bàn chân. Hatsu."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Người đầu đã được nhận dạng chưa?” ông hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có thẻ trong áo. Đang chép.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Bổ sung trước khi gửi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Maki lấy giấy lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tấm bạt của Hatsu đã được đặt ở một khoảng riêng, bên cạnh những thân cây thấp. Không ai còn cần khiêng anh qua đá. Một người của Làng Mây đang ngồi xổm ở đó, chỉnh lại vạt áo phủ trên mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riku bước tới, rồi dừng trước khi vào khoảng ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda không gọi cậu về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quân y bên cạnh bắt đầu nói về vết cắt cánh tay. Ông nghe, trả lời khi cần, mắt vẫn nhìn cậu thanh niên cuối cùng ngồi xuống bên tấm bạt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở dưới khe có một người chết đang đứng dậy được bao nhiêu lần cũng mặc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở đây, họ chỉ có một lần cho mỗi người."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt nạ của Jin mất một mảnh ở quai hàm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thứ đó không liền lại cùng da. Hắn nhìn thấy mảnh trắng nằm trong lòng suối, lẫn giữa giấy rách và gỗ. Nửa lưỡi kiếm còn lại trong tay trái cũng không dài thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thân thể bất tử, trang bị thì không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ý nghĩ tầm thường đến mức hắn muốn bật cười. Nếu có dịp trở về kho quân nhu, có lẽ người ta vẫn bắt hắn điền lý do hư hỏng. Bị một thằng khốn chết tiệt dùng làm tay sai có đủ là lý do khách quan không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không cười được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chân bước qua khe vừa lấp. Tay phải chạm vết mực còn dính trên giày, cào đi phần thẻ rách bị kẹt dưới dây buộc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn hiểu cơ thể đang làm gì, từng động tác một."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có khoảng hở để giành lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những người sống đã rời khỏi tầm mắt. Dấu cáng còn trên dốc, nhưng đường cũ bị đất chặn; đi vòng lên cao sẽ mất thời gian, rồi lại gặp người đã chuẩn bị chờ. Đuổi theo vẫn có thể bắt được ai đó. Cũng có thể bị ghim lần nữa trong lúc không có lối chạm nền tốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto cho hắn dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tổ phong ấn đã được báo trước về ngươi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nghe thấy cổ họng mình bật ra một âm khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí đi qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quyền nói được trả lại đột ngột như lúc bị lấy mất. Hắn không nhầm nó với tự do; tay trái vẫn giữ nửa thanh kiếm ở góc sẵn sàng chém."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chắc chúng thấy cái xác biết đi,” hắn nói. “Khó bỏ sót lắm.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tsunade biết cách đánh giá ngươi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chuyện đó làm ngươi thất vọng à?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không. Nó khiến ta tò mò.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn sườn dốc trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto để yên vài nhịp, như đang chờ hắn tự lấp khoảng lặng. Hắn từng thẩm vấn đủ người để nhận ra cách chờ ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hai người đã trở về,” giọng kia nhắc. “Bà ấy nghĩ ngươi cần nghe câu đó.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hai thuộc hạ?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một chiếc lá trôi trên vũng nước dưới chân hắn. Nước đục, mép lá bị dập, xoay quanh đoạn giấy vừa bị quăng xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hay hai người mang một thứ quan trọng?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto chưa biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ít nhất câu vừa rồi chưa phải bằng chứng rằng hắn biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bám lấy sự phân biệt nhỏ ấy, không cho mình nghĩ xa hơn thành hy vọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ngươi có thể hỏi Hokage,” hắn bảo."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta đang hỏi ngươi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta thấy rồi. Cách hỏi khá vòng vèo so với việc cắm tay vào đầu người chết.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ngươi muốn ta thử cách khác?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh tay trái Jin nâng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần kiếm gãy đặt sát cổ hắn. Mép thép chạm vào da, kéo một đường nhỏ. Bụi xám rơi xuống vai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không đau. Không có mạch máu nào để lời đe dọa trở nên quen thuộc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng bàn tay cầm kiếm vẫn là bàn tay hắn, bị đưa tới đó dễ như chỉnh một món đồ trên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta không cần dọa giết ngươi,” Kabuto nói. “Cũng không cần ngươi đồng ý.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn đường thép ở rìa tầm mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những người dưới suối vừa phải học chuyện ấy bằng máu. Hắn không được tự cho rằng một câu nói sắc có thể làm điều mà dây, đá và cả tổ phong ấn chưa làm nổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy hỏi làm gì?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiếm hạ xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vì ký ức của ngươi vẫn có ích hơn một thứ chỉ biết vung tay.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Thế thì chịu khó dùng tai.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta đang dùng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta không biết họ đang ở đâu.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này là sự thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nói tiếp trước khi mình kịp tự lấp nó bằng một cái tên trong trí nhớ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ngươi đào được ta lên mà còn phải hỏi ta đường về. Công việc chuẩn bị tệ thật.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto không giận."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nhưng ta vẫn có ngươi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không tìm được câu nào làm sự thật đó bớt đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn giữ im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tay phải nâng lên, chạm phần mặt nạ còn nguyên rồi kéo nó xuống che lại quai hàm hở. Động tác chỉnh trang nhỏ nhặt ấy cũng không thuộc về hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau đó thân thể quay khỏi con đường đoàn cáng vừa đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chúng ta sẽ làm việc khác trong lúc họ bận bảo vệ chỗ này,” Kabuto nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn hướng mình đang bị đưa tới. Rừng thông thưa dần về phía gò cao. Hắn chưa thấy được mục tiêu ở bên kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có lệnh giải thích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn bước qua mảnh kiếm gãy nằm trong đá."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở sở chỉ huy, bản tin mới được đặt cạnh hồ sơ cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tuyến Chín đã tới điểm đón. Đang chuyển tiếp. Tổ phong ấn rút đủ người, một bị thương. Chưa khống chế được đối tượng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku chuyển dấu đánh của Jin ra khỏi đường cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Mất tiếp xúc?” Tsunade hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Người quan sát chỉ thấy hắn dừng ở dưới khe. Tôi đã lệnh không bám sát.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Báo các tuyến cạnh đó. Đừng để khoảng yên này biến thành xác nhận hắn đã bị xử lý.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi mở mắt, gật rồi quay sang nhóm liên lạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tờ giấy khác tới. Tên hai người chết được bổ sung vào báo cáo tổn thất, cùng số người đã bàn giao để tiếp tục chữa trị."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade đọc hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải một chiến thắng để đánh dấu trên bản đồ. Một tuyến vận tải mất hàng, nhiều người bị thương hơn khi bắt đầu, hai người không còn chờ được quân y."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng những chiếc cáng còn lại đã qua khe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà đặt bản tin xuống, không kẹp chung vào hồ sơ của Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Gửi Genda một câu,” bà bảo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người liên lạc cầm bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Việc rút người đã hoàn thành. Đơn vị giao ca rồi nghỉ theo quân y. Không nhận thêm lệnh truy kích.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở điểm sơ cứu, Genda đọc câu ấy hai lần trước khi đưa lại cuộn giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maki đứng bên cạnh, lần này chưa nói gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn ra cửa lều. Những cáng nặng đã bắt đầu được đưa lên xe. Riku vẫn ở gần chỗ Hatsu nằm. Tessei ngồi trên đất, hai bàn tay đặt trong lòng như không biết nên cất chúng ở đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có người nhận ca chưa?” ông hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có rồi,” Maki đáp. “Tôi vừa chỉ họ đường vào.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Genda dựa đầu vào cột lều."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy tôi nghỉ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có ai giật dây kéo ông đứng dậy."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 2."
+}

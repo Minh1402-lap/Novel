@@ -704,11 +704,11 @@
       "title": "Hỏa Ảnh: Mệnh lệnh cuối cùng",
       "subtitle": "Kurogane Jin — Hắc Lang",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 1 chương",
+      "statusLabel": "Đang cập nhật · Đã có 2 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 1,
-      "nextChapter": 2,
-      "verifiedFullTextRange": "1–1",
+      "latestVerifiedChapter": 2,
+      "nextChapter": 3,
+      "verifiedFullTextRange": "1–2",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -724,7 +724,8 @@
           "title": "Phần I · Người chết trở về",
           "note": "Nguyên văn đã xác minh từ bản thảo.",
           "chapterIds": [
-            "hoa_anh_menh_lenh_cuoi_cung-ch-001"
+            "hoa_anh_menh_lenh_cuoi_cung-ch-001",
+            "hoa_anh_menh_lenh_cuoi_cung-ch-002"
           ]
         }
       ],
@@ -738,6 +739,16 @@
           "sectionCount": 1,
           "wordCount": 5062,
           "dataPath": "data/chapters/hoa_anh_menh_lenh_cuoi_cung-ch-001.json"
+        },
+        {
+          "id": "hoa_anh_menh_lenh_cuoi_cung-ch-002",
+          "number": 2,
+          "title": "Phần dành cho người sống",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 5205,
+          "dataPath": "data/chapters/hoa_anh_menh_lenh_cuoi_cung-ch-002.json"
         }
       ]
     }
