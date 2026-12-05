@@ -1,0 +1,2104 @@
+{
+  "id": "ch-061",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 61,
+  "title": "Người thứ ba",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6537,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-05"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/ch055-forest-cover.jpg",
+          "alt": "Thân cây đổ giữa rừng, minh họa không khí tuyến đường cũ dẫn tới chòi bỏ hoang.",
+          "caption": "Một khoảng khuất trong rừng. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "Tiia Monto — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Fallen_tree2.jpg",
+          "license": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người làm chứng có đôi giày mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải loại đắt tiền. Đế gai, mũi rộng, một bên dây dài hơn bên còn lại. Khi ngồi xuống trước bàn, ông cứ kéo chân vào dưới ghế như sợ bùn trên đế rơi ra nền sạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn thấy cả hai bên đế đều khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài sân, mưa từ sáng Ngày49 chưa dứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo đặt cốc nước trước mặt người đàn ông, không hỏi về giày. Ông đã được đưa tới từ một nhà dân trong làng, có người đi cùng, không bị trói. Phần hỏi hôm qua mới dừng ở xác nhận tên và một cuộc chuyển cũ. Hôm nay, họ cần đi qua cuộc chuyển ấy chậm hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông tên Nishida?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nishida Masao. Tôi đã nói với người tới nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết. Ông làm gì lúc đó?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khuân chuyển. Có xe thì giữ xe, có cáng thì khiêng cáng. Tôi không phải ninja."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi ở đầu bàn phụ. Mặt nạ hồ ly quay về phía cửa sổ, tờ ghi còn để trắng. Tay phải anh nằm trong nẹp, đầu ngón út không bị áo che. Chân trái đặt dưới bàn, không chống xuống để đỡ người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo hỏi tới đường đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida kể ba người từ tuyến bắc được đưa về, một người thiếu giấy nhận, Hayama đã không chịu ký hết. Ông nhớ một khoảng sân có giếng, mùi dầu thuốc và một con chó sủa mãi sau vách. Câu chuyện liền, gần giống bản lược tối qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không ngắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi kể xong, Nishida uống nước. Bàn tay phải cầm cốc, tay trái miết đầu gối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông nhìn thấy ba người ở đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trên xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từng người một?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có cáng. Vải phủ. Tôi không mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ xoay mặt nạ khỏi cửa sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy ông đếm người, hay đếm cáng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida ngừng đưa cốc lên."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi học công sự phải lùi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đã báo Sơn từ trước lúc vào phòng hỏi. Không hủy bài, không kéo người đang nghỉ tới chờ mình. Sơn nhận phần đổi tình huống với các đội trưởng có khoảng học đã đối; Yamato chưa được gọi vì chưa tới phần thực hành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng, Nishida đặt cốc xuống rất chậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba cáng. Có người nằm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông thấy những người nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một người đàn bà. Một người đàn ông già. Cáng cuối quấn kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quấn kín bằng gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chăn. Vải trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo đẩy một tờ giấy trống sang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông vẽ chỗ đặt cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida cầm bút. Ông vẽ hai đường dài song song trên xe, rồi chỗ cuối, nơi không đủ chiều ngang, bút dừng ở mép giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn bàn tay ông. Đầu ngón có vết chai của người từng kéo vật nặng. Không có lý do cho rằng ông không biết chiều dài một cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xe dài bao nhiêu? — anh hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida giơ tay ước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xe công dịch. Loại hai bánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Càng trước hay kéo bên?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn anh, cặp mắt bắt đầu lộ vẻ khó chịu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không nhớ từng cái đinh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang hỏi chỗ để chân ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo không chen vào. Ông để Nishida chọn có trả lời câu đó không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mưa gõ lên mái hiên. Ở phòng bên, có người đặt khay xuống bàn rồi đi, không đứng ngoài cửa nghe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida cầm lại bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông vẽ chiếc cáng thứ ba nhỏ hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ lấy tay trái chặn mép giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nó ngắn hơn hai cái kia?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã bảo không nhớ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vừa rồi ông vẽ ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida buông bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các ông muốn tôi nhớ đúng hay muốn tôi nói không biết?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo đáp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phần nào không biết thì nói không biết. Phần nào đã nói thấy, chúng tôi phải hỏi ông đã thấy thế nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không cao giọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida ngồi yên, rồi kéo chân ra khỏi gầm ghế. Một hạt đất khô rơi khỏi rãnh giày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn hạt đất, không nhặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông đi đôi cũ tới nơi đó?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người làm chứng ngước lên rất nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần đầu tiên trong buổi, cái tên Hayama không còn là điều làm ông chú ý nhất."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi giày mới không chứng minh gì ngoài việc người ta vừa thay giày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đã hỏi người đưa Nishida tới, trước khi vào phòng. Ông ta thay giày từ trong nhà, bỏ đôi cũ dưới bậc. Người bảo vệ xác nhận đã giữ nguyên chỗ ấy, không tự xới nền vì một đôi dép bùn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida nhìn Báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không làm gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi đang hỏi một lượt chuyển, — Báo nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thì tôi đã kể."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ kéo tờ xe cáng về giữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai cáng xếp được. Cáng thứ ba chắn chỗ ngồi và đầu càng. Nếu ông cùng một người khác đưa xe về, người thứ ba phải được đưa bằng cách khác. Ông nhớ có ba vì sổ ghi ba, hay vì có một người đi bộ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida há miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi ông ngậm lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không giải thích thêm. Câu hỏi đã có chỗ cho một điều chưa được kể, không có chỗ để người kia trốn trong màu vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rất lâu sau, Nishida nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có hai cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo lấy bản ghi mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiếp đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người thứ ba… lúc tới, hắn còn đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ thấy các ngón tay mình co lại trong nẹp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh thả tay, để nó nằm yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida không nhìn anh nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không biết hắn đi theo với nhiệm vụ gì. Chỉ biết hắn cãi với người nhận. Hắn bảo người đàn bà vẫn chưa tỉnh, không thể coi là đã bàn giao. Sau đó họ đưa hắn vào phòng bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên hắn? — Báo hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hayama."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông thấy hắn đi ra?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đợi phần tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trên cáng."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ dừng buổi hỏi để cho người làm chứng uống nước và ghi rõ phần thay lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai hứa rằng nói thêm sẽ được bỏ qua việc đã nói thiếu. Báo cho người kiểm chỗ giày cũ theo phạm vi được phép, giữ Nishida tại phòng có người trông, chưa cho ông trở về nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ra hiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chân trái nhói khi đứng lên sau một lúc ngồi lâu. Anh đổi trọng lượng sang bên phải, bám mép cột bằng tay trái rồi đứng yên tới khi cơn đau bớt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở đầu hiên, một mái tóc trắng nhô khỏi luồng mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya giũ nước trên áo ngoài, nhìn anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta tới trễ à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ kéo lại mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Với tôi thì không. Với ông ta thì có lẽ đúng lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya đã được mời theo phần công vụ dưỡng trạm, không tự đi thẳng vào phòng người đang bị giữ. Ông trao giấy xác nhận cho trực bảo vệ, chờ đầu nhận đối xong rồi mới đứng cùng Hồ dưới mái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi trông như vừa cãi thua."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người ta đổi lời. Tôi đang cố không giúp họ đổi nốt cái hàm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn cửa phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nụ cười nhỏ trên mặt ông biến mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để hắn nói trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không đáp. Anh biết câu ấy, đã làm theo câu ấy. Biết không khiến việc làm dễ hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya mở túi, lấy ra một gói giấy bọc bánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa ăn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang công vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy ăn bằng tay không làm công vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn tay trái đang giữ cột, rồi nhìn nẹp bên phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ. Câu ấy hôm nay không tốt lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đặt gói bánh lên bậu khô, bẻ một nửa, để phần còn lại không cần người kia cầm gói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhận bằng tay trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ ăn dưới mái hiên, không nói gì về cái hàm."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi hỏi thứ hai có Jiraiya ngồi bên Báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không đọc bản đã sửa trước mặt Nishida. Ông hỏi lại nơi dừng đầu, cách trạm mấy đoạn đường, con vật kéo xe màu gì, người nhận có lấy chăn theo không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một số điều Nishida không nhớ. Jiraiya để trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới căn phòng bên, ông hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cửa quay hướng nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida nhìn bản vẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quay ra sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi đứng đâu khi Hayama được đưa ra?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bên giếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy mặt?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy ai khiêng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người trong trạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya ngả lưng ghế, đặt tay lên đầu gối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy ai trả tiền cho ngươi đem cáng đi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida nhìn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong căn phòng im, tiếng mưa bỗng to hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chưa nói mình đem đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya không chớp mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Ta đang hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn sợi gân nổi ở cổ người làm chứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi giày cũ không dẫn về một buổi giao người đã qua nhiều năm bằng phép màu. Nhưng Nishida không chỉ mang câu chuyện cũ tới đây. Ông vừa làm gì đó khiến mình phải thay giày sau khi được hỏi tên Hayama lần đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo đặt bản kê người đã đối xong xuống, không đẩy tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm qua sau khi người của chúng tôi rời nhà, ông đi đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida nhìn cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi ở bên đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không rút kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người làm chứng bắt đầu nói."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có chiếc xe thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm ấy, Nishida đã chở hai người bệnh tới một trạm trung chuyển. Hayama đi cùng, ký phần mình đã tận mắt đối, từ chối xác nhận người đàn bà đã được người có thẩm quyền nhận. Cuộc cãi kéo qua hai lượt trà, Nishida chờ ngoài sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayama bị đưa ra sau đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida không thấy trận đánh, không biết ai ra tay. Ông chỉ thấy người đi cùng không còn tự bước, một bên tay áo đẫm máu. Người phụ trách giao lại xe, bảo đưa anh tới nhà nghỉ chữa thương ở phía tây, có người tới đón."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi tưởng… — Nishida nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không nói hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn ông, không đỡ nửa câu ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhà nghỉ không có người chữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nó là một căn chòi giữ dụng cụ bên lối đá cũ. Người tới đón kiểm trong chăn, đưa tiền, bảo Nishida về. Ông đã nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ đó, mỗi khi giấy chuyển được hỏi, ông nhớ ba người trên xe. Một lời sai được nói nhiều lần, tới hôm qua vẫn đủ trơn để nghe như ký ức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông quay lại đó hôm qua?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tại sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Muốn xem còn gì không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cho chúng tôi, hay cho người trả tiền?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông cúi gằm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mưa rơi từ mái xuống một chiếc thùng ngoài sân. Từng giọt đều, không có gì vội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo hỏi địa điểm, người cùng đi, thứ đã mang theo và thứ đã lấy về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida nói ông đi một mình. Không vào được chòi vì mái đã đổ, chỉ đứng ở mép. Đôi giày cũ ngấm bùn từ con rãnh dẫn lên, ông thay để khỏi bẩn nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có gì ở đó nữa, — ông nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế ông sợ cái gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida không trả lời."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Địa điểm nằm trong Hỏa Quốc, cách Konoha không xa nhưng ra ngoài phạm vi hỗ trợ nội thành hôm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo gửi báo lên Bộ trưởng. Lệnh mới giữ Phản gián phụ trách người và vật chứng ở làng, giao Thu hồi kiểm địa điểm theo tọa độ được đối, phối hợp y liệu khi cần. Cú giao một đội bốn người trong ca dự bị đã đối sổ và nghỉ đủ tới giữ hiện trường; các tổ đang giữ dưỡng trạm và khu mộ không đổi chốt. Jiraiya đi cùng phần xác minh tuyến bắc; Tác chiến không tự rút đội nghỉ hộ tống tới đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ở lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng nói điều ấy trước khi anh kịp xin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh đã có phần việc. Đối đường vẽ với mốc cũ, rồi để Cú làm phần của Cú."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn chân mình dưới ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không định chạy tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Ta đỡ một câu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng đặt bản đồ xuống. Hồ ngồi với người giải mã địa lý, tách những đoạn Nishida nhớ chắc khỏi đoạn đoán. Một lối đá cũ đã bị đường xe thay, mương tưới đổi hướng sau mùa lũ. Nếu đi theo chữ “phía tây” mà không đối lại mốc giếng, họ có thể tới một căn chòi khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh khoanh hai vị trí, gạch một khi người giữ bản đồ tìm được năm sửa mương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Còn một."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn đường khoanh, chạm ngón tay lên ký hiệu nền cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta biết lối này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông từng đi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi qua. Không đủ để nói ở đó có gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông cuộn bản sao, trả bản gốc cho người giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước lúc rời, Jiraiya nhìn Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi muốn ta xem điều gì trước?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn mũi bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người. Nếu có."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn lại?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh siết tay trái rồi mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ nguyên để đưa về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya gật, không hứa sẽ tìm được điều người đợi muốn có."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngày49 đi hết trong tiếng mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không đi theo bản đồ ra cửa sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh hoàn thành phần đối giấy đang mở, chuyển những thông tin Phản gián cho phép qua Ưng. Người đun nước vụ hôm trước chưa được thả chỉ bằng một câu kể; địa chỉ thuê đã đối, người trả công được tìm theo việc làm thường chứ không tự gọi thành kẻ cầm đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới cuối chiều, anh tới phòng mô hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sơn đã đổi hẳn mặt đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lối ban đầu bị chắn một đầu, hai viên gỗ tượng trưng người khiêng cáng ở giữa, quân đuổi chỉ còn một mảnh nhỏ sát mép. Thứ đáng sợ hơn nằm ở phía sau: chỗ đất rỗng chưa có ai nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh định cho tôi thua mấy lần?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sơn lấy hộp quân, đổ thêm một viên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh còn thời gian không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nha ngồi ở bàn ghi, không ngước đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh ấy vừa xin đừng bỏ biến số."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn hai người, rồi đẩy quân mình về sau thay vì dựng thêm tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sơn không cản."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không thắng bài đó. Khi mở được lối vòng, người dựng đất của anh đã mất chỗ đứng cuối; khi giữ được chỗ đứng, người quan sát không còn tầm nhìn. Nha ghi hai cách hỏng cạnh nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn lâu, tháo một mảnh tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có việc buộc mọi bài đều phải kết bằng một bức tường còn đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới lúc đứng dậy, anh để chỗ trống ở đó."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tin từ Jiraiya tới vào sáng Ngày50."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có người sống trong chòi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội Thu hồi tìm thấy phần nền sau mái đổ, một hố đã bị lớp đất rễ che qua nhiều mùa. Có di cốt, còn vải và phần kim loại ở cẳng tay. Y liệu được đưa tới, Cú giữ phạm vi. Chưa gọi tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đọc bản tin trước cửa phòng Ưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không ngồi xuống ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người trực đợi nhận lại bản lược. Hồ đưa trả, hỏi có nhiệm vụ nào của mình cần đổi không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa. Chờ thông tin giám định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới khu thay đồ, Hồ tháo mặt nạ chậm hơn thường ngày. Dây mắc một lần vào cổ áo, tay phải không kéo được nếp vải. Anh dừng, dùng tay trái gỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đội viên đi qua muốn giúp. Anh nói cảm ơn, không cần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau đó anh ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mưa đã hết, nhưng mái hiên còn nhỏ nước từng chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải cái chết đầu tiên anh từng phải chờ người khác gọi tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó chính là phần khiến việc đợi không dễ hơn."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi tập Ngày50 không có chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato tới sau khi sở trực đối xong khoảng công vụ. Hồ đã đổi lại mặt nạ, mang tài liệu đầy đủ tới sân trong. Nền đất được chia thành những ô nhỏ bằng dây, không có đội học viên đứng xếp hàng chờ xem Phó phân bộ biểu diễn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato đặt một thanh gỗ ở mép ô."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay anh nói chỗ nào chịu lực. Không làm thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn mặt đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ưng dặn anh?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giấy của y liệu dặn. Tôi đọc được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đặt cuộn lên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato cho anh chỉ đường dẫn chakra trên bản vẽ trước, rồi đối với lớp đất thật. Bát Phương Trấn Thành cần các mặt đất đỡ nhau theo bố trí, không phải dựng tám bức Thổ Lưu Bích rồi gọi thành một thuật khác. Chỉ một chỗ đặt sai cũng có thể làm mặt che quân biến thành vật cản đường rút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đi hết một cạnh ngắn, dừng theo mức chân được phép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đánh dấu lớp sỏi gần cọc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỗ này không dựng mặt chịu lực chính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu buộc phải giữ hướng này?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lùi nền, đổi góc. Chấp nhận khoảng trống trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai giữ khoảng trống?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn mô hình bốn người Sơn đặt trên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người chưa phải nâng cáng. Hoặc rút trước khi dựng, không bắt họ chạy qua chỗ đang biến đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato đưa anh một đoạn dây, yêu cầu đặt lại đường về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này Hồ không kéo dây thẳng từ người bị thương tới cửa. Anh cho nó vòng qua phần nền đã kiểm, để đầu cuối mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh vẫn nhìn chỗ kia, — Yamato nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đứng yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mắt anh đã quay về phía cửa sân, nơi người liên lạc có thể xuất hiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato lấy dây khỏi tay anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghỉ một lượt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chưa làm gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Vậy đừng làm sai từ lúc chưa bắt đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi xuống ghế thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato không đứng cạnh giảng thêm. Anh tới phần đất khác, tiếp tục ghi mẫu nền để hôm sau không phải bắt đầu lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chờ một người không buộc tất cả công việc xung quanh phải đứng yên."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều50, Tsunade cho gọi Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh vào qua tuyến công vụ, mặt nạ còn nguyên tới phòng được chỉ định. Trong đó có Shizune, một y nhẫn phụ trách giám định và Jiraiya vừa về. Báo nhận phần điều tra; Ưng đã nhận thông báo để người mình không bị gọi vào một việc ngoài tuyến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bàn không đặt xương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có hình vẽ hai cẳng tay, hồ sơ một lần phẫu thuật cũ và tấm vải che một mảnh kim loại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade bảo anh ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta đã đối với hồ sơ Hayama."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn phần giấy ngay trước mặt bà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kết quả?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn giám định nói trước. Di cốt là nam trưởng thành, có dấu can thiệp cũ ở cẳng tay trái. Một mảnh cố định xương vẫn nằm đúng chỗ. Phần mã khắc ở mặt trong nối với lượt dụng cụ trong hồ sơ bệnh viện, không phải một món trang sức có thể bỏ vào túi người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không đưa tay chạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người ấy chỉ các điểm khác trên hình: xương lành lệch ở cổ tay, răng hàm đã xử lý theo hồ sơ, phần tổn thương cũ ở xương sườn. Những chỗ không trùng đã được kiểm trước khi báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải chỉ có một dòng tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta xác nhận đó là Hayama Tetsu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nghe rõ từng chữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mất tích là một khoảng trống còn mở. Có thể bị giữ, có thể trốn, có thể chưa tìm tới nơi cần. Anh đã biết nó thường kết thúc thế nào. Biết không ngăn được căn phòng đổi khác khi có người nói hết tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thời điểm chết?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn đáp không xác định được ngày chính xác từ di cốt trong điều kiện ấy. Có tổn thương không lành, nhưng việc nó gây chết ngay hay người bị thương sống thêm một thời gian cần đối hiện trường và lời khai. Không đủ để nói Hayama chết trên xe hay ở chòi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn thi thể19? — Hồ hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade nhìn thẳng anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Là một người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh gật một lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó không phải lời giải cho toàn bộ những việc còn lại. Nhưng ít nhất, lần này một cái tên đã không bị ép vào chỗ thiếu người."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya ở lại khi phần giám định kết thúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shizune đưa Hồ tới phòng bên để tháo mặt nạ trong phạm vi kín. Ren đặt nó lên đùi, chỗ vân đỏ quay xuống. Anh không muốn nhìn vết xước lúc này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade cho hỏi người thân qua hồ sơ và nhân sự phụ trách; việc báo tin không giao cho một người lạ cầm tên đi gõ cửa tùy tiện. Báo tiếp tục đối đường chuyển và giữ Nishida. Thi thể được đưa về theo chế độ y liệu, không chuyển qua quầy đồ lưu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông thấy chỗ ấy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya ngồi xuống cạnh tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người chôn tử tế không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn anh một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người lấp đất. Ta không gọi thế là tử tế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren cúi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có lý do để xin ông nói dễ nghe hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya đặt lên bàn một bản vẽ vị trí, chỉ vùng đất cao cạnh nền chòi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Thu hồi giữ đủ đồ quanh đó. Không có người bị bỏ lại chờ chúng ta cứu. Cũng không có kẻ đứng sẵn để cho ngươi chém một nhát rồi hết chuyện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không hỏi cái đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn hai bàn tay mình. Tay phải chưa khép kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đã từng nghĩ nhiều lần tới việc lấy được người còn sống để hỏi. Cũng từng tưởng tượng một kẻ cầm đầu ngồi trước mặt đủ lâu để nghe những tên hắn dùng. Hôm nay, thứ tìm được không nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya đứng lên, mở cửa cho không khí ngoài hành lang vào bớt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nishida còn đang được hỏi. Đừng tới đó một mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi còn chưa xin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy ta nói sớm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có nụ cười kèm theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhận mặt nạ, đưa lên trước khi ra cửa."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida nhận tin vào cuối chiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo nói ngắn, đủ phần được thông báo. Không đưa hình giám định cho ông nhìn như một cách dọa. Không để ông lựa trong đống vật chứng xem mình thích nhận ra món nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ có mặt theo phần đối chiếu, ngồi cách một bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người làm chứng cúi đầu, vai co lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không biết họ sẽ giết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khi ông đưa Hayama tới chòi, anh ấy còn sống không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông run môi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nghe thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không cử động."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã nói với người tới đón?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người ấy đáp gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida nắm chặt hai tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bảo tôi về."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và ông về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là câu xác nhận, không phải câu hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn bàn tay đã nhận tiền. Một người dân không mang kunai, không biết kết ấn, có thể bị dọa. Điều ấy đúng. Cũng đúng rằng sau đó ông đã về nhà, đã đi làm, đã dùng tên ba người trên xe để lấp đi một người phải ở lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh muốn hỏi bao nhiêu tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải để làm rõ số trong sổ. Để có một con số mà mình có thể ghét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đặt tay trái lên mặt bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh ấy có nói gì trên đường?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nishida chớp mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không thành câu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phần nghe được?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nuốt khan."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhắc đừng trả giấy trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn Báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giấy trắng có thể nghĩa nhiều thứ. Ô trống nhận người, tờ cam kết chưa điền, lời của một người mê vì mất máu. Anh không chọn hộ Hayama điều nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo ghi nguyên văn, hỏi lại Nishida đã nghe lúc xe ở đâu, có người khác nghe không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi hết phần đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi anh xin kết phần mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải vì không còn điều để hỏi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngày51 có nắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở sân trong, nền đất còn ướt dưới lớp mặt khô. Hồ đến đúng giờ, không đem theo bản tin giám định. Anh đã ngủ được từng quãng, ăn đủ bữa, không dùng phần mệt ấy để xin thêm một lượt thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato đưa cho anh bản ấn của Bát Phương Trấn Thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ đi chuỗi tay. Không dẫn chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đặt nẹp theo hướng dẫn y liệu: tay phải vẫn được đỡ, không tháo để cố bẻ ngón vào thế. Các động tác nào không khép đủ thì đánh dấu dừng, không tự coi nhìn quen là làm được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đi được đoạn đầu, chậm, từng thế có kiểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến chỗ hai bàn tay phải đổi áp lực, ngón út hụt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato chấm một dấu cạnh hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tới đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi có thể—"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhìn dấu mực, bỏ câu sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato đợi, rồi hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đọc tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đọc thì được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi xuống, đọc phần đường chakra ở các mặt đỡ. Không có tường đất mọc lên. Không có lần đầu thành công khiến đêm qua nhẹ đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng chuỗi ấn không còn chỉ là một trang anh đã nhận từ kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đã thử, thấy nơi mình chưa làm được và dừng đúng chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phần bài mô hình, Sơn đặt một cửa nhỏ bên mặt đất cao, không giao sẵn người đứng đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỗ này thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ kéo đường rút sang phía đã kiểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu chưa có người nhận, đừng cho cáng đi khỏi tầm nhìn. Người mang phải biết phía bên kia có ai chờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sơn nhìn anh, không hỏi câu ấy từ đâu tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh chỉ đổi vị trí một quân gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato lấy thêm một thanh mỏng, kê dưới mặt tường phía ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu đất bên này không chịu được thì sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ chỉ góc anh vừa bỏ trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dồn về đây, thu nhỏ chỗ che."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thu nhỏ thế nào để người giữ phía sau biết trước khi nó đổi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đặt tay lên mép bàn, rồi rút về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đã nghĩ tới đất và người đuổi, chưa đặt tín hiệu cho người đứng sau mặt che. Sơn xoay quân quan sát để nó nhìn được cả cửa rút lẫn chỗ người dựng thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người này không được bận mang đồ, — Sơn nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ gật, ghi ngay cạnh dấu dừng của mình. Dựng nhỏ hơn không chỉ là bớt đất. Mỗi lần đổi mặt che, những người đang tin nó còn ở đó phải biết mình sắp mất gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato cất thanh mỏng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay tới đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ cuộn tài liệu bằng tay trái. Anh chưa nâng được một mặt công sự nào, nhưng lần sau mở bản sẽ có thêm một câu hỏi đúng, thay vì một chỗ trống được tô kín bằng ý nghĩ mình đủ sức."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc đưa tên Hayama về hồ sơ không kết thúc bằng một dấu duy nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần nhân sự xác nhận người đã mất theo kết luận y liệu; phần Phản gián giữ nghi vấn vụ chuyển, không ghi thành tai nạn chỉ vì không xác định được kẻ gây vết thương. Các phiếu nhận thay bị tách khỏi quyền nhận của người thân, không dùng khoản đang tranh chấp để nói đã trả đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không phải người ký các phần ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhận bản lược có liên quan, sửa lại trang theo dõi của mình từ mất tích sang đã xác nhận tử vong Ngày50, bên dưới ghi căn cứ và đầu nhận. Dòng cũ không bị tẩy tới mức không còn ai thấy họ đã từng tìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên của người thân được giữ trong phần riêng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gia đình đã nhận tin qua người có trách nhiệm. Họ cần thời gian; chưa có buổi gặp để Hồ đem toàn bộ câu chuyện của mình tới đặt trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh tôn trọng phần ấy, dù không biết đứng ở ngoài nên làm gì với hai tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người phụ trách hậu sự tới hỏi có vật cá nhân nào từ túi đồ lưu được trả cùng không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo lắc đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Túi ấy chưa chứng minh là của Hayama. Cái tên dùng trên phiếu không làm con dao gãy hay mảnh vải thành đồ anh từng chạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nghĩ tới người thân chờ một thứ có thể cầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh cũng lắc đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đưa nhầm một món chỉ vì người sống muốn có thứ để giữ là lấy thêm một điều khác của người chết."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thân xin gặp cán bộ đối chiếu sau đó không lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là em trai Hayama, người đã nhận tin qua đầu mối nhân sự. Báo cho gặp trong phòng kín sau khi hỏi rõ ông muốn biết phần nào; Hồ tới cùng người phụ trách, vẫn mang mặt nạ và dùng mật danh. Không có lời giới thiệu mặt thật nào được thêm vào chỉ vì đây là chuyện buồn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người em mang một gói vải nhỏ. Tóc ông đã lấm tấm bạc, hai bên móng tay có vết nhuộm nâu. Ông đặt gói lên bàn nhưng không mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không xin cái túi ở quầy, — ông nói. — Người tới báo đã giải thích. Tôi muốn hỏi hồi đó anh tôi có được đưa về làng không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tới điểm trung chuyển được ghi trong hồ sơ. Từ đó bị đưa sang chỗ khác. Chúng tôi còn đang đối chính xác từng đoạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy hồi ấy nhà tôi được báo đang làm việc ngoài làng…"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông dừng, nhìn người phụ trách nhân sự. Bà nhận câu hỏi, nói sẽ đối bản thông báo gia đình còn giữ với lệnh cũ; không xác nhận một lời báo miệng chưa thấy thành văn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người em gật, nhưng hai bàn tay vẫn để trên gói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã giận anh ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai chen vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người hỏi sao anh nhà ông mãi không về, tôi bảo chắc có việc lớn. Sau đó tôi bảo đừng hỏi nữa. Tôi không muốn mỗi lần gặp hàng xóm lại phải đứng nói mình không biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người em cười một cái không thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giấy mới có chữ ký, tôi tưởng anh ấy còn sống. Tôi còn nghĩ người ta không chịu nói cho nhà biết vì anh ấy không muốn về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần giấy nhận thay đã đi qua nhiều bàn, nhiều người tính tiền, nhiều dòng đối. Tới đây, nó không còn chỉ là dấu mực bị kéo quá hạn. Có một người đã đem chữ ký ấy về để giận anh mình thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi sẽ ghi rõ các phiếu đó không chứng minh anh ông có mặt, — Hồ nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng hồi chưa biết thì tôi đã nói rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không có câu nào sửa được phần đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách đưa một cốc nước. Ông nhận, đặt xuống không uống, cuối cùng mở gói vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong là một chiếc khăn đã sờn góc, gấp vuông. Không phải khăn lấy từ hố. Ông mang từ nhà, chỗ một cái rương cũ còn giữ ít đồ Hayama để lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái này được đặt cùng anh ấy không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách giải thích phần cần giữ nguyên cho y liệu và phần gia đình có thể chuẩn bị khi bàn giao. Chiếc khăn không phải vật chứng, họ sẽ ghi đúng nguồn do nhà mang tới, không trộn với đồ thu tại hiện trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nghe từng câu rồi gấp khăn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không cần làm lớn. Đừng nói với cả phố anh ấy bị thế nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tin về vụ việc sẽ theo phạm vi được phép. Phần báo cho ai trong nhà, người phụ trách sẽ bàn với ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người em nhìn thẳng mặt sứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có phải anh ấy chết vì không ký không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là câu Hồ đã tự hỏi từ lúc Nishida nói tới cáng thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đáp chậm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi biết có tranh cãi, rồi anh ông bị thương và bị chuyển đi. Chưa đủ để kết luận toàn bộ nguyên nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người em cúi xuống khăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không muốn nghe người ta lấy anh ấy ra dạy người khác phải sống thế nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ để tay trái nằm phẳng trên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hiểu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông gói lại, đứng lên. Người phụ trách đi cùng ra cửa, để ông có người hỏi tiếp về việc nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ở lại thêm một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bàn không có món đồ nào của Hayama. Nhưng chỗ gói khăn vừa đặt vẫn làm căn phòng khác với trước khi ông tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh xin bản hướng dẫn xử lý các giấy nhận thay đã gửi tới gia đình, đánh dấu phần cần ghi rõ ngày và giới hạn thông tin. Không hứa rằng mọi tờ giấy đều giả. Không để người nhà phải tự đoán giữa “có chữ ký” và “người còn sống” thêm một lần nữa."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều51, Ren được phép tới khu y liệu giữ thi thể sau khi phần cần đối đã xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh tới với tư cách được ghi rõ trong phần công vụ, mặt nạ mang theo tới khu kín rồi tháo theo hướng dẫn. Không đi qua hành lang bệnh nhân với kiếm và mật danh để người nhà phải né."
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn phòng mát, ánh sáng phẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tấm vải trắng phủ gọn. Người phụ trách đã nói trước những gì sẽ thấy, cho anh quyền không nhìn. Ren gật, bảo mở phần đầu vừa đủ rồi thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không nhận ra một gương mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là sự thật đầu tiên, và anh để nó đứng yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayama không phải người cùng ăn một nồi cơm với anh hôm qua. Anh đi tìm từ giấy, từ tên, từ việc một người khác dùng tên đó đủ lâu để quen tay. Nếu đứng đây tự nhớ ra một giọng cười chưa từng nghe, anh chỉ đang lấy mình đặt lên người đã mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn tấm vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã về làng, — anh nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách đứng ngoài tầm, không đáp thay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng thêm một lúc rồi ra hiệu phủ lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài cửa, Sakura đang trao đổi với y nhẫn, dừng câu khi thấy anh. Cô không hỏi anh có ổn không giữa hành lang. Cô chỉ chỉ chiếc ghế ở góc không cản đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một quãng sau, anh hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mizue biết chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa. Chưa có căn cứ nói cô ấy biết Hayama. Chúng tôi cũng không đem tin khác tới phòng chỉ vì cô ấy từng ở tuyến bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô nói đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura ngồi ghế đối diện, không mang giấy khám ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Con bé hôm nay viết tên mình cho mẹ. Chữ ngược một nét. Hai người cãi nhau bằng giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai thắng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chise bảo người nào cầm bút thì người đó tạm thắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh thở ra, khóe miệng nhúc nhích rất ít."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quy tắc nguy hiểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế nên họ có hai cây bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn bàn tay phải của mình, rồi cất nó vào lòng để khỏi cứ nhìn nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía hành lang kia có tiếng trẻ con gọi người lớn. Một cửa mở, một người vội xin nhường đường cho cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong căn nhà ấy, có người về và có người phải học cách ở lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không việc nào thay việc nào."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya gặp anh ngoài sân y liệu trước khi rời đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đã bàn giao bản hiện trường và phần công vụ, không cầm một cuộn mới tới báo còn một kẻ giấu mặt lớn hơn. Công việc còn nhiều, nhưng hôm nay nó có đúng địa chỉ và người đang giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng dưới bóng cây, tay trái cầm mặt nạ bọc vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông có đối đường về của Hayama không? — anh hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có. Chỗ Nishida dừng khớp dấu đường cũ và phần người quanh đó còn nhớ. Hắn đã giấu đoạn cuối, không giấu được hết mặt đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người tới đón?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn phải hỏi. Đừng cho một gương mặt tưởng tượng đứng vào chỗ ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn mép sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người làm vườn đang cắt cành thấp bị mưa quật. Chỗ nào gãy, ông cắt sạch, gom lại bằng dây gai. Không thể treo cành về chỗ cũ rồi coi cây chưa mất gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya đứng cạnh một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi giữ được phần kê hôm ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hayama vẫn chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai việc đều đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhắm mắt ngắn, rồi mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không dùng việc tìm được để trừ đi cái chết. Không bắt anh chọn giữa tự khen và thấy mọi việc vô ích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya vỗ một cái rất nhẹ vào vai trái, tránh bên tay đang yếu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngày mai ngươi còn việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy tối nay ăn món không cần tự nấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren quay sang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông nghe từ ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn thẳng phía trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làng có nhiều tuyến tình báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn ông đủ lâu để thấy nụ cười bắt đầu hiện ở khóe miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu Naruto nói, tôi sẽ thu hồi cái nồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thằng bé đang khoe đã cứu được nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ thu hồi quyền khoe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya bật một tiếng cười thấp. Nó qua nhanh, không đè lên căn phòng phía sau lưng họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi ông đi, Ren vẫn đứng dưới cây thêm một lát."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tối51, chiếc ghế ngoài sân giữ được cả người và cái áo khoác anh vắt bên lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không mở bản vẽ công sự. Anh đặt cuốn sổ riêng lên đùi, lật tới trang Hayama."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dòng “đã có người nhớ anh từng không chịu ký hết” còn ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía dưới, anh viết ngày xác nhận và nơi đưa về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không viết chết vì đã làm người tốt. Anh không biết hết Hayama, không có quyền biến một người thành câu kết đẹp để mình dễ khép sổ. Chỉ có một lần người ấy không chịu ký nhận thay phần chưa tận mắt thấy, rồi đã bị đưa ra trên cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở bờ rào, con mèo quen nhảy lên, nhìn bát cơm có nắp trong nhà. Anh nhìn nó, lắc đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay không có phần cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nó không tin, vẫn ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đứng lên bằng chân phải, đem một ít cá ra đặt cách ghế. Con mèo đợi anh lùi rồi mới tới, hoàn toàn không bị thuyết phục bởi lời cam kết miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren trở lại ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong nhà, mặt nạ đã được lau và đặt đúng chỗ. Tài liệu Bát Phương Trấn Thành nằm trong ngăn khóa, ở đoạn có một dấu mực nhắc dừng. Sáng mai, người ta sẽ tiếp tục đối những tên chưa tìm thấy, tiếp tục tập cách dựng một lối về mà người ở đầu kia thật sự được nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh khép sổ khi trang cuối đã khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, tên Hayama không còn nằm ở chỗ mất tích."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 61."
+}

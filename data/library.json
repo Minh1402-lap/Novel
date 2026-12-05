@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–60",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–61",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 60,
-      "nextChapter": 61,
-      "verifiedFullTextRange": "1–60",
+      "latestVerifiedChapter": 61,
+      "nextChapter": 62,
+      "verifiedFullTextRange": "1–61",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương 60).",
+          "note": "Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương 61).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -103,7 +103,8 @@
             "ch-057",
             "ch-058",
             "ch-059",
-            "ch-060"
+            "ch-060",
+            "ch-061"
           ]
         }
       ],
@@ -707,6 +708,16 @@
           "sectionCount": 1,
           "wordCount": 6597,
           "dataPath": "data/chapters/ch-060.json"
+        },
+        {
+          "id": "ch-061",
+          "number": 61,
+          "title": "Người thứ ba",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 6537,
+          "dataPath": "data/chapters/ch-061.json"
         }
       ]
     },
