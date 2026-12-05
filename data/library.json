@@ -818,11 +818,11 @@
         {
           "id": "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002",
           "number": 2,
-          "title": "Dấu neo đầu tiên",
+          "title": "Người ở lại bên kia cửa",
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 2702,
+          "wordCount": 6553,
           "dataPath": "data/chapters/HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002.json"
         }
       ]
