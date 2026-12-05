@@ -1,0 +1,1700 @@
+{
+  "id": "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-003",
+  "storyId": "HOA_ANH_QUOC_CHI_TRONG_KHI",
+  "number": 3,
+  "title": "Bờ bên này",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6504,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-05"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/ch052-mountain-stream.jpg",
+          "alt": "Dòng nước giữa rừng và đá, ảnh minh họa không khí cho tuyến sông biên phòng.",
+          "caption": "Dòng nước trong rừng. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "Pipimaru — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mountain_stream_japan_001.jpg",
+          "license": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiếc thuyền qua sông không có mái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước rỉ qua một đường ghép ở đuôi, cứ mỗi lần người chèo chống sào thì nó lại dâng qua mắt cá chân Souma. Anh nhìn cái gáo úp bên mạn. Người chèo nhìn theo, hiểu nhầm ý, rất nhiệt tình bảo khách cứ dùng, không tính thêm tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhấc chân lên thanh ngang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang nghĩ xem nên tát nước hay học bơi trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa chìm lần nào đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác nói như thể nó còn đang cố lập thành tích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người chèo cười, chống sào đưa thuyền rời mép bờ. Phía trước, sương sớm bám trên dải lau, che mất những cọc đánh dấu chỗ nước sâu. Souma nhìn một vết đục trên thân sào. Mức nước đã cao hơn vạch cũ gần nửa gang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba ngày sau vụ kho gỗ, anh đang đứng giữa một con sông ở phía đông Hỏa Quốc, đội nón lá của người chở hàng và giữ thăng bằng trên chiếc thuyền khiến việc đi kiểm biên phòng bằng chân bỗng trở nên đáng nhớ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay đã hết tê. Da ở hai đầu ngón còn non, hơi xót khi chạm gỗ thô, nhưng kết ấn không còn vướng. Hai ngày làm việc tại Ban đã đủ để cơ đùi hết căng; đủ để anh thay áo rách, sửa lại bùa và xác nhận việc chuyển kho lương bắt đầu đúng kế hoạch. Chưa đủ để đám người phụ trách giấy tờ quên chuyện anh giữ một rương bùa nổ bằng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáng hôm rời làng, Akiyama đưa lại một cuộn giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong đó không có thuật mới. Chị đã vẽ lại chỗ vòng khóa chịu lực quá sớm, kèm một dòng chữ nhỏ: “Nếu dùng lần nữa, đặt vòng dưới đáy trước.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma cất cuộn ấy vào túi trong. Ở đây, thứ anh quan tâm nhất lại là cái đáy thuyền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người chèo hỏi anh đưa hàng tới đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trạm phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay trạm nhận nhiều người lắm. Có người buôn bảo đường lớn tạm đổi lối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác có nghe vì sao không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cầu đang sửa. Cầu nào thì tôi không biết. Mỗi lần họ nói vậy là tiền gạo lại đắt lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn qua vai ông về bến bên kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba mái nhà thấp, những giàn phơi cá và một con đường bám sườn dốc. Cái bến Hiruzen không cho anh phá nằm sau dải sương ấy. Từ trên bản đồ, nó chỉ là một chấm mực ở nơi toán cướp thường rút về. Từ mặt nước, có thể ngửi thấy khói bếp và thấy áo trẻ con phơi trên dây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh quay đi khi đầu thuyền chạm cát."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng trạm biên phòng tên Morita có giọng nói nhẹ đến mức người mới gặp thường ghé tai lại gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Souma bước vào gian nhà sau trạm, ông đang ngồi xổm vá một bao tải. Bên cạnh là hai chūnin cải trang làm phu hàng, một người điều khiển xe và bản đồ được đặt trên hòm gạo rỗng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuyền thế nào? — Morita hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tới nơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy là tốt hơn dự tính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông cắt sợi chỉ, đứng lên. Mái tóc đã lốm đốm bạc được buộc gọn sau gáy, áo nâu có vệt bột ở khuỷu tay. Nếu không biết trước, Souma sẽ nghĩ ông là chủ trạm thu mua hơn là người chỉ huy đội đang phục kích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku đã gửi lệnh triển khai từ hai hôm trước. Morita phụ trách trận phục kích theo phương án Hokage duyệt, điều phối lực lượng trạm cùng đội tăng cường được giao. Souma tới với nhiệm vụ khảo sát địa hình, hỗ trợ đối phó ninja nếu xuất hiện và phối hợp chặn đường rút trong phạm vi Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita chỉ chỗ ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu qua sông rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đi dọc bờ mình, thuê thuyền tới đây. Bến phía bên kia có người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lúc nào cũng có. Hôm nay ba người gánh cá, một bà bán than. Đội quan sát đã ghi từ sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma mở bản đồ. Đường xe hàng chạy sát vách đất rồi mới rẽ về phía trạm. Toán cướp đã ra tay hai lần ở khúc rẽ đó, xô gỗ chặn đầu, đánh người hộ tống rồi cướp hàng trước khi lực lượng tuần tra tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người buôn thật?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita kéo một tờ kê ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã nhận bù chênh lệch, đi tuyến trong từ hôm qua. Chuyến mồi chỉ có người của ta. Bao tải ngoài đựng vỏ trấu, bên trong chèn gỗ cho đúng trọng lượng. Người lái biết kế hoạch, không dùng dân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng có thể nhận ra mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người trạm xa tới, chưa từng qua đây. Ta đổi cả con vật kéo xe. Tôi chưa muốn bắt được chúng bằng cách để một người buôn thật chảy máu lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma gật, chạm đầu ngón lên đoạn vách thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu chúng dùng bẫy từ trên cao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một nữ chūnin đứng bên cửa sổ đáp. Cô tên Kae, phụ trách tổ bám sườn dốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã kiểm từ đêm. Chưa thấy giấy nổ. Chúng tôi giữ mắt tới khi xe qua, không để trống giữa hai ca."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita nhìn đồng hồ nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn một giờ. Cậu muốn đổi gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không trả lời ngay. Anh xem các dấu quan sát, lật lại bản vẽ vệt nước rồi hỏi chỗ đất xám gần bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita đưa anh ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người đi bộ dọc lối hẹp, qua hàng lau cao ngang ngực. Trời sáng dần. Dưới mép bờ có một dải sét cứng, bị nước khoét chân thành những hõm tối. Những dấu chân mới in phía trên đi về chỗ thuyền thường cập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ngồi xuống, cắt một lát đất bằng kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lớp trên khô, bên dưới mềm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không đặt người đứng sát mép này. Chúng nhảy xuống thì được, bốn người cùng dồn tới sẽ sụt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita nhìn vết cắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dời tổ bắt xuống bãi cát?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Về sau gốc liễu. Tầm nhìn vẫn đủ. Nếu cần tôi nâng nền ở lối xuống thì báo trước khi người của ông chạy qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đánh dấu lại, gọi người liên lạc tới chuyển thay đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn dải nước trống từ bãi cát ra giữa dòng. Một thuyền đáy nông có thể rời bờ rất nhanh. Mặt nước sáng phản chiếu, khó thấy người đứng thấp trong mạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta có thuyền chặn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai chiếc, giấu ở khúc dưới. Người của trạm, đủ để bắt một thuyền chạy thẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu chúng chạy ngược?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita chỉ rừng lau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổ thứ hai giữ đường kéo thuyền. Chúng sẽ phải lộ người nếu muốn chống sào qua đoạn nông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng dậy, lau đất khỏi kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy để tôi ở chỗ chúng muốn tránh."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước giờ xe tới, một người buôn vải đòi qua đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đi cùng con trai, hai vai đòn gánh nặng đến mức chiếc áo sau lưng ướt đẫm. Người gác tạm bảo chờ dưới mái trạm, nhưng ông không chịu, nói đã có hẹn giao hàng trước trưa. Chuyến đi vòng hôm qua khiến chân ông phồng rộp; thêm một ngày nữa thì tiền công không đủ trả chỗ nghỉ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita ra gặp. Ông không nói có phục kích."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đoạn đường đang kiểm tra an toàn. Chúng tôi đưa ông theo lối trong bằng xe trạm, không lấy tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người buôn nhìn chiếc xe đỗ xa, rồi nhìn mấy người áo nâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các ông định giữ hàng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hàng đi cùng ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn nếu không đến kịp?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita cầm thẻ trạm ra, viết một giấy xác nhận chậm đường. Ông nói rõ tên người nhận có thể tới đối chiếu, rồi nhờ một đội viên đưa hai cha con đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng dưới mái, nhìn tới khi đòn gánh đặt lên xe. Người con trai kéo vạt áo cha, chỉ vết phồng ở gót. Ông bố mắng một câu cho có, sau đó mới chịu ngồi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae bước qua cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu chúng thấy xe đổi lối thì sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita xé mảnh giấy nháp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thì hôm nay chúng không ra. Ta còn ngày mai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô nhìn đồng hồ, nhận câu trả lời rồi quay lên dốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đợi cô đi khuất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỗ này gần bến. Chúng dễ thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể cho họ ở lại trong trạm tới trưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita cất bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu vừa nghe họ có hẹn. Hàng vải ngấm sương thêm một đêm là thêm việc cho họ. Tôi đã có một xe trống và đường đi đủ xa. Dùng được thì dùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không đáp. Anh nhìn bản đồ, rồi dời dấu xe dân sang tuyến trong. Một đoạn vòng không dài lắm. Nhưng trên bàn hôm trước, anh đã chấp nhận bắt ba xóm đi vòng hai ngày mà không nghĩ cần thêm một chiếc xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh gấp bản đồ nhỏ, cài vào áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía ngoài trạm, một tiếng chim ngắn vang lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Xe mồi đã tới."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae nằm dưới gốc cây nghiêng trên dốc, mắt nhìn khe giữa hai tảng đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên dưới, xe hàng lăn chậm. Người cầm cương ngồi lệch, vẻ mặt bực vì con la cứ nhấp nhổm tránh vũng bùn. Hai người hộ tống cải trang đi sau, một người vừa đi vừa gặm miếng bánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai nhìn lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đã ở đây từ khi trời còn tối, bàn tay trái tê vì tì lâu trên gốc rễ. Cách mình ba thân cây, đồng đội giữ góc phía bắc. Họ không thấy nhau trực tiếp nhưng có thể thấy cành lá thấp làm dấu. Chưa ai chạm vào dải dây báo động căng phía sau tổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở khúc rẽ, con la dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải vì người lái kéo cương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cây gỗ nhỏ vừa lăn xuống ngang đường, còn mang những nhánh tươi bị chặt vội. Người hộ tống cầm bánh chửi to. Đó là phản ứng đã tập, nhưng Kae vẫn thấy quai hàm anh căng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía bên kia khe đá, bụi lá rung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người mang khăn che nửa mặt bước ra, một người cầm nỏ ngắn, người kia cầm rìu. Không có băng bảo hộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để xe lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người lái giơ hai tay. Người cầm bánh làm rơi nốt phần ăn xuống bùn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae không ra hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người quá ít. Hai lần trước có ít nhất năm kẻ theo lời người bị cướp. Nếu bắt hai tên này quá sớm, những người còn lại sẽ rút qua bến và chuyến sau có thể là thương nhân thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bóng thứ ba xuất hiện sau xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi người thứ tư, quấn vải đen quanh cổ tay, chạy thấp dọc chân dốc. Hắn không nhìn hàng. Hắn nhìn những tán cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae ép má sát cánh tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thứ tư ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khoảnh khắc rất ngắn, mắt hắn dừng đúng chỗ cô nằm. Cô không biết hắn thấy mặt, thấy dấu giày hay chỉ nghe mùi người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đưa tay lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae kéo dây tín hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng huýt sắc bật xuống đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người hộ tống trước xe lao tới, tấm áo nâu bung ra để lộ giáp. Người cầm nỏ bắn ngay, mũi tên cắm vào tấm gỗ người lái đã kéo lên che. Hai người trên dốc rút kunai, cắt ngang đường lùi của tên thứ tư."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhảy xuống khỏi đá trước khi họ tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi kunai lướt qua tay áo, kéo một dải vải đen rơi xuống. Hắn kết ấn giữa không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước từ rãnh ven đường vọt lên thành một quầng đục, quất về phía xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae nhìn thấy bùn bắn qua bánh, nghe con la hí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có ninja."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô gửi tín hiệu thứ hai rồi trượt xuống dốc."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nghe tiếng cảnh báo qua hai lớp lau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng: mục tiêu xuất hiện. Tiếng tiếp theo: đối tượng biết dùng nhẫn thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không chạy về xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỗ của anh là lối xuống bến. Morita đang ở đường, có đủ người để giữ mũi đầu. Nếu cả hai cùng lao về tiếng nước, đường sông sẽ mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma cúi thấp dưới tán liễu, nhìn ra mặt nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thuyền gỗ rời khỏi bóng lau đối diện bãi cát. Trên thuyền có người đàn ông mặc áo xám, một người trẻ cầm sào và hai thùng thấp bọc vải dầu. Mũi thuyền không hướng về xe hàng. Nó hướng về lối hẹp phía bắc, nơi dốc đổ xuống bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đón người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma chạm vào lá bùa buộc ở rễ liễu. Anh đã đặt hai mốc nhỏ dọc lối đất, nối một sợi cảm ứng qua khoảng trống ngang đầu gối. Không phải tường chắn. Nếu có người mang chakra chạy qua, dải giấy trong tay anh sẽ rung, giúp anh biết lúc tầm mắt bị lau che."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đã kích hoạt sau khi tổ bắt giữ rời về gốc cây phía sau. Người mình không cần đi qua đó nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người áo xám nhìn về đường, gõ hai cái lên mạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bóng người từ dốc lao xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mảnh giấy trong tay Souma giật nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đất dưới lối xuống trồi lên thành bậc chặn ngang ống chân. Người chạy đầu tiên vấp, lăn nghiêng về phía lau. Tổ bắt giữ nhảy ra ngay, dây quăng vào hai tay trước khi hắn đứng được. Một mũi dao lao tới từ bên trái; Souma nghiêng vai tránh, chặn cổ tay kẻ thứ hai bằng kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không phải ninja. Nhát đâm nhanh nhưng dồn hết trọng lượng về trước, đủ để anh kéo hắn trượt qua vai rồi ép xuống cát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía sau, Kae đáp xuống đầu lối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn một tên dùng Thủy Độn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đá con dao ra xa, để người của tổ bắt giữ trói tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên dốc, một luồng nước bùn quật ngang bụi cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ quấn cổ tay đen xuất hiện, cánh tay rách, máu loang bên vạt. Hắn nhìn hai người bị giữ, nhìn Souma, rồi đổi hướng không chút ngập ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chạy thẳng ra mép đất bị khoét chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đã cảnh báo tổ mình tránh chỗ ấy. Đối phương thì chưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bờ sét lở dưới cú đạp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mảng đất rộng sụp xuống, kéo theo cả bụi lau. Tên ninja nhảy được lên không, nhưng đà rơi đưa hắn xa bãi cát và gần mạn thuyền hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người áo xám giơ tay đón."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đạp chân xuống nền chắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thổ Độn nâng một ụ đất từ phần bờ còn liền, ép lệch vào dòng nước trước mũi thuyền. Người chống sào gào lên, đẩy mạnh để tránh. Thuyền ngoặt, tên ninja không đáp xuống giữa mà va vào đuôi, làm cả mạn nghiêng đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thùng bọc vải dầu trượt xuống sông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người trẻ cầm sào buông tay chộp nó theo phản xạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chính động tác ấy khiến cậu rơi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước khép lại trên đầu cậu rất nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tiếng kêu thứ hai. Cánh tay đập lên mặt nước một lần, hụt khỏi mạn. Người áo xám không cúi kéo. Hắn đạp sào khỏi chân, nắm lấy mái chèo còn lại rồi đẩy thuyền ra giữa dòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ninja vừa lên được thuyền ngoái lại, kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma thấy nước bắt đầu cuộn thành một đường cong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh có thể đánh trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vách đất dựng dọc bờ sẽ hất thuyền trở lại. Một nhát Phong Độn chặt qua người cầm chèo sẽ giữ đối phương ở trong tầm đủ lâu để tổ dưới sông tới. Nhưng người vừa rơi đang ở giữa thuyền và mép đất, bị hút vào dòng nước cuộn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae tới cạnh anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đội viên quăng cuộn dây cho cô. Cô buộc vào kunai, ném về cánh tay vừa hiện lên. Mũi dao cắm vào mảng ván rơi nổi gần đó, dây lệch khỏi người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đổi ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nền sông sát bờ dâng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước đục sủi thành một dải, ép vòng xoáy tản sang hai bên. Một mảng sét rộng trồi sát mặt, không đủ để đứng khô nhưng đủ làm dòng nước chậm lại quanh người đang chìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae nhảy xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô chạm một chân lên mảng đất, tay bấu sợi dây để giữ phương hướng, rồi với xuống sau mảnh ván. Lần đầu hụt. Lần thứ hai, ngón tay cô tóm được cổ áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở ngoài, một lưỡi nước quất về phía bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma kéo đất lên thành vách nghiêng ngay trước cô. Nước đập vào đất, vỡ tung qua đầu, phun đầy bùn vào cổ áo anh. Dải cảm ứng ở gốc liễu đứt một đầu, bùa cuộn cháy ở mép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ninja không chờ kết quả. Hắn đã quay về phía mũi thuyền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thuyền chạy chếch xuống dòng, hướng tới khoảng nước sâu. Hai thuyền trạm hiện ra phía dưới khúc quanh, người trên mũi giơ tay gọi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma giữ nền sông thêm ba nhịp cho Kae kéo người lên dây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới khi cô và đội viên trên bờ nhấc được cậu trẻ khỏi nước, thuyền đối phương đã vượt xa bãi cát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh buông thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mảng sét chìm xuống, nước ào qua bờ mới. Đầu gối phải nhói một lần vì giữ tư thế quá lâu, rồi hết khi anh dời chân. Tay không tê trở lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae quỳ trên cát, lật người vừa cứu nằm nghiêng. Cậu ho dữ dội, nước trào khỏi miệng, hai bàn tay quờ tìm chỗ bám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn con thuyền ngoài dòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người áo xám quay đầu nhìn về phía họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng cách không đủ để thấy nụ cười, nếu có."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita tới bờ khi Souma đang nghe tín hiệu từ thuyền chặn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả ba kẻ không dùng nhẫn thuật trên đường đều đã bị bắt, tính cả hai người tổ giữ bờ vừa trói; người còn lại trúng tên nỏ của chính đồng bọn khi lao qua xe, được băng ép. Không ai trong đoàn mồi chết. Người lái bị mảnh gỗ cắt má, con la xây xát chân trước. Tên dùng Thủy Độn cùng người áo xám là hai kẻ còn chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma báo vị trí họ đang hướng đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita đứng nhìn mặt nước, gương mặt không đổi nhưng hai ngón tay siết vào quai túi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bến bên kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa tới, — Souma nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai thuyền tuần tra đang dồn từ hạ lưu lên, nhưng phải tránh dải đá giữa lòng sông. Đối phương chọn luồng sát bờ Hỏa Quốc, định xuôi qua mỏm đá phía nam rồi mới bẻ sang phía đối diện. Nếu chặn được trước chỗ bẻ, họ vẫn có cơ hội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu làm được gì từ đây?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn khoảng bờ cong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đổi chỗ đứng. Tôi cần lên mỏm phía nam. Không chặn toàn sông, chỉ dựng một dải ngầm sát bờ ta để ép thuyền ra luồng đội ông giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dân?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cần thuyền của ta tránh đúng chỗ tôi làm. Đường nước bên kia vẫn mở. Tôi không đẩy sóng sang bến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita gật, lập tức giao người truyền hiệu cho hai thuyền và điều tổ còn rảnh giữ mỏm nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma chạy dọc sườn. Morita xuống bãi cát, gọi thuyền tuần tra gần nhất ép vào đón mình rồi chỉ hướng luồng giữa cho người cầm lái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae để người được cứu cho đồng đội chăm, bám theo anh với tóc áo còn chảy nước. Cô vừa chạy vừa kiểm lại dây trên túi, thỉnh thoảng nhìn qua hàng lau để giữ hướng chiếc thuyền đang xuôi dòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ mỏm nam, mặt sông mở ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma thấy rõ thuyền đối phương. Người áo xám chèo, tên ninja ngồi thấp giữa mạn, cánh tay chảy máu ôm ngang bụng. Hắn đã dùng mấy lượt Thủy Độn liên tiếp, nhưng Souma không cho rằng thế là đủ để làm hắn kiệt sức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh quỳ một gối, chạm lòng bàn tay xuống đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đất dưới đá liền một lớp sét chạy ra bãi bồi. Dòng nước chảy xiết hơn phần gần bến, nhưng đáy chưa quá sâu. Nếu dựng cả vách, áp lực sẽ bẻ nó và đẩy sóng ngược tới chỗ người đang cứu thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma hít một hơi, thu tay về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ấn thứ nhất khóa mục tiêu trong đầu. Ấn tiếp theo dẫn chakra xuống theo hai chân, bàn tay đặt trở lại nền đá trước khi chuỗi cuối khép."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổ Độn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng trầm chạy dưới lòng sông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ban đầu, chỉ có màu nước thay đổi. Dải nâu nhạt kéo dài từ bãi bồi, lấn ra như một cái bóng dưới mặt. Rồi những đỉnh đá thấp trồi lên, lần lượt chặn luồng sát bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiếc thuyền ngoặt gấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người áo xám chửi, cắm mái chèo giữ mạn. Thuyền đầu của Morita tiến vào luồng giữa, đúng phía vừa được chừa trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không nâng thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ép dải đất dài gần bảy mươi bước liền thành sống thấp, để nước tràn qua thay vì dồn thành bức tường. Một phần đất ở đầu cuối nứt dưới dòng xoáy. Anh thả phần ấy, giữ đoạn cần thiết ngay trước hướng mũi thuyền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chakra rút xuống hai chân, nặng và đều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae đứng cạnh, nhìn nền đá dưới bàn tay anh sẫm nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài dòng, tên ninja bật dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai bàn tay hắn đổi ấn, rồi một cột nước hẹp đánh thẳng vào mũi sống đất. Bùn và đá tung lên. Đối phương không cố phá toàn dải; hắn khoét đúng một cửa đủ cho chiếc thuyền chui."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma thấy, nhưng để cửa ấy mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng qua được!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đợi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thuyền đối phương lao vào khoảng trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía bên kia cửa, dòng nước đang bị sống đất hướng ngược vào bãi nông. Mũi thuyền lướt qua được, đuôi trượt ngang, mắc vào mảng sét ngầm chỉ cao tới dưới mặt nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng gỗ vỡ vang lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người áo xám ngã khỏi chỗ chèo. Thuyền của trạm ép tới bên trái, dây móc bắn qua mạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma thả tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đứng chậm, cảm thấy cát dính trong miệng dù chưa hề cắn đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ninja nhảy lên khỏi chiếc thuyền mắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chạy trên mặt nước, thẳng về bờ đối diện."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng cách từ hắn tới bờ không xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Với người chèo thuyền, đó là một quãng nước. Với ninja giữ chakra tốt ở chân, chỉ là vài chục bước. Người trạm trên thuyền định ném dây đuổi nhưng Morita đã đứng bên mũi, giơ tay ngăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên áo xám không theo được. Hắn bị kéo khỏi mạn, hai tay khóa sau lưng trước khi ngoi lên lần thứ hai. Thuyền trạm giữ hắn, còn người thứ hai tiếp tục lao qua dòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn đường chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh có thể đuổi tới mép bến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ chỗ mình, chỉ cần đi qua dải đá ngầm vừa tạo, đổi hai lần bước là tới giữa dòng. Đối phương đã bị thương. Một nhát thuật đánh vào chân có thể làm hắn rơi xuống nước trước khi chạm bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng phía sau hắn có người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người đàn bà đang kéo đứa trẻ ra khỏi cầu gỗ. Một người khác bỏ sọt cá, chạy lên dốc. Họ đã nghe tiếng gỗ vỡ, đã nhìn thấy đất mọc từ dưới nước. Nếu Souma đánh qua đó, không ai đứng yên cho anh đo hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh bắt đầu kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi nhìn thấy Morita trên thuyền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không lắc đầu, không hét. Chỉ đứng đúng ở nơi đường chạy sắp vượt khỏi phạm vi nhiệm vụ, mắt ngước lên mỏm đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma dừng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ninja chạm bờ đối diện, lăn qua đống lưới rồi biến sau giàn phơi cá. Người dân tản ra theo hai phía. Không ai trên bến bước xuống nước cản hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae hạ kunai đang cầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn thoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn khoảng trống vừa nuốt người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có câu tiếp theo khiến chuyện ấy nghe dễ chịu hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở dưới, Morita ra hiệu rút thuyền về phía mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đi xuống mỏm. Anh dặn người giữ bờ đánh dấu dải đá vừa nâng, cấm thuyền dân đi sát luồng ấy tới khi công binh xem được. Phần đất mới sẽ phải hạ bớt; để nguyên nó có thể xoáy vào chân bờ sau một đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae theo sau, áo đã bớt nhỏ nước nhưng bùn vẫn bám đến thắt lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu có lệnh truy kích thì sao? — cô hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma dừng một bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thì chúng ta còn phải biết người đợi bên kia là ai. Một kẻ chạy về đó không biến tất cả người ở bến thành đồng bọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nghe chính câu mình nói, nhận ra giọng vẫn cứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae không hỏi thêm."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người trẻ rơi khỏi thuyền tên Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu ngồi cuộn trong tấm chăn của trạm, người run không chỉ vì lạnh. Tuổi khoảng mười bảy, bàn tay chai ở chỗ cầm sào, cổ tay có vết dây thừng cọ lâu ngày. Cậu không mang nhẫn cụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita ngồi đối diện, để một khoảng trống đủ rộng giữa mình và cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu chèo cho họ bao lâu rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn xuống cốc nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai chuyến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm nay là chuyến thứ hai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết họ chờ người cướp hàng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có câu trả lời ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng ngoài cửa, nghe tiếng cốc chạm răng cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ bảo đón người. Tôi… tôi biết có chuyện không đàng hoàng. Nhưng tôi không lên đường với họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita nhìn đôi dép ướt đặt cạnh chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần trước chở những gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bao hàng. Hai người. Một người bị chảy máu ở tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có ai bị đẩy xuống sông không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngẩng phắt, mắt đỏ lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không. Tôi không biết họ sẽ bỏ tôi. Tôi không biết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita không bảo cậu vô tội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đặt một tờ giấy lên bàn, bắt đầu ghi lời khai theo đúng câu cậu nói. Nguồn gốc từ bến bên kia, nhận tiền chở người, biết hàng có vấn đề mà vẫn đi. Những việc đó không biến mất vì cậu suýt chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma lùi khỏi cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở sân trạm, bốn tù nhân còn lại bị giữ tách nhau. Tổng cộng bắt sống năm người tính cả Ren; tên ninja là kẻ thứ sáu đã chạy thoát. Một tù nhân bị thương đang được chữa, người áo xám cúi gằm, nước nhỏ từ tóc xuống đất. Hắn đã bỏ người chống sào nhưng vừa bị chính người của trạm kéo khỏi nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không tới gần hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đội viên mang bát canh nóng đi ngang. Anh nhờ cậu ta đưa thêm một bát cho Kae."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô ấy đang lấy lời khai hai người bị giữ ở bãi cát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy bảo ăn trước khi nguội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đội viên nhìn anh, rồi nhìn khoảng sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh cũng chưa ăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhận chiếc bát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là phần dễ nhất của buổi hôm ấy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng nước sát bờ vẫn đục tới lúc nắng đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma quay lại cùng Morita và một người thạo luồng sông của trạm. Không còn giao đấu. Trên bến mình, mấy người gánh hàng đứng đợi được phép xuống nước, nhìn dải đá mới bằng vẻ mặt của người phải tính lại cả ngày công."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thạo luồng chống sào ở các điểm, đánh dấu chỗ cần hạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không làm một lần cho xong. Anh chia dải đất thành từng đoạn, thả lớp trên xuống chậm để dòng nước không kéo sập bờ còn yếu. Người chống sào đứng cách xa khu vực tác động, báo tay mỗi khi luồng chảy đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lượt thứ ba, một mảng đất sụt ngoài dự tính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước hút thành hõm. Souma dừng ngay, giữ phần bên cạnh bằng một gờ đá rồi đợi luồng ổn. Chakra dùng thêm không lớn bằng lúc chặn thuyền, nhưng cảm giác mỏi chạy từ hông xuống chân bắt đầu rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita cho người đưa một chiếc ghế thấp tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngồi đi. Hôm nay ta không thiếu ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ngồi lên tảng đá thay vì chiếc ghế. Morita đặt ghế xuống cạnh, không nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thạo luồng trở lại, bảo đường nước cũ đã mở phần chính; còn hai chỗ nông cần cắm cọc báo tới sáng mai. Một đội công binh sẽ tới kiểm chân bờ. Thuyền dân có thể đi luồng giữa dưới hướng dẫn của trạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ký vào phần việc của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita nhìn chữ viết cuối có nét hơi lệch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không đuổi là đúng, — ông nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đậy bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông không cần an ủi tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang nói về quyết định tác chiến. Hắn tới bến trước người ta. Một mũi tấn công đánh vào đó có thể trúng dân, cũng có thể cho kẻ đang chờ bên kia lý do kéo thêm người xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn bến xa. Những sọt cá đã được dựng lại, nhưng giàn lưới gần chỗ tên ninja chạy còn đổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn nếu hắn quay lại cướp?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta giữ những người đã bắt, lấy lời khai, thay cách hộ tống. Hắn không còn nguyên toán và cũng biết tuyến này đã bị theo dõi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có gì bảo đảm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita kéo chiếc ghế tới, tự ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có. Tôi cũng không muốn nói với thân nhân người bị chém rằng ta đã bắt hết, trong khi một kẻ còn ở ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chống khuỷu lên đầu gối, nhìn dòng nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người ở trạm này sẽ phải nói chuyện đó. Cậu có thể ghi đúng vào báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không đáp ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ phía đường trong, chiếc xe chở người buôn vải buổi sáng quay về trống. Người lái xuống trạm, báo hàng đã giao kịp. Morita giơ tay cảm ơn, hỏi con la có bị tụt móng không trước khi quay lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn chiếc xe thêm một lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần tới đổi hộ tống, đừng dùng cùng người lái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã có người thay."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bị giữ lại cùng lời khai, chờ xác minh người ở bến bên kia và vai trò từng chuyến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước lúc đội áp giải đưa cậu vào trong, cậu xin được gửi lời cho mẹ. Morita cho viết, nhắc rõ thư sẽ được kiểm để tránh chuyển tin cho đồng bọn. Cậu cầm bút rất vụng, viết tên mình trước rồi dừng lâu ở dòng tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đi ngang qua cửa, không đọc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae đứng ngoài hiên phơi áo khoác. Cô đã thay đồ của trạm, tóc buộc bằng một sợi dây không cùng màu với dây cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi ném dây hụt, — cô nói khi thấy anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần sau cột vào phao. Một mũi kunai cắm ván không kéo được người đang chìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong túi tôi không có phao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn giàn dây phơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong trạm có mấy cái gáo gỗ kín. Buộc hai cái vào nhau cũng hơn một lưỡi dao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô quay đầu nhìn vào bếp. Rồi bật ra một tiếng cười ngắn, không hẳn vui."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta chuẩn bị nỏ, dây bắt, bùa cảnh báo. Không chuẩn bị thứ để kéo một người khỏi sông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì sáng nay chúng ta nghĩ ai xuống sông cũng sẽ đứng trên thuyền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae nhấc áo lên, vắt nốt nước ở vạt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ thêm vào danh sách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma định đi, cô lại gọi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người đó có thể đã biết họ cướp hàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không biết lúc nhảy xuống. Chỉ thấy một người chìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn vết xước dọc mu bàn tay cô, chỗ bấu dây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô làm đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kae gật, lần này không cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh rời hiên. Cuộc nói chuyện ngắn hơn những gì anh đã nghĩ trên đường xuống mỏm. Không cần quyết định toàn bộ một con người trước khi kéo họ khỏi nước. Chỉ cần quyết định việc tiếp theo, rồi để những phần còn lại được làm sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không biết mình sẽ nhớ câu ấy được bao lâu khi đứng trước một bến khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh chỉ nhớ được hôm nay."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bản tin gửi về làng đi trước Souma."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ở lại trạm đêm đó để sáng kiểm luồng nước cùng công binh, không quay về bằng một chuyến chạy dài sau khi dùng thuật. Khi người liên lạc hỏi có muốn gửi thêm gì riêng cho Shikaku, anh đưa một sơ đồ sống đất và viết bên dưới: “Cần sửa phần dự toán phục kích, thêm chi phí khôi phục đường thủy.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người liên lạc đọc tên mục, ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có phải ngài ấy sẽ không thích khoản này?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài ấy sẽ thích ít hơn nếu tôi để thuyền dân mắc ở đây rồi gửi hóa đơn cứu thuyền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm ở trạm có mùi cá phơi, khói bếp và chăn cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma được xếp chiếc giường sát tường. Người nằm giường bên ngáy đều, tới lượt trở mình lại im được một quãng đủ để anh tưởng đã hết. Anh nằm ngửa, nhìn trần nhà, nghe tiếng gác đổi phiên ngoài sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có cuộn thư bị lấy mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có kho cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ có tiếng nước xa và một người đàn ông ở giường bên nhất quyết phải nhắc cho cả phòng biết mình vẫn thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma kéo chăn lên vai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ngủ trước lần đổi phiên thứ hai."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều hôm sau, Konoha đang bận với một thế hệ ninja mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma về tới cổng khi người gác ghi tên một nhóm học viên đã trở thành hạ nhẫn vào sổ ra vào nhiệm vụ. Người đứng trước cố tỏ ra thản nhiên; người đứng sau cứ chạm vào băng bảo hộ mới. Thầy dẫn đội nhìn cả ba với vẻ kiên nhẫn đã được sử dụng quá nửa từ trước bữa trưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh né qua họ, nộp giấy hồi làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ống thoát nước mới không còn lộ ra. Mặt đường phẳng, trên đó có vệt bánh xe mới vừa đi qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở gần Học viện, Kakashi đứng dưới bóng tường, quyển sách khép trong tay. Souma nhìn cậu ta không cầm sách đọc, biết chắc có việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhận đội rồi? — anh hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang cân nhắc có nên đổi nghề không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Muộn rồi. Giấy nhân sự sẽ tìm được cậu ở mọi nghề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhìn vẻ bụi đường của anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe nói ở biên giới có một đoạn sông vừa đổi dáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một đoạn nhỏ. Đã trả gần hết về chỗ cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— “Gần hết” nghe rất yên tâm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn ba đứa trẻ ở cuối phố, nơi một màu áo cam nổi bật bên hai màu trầm hơn. Naruto đang nói rất to với một cô bé tóc hồng; cậu bé còn lại đi cách một khoảng, mặt quay đi nhưng bước chân chưa bỏ xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không cần hỏi tên cả ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhìn theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh biết Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết nó gọi thêm trứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em ấy gọi tên anh trong lúc nói chuyện về thuật hôm ở rừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma quay lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu không cần dạy nó cái gì tôi làm ở rừng. Nó còn chưa biết khi nào nên đứng yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nhận ra rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng Kakashi nhẹ, nhưng mắt nhìn qua dải băng không hề lơ đãng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma thấy vai áo bụi và một vệt cỏ khô mắc gần khuỷu. Có lẽ ba đứa trẻ đã được cho một buổi học đủ để biết băng bảo hộ không biến mọi thứ thành dễ dàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không hỏi chi tiết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúc cậu may mắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi thở ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu có thể đổi câu đó thành một buổi nghỉ…"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi xin Hokage. Nhớ đọc kỹ hai chữ “cần thiết”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người chia tay dưới bóng tường. Souma không quay lại gọi Naruto. Ở cuối phố, Kakashi giơ tay; ba đứa trẻ dừng tranh nhau đủ lâu để nghe thầy nói."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku đã nhận báo cáo từ trạm và bổ sung kết quả thẩm vấn bước đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người áo xám thừa nhận chở hàng cướp sang bến khác, nhưng chưa khai nơi tiêu thụ. Ren khai đủ hai chuyến, chi tiết khớp với hàng được báo mất. Việc cậu biết tới đâu sẽ còn phải đối chiếu, không thể chỉ dựa vào lời xin gửi cho mẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đọc phần liên quan, sửa hai dòng trong bản của mình rồi đặt xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen không yêu cầu anh kể lại toàn bộ trận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chỉ hỏi vì sao đổi thuật lúc thuyền đầu rời bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đáp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người chìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người của toán cướp?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khi ấy chưa biết vai trò. Sau đó xác định là người chèo nhận tiền, biết hàng có vấn đề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen gật, đọc tiếp phần tên ninja thoát qua biên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đợi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đặt bút ở cuối bản, không khoanh vào chữ “thoát”."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trạm giữ được người và hàng, tuyến buôn có thể mở lại cùng hộ tống mới. Việc bên kia để hắn chạy qua sẽ được hỏi bằng đường ngoại giao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ có thể lại nói đang tìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn cái bến trên bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen không bảo anh phải hài lòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku nhận sơ đồ địa hình đã sửa, nhìn khoản khôi phục đường thủy, rồi nhìn anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu còn trả lại dòng sông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ một đoạn thì có ai trả tiền đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku khịt mũi. Ông đẩy cho anh giấy xác nhận chi phí, rồi chuyển sang bản kê hộ tống tuyến mới. Công việc không dừng ở lúc bắt được người, cũng không dừng ở chỗ một người chạy thoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ký."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này đầu bút không làm ngón tay đau."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên đường về, anh ghé cửa hàng đồ gia dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người bán tưởng anh cần thay ấm, dẫn tới cả một hàng bày sẵn. Souma lắc đầu, hỏi loại gáo gỗ kín, nhẹ, có thể buộc dây mà không tuột."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông bán hàng lấy ra một chiếc, gõ vào đáy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dùng múc nước thì bền. Cậu định đem đi đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma xoay chiếc gáo trong tay. Không quá lớn, cạnh bo tròn, gỗ đủ nhẹ để nổi. Anh mua hai chiếc làm mẫu, nhờ gói vào vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ra sông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế mua thùng tốt hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã đi một cái thùng có người chèo rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người bán không hiểu, nhưng vẫn gói cẩn thận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma mang chúng về căn hộ, đặt cạnh cuốn sổ thuật thức. Trên trang mới, anh vẽ một vòng nổi nhỏ kết bằng hai nửa gỗ, buộc dây dài để người trên bờ ném. Không có chữ phong ấn nào trong hình ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài cửa sổ, tiếng trẻ con gọi nhau vọng qua ngõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhìn bản vẽ một lúc rồi ghi địa chỉ trạm của Morita lên tờ giấy đặt hàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáng mai sẽ gửi."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 3."
+}

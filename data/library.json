@@ -779,11 +779,11 @@
       "title": "Hỏa Ảnh: Quốc Chi Trọng Khí",
       "subtitle": "Kisaragi Souma · Chiến lực chiến lược Konoha",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 2 chương",
+      "statusLabel": "Đang cập nhật · Đã có 3 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 2,
-      "nextChapter": 3,
-      "verifiedFullTextRange": "1–2",
+      "latestVerifiedChapter": 3,
+      "nextChapter": 4,
+      "verifiedFullTextRange": "1–3",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -800,7 +800,8 @@
           "note": "Nguyên văn đã đối chiếu bản lưu cục bộ.",
           "chapterIds": [
             "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-001",
-            "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002"
+            "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002",
+            "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-003"
           ]
         }
       ],
@@ -824,6 +825,16 @@
           "sectionCount": 1,
           "wordCount": 6553,
           "dataPath": "data/chapters/HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002.json"
+        },
+        {
+          "id": "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-003",
+          "number": 3,
+          "title": "Bờ bên này",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 6504,
+          "dataPath": "data/chapters/HOA_ANH_QUOC_CHI_TRONG_KHI-ch-003.json"
         }
       ]
     }
