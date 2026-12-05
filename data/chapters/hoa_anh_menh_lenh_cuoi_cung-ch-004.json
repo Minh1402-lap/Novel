@@ -1,0 +1,1440 @@
+{
+  "id": "hoa_anh_menh_lenh_cuoi_cung-ch-004",
+  "storyId": "hoa_anh_menh_lenh_cuoi_cung",
+  "number": 4,
+  "title": "Tên ở cuối danh sách",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 4942,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-05"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/mlcc-ch04-gorge.jpg",
+          "alt": "Lối đá hẹp giữa vách núi và rừng thông, có người đi bộ trong khe.",
+          "caption": "Lối hẹp và các tầng đá — ảnh tham khảo địa hình cho phần hồi tưởng tại Kiba.",
+          "source": "Gaya.psd, Grotto Canyon Banff, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Grotto_Canyon_Banff.jpg",
+          "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ . Bản thu nhỏ từ Wikimedia, giữ nguyên nội dung ảnh.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiếc giá không lọt qua cửa theo chiều ngang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người khiêng dừng lại. Một người đã định nghiêng đầu giá xuống thì chuyên viên phong ấn đi bên cạnh đưa tay chặn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Xoay cả người. Đừng để đầu chạm khung.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ lùi hai bước, đổi vị trí chân rồi đưa Jin vào căn nhà kho đã dọn trống. Ba lớp giấy quanh thân vẫn nằm đúng dấu từ lúc rời trạm gò đông. Không có lời nói nào vọng ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Muroi, người phụ trách điểm giữ, chờ họ đặt giá lên bệ mới bước lại gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không sờ vào dải giấy phủ mặt. Ông đi một vòng, nhìn các mối nối, đối chiếu dấu cuối với bản bàn giao do tổ bắt giữ mang tới. Khi người bảo vệ đưa chiếc mặt nạ sói bọc riêng, ông yêu cầu đặt nó sang bàn bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Kiếm?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Trong gói vải. Gãy trước khi phong ấn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Muroi nhìn phần thép ngắn, rồi nhìn giá đỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng xếp lại cạnh tay hắn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người bảo vệ thu gói vải sang đầu bàn khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài, một nhóm vừa kéo xong những bao đất chắn cửa sau. Điểm giữ này nằm sau tuyến Sư đoàn Ba, không phải sở chỉ huy Liên minh. Nó có người gác, dụng cụ thay lớp ngoài và một đường rút đã kiểm, nhưng vẫn nghe được tiếng nổ từ những khu rừng xa hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Muroi ký nhận nguyên trạng, cho tổ đã bắt Jin rời bệ kiểm tra, uống nước rồi chờ thay ca."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người liên lạc hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có gửi yêu cầu cho nói không?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Gửi xác nhận đã nhận trước.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sở chỉ huy biết ông ấy còn ý thức lúc bị bắt.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi cũng biết lúc ấy hắn cố cắm tay xuống đất.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Muroi chỉ xuống nền kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ở đây cũng có đất.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người liên lạc khép cuộn giấy, đổi câu mở đầu bản tin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bàn, phần quai hàm sứt của mặt nạ hướng lên. Qua một bên hốc mắt trống, có thể thấy dòng tên trên tờ nhận: Kurogane Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm xưa, cái tên ấy từng được viết ở cuối một danh sách khác."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Đại chiến Nhẫn giả lần thứ ba — trước chiến dịch Đoạn Hậu.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin lấy cái bát ra khỏi bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước súp đã thấm qua một góc giấy, biến đoạn đường phía bắc thành một vệt nâu. Hắn nhấc mép lên, nhìn chiếc vòng ướt rồi quay sang người đang ngồi trên hòm."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Thạch Sùng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó chỉ huy phân bộ ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi không để ở đó.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta chưa hỏi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Anh nhìn cái bát như thế thì câu hỏi sắp tới không khó đoán.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đẩy nó về phía ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng nhìn xuống, thở ra rồi cầm lấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Được. Tôi có để ở đó. Nhưng đường này sai từ trước khi có súp.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chạm đầu đũa vào vệt mực gần cửa khe."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tổ trinh sát báo bậc đá sập. Đường cáng không đi qua được. Đi bộ thì còn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn dấu đường đã được gạch lại bằng chì."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sao chưa sửa trên bản chính?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vì anh lấy bản chính trải dưới bát của tôi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin kéo ghế ngồi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Báo nốt đi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng đặt bát xuống đất, xa khỏi mọi loại giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài lán, thương binh đang được chuyển qua theo từng nhóm. Những người còn tự đi được giữ một tay trên vai người phía trước, lặng lẽ dạt sang bên khi cáng tới. Mưa đã ngừng, nhưng nước từ mái vẫn nhỏ vào một cái thùng thủng đáy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đường phía bắc không chở được. Đường phía nam đi vòng quá xa. Cửa đông còn, nhưng có quân địch đang ép từ sườn. Đơn vị chủ lực cần rời khu này trước khi hai cánh của chúng khép.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Mũi sau lưng?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa tới khe Kiba. Trinh sát thấy nhiều tốp nối nhau, không phải chỉ đội truy đuổi ban đầu.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đưa bản chì lại gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hẻm Kiba nằm giữa hai dải cao, đủ hẹp để một lực lượng nhỏ bắt đối phương trả giá nếu đi thẳng qua. Nó cũng có những lối sườn không in hết trên bản đồ quân dụng, các đoạn đá bị xói rỗng và một lòng khe có thể biến thành đường dẫn nước sau mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một chỗ để giữ người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cũng là một chỗ dễ bị giữ lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hokage-sama đang chờ,” Thạch Sùng nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cuộn bản đồ chì, để bản dính súp nằm lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Mang luôn cái bát. Nếu gặp ai hỏi đường bắc thì cho họ xem hiện trạng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi mang đũa. Chỉ huy có thể dùng để chỉ bản đồ mà không thọc ngón tay vào bữa trưa của tôi.”"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen không có điếu thuốc trong miệng khi Jin bước vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đứng cạnh bàn, một tay giữ tờ báo cáo bị gió từ cửa thổi lật. Người phụ trách đội hình phía đông vừa nói xong. Hai người chạy tin chờ dưới mái, giày dính bùn đến mắt cá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chào rồi trải bản đồ đã sửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen chỉ xuống cửa khe."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta cần một lực lượng giữ mũi truy kích ở Kiba. Chủ lực rút qua cửa đông. Lực lượng tại đó sẽ mở hành lang và chống cánh đánh vòng. Ta tới cùng họ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có mũi tên nào trên tờ giấy đi về phía làng ngay lập tức. Đoàn người rời khu tập kết vẫn phải qua một vùng đang có giao tranh. Nếu cửa đông bị khép, giữ được Kiba cũng chỉ đổi chỗ chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn phần đường cáng đã mất ở phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Bao lâu?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ba giờ, tính từ lúc mũi chặn hậu tiếp địch. Nếu hành lang thông và người cuối qua sớm, tín hiệu xác nhận sẽ tới. Được rút khi đã có xác nhận.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nếu không có?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Giữ đủ thời gian rồi đánh giá đường ra. Không đuổi theo đối phương. Không giữ đất chỉ vì còn dựng cờ trên đó.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đưa một tờ riêng qua bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một trăm ANBU, kể cả Jin. Lực lượng tập hợp cho nhiệm vụ từ những người có mặt và còn đủ khả năng tác chiến; không phải một khối biên chế nguyên vẹn vừa được lấy khỏi doanh trại. Có những tiểu đội đã thiếu người. Phần phân chia tại khe do Jin quyết định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở góc dưới là dự báo tổn thất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đọc hết dòng ấy, không gấp nó đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hai phần trăm,” hắn nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người tham mưu bên cạnh đáp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ước lượng theo lực lượng truy kích và các đường vòng đã biết. Có thể sai.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sai về phía nào?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người ấy không trả lời ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đặt ngón tay lên phần nguồn tin."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa có người đếm hết các tốp phía sau. Bản dự tính dùng mức gần hai nghìn. Không phải tất cả sẽ vào khe cùng lúc.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn lại khoảng đất hắn định dùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai nghìn người không cần đứng trên một hàng để giết một trăm. Chỉ cần luôn có người thay cho những người vừa mệt. Chỉ cần tìm ra một lối sườn mà bên giữ không còn đủ chân để lấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi cần người xác nhận cửa đông,” hắn nói. “Không phải một tin nhắn ghi rằng có lẽ đoàn đã qua.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sẽ có đầu nhận riêng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Và tuyến trở về cho liên lạc viên. Nếu họ phải đi xuyên đội hình đang rút, bản tin có thể chết trong túi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen gọi người phụ trách hành lang lại, yêu cầu đánh dấu điểm nhận ở ngoài luồng cáng. Người ấy đưa ra một vị trí. Jin nhìn bản đồ chì, đẩy nó thấp hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chỗ cũ nhìn được từ sườn này. Địch chiếm mỏm đá thì người chạy tin phải bò dưới chân chúng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chỗ thấp sẽ xa hơn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nhưng tới được.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen chốt điểm thấp, cho người chuyển thay đổi ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng đứng bên Jin, không chen vào phần giao mục tiêu. Tới khi bản tin được mang đi, ông mới đặt ngón tay lên hai lối sườn của Kiba."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cánh giữ đường đông sẽ có người báo nếu quân địch vòng sang chúng tôi chứ?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có,” Hiruzen đáp. “Hai bên cùng báo. Đừng đợi cánh bên kia hỏi mới nói mình mất chốt.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng nổ xa làm tờ bản đồ rung trên bàn. Bụi rơi từ mép xà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người chạy tin dưới mái bước hẳn vào, báo một đoạn đội hình phía đông vừa bị ép lùi. Hiruzen hỏi đúng ba điều: vị trí còn giữ, đường thương binh, lực lượng đang tới thay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chuyển một phần dự bị sang mỏm cao bảo vệ hành lang, không rút người khỏi số một trăm trên tờ giấy trước mặt Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi người chạy đi, Hiruzen quay lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ngươi có ý kiến khác cho Kiba không?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chỉ vào mặt trong khe."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi sẽ giữ theo tầng, không đóng một bức thành ở cửa. Mất chốt ngoài thì lùi vào, bắt chúng phải triển khai lại. Nếu chúng ngừng đuổi để đi vòng, tôi cần được đánh ra ép chúng quay về, nhưng không truy kích xa khỏi khe.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Trong phạm vi mục tiêu,” Hiruzen nói. “Ngươi chỉ huy tại đó.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người tham mưu thu lại bản dự báo. Hắn đặt tay lên mép giấy, giữ một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Để bản này cho tôi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ngươi định đưa xuống?” Hiruzen hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi sẽ nói họ biết tình hình. Nếu tới khe mới biết đường trở về trông như thế nào, họ có quyền đập bản đồ vào mặt tôi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng nhìn góc giấy đã khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "“May là mang bản sạch.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen không cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hai phần trăm là dự báo. Không phải mệnh lệnh chỉ đưa hai người về.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi hiểu.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta muốn ngươi hiểu cả việc ai về được thì rút. Chức vụ không giữ chân người ta sau khi nhiệm vụ xong.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin ngước lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen chờ hắn trả lời lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vâng, Hokage-sama.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lúc rời bàn, Jin thấy ông đang kéo tờ phân công cửa đông về phía mình. Giáp được người bên cạnh mang tới. Cuộc nói chuyện của họ đã dùng hết khoảng thời gian Hiruzen còn có thể đứng dưới mái này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài cửa, Thạch Sùng bắt kịp hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Anh lấy bản dự báo để làm gì thật?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Để nhớ mình không được dùng phương án cần một trăm người còn khỏe ở phút cuối.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó chỉ huy không hỏi thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông rẽ đi tìm các đội trưởng."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cú Mèo đang sửa dây quai mặt nạ bằng kim cong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bước qua, cô nâng một ngón tay ra hiệu chờ. Hắn đứng lại. Một đoạn chỉ được kéo qua lỗ sứt, nút thắt siết gọn vào mặt trong. Xong xuôi, cô mới cất kim."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Dây kho phát?” hắn hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không. Dây tôi khâu.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta còn chưa chê.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi đang giúp anh khỏi chê nhầm người.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đeo mặt nạ, xách túi lên. Đôi mắt tròn trên lớp sứ khiến khuôn mặt luôn có vẻ tỉnh táo hơn chủ nhân sau ba đêm ngủ vụn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đưa cho cô bản điểm nhận tin."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Xem đường thấp này. Chọn thêm một lối nếu nó mất. Cô phụ trách liên lạc cho mũi giữ, tới khe báo lại. Chưa đi trước.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cú Mèo cúi nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ai thay tôi nếu tôi phải mang tin về?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi đang phân. Hai đầu cùng biết lộ trình, không cùng rời chỗ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tốt. Lần trước một người đi rồi cả đội nhìn túi người ấy như nhìn mồ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cú Mèo gập bản đồ nhỏ, cho vào lớp bọc."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi nói chuyện liên lạc,” cô bảo."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta cũng đang nghe chuyện liên lạc.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đi, không đợi được khích lệ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cuối dãy lán, một người to vai đang vật lộn với cuộn dây lớn hơn hẳn chiếc túi đựng nó. Hắn ép đầu gối lên túi, kéo nắp. Nắp bật ra ngay khi đầu gối nhấc lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Mỏ Neo,” Jin gọi. “Dây cản mang hết số ấy làm gì?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Để cản.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta đoán được công dụng. Bao nhiêu trong đó là dây phơi của quân y?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia ngừng kéo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một quân y đứng dưới mái phía sau họ khoanh tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mỏ Neo tháo phần dây màu sáng nhất ra, trả qua vai mà không nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đợi cô đi rồi mới cúi xem cuộn còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chia ra. Mỗi người mang một phần. Người cầm hết dây mà ngã thì chúng ta cản địch bằng thắt lưng à?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có người sẽ đề nghị cởi quần anh trước.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Người ấy nên tập chạy nhanh hơn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mỏ Neo buộc cuộn đầu tiên, đưa cho đồng đội. Lúc Jin đã đi qua, hắn gọi lại:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi muốn biết một điều.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đây là giữ cho đoàn rút xong, hay giữ tới lúc không ai đứng được nữa?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có ai quanh họ quay đi giả vờ không nghe."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cho đoàn rút,” Jin đáp. “Đủ xác nhận thì rời. Nếu mất liên lạc, các mốc giờ và đường lui sẽ được nói trước khi vào chốt.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy tôi cần một lối người gãy chân cũng dùng được.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa chắc có.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mỏ Neo nhìn hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn lại, không chữa câu vừa nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuối cùng người kia cúi xuống, rút bớt hai vòng dây khỏi túi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy tôi mang thêm đai kéo. Anh cứ tính đường.”"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ tập hợp trong khoảng đất sau lán, trước khi chuyển tới Kiba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai tháo mặt nạ chỉ để nghe một bài nói chuyện. Có người đang đứng mà ăn nốt. Có người ngồi trên gốc cây, đầu dựa vào thân. Những tiểu đội đã đủ người tự gom lại; các nhóm thiếu được Thạch Sùng gọi gần nhau để phân phần việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chờ tiếng gọi cuối cùng dứt mới bước lên mép bậc đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chúng ta giữ mũi truy kích tại Kiba. Ba giờ từ tiếp địch. Chủ lực rút qua cửa đông, sẽ có đầu nhận riêng xác nhận người cuối đã qua.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chỉ hướng thực ngoài rừng trước, rồi mới mở bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Địch có thể tới gần hai nghìn. Chưa xác nhận hết. Có đường sườn. Chúng ta không giữ bằng một tuyến đứng yên.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người ở hàng trước hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Dự kiến còn bao nhiêu người khi rút?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Bản tham mưu tính khoảng hai phần trăm sống sót.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khoảng đất, tiếng nhai ngừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không nâng giọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi không có con số tốt hơn đã được chứng minh. Tôi sẽ chia chốt và đường rút theo lực lượng có thể còn lại, không theo số đang đứng ở đây.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người vừa hỏi nhìn xuống hai bàn tay mình. Một người bên cạnh chỉnh lại quai túi, kéo đến mức vải kêu rít."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng lên tiếng từ mép đội hình:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Mất người ở đâu báo ở đó. Đừng im để đủ số trên giấy. Phân công thay người sẽ tới từng chốt.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đội trưởng hỏi về giữ sườn. Người khác hỏi có phải đưa thương binh về cùng đoàn đầu hay để ở trạm gần khe. Jin trả lời phần mục tiêu, giao Thạch Sùng chia khu và đầu nhận cho các nhóm. Những chi tiết chưa biết hắn cho người tới kiểm, không dùng một câu khích lệ để lấp vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cú Mèo trở lại khi buổi phân công gần xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô chạm lên bản đồ, chỉ một khe nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Lối dự phòng cho người chạy tin. Đủ một người, không đủ cáng. Có đoạn phải bỏ túi mới chui qua.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đánh dấu lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chọn chỗ bỏ túi trước. Không mang bản mật kẹt ở đó.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đã chọn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn gật rồi nhìn cả nhóm."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ai không nghe rõ nhiệm vụ của mình ở lại hỏi. Không có điểm thưởng cho việc tới chốt mới phát hiện mình đang giữ hộ chốt khác.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vài người bước lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ hỏi thật, không phải để tỏ vẻ can đảm. Một nhóm được đổi đường tiếp cận vì không mang đủ dụng cụ leo. Người phụ trách thu người bị thương được đưa thêm hai người biết vận chuyển, lấy từ phần dự bị của chính Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến lúc giải tán, Thạch Sùng cầm tờ quân số tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chín mươi chín đã nhận việc.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Thiếu ai?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Anh.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đưa tay nhận bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần đầu tờ giấy là những nhóm đã xác nhận, bên cạnh có tên người phụ trách. Chỗ cuối để chỉ huy mũi giữ ký nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn viết tên mình vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một trăm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng cất bút, nhưng không cuộn giấy ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi muốn chuyển Mỏ Neo ra khỏi nhóm kéo người.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Lý do?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hắn quá sẵn sàng quay lại. Lần trước đã bỏ góc giữ để kéo một người mà không gọi ai lấp.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn về phía người to vai đang chia đai."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không bỏ chuyên môn kéo người. Ghép hắn với một đội trưởng giữ được hắn ở đúng chỗ. Nói rõ người nào cho phép vào, người nào đón ra.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi đã nói. Hắn không thích.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hắn có thể không thích trong lúc làm.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng gật, đánh dấu vào tờ phân việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Còn anh?” ông hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta cũng đang làm một việc không thích.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi biết. Nhưng tôi đang hỏi ai giữ anh ở đúng chỗ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn phó chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ông vừa nhận.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Việc ấy nên được tính thêm một người.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không còn người.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng cười một tiếng rất ngắn, cất tờ giấy vào túi chống nước rồi đi trước."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiba hẹp hơn Jin muốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải vì bản đồ sai. Khi đứng giữa khe, người ta nhìn thấy những thứ nét mực không có chỗ vẽ: một tảng đá nghiêng che mất góc quan sát, cây mọc sát mép lùi, lớp rêu ướt trên mặt bậc khiến người mang thêm một cơ thể không thể quay chân tùy ý."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đi tới cửa trong, chống tay lên nền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đá liền ở dưới, nhưng bên trái có lớp vụn nông. Dựng thành lớn ngay đây sẽ làm chốt phía trên mất chân. Hắn rút tay, gọi người phụ trách khu giữa tới, chỉ chỗ không được đặt neo."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Dùng vách thấp ở đoạn này. Chừa lối giữa. Khi có lệnh bỏ, đừng mất thời gian hạ vách.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia nhìn lên mỏm đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nếu địch chiếm được trên ấy?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta giữ nó trước. Nếu mất, chốt dưới lùi khỏi góc rơi. Đừng đứng lại đỡ đá bằng đầu.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai nhóm rẽ lên sườn. Một nhóm theo lối bên kia, thả dây xuống điểm đón người bị thương. Cú Mèo kiểm điểm bắt đầu đường chạy tin rồi quay về chỗ mũi giữ đóng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng địch chưa tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chính khoảng yên đó làm ai cũng tranh thủ việc còn lại. Dây được buộc, bùa giấu vào mặt khuất, mốc rút được gạch bằng vết ngắn ở ngang đầu gối. Không có thời gian đào một công sự mà người ta có thể ngồi sau đó cả đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cảm tri mật danh Cua quỳ trên bậc cao. Anh nghiêng đầu, ngón tay áp mặt đá như lắng nghe một lời nói quá nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chờ anh báo xong với đội trưởng rồi mới hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có gì?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Một nhóm từ bắc xuống. Chakra rời, không giữ cự ly. Đằng sau có người khác.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh mở mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa biết người mình hay người chúng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đầu tiên xuất hiện giữa hai thân cây không đeo mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ninja Konoha chạy lệch chân, tay trái kéo người bên cạnh. Sau lưng là những bóng khác đang xuống dốc theo từng quãng ngắn. Có người mang cáng tạm làm bằng áo khoác. Có người không cầm được vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ đến từ đường bắc đã sập bậc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin quay sang đội trưởng chốt ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Dẫn họ qua cửa trong. Kiểm dấu nhận, đừng để nhóm hộ tống nhập vào vị trí của chúng ta.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ta đưa hai người ra đón."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng kunai đập đá vang lên phía sau nhóm rút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cua nâng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đội truy đuổi đang tản. Sườn phải có người leo lên.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn mỏm cao chưa bố trí xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu đợi tất cả người mình qua rồi mới đóng cửa ngoài, đối phương sẽ tới cùng họ. Nếu dựng đá ngay, những người cuối sẽ bị kẹp dưới dốc cùng đội đuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chỉ vào hai người đang chuẩn bị bùa."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Theo ta. Còn lại giữ cửa.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng bước ra chặn bên vai hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Anh định nhận việc của chốt ngoài?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta mở đoạn sườn. Ông điều phần đón vào. Chốt ngoài vẫn của đội trưởng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó chỉ huy nhìn hướng kunai vừa tới, rồi gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng đuổi lên quá tảng trắng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đã đi được hai bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta vừa nói chuyện ấy với Hokage.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy anh có hai người nhắc. Chắc nhớ nổi.”"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba người rời cửa khe theo mép thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không dựng một bức tường chắn trước lưng nhóm đang chạy. Hắn đẩy một gờ đá xiên khỏi sườn, cắt đường xuống của tốp đuổi ở độ cao ngang hông. Hai ninja đối phương bật qua được. Người thứ ba phải dừng, đổi lối, làm những người sau dồn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng chậm ấy đủ để đồng đội Jin ném bùa vào đường họ vừa bỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng nổ không giết hết những người trên dốc. Nó làm đất bắn xuống mặt, buộc cả tốp giạt ra, phá cự ly vừa gom được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin tới chỗ người mang cáng cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ninja trẻ đang cố nâng đầu cáng bị tuột dây, chân trượt trên rêu. Người nằm trên áo khoác cắn chặt một mảnh vải, không kêu khi vai chạm đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chụp phần gỗ còn nguyên, nâng giúp."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đi. Người ở cửa nhận.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu ninja nhận ra mặt nạ, nhìn lên một thoáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Phía sau vẫn—”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta thấy. Đi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chuyển đầu gỗ cho người ANBU vừa chạy ra, rút kiếm khi bóng địch thứ nhất hạ xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thép gặp thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đỡ bằng phần sát chuôi, trượt lưỡi xuống rồi đánh khuỷu vào cằm đối phương. Người kia ngã ngang, vẫn kịp đạp hắn lùi khỏi đòn tiếp. Jin không bước theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mũi đá dựng ở chỗ bàn chân hắn vừa rời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối phương trên sườn dùng Thổ Độn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đổi góc kiếm, chém một luồng Phong thấp vào đám lá trước mặt người kết ấn. Cành gãy quất ngang mắt. Người ấy rút tay che, thuật dưới chân Jin trồi lệch nửa gang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn bước lên phần đá ấy, bật cao vừa đủ để ném kunai ghim vào tay áo người trên sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn cần người kia bỏ vị trí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người ấy nhảy khỏi mỏm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đặt tay lên mặt đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vách thấp bật lên giữa mỏm trống và đường xuống khe, đẩy người đang định chiếm lại nó sang lối ngoài. Đồng đội thứ hai chạy qua sau lưng hắn, kéo dây từ gốc cây đổ tới chỗ kín dưới bậc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ lùi từng phần, không cùng quay lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Địch ném bùa theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chém đứt một nhánh đang mang thẻ cháy xuống khỏi đường đón, rồi kéo người bên cạnh vào mặt khuất của vách. Sức nổ giật vào vai. Tai hắn ù đi một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng đứng phía cửa, ra hiệu người cuối đã qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin giơ tay báo nhận, bỏ vách ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bóng địch chạy qua tảng trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không đuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dây vừa được kéo căng làm người kia khựng ở chân. Không giữ được lâu, nhưng trong lúc anh ta cắt dây, ba ANBU đã tới bậc thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía trên, tiếng kim loại chạm nhau vang lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chốt sườn đã vào vị trí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin lui vào khe, thở một hơi sâu. Không có bụi xám tự ghép vết xước trên tay. Sức ép bên vai sẽ còn ở đó sau khi máu ngừng chảy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn kéo lại dây giáp rồi quay về phía Thạch Sùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nhóm từ bắc?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đã dẫn qua. Không tính vào quân giữ. Mỏ Neo định cõng một người đi luôn, bị đội trưởng giữ lại đúng chỗ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Người bị thương có qua được không?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có người khác nhận.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn đường cửa trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đầu chiếc cáng áo khoác đã khuất sau góc đá. Cậu ninja trẻ vẫn ngoái lại, bị người hộ tống đẩy vai cho tiếp tục đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Giờ tiếp địch?” Jin hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Từ lúc anh dựng gờ đầu tiên. Tôi đã ghi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cú Mèo đưa tấm thẻ nhỏ trong tay cho hắn xem."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tin từ cửa đông tới sau khi đợt thử đường đầu tiên đã lùi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hành lang còn mở. Mũi đánh vòng bị chặn ở ngoài điểm đón. Hokage đang ở cánh ấy, yêu cầu báo ngay nếu Kiba xuất hiện tốp vòng sườn mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nghe xong, gọi người mang tin đứng sang chỗ có mái đá để thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Báo lại: Kiba đã tiếp địch, giữ được cửa. Có nhóm lạc đường bắc qua, đang đi tới đầu nhận. Chưa thấy lực lượng chính của mũi truy kích.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch Sùng nhìn lên chốt sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đội ngoài xin thêm bùa. Chưa dùng hết, muốn cản lối cao trước khi chúng gom lại.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin lấy một phần bùa từ túi dự bị, đưa cho người chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không lấy hết. Để mũi sau còn thay được chốt này.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mỏ Neo ngồi gần cửa trong, đang buộc lại quai đai kéo. Khi Jin đi qua, hắn đưa cằm chỉ về phía ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không đuổi tới tảng trắng. Tôi nhìn thấy rồi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Mừng là ngươi nhìn được hướng ta đang đánh.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi nhìn vì đang đợi anh quên để có cớ cãi đội trưởng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin định đáp thì Cua gọi từ bậc cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không lớn. Chỉ đủ để các đội trưởng quanh đó nghe."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có thêm. Sau lưng tốp vừa rồi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mọi người ngừng những việc có thể ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bước lên chỗ nhìn được cửa khe. Qua lớp cây thưa, hắn thấy những bóng người nối nhau hiện ra ở sườn xa. Không chỉ một tốp quay lại. Có người đang ra hiệu chia đường, có người vác những cuộn lớn chưa mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tốp đầu đã thử được độ sâu của cửa ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần còn lại đang tới để khai thác nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin gọi các đội trưởng tới gần, chỉ chốt đầu sẽ được bỏ khi sức ép vượt mức giữ, chỗ tiếp nhận người rút và người phải báo sang sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến lúc họ tản đi, hắn tìm Thạch Sùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nếu tôi kẹt ngoài tầm nghe, ông nhận chỉ huy. Không dừng để tìm tôi trước khi đổi chốt.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi đã biết.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nói lại cho họ biết.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó chỉ huy gật, quay sang các đầu nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đứng lại một nhịp, nhìn mốc giờ Cú Mèo vừa ghi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ đã bắt đầu. Chưa có ai trong số một trăm người bị bỏ lại ở chốt vừa đánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn biết điều ấy không kéo dài được chỉ bằng việc muốn nó kéo dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin rút kiếm, đi về phía cửa ngoài để xem tận mắt đợt tiếp theo."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở điểm giữ của Đại chiến thứ tư, người chép hồ sơ lật mặt sau tờ nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ba mươi chín,” anh đọc. “Tuổi lúc chết. Ông có cần ghi tuổi hiện tại không?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Muroi đang kiểm nét mực lớp ngoài lần cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cậu tính bằng cách nào?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người kia nhìn tờ giấy, ngập ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy để trống.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ghi chưa xác định. Đừng cộng bừa cho người ta mấy chục năm.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh chép lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Muroi gọi ca gác mới vào, giao vị trí và dấu phải báo nếu thay đổi. Tổ vừa khiêng giá đã được thay ra. Ba người phong ấn từ trận ở trạm bàn giao tình trạng cho nhân sự tại điểm giữ, không bị bắt đứng quanh Jin mãi vì từng là người quấn được hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuộn giấy trả lời từ sở chỉ huy tới lúc mặt trời chỉ còn chiếu được một vệt trên cửa kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữ kín. Chờ kiểm tra chuyên môn. Không mở để lấy lời khai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kèm theo là yêu cầu chuyển một bản danh sách cũ tới người phụ trách hồ sơ có thẩm quyền ở Konoha: xác minh nơi có thể liên hệ hai nhân chứng trở về từ Đoạn Hậu. Không đưa tên họ xuống điểm giữ qua đường truyền chung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Muroi đọc phần thuộc việc mình, giao phần còn lại nguyên niêm cho đầu liên lạc. Ông không cần biết hai người ấy là ai để giữ đúng lớp giấy trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở sở chỉ huy, Tsunade nhận xác nhận Jin đã được đặt vào nơi giữ, rồi nhìn tờ sao từ hồ sơ năm xưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những con số ở phần tổng kết rất gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một trăm. Chín mươi tám. Hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà kéo sang trang tiếp theo, nơi tên người được viết theo từng dòng. Không phải ai trên ấy bà cũng biết mặt. Có những mật danh phải đối chiếu với hồ sơ lưu kín, có những dòng chỉ còn chữ viết của người đã chết từ một cuộc chiến trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku tới nhận bản tin phục hồi tuyến. Thấy trang giấy, ông dừng lại ở đầu bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chúng ta đã tìm được họ chưa?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đang xác minh đầu liên hệ,” Tsunade đáp. “Chưa gọi ai tới đây.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông gật, nhận phần báo cáo của mình rồi quay về bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade đọc thêm một dòng, đánh dấu chỗ cần đối chiếu, sau đó giao tập giấy cho người phụ trách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cuối danh sách là tên chỉ huy đã ký nhận cùng đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurogane Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, trong ô tình trạng của hắn, người ta chưa viết thêm chữ tử trận."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 4."
+}

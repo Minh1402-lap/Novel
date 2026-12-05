@@ -704,11 +704,11 @@
       "title": "Hỏa Ảnh: Mệnh lệnh cuối cùng",
       "subtitle": "Kurogane Jin — Hắc Lang",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 3 chương",
+      "statusLabel": "Đang cập nhật · Đã có 4 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 3,
-      "nextChapter": 4,
-      "verifiedFullTextRange": "1–3",
+      "latestVerifiedChapter": 4,
+      "nextChapter": 5,
+      "verifiedFullTextRange": "1–4",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -726,7 +726,8 @@
           "chapterIds": [
             "hoa_anh_menh_lenh_cuoi_cung-ch-001",
             "hoa_anh_menh_lenh_cuoi_cung-ch-002",
-            "hoa_anh_menh_lenh_cuoi_cung-ch-003"
+            "hoa_anh_menh_lenh_cuoi_cung-ch-003",
+            "hoa_anh_menh_lenh_cuoi_cung-ch-004"
           ]
         }
       ],
@@ -760,6 +761,16 @@
           "sectionCount": 1,
           "wordCount": 4839,
           "dataPath": "data/chapters/hoa_anh_menh_lenh_cuoi_cung-ch-003.json"
+        },
+        {
+          "id": "hoa_anh_menh_lenh_cuoi_cung-ch-004",
+          "number": 4,
+          "title": "Tên ở cuối danh sách",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 4942,
+          "dataPath": "data/chapters/hoa_anh_menh_lenh_cuoi_cung-ch-004.json"
         }
       ]
     }
