@@ -316,7 +316,7 @@ def main():
                         "id": "arc-03",
                         "order": 3,
                         "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-                        "note": f"Nguyên văn đầy đủ đã xác minh từ Google Doc (tới Chương {latest_num}).",
+                        "note": f"Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương {latest_num}).",
                         "chapterIds": arc3_ids,
                     },
                 ],
