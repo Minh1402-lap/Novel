@@ -5,7 +5,7 @@
   "title": "Một ngày thời bình",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 6877,
+  "wordCount": 7202,
   "source": {
     "docId": null,
     "tabId": null,
@@ -39,7 +39,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Anh đã đi từ lúc trời chưa sáng. Bùn khô bám đến đầu gối, cổ áo dính mồ hôi, trong túi còn đúng số tiền đủ cho một bữa nóng tử tế. Giữa anh và bữa ăn ấy là một người buôn rau đang kêu to hơn thương binh bị đứt chân."
+          "text": "Anh đã đi từ lúc trời chưa sáng. Bùn khô bám đến đầu gối, cổ áo dính mồ hôi. Anh muốn giao báo cáo, tắm nước nóng rồi tìm một quán có món cá nướng tử tế. Giữa anh và những việc ấy là một người buôn rau đang kêu to hơn thương binh bị đứt chân."
         },
         {
           "type": "paragraph",
@@ -111,35 +111,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Souma nhìn hai cây cải. Một cây bẹp mất nửa."
+          "text": "Souma đỡ lại cây cải sắp tuột khỏi tay ông, đặt cả hai lên xe."
         },
         {
           "type": "paragraph",
-          "text": "— Bác có bán cho quán nào trong làng không?"
+          "text": "— Bác giữ mà bán. Tôi mang lên Ban, Shikaku lại tưởng đây là vật chứng cần đọc báo cáo."
         },
         {
           "type": "paragraph",
-          "text": "— Có. Sao?"
+          "text": "Người gác cổng lớn tuổi bật ho, cúi đầu vào quyển sổ. Chủ xe vẫn chưa chịu thôi, khăng khăng muốn chọn cây khác nguyên vẹn hơn."
         },
         {
           "type": "paragraph",
-          "text": "— Đổi sang phiếu ăn được chứ?"
+          "text": "Souma chỉ xuống chân ông."
         },
         {
           "type": "paragraph",
-          "text": "Người gác cổng lớn tuổi bật ho, cúi đầu vào quyển sổ. Chủ xe nhìn Souma như cân nhắc khả năng người này thật sự là thượng nhẫn, cuối cùng thò tay vào túi, lấy ra một tờ giấy nhỏ."
+          "text": "— Đi xem chân trước đi. Rau còn bán được ngày mai. Chân mà sưng lên thì bác phải thuê người kéo xe đấy."
         },
         {
           "type": "paragraph",
-          "text": "— Quán bà Sayo. Một phần cơm rau."
-        },
-        {
-          "type": "paragraph",
-          "text": "Souma nhận lấy."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Bác là người đầu tiên hôm nay trả công tôi đúng lúc."
+          "text": "Lần này người buôn rau chịu nghe. Ông chống thành xe đứng lên, bước thử hai bước rồi kéo cương con ngựa."
         },
         {
           "type": "paragraph",
@@ -151,15 +143,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Souma không quay lại. Anh đang đọc dòng chữ dưới phiếu ăn."
+          "text": "Souma không quay lại. Anh đang nhìn vết bùn vừa bắn thêm lên gấu áo."
         },
         {
           "type": "paragraph",
-          "text": "Không gồm thịt."
-        },
-        {
-          "type": "paragraph",
-          "text": "Thời bình quả nhiên rất biết cách làm nhục con người."
+          "text": "Chưa vào làng được mười bước, việc tắm đã phải xếp lên trước báo cáo."
         },
         {
           "type": "scene_break",
@@ -299,7 +287,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Souma móc túi, chạm vào tờ phiếu cơm, rồi lấy ra một đồng tiền. Anh đang cân nhắc đưa tiền có khiến thằng nhóc thấy bị thương hại không thì một giọng khác cất lên phía sau."
+          "text": "Souma nhìn sang quán cơm bên kia đường. Anh đã định rủ thằng nhóc đi cùng thì một giọng khác cất lên phía sau."
         },
         {
           "type": "paragraph",
@@ -323,27 +311,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Mizuki chào Souma. Anh đáp lại, bỏ đồng tiền vào túi rồi lấy phiếu cơm đưa cho Naruto."
+          "text": "Mizuki chào Souma. Anh đáp lại, lấy bút chì trong túi áo, viết vài chữ lên mặt sau một tờ giấy trống rồi đưa cho Naruto."
         },
         {
           "type": "paragraph",
-          "text": "— Ăn trước khi về. Đừng để bụng đói rồi tưởng cách giải quyết vấn đề nào cũng là hét to hơn."
+          "text": "— Nói chuyện xong thì sang quán bà Sayo ăn. Đưa bà ấy cái này, ghi vào phần tôi. Đừng để bụng đói rồi tưởng cách giải quyết vấn đề nào cũng là hét to hơn."
         },
         {
           "type": "paragraph",
-          "text": "Cậu bé cầm phiếu, đọc rất nhanh."
+          "text": "Cậu bé cầm giấy, đọc rất nhanh."
         },
         {
           "type": "paragraph",
-          "text": "— Không có thịt à?"
+          "text": "— Được gọi thịt không?"
         },
         {
           "type": "paragraph",
-          "text": "— Có thể đem trả."
+          "text": "— Được. Một suất thôi. Không gọi thêm mười người bằng Biến Thân Thuật."
         },
         {
           "type": "paragraph",
-          "text": "Naruto giấu ngay sau lưng."
+          "text": "Naruto mở miệng, rồi ngậm lại. Souma nhìn vẻ mặt ấy, biết mình vừa chặn đúng một ý tưởng."
         },
         {
           "type": "paragraph",
@@ -659,7 +647,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tôi biết. Vì thế tôi mới đi. Nhưng mắt của tôi cũng muốn ăn thịt."
+          "text": "— Tôi biết. Vì thế tôi mới đi. Nhưng mỗi lần nhìn giá nhà, tôi lại thấy mình nên nhận thêm việc khác."
         },
         {
           "type": "paragraph",
@@ -683,7 +671,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Souma thở ra, nhận phong thư xin lỗi. Cầm lên đã biết nhẹ. Trong ấy chắc chắn không có tiền."
+          "text": "Souma đọc ngày khởi hành, gấp phong thư lại. Khoản thù lao ấy hẳn đã giúp anh tiến gần hơn một quãng tới căn nhà đang nhắm. Tiếc thật, nhưng cây cầu và kho lương không thể đợi anh đi hộ tống về mới kiểm tra."
         },
         {
           "type": "paragraph",
@@ -759,15 +747,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ra khỏi quầy, anh đếm tiền còn lại một lần, chia sang hai ngăn ví. Ngăn bên trái là sinh hoạt. Ngăn bên phải là khoản định dành mua một căn nhà có sân, bếp không chung vách với chỗ ngủ và mái không dột mỗi mùa mưa."
+          "text": "Souma kiểm lại biên nhận, cất nó vào cuốn sổ nhỏ mang theo. Sau hai khoản gửi, tiền sinh hoạt tháng này vẫn còn rộng rãi. Anh ghi phần còn lại vào khoản dành mua nhà, cộng xuống cuối cột rồi nhìn con số một lúc."
         },
         {
           "type": "paragraph",
-          "text": "Anh nhìn ngăn phải, chuyển một đồng sang trái."
-        },
-        {
-          "type": "paragraph",
-          "text": "Tối nay dù thế nào cũng phải có thịt."
+          "text": "Căn hộ hiện tại khô ráo, có bếp riêng, đủ rộng cho một người. Căn nhà anh muốn mua có thêm phòng cho gia đình và một khoảng sân. Anh định chuyển tới đó khi đã dành được cả tiền mua lẫn khoản dự phòng, để sau này người ở nhà không phải đếm ngày anh nhận nhiệm vụ tiếp theo."
         },
         {
           "type": "paragraph",
@@ -775,11 +759,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Souma liếc giá."
+          "text": "Souma dừng xem giá, đối chiếu với số tiền vừa ghi trong sổ. Nếu mua lúc này, anh sẽ phải dùng gần hết khoản dự phòng mà vẫn còn thiếu."
         },
         {
           "type": "paragraph",
-          "text": "Rồi anh đi nhanh hơn."
+          "text": "Người môi giới thấy anh, giơ tay chào. Souma đáp lại, ra hiệu cứ tiếp đôi vợ chồng trước rồi gấp sổ, đi tiếp. Anh thích khoảng sân ấy. Anh cũng thích việc mua xong nhà vẫn còn tiền trong tài khoản."
         },
         {
           "type": "paragraph",
@@ -875,7 +859,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Souma mua một phần cơm có thịt, ăn hết ngay tại quán trước khi nghĩ ra lý do chuyển tiền thêm lần nữa. Khi anh rời quán, nắng đã tụt xuống dưới mép mái. Mấy đứa trẻ mới tốt nghiệp đi qua đường, tranh nhau nói ngày mai sẽ được xếp đội với ai."
+          "text": "Souma ghé quán bà Sayo, gọi cá nướng, canh nóng và một đĩa rau. Lúc thanh toán, anh trả luôn tiền bữa ăn đã hứa với Naruto. Bà bảo chưa thấy cậu tới. Anh dặn nếu tối nay thằng nhóc không ghé thì ghi suất ấy sang trưa mai. Bà hỏi có cần gói thêm phần tối cho anh không. Anh lắc đầu, mua ít trà ở cửa hàng bên cạnh rồi về. Khi anh rời phố chợ, nắng đã tụt xuống dưới mép mái. Mấy đứa trẻ mới tốt nghiệp đi qua đường, tranh nhau nói ngày mai sẽ được xếp đội với ai."
         },
         {
           "type": "paragraph",
@@ -1591,31 +1575,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Souma quay lại nhanh hơn cần thiết."
+          "text": "Souma quay lại, nhận bút người trực đêm đưa."
         },
         {
           "type": "paragraph",
-          "text": "Ông đẩy tờ giấy cuối tới. Phần chi phí xử lý khẩn cấp đã có chữ xác nhận, kèm công trực đêm theo nhiệm vụ. Không nhiều. Đủ để buổi tối bị đánh cắp khỏi anh có một cái tên hợp pháp trong sổ lương."
+          "text": "Ông đẩy tờ giấy cuối tới. Chi phí xử lý khẩn cấp đã được ghi đúng vào nhiệm vụ, kèm khoản công trực đêm sẽ trả trong kỳ thanh toán tới. Souma kiểm phần ghi nhận của đội Tetsuo rồi ký tên mình vào chỗ còn trống."
         },
         {
           "type": "paragraph",
-          "text": "Anh ký."
+          "text": "— Lần tới ngài triệu tập trước khi tôi đun nước được không? Đêm nay tôi đã để nguội mất một ấm trà ngon."
         },
         {
           "type": "paragraph",
-          "text": "— Ngài làm thế từ đầu thì thuộc hạ đã trung thành hơn nhiều."
+          "text": "— Ta sẽ bảo người lấy cuộn thư đợi cậu uống xong."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu định kém trung thành đến mức nào?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Souma suy nghĩ."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi sẽ nói xấu cái ghế của ngài với Shikaku."
+          "text": "— Bảo họ đến giờ làm việc. Shikaku cũng sẽ biết ơn ngài."
         },
         {
           "type": "paragraph",
@@ -1663,11 +1639,11 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tốt. Có người trả rồi."
+          "text": "— Tốt. Mai nhớ nghe lời thầy, đừng trèo cửa sổ bệnh viện ra ngoài cho nhanh."
         },
         {
           "type": "paragraph",
-          "text": "Cậu bé bới trong túi áo cam, lấy ra tờ phiếu cơm đã nhăn, mép dính một ít đất."
+          "text": "Cậu bé bới trong túi áo cam, lấy ra mảnh giấy đã nhăn, mép dính một ít đất."
         },
         {
           "type": "paragraph",
@@ -1675,23 +1651,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Souma nhìn nó."
+          "text": "Souma nhận ra nét chữ mình ở mặt sau."
         },
         {
           "type": "paragraph",
-          "text": "Một phần cơm rau. Không gồm thịt."
+          "text": "— Tôi trả bà Sayo rồi. Mai sang ăn trưa, bà ấy có để phần."
         },
         {
           "type": "paragraph",
-          "text": "— Giữ lấy. Mai ăn trưa."
+          "text": "Naruto nhìn xuống mảnh giấy, vuốt phẳng một góc."
         },
         {
           "type": "paragraph",
-          "text": "— Nhưng cháu đậu rồi. Có được đổi phần có thịt không?"
+          "text": "— Cháu đậu rồi đó. Có được gọi thêm trứng không?"
         },
         {
           "type": "paragraph",
-          "text": "— Băng bảo hộ không giảm giá được đâu. Tôi thử nhiều năm rồi."
+          "text": "— Một quả. Phần khoe băng bảo hộ thì miễn phí, nhưng đừng đứng giữa cửa quán."
         },
         {
           "type": "paragraph",
@@ -1707,11 +1683,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đến ngã tư, Souma lấy tiền công trực đêm khỏi túi, bỏ vào ngăn bên phải của ví."
-        },
-        {
-          "type": "paragraph",
-          "text": "Lần này anh để nguyên nó ở đó."
+          "text": "Đến ngã tư, Souma nhớ ra gói trà vẫn nằm nguyên trên bàn ở nhà. Anh đã định dành buổi tối để tắm, uống trà rồi ngủ sớm. Ít nhất hai việc đầu vẫn còn làm được."
         },
         {
           "type": "paragraph",
@@ -1719,7 +1691,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ủng vẫn đầy bùn. Bồn rửa chưa có nước nóng. Ngoài cửa sổ, ánh đèn cuối phố tắt đi, để lại mùi lá ẩm sau một đêm không mưa."
+          "text": "Anh đặt lại ấm lên bếp, treo áo khoác lên móc rồi mở tủ lấy khăn sạch. Ủng vẫn đầy bùn; vệt xước dưới tai bắt đầu xót khi anh chạm nước. Ngoài cửa sổ, ánh đèn cuối phố tắt đi, để lại mùi lá ẩm sau một đêm không mưa."
         },
         {
           "type": "paragraph",
