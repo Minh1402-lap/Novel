@@ -1,0 +1,1396 @@
+{
+  "id": "hoa_anh_menh_lenh_cuoi_cung-ch-003",
+  "storyId": "hoa_anh_menh_lenh_cuoi_cung",
+  "number": 3,
+  "title": "Đánh cho đúng chỗ",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 4839,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-05"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/mlcc-ch03-rocks-pines.jpg",
+          "alt": "Sườn đá lộ thiên nằm cạnh rừng thông dưới trời xanh.",
+          "caption": "Nền đá và rừng thông — ảnh tham khảo địa hình cho cuộc giao chiến.",
+          "source": "DecafPotato, Rocks intersecting forest, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rocks_intersecting_forest.jpg",
+          "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ . Bản thu nhỏ từ Wikimedia, giữ nguyên nội dung ảnh.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông tóc bạc không đứng giữa đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ở trên sườn dốc, một chân đặt lên gốc thông bật rễ, mắt trái đã mở dưới băng trán kéo cao. Bên kia khoảng đất trũng, một người mặc đồ xanh đang quấn lại băng ở cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn thấy họ sau khi vượt gò thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn cũng thấy mái vải thấp hơn nữa, những cọc gỗ dựng thành hàng, người ra vào mang theo hộp giấy và cáng trống. Đó không phải nơi người ta định đánh một trận. Dây phơi băng còn căng bên ngoài. Một cái ấm được đặt sát đống củi chưa đốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng người tóc bạc đã chọn chỗ có thể chặn đường xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong đầu Jin, Kabuto nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hatake Kakashi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn con mắt đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hatake. Sharingan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chưa ghép được hai thứ ấy vào cùng một câu cho thuận tai thì người bên kia lên tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Kurogane Jin. Tôi là Kakashi, chỉ huy Sư đoàn Ba. Nếu ông còn nghe được, tôi cần biết ông có thể dừng tay hay không.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thân thể Jin hạ thấp trọng tâm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần kiếm gãy trượt khỏi vỏ, không đủ dài để che hết khoảng giữa hai người."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đó,” hắn nói. “Câu trả lời khá rõ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mặc đồ xanh ngừng quấn băng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ông có điều khiển được lời nói không?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hiện giờ. Còn ngươi?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Might Guy.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta hỏi ngươi có điều khiển được lời nói không.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không quay đầu, nhưng nói ngay:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Thường là không.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy siết nút băng cuối cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Lát nữa chúng ta sẽ nói chuyện ấy.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn hai người đứng tách nhau đủ xa để một đường chém không gom được cả đôi. Không ai tiến lên vì thấy hắn có thể nói. Cũng không ai rút mắt về mái vải phía sau để vô tình chỉ hộ người hắn nên giết trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đã chán nhìn những người không đủ sức chống lại bàn tay mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có người giữ miệng ta ở đầu kia,” hắn bảo. “Đừng coi những gì ta nói tiếp là lệnh.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi không thuộc đơn vị cũ của ông.” Kakashi nâng kunai. “Chuyện ấy khá dễ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chưa kịp đáp, chân đã đạp xuống gốc thông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn lao về phía mái vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy tới ngang người hắn trước khi bàn chân chạm nền lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cú đá không nhằm đầu. Gót chân đi vào hông, đẩy cả thân Jin lệch khỏi đường xuống. Hắn chống kiếm vào cẳng tay Guy, lưỡi thép bị hất trượt trên kunai Kakashi vừa đưa tới từ bên kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba người chạm nhau trong khoảng ngắn giữa hai thân cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin xoay vai, để cú đánh thứ hai của Guy xuyên qua phần sườn đang vỡ, tay trái chộp cổ tay Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi buông kunai ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không giằng. Không để một cái nắm tay biến thành mỏ neo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đạp lên đầu gối Jin, bật khỏi tầm kiếm. Guy cũng đổi hướng giữa đà lao, đá vỡ phần cổ tay đang chụp hụt rồi rơi xuống sườn thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đáp giữa hai người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bụi xám nối lại bên hông hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng đổi người lấy một vết thương,” Kakashi nói với Guy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tớ biết.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ta cũng biết,” Jin nói. “Nhưng xem ra tay ta không đồng ý.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi kiếm gãy chĩa xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhận ra ý định của thân thể trước cả khi đầu gối chùng thêm: không xuyên qua hai người. Lùa họ cùng lùi, chiếm một khoảng nền, đặt thuật vào đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto vẫn để hắn nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đợi hắn kể thêm về Kakashi. Đợi một câu lộ ra thói quen, một tên thuật hoặc một sai lầm của người trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chọn thứ khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng giữ trạm bằng cách đứng trên cùng một—”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cổ họng khép lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không đau, không nghẹt thở. Chỉ có âm thanh mất đi giữa một từ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhìn bàn tay hắn đang mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Guy, tách cao độ!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mặc đồ xanh bật lên bờ đá. Kakashi hạ xuống mép trũng, ném một kunai cắm cạnh gót Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không lùi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đất dựng lên, đem theo cả kunai."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura đấm vỡ chân bàn trước khi mái trạm sập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải cái bàn cần bị phá. Là phiến đất trồi dưới chân nó, đang đẩy cả mặt bàn lên ngang ngực người liên lạc còn đặt tay trên dấu mực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đánh xiên, ép mảng đất lệch khỏi người ấy. Gỗ gãy, nghiên mực tung lên. Người liên lạc bị một đồng đội kéo về phía sau, vẫn cố giữ cuộn giấy khỏi tuột khỏi tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Buông bàn!” Sakura quát. “Giữ người!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô chụp vai người vừa thoát, đẩy anh ra dưới khoảng mái còn nguyên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cọc gỗ phía trước nghiêng hẳn vào trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura chống vai vào xà ngang, giữ nó thêm vừa đủ để người cuối chui ra. Khi buông, cô nghe tiếng ấm nước bị đè bẹp dưới mái vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nửa trạm biến mất trong bụi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai quân y đi cùng cô đã đưa số thương binh đang chờ chuyển xa khỏi hàng cọc từ lúc nhận cảnh báo. Những hộp giấy thì chưa ra hết. Một người phụ trách dấu liên lạc vẫn còn ở sau vách thấp, miệng lặp lại một chuỗi vị trí để đầu bên kia nghe đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chuyển xong chưa?” cô hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ta lắc, không ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura nhìn đường đất đang phồng qua nền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thầy Kakashi ở sườn trên. Guy vừa đạp qua một phiến đá dựng, bụi bắn khỏi gót. Họ đã kéo người đeo mặt nạ ra khỏi đường thẳng xuống trạm, nhưng thuật vẫn tới được đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô không thể đợi trận đánh kết thúc rồi mới thu người."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tất cả khỏi nền trạm. Lên đá phía đông!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người liên lạc cuối cùng ôm cuộn giấy chạy theo. Sakura kéo anh qua đoạn đất vừa nứt. Một hộp thẻ lật úp sau lưng, những miếng gỗ nhỏ rơi xuống rãnh đang khép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ngoái lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Mất bảng chia tuyến!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Anh còn nhớ không?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Một phần.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy mang phần ấy đi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đẩy anh về phía người tiếp nhận, rồi quay lại nhìn khoảng nền đã bị chia làm ba bậc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai cọc còn đứng. Một lá cờ không màu mắc trên đầu cọc thấp, đập phần phật trong gió."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura nắm chặt tay, tìm chỗ để đặt cú đánh kế tiếp."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Trạm gò đông mất nền. Nhân sự đã ra, chưa chuyển đủ bảng chia tuyến.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi mở mắt giữa câu báo, ra hiệu cho người bên cạnh lấy bút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku đã kéo bản đồ Sư đoàn Ba tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ khi các tuyến kế cận nhận cảnh báo, họ có thời gian tìm hướng di chuyển của Jin. Một chốt quan sát thấy áo xám qua gò đầu; đến gò thứ hai, Kakashi đã nhận tin. Anh bàn giao đoạn đội hình đang giữ cho các chỉ huy tại chỗ, đưa Guy tới chắn đường vào trạm gần sườn quân mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vẫn không kịp giữ nguyên trạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng lấy người quay lại nhặt thẻ,” Shikaku nói. “Ưu tiên ghép lại các đầu nhận ở điểm dự phòng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi đang giữ các liên lạc khẩn,” Inoichi đáp. “Không thể đọc thay toàn bộ những tuyến họ vừa mất.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hai hướng tiếp tế dùng người chạy. Hướng thương binh chưa đổi điểm nữa. Tôi sẽ đánh dấu phần cần xác nhận lại.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người đưa tới tờ giấy khác, hỏi có điều tổ Ena lên hay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade gạch ngay đề nghị ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Họ vừa rút khỏi giao tranh, có người bị thương. Dùng tổ phong ấn đang bảo vệ trạm của Sư đoàn Ba. Giao qua Kakashi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba người ở trạm đã được báo giữ dụng cụ khi mái bắt đầu sập. Họ chưa tham chiến vì không có chỗ trải giấy, và các thương binh cần đường ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi gửi lệnh xuống đầu nhận còn hoạt động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade nhìn viên dấu của Jin vừa được đặt lên gò."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hắn bỏ một đoàn cáng để đánh vào chỗ có thể làm nhiều đoàn khác đi sai đường.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Kabuto không cần phá được sở chỉ huy,” Shikaku nói. “Chỉ cần bắt chúng ta vừa đánh vừa đoán báo cáo nào đã tới.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông khoanh một khoảng trên bản đồ, không nối các đường chì bị đứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ghi đây là vùng chưa rõ. Đừng tự điền cho đẹp.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi nhắm mắt lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở đầu bên kia, người liên lạc vừa được Sakura kéo khỏi trạm bắt đầu đọc lại những gì mình còn nhớ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi thấy mép tường đổi góc trước khi nó khép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đòn Thổ không nhất thiết phải đập vào người. Hai mảng đất giao nhau là đủ khiến một bước tránh bình thường đưa người ta vào chỗ không thể nhìn đồng đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh dừng chân ở nửa bước, bật về sườn trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiếm gãy chém ngang nơi cổ anh đáng lẽ vừa đi qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy đánh tới từ bên phải. Jin xoay ngược, khuỷu tay đi vào bắp chân đối phương. Thịt xám vỡ dưới lực va, nhưng phần tay còn lại vẫn móc xuống, định giữ Guy sát một vách đất đang trồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy đạp vách ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đá vỡ, anh thoát lên cao, chân kia quét qua vai Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhận trọn cú đánh để kiếm vẫn đi được tới Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chakra Phong phủ mép thép, mỏng đến mức phải nhìn vệt bụi bị cắt mới thấy phần tầm đánh nối dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi rút vai. Một đường rách mở trên tay áo, cách thịt vừa đủ ít để anh thôi thử giới hạn ấy lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cậu thấy chứ?” Guy hỏi khi rơi xuống cạnh anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ừ. Hắn không cần giữ thân thể nguyên để hoàn thành đòn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy đừng cho hắn hoàn thành.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy vọt đi trước khi câu cuối tan trong tiếng đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này anh không đánh một cú nặng. Ba đòn ngắn, cổ tay, khuỷu, vai. Mỗi đòn cắt ngang động tác đang chuyển, không chờ tái tạo xong mới tìm chỗ đánh tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin lùi một bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi bước nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không đuổi vào khoảng đất giữa hai bức vách. Anh vòng qua ngoài, ném kunai vào phần áo sau hông Jin, buộc cánh tay cầm kiếm đổi hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy đánh xuống bàn tay vừa định chạm đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Xương xám vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin thấy cơ thể mình không đặt được lòng bàn tay xuống đúng chỗ lần đầu tiên kể từ lúc vào gò."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong lồng ngực không còn nhịp tim ấy, một cảm giác gần với vui mừng nhói lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi gót chân hắn nện xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chakra đi qua chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đất dưới Guy bật lên thành một gờ thấp. Anh tránh được mũi đá nhưng mất góc áp sát. Jin xoay vai qua đường kunai, để thép xuyên vải và thân thể thay vì dừng lại gạt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn ra được khoảng nền trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay đang tái tạo ép xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhận ra thế thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không còn là vài bờ chắn dùng để ép một đoàn xe. Chakra đang được chia ra tám hướng, tìm những lớp đá nằm dưới đất mềm, gom chúng thành các chân chịu lực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn từng đứng giữa một bãi trống, bắt người của mình chạy qua từng cửa để xem cửa nào tắc khi mang theo một đồng đội bị thương. Lần đầu, hai hướng bị lún. Một đội trưởng đã ném thẳng chiếc cáng hỏng xuống trước mặt hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thành dựng đẹp đấy, chỉ huy. Đến lúc khiêng người thì thử tự chui qua xem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đã sửa lại suốt mùa mưa đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bây giờ cơ thể đang dựng phiên bản đã sửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cố nghiến răng báo người trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàm vẫn không thuộc về hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám chân đá cùng nhô lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi lao tới, kunai phóng vào tay Jin. Một chân đá dựng lệch, đón mũi thép trước khi nó chạm được cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất rung đến tận những cọc trạm chưa đổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thổ Độn: Bát Phương Trấn Thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cái tên chạy qua đầu Jin cùng sức nặng hắn biết rõ. Thuật cần nền đá và một lượng chakra dồn lớn ngay lúc đầu; dựng giữa bùn sâu sẽ không có các mối tựa thế này. Tám chân không biến cả cánh rừng thành pháo đài. Chúng chỉ giữ được khoảng đất quanh trạm, nơi các vách chéo đang vươn lên nối nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khoảng ấy đủ chứa Kakashi, Guy và đường tổ phong ấn phải đi tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những cửa mở còn ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng đều quay về phía Jin."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura nghe tiếng người gọi mình từ sau mỏm đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ninja bảo vệ trạm bị kẹt chân dưới cọc gỗ, không rút kịp khi nền lật bậc. Cọc đã được nhấc ra, nhưng cổ chân anh lệch hẳn. Đồng đội đang cố dìu lên thì bức vách đầu tiên cắt ngang đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô chạy tới, bẻ một thanh gỗ ngắn, đặt nẹp nhanh bằng hai dải vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng đặt chân này xuống. Ôm vai anh ấy.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người bị thương nhìn bức vách."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không qua được.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Anh qua chỗ khác.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura đấm vào phần đất thấp nằm giữa hai chân đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nó vỡ thành một lỗ đủ rộng cho người cõng chui qua. Bên trên vẫn đứng, nhưng đất vụn bắt đầu tràn xuống. Cô giữ mép lỗ bằng một tấm gỗ lấy từ trạm, chờ hai người qua hẳn mới rút tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lỗ mở khép một nửa ngay khi họ ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura lùi, ngước nhìn hai chân đá ở hai bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cú đánh của cô vừa phá được tấm vách. Không phá được phần đang giữ nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong vòng đá, Guy đạp gãy một mép cao, hạ xuống trước khi ngọn nhọn thứ hai bật lên ở đường rơi. Anh phải đổi hướng trên không bằng cách đá vào chính bức tường bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đứng thấp hơn, mắt trái dõi theo đường chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đeo mặt nạ không chạy theo họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đứng ở phần nền giữa tám chân chịu lực, bàn tay tì xuống đá. Khi nhấc lên để dùng kiếm, những vách đang chuyển liền chậm lại. Khi tay trở về, chúng đổi góc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura chạy men mép ngoài, tìm một chỗ thấy được thầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Em phá được vách nhỏ!” cô gọi. “Nó lấp lại từ chân bên cạnh!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đáp mà không quay đầu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đừng đánh cột ngay. Giữ tổ phong ấn ngoài vòng!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô dừng trước mảng đá có đường gân sẫm chạy sâu xuống đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lệnh ấy có nghĩa thầy đã nhìn thấy thứ cô chưa thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đổi hướng, chạy tới ba người đang ôm cuộn giấy sau phần trạm còn nguyên."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cảm nhận được chỗ vách vừa bị phá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô gái tóc hồng có lực đánh khác hẳn cách nâng xà gỗ lúc đầu. Chakra được gom đúng lúc va chạm, không vung hết sức từ khi lấy đà. Một người biết mình đang làm gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chưa biết tên cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto biết hay không, giọng trong đầu không cho hắn câu trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ thể hắn dồn thêm chakra về chân đá phía ấy, bù vào chỗ mở, rồi nghiêng kiếm về phía Guy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu dựng thành để phòng thủ, Jin sẽ để hai đồng đội che lúc hắn chuyển nhánh. Một người theo dõi mặt trên, một người giữ các cửa thấp. Hắn sẽ có khoảng ngừng để điều chỉnh mà không phải đỡ kiếm bằng vai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở đây hắn chỉ có một thân thể không chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto đang dùng thứ ấy thay cho cả hai người còn thiếu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy đi qua cửa thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi lên mép cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không vào cùng nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy đánh buộc Jin rút tay khỏi nền, rồi Kakashi chờ đúng lúc các vách chậm để cắt sang bên. Lúc Jin bỏ qua Guy để ép tường về Kakashi, người mặc đồ xanh đạp vào khuỷu tay hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiếm gãy văng khỏi tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn nó rơi vào một khe hẹp. Thân thể không cố nhặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai bàn tay chắp lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy dừng, xoay hông che phần thân dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một luồng Phong bật ngang qua cửa, quét đất vụn thành một màn cát sắc. Anh lùi khỏi hướng chính, cẳng tay đưa lên bảo vệ mắt. Vết xước mở dọc băng quấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi vẫn không lao xuống đánh lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một phân thân của anh xuất hiện ở mặt trong chân đá bên kia, kunai đâm về vai Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay Jin xoay lại đón."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thép xuyên cẳng tay xám. Phân thân giữ cổ tay ấy thêm một nhịp, rồi bị gờ đá trồi dưới chân đánh tan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chakra của thuật đất đột ngột dồn qua bên trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sharingan bên ngoài nhìn đúng chỗ đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin hiểu Kakashi vừa dùng phân thân để tìm cái gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải thử xem hắn có tái tạo nữa không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tìm đường chịu tải khi một tay bị ghìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi ném một kunai ra mặt ngoài chân đá vừa nhận phần chakra ấy. Mũi thép găm vào khe nối thấp. Ở mép vòng, cô gái tóc hồng nhìn thấy, đổi hướng chạy về phía nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ thể hắn cũng hiểu nguy cơ. Một chân đá hạ thấp, kéo góc vách về gần trung tâm, thu bớt vòng thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rừng phía ngoài hiện ra qua cửa đang khép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô gái tóc hồng đã tới được tổ phong ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đừng khép cửa ấy, Jin nghĩ, dù biết nghĩ chẳng có ích gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay hắn hạ xuống."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Em cần các anh sẵn sàng đi cùng em. Không trải từ ngoài vào.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura nói nhanh, mắt không rời khe giữa hai vách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách tổ nhìn phần trạm đã mất, rồi nhìn các chân đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nếu vào đó trước khi hắn bị giữ, chúng tôi không kịp khóa.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy chờ thầy em giữ. Nhưng phải đứng đủ gần để làm ngay.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh gật, phân một cuộn giấy cho người ở bên phải. Họ không mang các chân neo cồng kềnh ra bãi. Sau hai lần Uế Thổ đánh vào nền trong bản tin vừa nhận, không ai muốn đặt cả phương án vào một mảnh đất còn nằm dưới tay đối thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cần quấn thân và tay trước,” anh nói. “Chân có thể khóa sau. Chừng nào tôi chưa báo xong, đừng bỏ lực giữ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura kiểm đường chạy, đẩy tấm xà gãy khỏi chỗ vấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cuộn giấy nhẹ hơn được đưa vào tay cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nếu một người chúng tôi ngã, kéo dải này qua chỗ hở. Không tự đóng dấu.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô nhận, nhét đầu cuộn dưới đai để hai tay còn trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong, một tiếng va mạnh làm mép tường sụp xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi gọi tên cô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura tới sát chân đá có đường gân sẫm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này thầy không bảo dừng."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin thấy Guy kéo mạnh dải băng bị rách ở tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người ấy đứng thẳng hơn một chút. Bụi quanh giày bị đẩy ra, hơi thở đổi nhịp. Chakra trong cơ thể sống tăng lên, rõ đến mức Jin không cần giỏi cảm tri mới nhận ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bát Môn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn biết loại sức mạnh ấy. Biết cả việc người dùng không thể mang nó đi hết một ngày như mang thanh kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy không mở tất cả những gì mình có."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh lấy vừa đủ để biến nhịp tấn công kế tiếp thành thứ cơ thể Jin không bù kịp bằng chuyển tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vệt xanh vượt qua cửa thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin giơ cẳng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nó vỡ trước khi khuỷu tay tới đúng góc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cú thứ hai hất hắn rời khỏi điểm đặt tay. Cú thứ ba đi vào hông, đưa người đeo mặt nạ khỏi mối nối giữa các chân đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng chakra đã cắm sâu dưới nền chưa biến mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ vị trí lệch, Jin tì bàn chân xuống, cố ép hai vách chéo khép về phía Guy. Một bức tường cao rung lên như muốn lật cả mảng xuống nơi người kia phải đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đặt bàn tay sáng rực lên mặt đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lôi cắt qua một đường chịu lực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải cả pháo đài tan đi vì một thuộc tính khắc chế. Chỉ một mối nối bị xuyên thủng đúng lúc nó đang nhận phần sức nặng chuyển sang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vách phía trên nghiêng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bị ép bù sang chân kế."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sakura!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nắm đấm cô giáng vào chân đá vừa nhận tải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đánh thấp, vào khe nối Kakashi vừa đánh dấu sau khi dò đường truyền chakra. Lực va làm đá bật thành những khối lớn. Phần vách nối với nó sụp xuống phía ngoài, mở một khoảng trống từ mép vòng tới gần chỗ Jin đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura kéo người phụ trách phong ấn qua bụi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy đã ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đạp quét chân Jin, đánh vai hắn xuống phần nền còn nguyên. Hai bàn tay xám cố đặt xuống đất bị Kakashi chụp từ phía trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bẻ cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi buông bên phải trước khi nó nát, chuyển kunai ghim vạt giáp, không tin một khớp tay của Uế Thổ có thể bị giữ như người sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy ép đầu gối lên cánh tay kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mảng vai Jin vỡ ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các mảnh bụi bắt đầu nối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dải giấy đầu tiên đi qua chỗ đó trước khi chúng ghép kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách phong ấn chụm tay. Nét mực chạy ngang lồng ngực, khóa phần vai đang tái tạo vào sát thân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chân phải Jin co lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura chụp mắt cá, ghì xuống bằng cả hai tay. Gót giày kéo một rãnh trong đá, cách đầu gối cô chỉ vài ngón."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đổi trụ, ép đầu gối mình sang ngoài hướng đạp, không buông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giấy thứ hai quấn ngang cánh tay phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cảm thấy những phần cơ thể vừa bị đập vỡ không còn đáp lại mệnh lệnh bằng cùng một tốc độ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không giúp được họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không giữ chân yên được một nhịp. Không ngăn tay thử xé giấy. Không xoay mặt khỏi cô gái đang ở quá gần đường đánh của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng Guy vẫn ép cánh tay trái. Kakashi giữ phần thân trên, con mắt đỏ không rời các ngón tay xám. Sakura ghì chân đúng chỗ nó còn lực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thứ ba của tổ lách qua sau vai Kakashi, đưa đầu giấy xuống dưới lưng Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vòng khép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lòng bàn tay phải Jin dừng cách nền một khoảng rất ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chakra dưới đất giật lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những vách còn đứng rung lên, rồi mất phần chuyển động đang ép về trung tâm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai buông hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chưa xong,” người phụ trách phong ấn nói, giọng đứt giữa hai nhịp thở. “Giữ tiếp.”"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong đầu Jin, Kabuto gọi tên hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải một câu hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lệnh kéo qua cơ thể, tìm phần còn chuyển động. Những ngón chân bên trái cong lại. Quai hàm siết. Hắn bị ép tìm lối thoát ngay cả khi đang mừng vì không tìm được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cạnh đá nhỏ nhô khỏi nền sát lưng Guy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi thấy trước khi nó đủ cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đưa chân đạp gãy cạnh ấy, đổi tay giữ vai Jin, gọi tổ phong ấn kéo tiếp vòng dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mực chạm vào phần chân còn hở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mệnh lệnh vẫn ở đó. Lần đầu tiên, cơ thể không đi theo được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt nạ đã lệch vì vai bị ép xuống. Qua phần sứt, hắn thấy mồ hôi trên thái dương Guy, thấy vết máu mảnh nơi cánh tay anh tì vào mép giáp. Người sống không lành lại ngay. Người sống vẫn phải nằm ở đây thêm chừng nào chưa có tiếng báo xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn muốn bảo họ đừng nới tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miệng vẫn bị khóa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi kéo mặt nạ lệch thêm, để người phụ trách đặt được dải cuối quanh đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi biết ông còn nghe,” anh nói. “Bọn tôi sẽ đóng nốt.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn con mắt đỏ ở phía trên mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nó không còn là câu hỏi hắn phải cố trả lời bằng một thứ cử động không sở hữu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ là báo trước cho một người vẫn còn ở trong đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giấy đi qua mép tầm nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn thấy tóc hồng cúi xuống cạnh đầu gối. Thấy bàn tay quấn băng của Guy chưa nhúc nhích. Thấy mảnh trời nhỏ giữa hai bức vách bị cắt hẹp dần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto nói một câu nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không nghe hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bóng tối khép lại trước khi có thêm một bước chân nào bị bắt phải đi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Xong. Giữ yên thêm.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ trách phong ấn đặt dấu cuối, đợi đồng đội xác nhận rồi mới bỏ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi là người đứng lên sau cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh kéo băng trán xuống che Sharingan, nhìn khối giấy khóa kín đặt trên nền. Không có bụi xám thoát ra. Không có ngón tay kéo rách mép. Người phụ trách kiểm từng lớp lần nữa trước khi gọi người mang giá đỡ tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy thở ra, thu trạng thái vừa mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Cậu còn đủ sức trở lại không?” Kakashi hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Có. Nhưng tớ muốn đi bộ mấy bước trước.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh duỗi cổ tay, nhăn mặt vì đoạn da rách ở cẳng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura đã đứng bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Em rửa chỗ đó đã.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Chỉ xước thôi.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Em nhìn thấy. Em vẫn rửa.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy đưa tay, không tranh luận tiếp. Cô làm nhanh, nhặt mảnh đá nhỏ nằm dưới băng rồi buộc lại bằng đoạn sạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đi ra chỗ trạm bị phá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần nền vẫn không trở về bằng phẳng. Khi người điều khiển bị khóa, những gì đã dựng thành đá không tự biến mất. Một vách nằm xiên trên đường xe cũ, ba chân trụ còn đứng và các mảnh cọc cắm giữa đất lật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh báo đầu nhận còn hoạt động:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Đã phong ấn Jin. Cần tổ chuyên môn tiếp nhận, không tự mở để hỏi. Trạm gò đông không dùng được. Chuyển đường qua bãi thấp phía bắc, cho người kiểm nền trước khi đưa xe.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người liên lạc nhìn anh, rồi đọc lại đủ các ý."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía sau, tổ phong ấn đặt khối giấy lên giá. Hai người bảo vệ còn sức nhận khiêng; người bị gãy cổ chân đã được chuyển khỏi bãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Guy tới cạnh Kakashi, nhìn phần kiếm gãy còn kẹt giữa đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ông ấy muốn chúng ta thắng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ừ.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nhưng đánh chẳng nhẹ chút nào.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhìn chỗ chiếc giày của Jin đã cày một rãnh khi Sakura giữ chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Bởi vì người muốn thế không phải người đang ra đòn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhặt phần chuôi kiếm lên bằng vải, giao cho một người mang cùng hồ sơ vật dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura buộc xong băng cho Guy, quay về phía giá đỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Thầy biết ông ấy từ trước à?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Biết một phần hồ sơ. Chưa từng nói chuyện.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ông ấy nhận ra thầy?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Tôi không nghĩ vậy.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô nhìn mặt nạ sói vừa được tổ phong ấn bọc riêng. Vạch đỏ dưới mắt trái còn nguyên, quai hàm thiếu một mảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Vậy câu đầu tiên thầy nói với ông ấy hôm nay hơi khó trả lời.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhớ lại câu hỏi có thể dừng tay hay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ừ,” anh nói. “Câu sau tốt hơn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh quay về hướng đội hình Sư đoàn Ba. Tin từ các chỉ huy tại chỗ đã tới, báo những phần việc đang tiếp tục và chỗ còn cần anh trở lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trận đánh ở đây không làm những trận khác ngừng theo."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade không yêu cầu mở lớp phong ấn ở đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người hỏi chỉ nhắc một khả năng: đối tượng từng chủ động cảnh báo, biết nhiều về Uế Thổ, có thể cung cấp tin nếu giữ được thân thể mà cho nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà đọc xong rồi đẩy tờ đề nghị về."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Không ở một trạm vừa mất nền và vừa bị đánh. Đưa tới nơi giữ đã chuẩn bị, tổ chuyên môn tiếp nhận nguyên trạng. Không thử lấy lời khai trên đường.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi chuyển xuống đúng giới hạn ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku gạch vùng chưa rõ trên bản đồ, thay bằng những đoạn đường đã được người tại chỗ kiểm lại. Một khoảng vẫn để trống: bảng chia tuyến mất chưa khôi phục đủ. Ông không vẽ thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Trạm dự phòng đã nhận các đầu chính,” Inoichi nói. “Hai hướng dùng người chạy chậm hơn. Những báo cáo ấy sẽ về muộn.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Ghi giờ nhận và giờ gửi riêng.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade kéo tờ lệnh tiếp nhận về, điền tên vào ô đối tượng: Kurogane Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhiều năm trước, một hồ sơ khác cũng đã ghi rằng Kurogane Jin không còn có thể trở về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, điều họ làm được là giữ cho hắn khỏi bị đưa đi giết thêm ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade ký, giao tờ lệnh cho người chờ bên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade mở bản tin kế tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bãi đá, Kakashi bước qua một chân trụ gãy để trở lại phía người còn cần anh. Sau lưng, giá đỡ mang Jin được khiêng theo con đường đã kiểm, ba người phong ấn đi sát hai bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, chính những người hắn bị ép đánh đã quyết định hắn sẽ đi đâu."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 3."
+}
