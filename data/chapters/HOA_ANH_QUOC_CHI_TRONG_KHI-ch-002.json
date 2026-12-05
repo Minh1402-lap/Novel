@@ -1,0 +1,520 @@
+{
+  "id": "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002",
+  "storyId": "HOA_ANH_QUOC_CHI_TRONG_KHI",
+  "number": 2,
+  "title": "Dấu neo đầu tiên",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 2702,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-05"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/quocchi-ch001-forest.jpg",
+          "alt": "Con đường trong rừng gần Konoha, gợi bối cảnh tuyến vận chuyển gỗ được kiểm tra.",
+          "caption": "Lối rừng phía ngoài làng, ảnh minh họa bối cảnh.",
+          "source": "Daderot — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nikko_forest_walk.jpg",
+          "license": "Public domain — tác giả hiến tặng vào phạm vi công cộng; giữ nguyên ảnh gốc.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi sáng, Konoha thức dậy với tin Naruto đã tốt nghiệp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tin ấy chạy nhanh hơn người đưa báo. Đến lúc Souma rời căn hộ, ba cửa tiệm đã treo bảng chúc mừng khóa mới, còn đám học viên mới chia đội thành từng tốp nhỏ, đoán xem ai sẽ được giao cho thượng nhẫn nào. Một đứa bé đứng giữa đường, vừa đi lùi vừa kể rằng mình sẽ trở thành Hokage trước Naruto. Mẹ nó kéo cổ áo lại trước khi nó va vào quầy đậu phụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma dừng ở quán bà Sayo. Bữa sáng của anh là cơm, cá nướng và trà nóng. Bà chủ đặt thêm một gói nhỏ lên khay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phần của cậu Naruto. Nếu nó tới, tôi sẽ cho thêm trứng như cậu dặn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu nó gọi cả nồi thì bà cứ tính tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu trả rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đặt đũa xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy thì giới hạn một quả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà Sayo cười, cất gói thức ăn sang bên. Souma ăn hết phần mình, trả tiền trà mang về rồi đi tới bệnh viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka đã xuất viện, nhưng Naruto còn phải ở lại kiểm tra thêm. Cậu ngồi trên giường, hai chân đung đưa, miếng băng bảo hộ buộc ngay ngắn trên trán. Khi Souma bước vào, cậu giơ tay chào như thể đây là một buổi gặp tình cờ ngoài phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu tưởng chú bận."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đang bận ăn sáng. Cháu bỏ lỡ rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto nhìn gói thức ăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng chú mang đồ ăn đến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bà Sayo gửi. Đừng nhận công của người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka đứng cạnh cửa sổ, cánh tay quấn băng dưới áo. Thầy cúi đầu cảm ơn. Souma đặt gói lên bàn nhỏ, hỏi bác sĩ xem Naruto có thể ăn được chưa. Chỉ khi nhận được cái gật đầu, anh mới đẩy nó tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto mở gói, thấy cơm cá và quả trứng luộc. Cậu nhìn nó một lúc rồi cắn ngay, như sợ có ai đổi ý."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tối qua em nói sẽ ăn thêm trứng, — Iruka nhắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em nói được gọi thêm. Đây là chú ấy tự mang tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cách giải thích rất khéo, — Souma nói. — Nếu sau này làm Hokage, cháu có thể dùng nó khi bị hỏi về ngân sách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto cười, miệng còn đầy cơm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không nán lại. Hôm qua anh đã nghe Iruka xác nhận chuyện Mizuki; những gì cậu bé cần lúc này là một bữa sáng bình thường và thầy giáo của mình, không phải thêm một người lớn hỏi lại từng chi tiết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở Văn phòng Hokage, mùi giấy mới lẫn với mùi trà cũ. Shikaku đã trải bản đồ đường vận chuyển gỗ trên bàn. Bên cạnh là báo cáo ban đầu của tổ xử lý bẫy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa tìm thấy thêm bùa đang hoạt động, — ông nói. — Đội công binh đã khoanh vùng đoạn đường. Họ tìm được hai dây dẫn bị cắt và một túi dụng cụ giấu cách bãi đánh nhau khoảng nửa dặm. Chưa có dấu vân tay đủ rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn cuộn chỉ trên người Mizuki?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được niêm phong, chưa mở. Người thẩm vấn đang chờ cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen ngồi sau bàn, mắt dừng trên bản báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mizuki tỉnh lại lúc rạng sáng. Hắn đã khai mình lấy Phong Ấn Chi Thư, nhưng nói không biết gì về bẫy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma kéo ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn nói dối?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa kết luận, — Shikaku đáp. — Có thể hắn dựng đường rút cho chính mình. Có thể người khác đặt bẫy quanh một tuyến thường dùng. Hai giả thuyết đều còn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn sơ đồ. Các dấu đánh dấu bùa nổ nằm trên lối gỗ dẫn ra phía tây, trong khi đường tẩu thoát ngắn nhất từ nhà gỗ lại là đường phía nam. Kẻ đặt bẫy đã chọn một con đường tiện cho người mang vật nặng, không nhất thiết là con đường Mizuki định đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu hắn lấy cuộn thư một mình, hắn cần đường vòng qua chốt gác. Nếu có người đợi sẵn, họ cần biết giờ tìm kiếm sẽ dồn về đâu. Hãy đối chiếu lịch tuần tra và danh sách ai biết cầu phía đông đang sửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku gật đầu, ghi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đẩy một tờ khác sang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phòng lưu giữ đã phát hiện một dấu niêm phong phụ bị bóc ở giá dưới. Cuộn thư chính đã trở về, nhưng có thể từng có người thử mở kho trước đó. Ta muốn cậu xem cơ chế bảo vệ ở cửa trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn tờ giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi tưởng đội phong ấn của làng phụ trách."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ sẽ kiểm tra toàn bộ. Ta muốn thêm một đánh giá chiến thuật từ người không trực tiếp quản lý kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là một yêu cầu hợp lý. Souma nhận giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong kho lưu trữ, hai chūnin canh cửa ngoài. Bên trong, một chuyên viên phong ấn tên Akiyama đã trải dụng cụ lên bàn: mực, bút lông, giấy thử chakra và một hộp gỗ có khóa. Chị ta đeo găng mỏng, mái tóc búi cao để không vướng vào nét mực."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh được phép xem lớp ngoài và hành lang, — chị nói. — Không chạm vào dấu niêm phong chính."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đến để nhìn, không phải để lấy đồ lưu niệm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đi dọc hành lang. Trên các cột gỗ là những nét mực nhỏ gần như cùng màu với thớ gỗ. Lớp đầu ghi nhận người qua lại; lớp kế tiếp phát tín hiệu nếu có chakra lạ chạm vào cửa. Cơ chế không khóa người bên trong. Nó báo động và giữ dấu vết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai vào được mà không làm chuông kêu? — anh hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người có dấu đăng ký hoặc người biết làm giả nhịp chakra. Nhưng muốn làm giả ổn định thì phải có mẫu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma dừng trước một khung cửa phụ. Trên sàn, một vệt bụi bị quét lệch, rất mảnh, chỉ thấy khi nhìn xuôi theo ánh sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cửa này được mở gần đây?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Akiyama nhìn xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Theo sổ thì không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chị quỳ xuống, lấy giấy thử áp sát mép gỗ. Mực trên giấy không đổi màu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không cúi chạm. Anh lấy từ túi ra một lá bùa trống, đặt cách khe cửa một gang tay. Hai ngón tay kết ấn ngắn. Mực nhạt trên giấy hiện lên thành một vòng mỏng, rồi một điểm đen lập lòe gần bản lề."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có vết chakra lưu lại, — anh nói. — Không đủ để nhận dạng. Có người chạm cửa sau lần kiểm tra cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Akiyama nhìn anh, lần này chăm chú hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh dùng giấy dò?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một phép ghi nhận đơn giản. Đừng gọi nó là bằng chứng trước khi chị đối chiếu với lớp niêm phong của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chị lấy mẫu riêng, làm lại phép thử. Điểm mực xuất hiện ở cùng vị trí."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh có thể đặt một dấu phản ứng tạm ở hành lang này không? Chỉ để ghi nhận nếu có người chạm vào cửa khi chúng ta rời đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được. Nhưng tôi sẽ cần hai điểm neo, một ở khung cửa, một ở cột đối diện. Dấu này báo động và làm chậm bàn tay trong khoảnh khắc. Nó không nhốt được người có chakra mạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ cần biết có ai quay lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma rút hai lá giấy đã chuẩn bị sẵn, dùng bút lông nhỏ vạch nét mực theo một khuôn quen thuộc. Anh nạp chakra vào từng neo, một lượng hữu hạn đủ để duy trì đến hết ca gác; không có người đứng ngoài tiếp sức thì kết giới sẽ tự tắt. Nét thứ hai nối thành vòng, nét cuối mở về phía hành lang, hướng tín hiệu tới người canh ngoài. Anh dán lá thứ nhất dưới mép khung cửa, lá kia lên cột gỗ. Khi luồng chakra chạy giữa chúng, một màng mỏng lay động trong không khí rồi lắng xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kết giới báo động? — Akiyama hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một kết giới rất nhỏ. Nếu ai cắt một điểm neo, nó sẽ tắt. Nếu ai bước qua mà không phá nó, giấy sẽ nóng lên. Chúng ta sẽ biết, nhưng không biết danh tính. Tôi đang để nó ở chế độ chờ; nó chỉ kích hoạt sau khi chúng ta rời khỏi hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và nếu gió thổi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gió không có chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chuyên viên phong ấn gật đầu, ghi điều kiện vào biên bản. Souma cất bút. Anh đã chuẩn bị những lá ấy từ trước cho nhiệm vụ kiểm tra bẫy; chúng không phải thứ có thể tùy tiện vẽ lên bất kỳ bề mặt nào rồi mong nó hoạt động. Mực phải pha đúng, giấy không được ẩm, khoảng cách giữa hai điểm neo cũng có giới hạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ rời kho, giao lại hành lang cho đội canh. Chưa đầy một giờ sau, lá bùa trên tay Akiyama nóng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai người chạy trở lại. Cửa vẫn đóng. Một chūnin đứng gác không rời vị trí, sắc mặt căng cứng. Trên cột đối diện, một điểm neo đã bị bóc khỏi gỗ. Lá còn lại cháy sém ở mép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai bị bắt. Không có tiếng động trong kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ngồi xuống ngoài vòng dấu, nhìn mảnh giấy bị xé. Kẻ chạm vào đã biết cách tháo một điểm neo mà không kéo mạnh. Nhưng lớp niêm phong chính vẫn nguyên vẹn. Người đó hoặc đang thử phản ứng, hoặc muốn khiến họ nghĩ có người đã vào kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta khóa cửa ngoài và báo Hokage, — Akiyama nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Đừng đuổi theo. Nếu người ấy còn trong tòa nhà, chốt các lối ra. Nếu đã đi, dấu này không cho biết hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku tới cùng hai shinobi bảo vệ. Ông nhìn mảnh giấy rồi nhìn hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu nghĩ Mizuki làm?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nghĩ có người biết cửa phụ tồn tại. Chưa đủ để gắn tên ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhận báo cáo ngay tại chỗ. Ông không ra lệnh mở tung kho, cũng không cho phép chuyển cuộn thư đi trong lúc chưa hiểu lớp bảo vệ bị chạm tới đâu. Đội phong ấn kiểm tra lại từng dấu; đội an ninh giữ nguyên ca gác và lập danh sách người đã đi qua hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng ngoài cửa, cánh tay khoanh trước ngực."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dấu của cậu có bắt được người lần sau không? — Hiruzen hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu họ đi qua vùng giữa hai neo sau khi đã kích hoạt. Nếu họ biết tháo một neo như vừa rồi, có lẽ chỉ báo được lần đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy nó cho ta một lần cảnh báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một lần, nếu họ không nhìn thấy giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu luôn biết cách làm một món đồ nghe kém hấp dẫn đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi thích người dùng biết nó làm được gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku cầm bản báo cáo lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổ bảo vệ sẽ đổi phiên. Không ai đi một mình tới cửa phụ. Akiyama kiểm tra dấu nguyên thủy, còn tôi sẽ xem ai biết sơ đồ kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen gật. Công việc được chia rõ, không ai phải chờ một mệnh lệnh thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến trưa, Iruka đưa Naruto tới quán bà Sayo. Tóc Naruto vẫn rối, băng bảo hộ thì thẳng. Cậu chọn chỗ ngồi gần cửa sổ, nhìn bảng món ăn như đang cân nhắc một quyết định cấp quốc gia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một phần cá, cơm, canh. Thêm trứng, — Souma nói với bà chủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu tự gọi được mà, — Naruto phản đối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy lần sau tự trả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto nhìn giá, ngồi yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka bật cười. Vết thương ở vai khiến tiếng cười bị ngắt giữa chừng, nhưng thầy không cố giấu nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em đã nói với thầy Hokage là muốn học thêm, — Naruto nói. — Nếu em biết thuật phân thân tốt hơn từ trước thì đã không phải thi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu đã học đủ để dùng nó, — Souma đáp. — Biết một thuật và hiểu khi nào nên dùng là hai chuyện khác nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú nói như thầy Iruka."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy thầy ấy nên được tăng lương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka lắc đầu, còn Naruto cười khúc khích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau bữa trưa, Souma rời quán một mình. Trong túi áo, hai lá bùa đã dùng nằm riêng khỏi giấy trắng. Một lá cháy ở mép; lá kia vẫn còn nguyên mực. Anh sẽ không tái sử dụng chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở đầu phố, người đưa tin từ Văn phòng Hokage chờ sẵn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mizuki muốn nói chuyện với ngài. Hắn yêu cầu gặp người đã bắt mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn về phía bệnh viện, nơi Naruto và Iruka vừa đi khuất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn có nói lý do không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ nói rằng người đặt bẫy quanh đường vận chuyển gỗ không phải hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhận mảnh giấy triệu tập, gấp lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đưa lời khai đó cho người thẩm vấn. Tôi sẽ nghe khi họ có câu hỏi cụ thể."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đưa tin thoáng ngạc nhiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài không muốn gặp hắn ngay?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Muốn thì có. Nhưng muốn nghe không phải lý do để bỏ qua thủ tục."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh bước về phía khu giam giữ. Trong kho lưu trữ, một điểm neo đã bị tháo, cuộn thư vẫn nằm sau lớp niêm phong. Mizuki đã nói dối ít nhất một lần, có thể nhiều hơn. Còn những nét mực dưới da hắn, nếu thật sự tồn tại, sẽ không tự giải thích chúng thuộc về ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không đi về khu giam giữ. Anh chuyển tờ nhắn cho người phụ trách thẩm vấn, ghi rõ điều cần hỏi: ai biết đường gỗ đang sửa, ai có thể tiếp cận túi dụng cụ, và vì sao Mizuki khẳng định bẫy không thuộc về mình. Nếu xuất hiện lời khai có thể đối chiếu được, họ sẽ gọi anh tới làm chứng về những gì đã thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên đường về Ban, anh dừng lại trước cửa tiệm giấy phong ấn. Hai tấm bùa hỏng trong túi sẽ không dùng lại được; anh mua giấy và mực mới, rồi ghi khoản chi vào sổ nhiệm vụ thay vì để đội tuần tra tự trả. Người bán hỏi có phải anh định dựng kết giới lớn không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không. Hai điểm neo nhỏ đủ để báo động. Nếu cần một bức tường, tôi sẽ thuê người xây bằng đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh cất gói giấy vào túi trong. Trên tờ biên nhận, nét mực còn ướt dưới dấu cửa hàng. Một dấu neo đã bị bóc khỏi cột kho; dấu kế tiếp có thể giúp họ biết người lạ quay lại, nhưng không nói được người ấy là ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến cuối ngày, Akiyama gửi báo cáo đầu tiên: người chạm cửa phụ không làm hỏng lớp niêm phong bên trong. Người đó biết cách tháo điểm neo và rời đi trước khi đội gác tới. Họ có một dấu vết mới, chưa có lời giải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đặt tờ báo cáo lên bản đồ đường vận chuyển gỗ. Hai vụ việc nằm ở hai phía của làng, cách nhau đủ xa để một người chạy không thể xử lý cả hai trong cùng một khoảng ngắn. Anh khoanh giờ tuần tra, rồi gạch đi một tuyến không thể có mặt tại cả hai nơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku đứng ở cửa, nhìn các nét chì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu định đi đâu ngày mai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường gỗ. Có người đặt bẫy ở đó và một người khác thử cửa kho. Tôi muốn biết họ có dùng chung một lối ra không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta sẽ để đội tuần tra kiểm tra trước. Cậu đi cùng khi họ có báo cáo, không tự biến một vệt bụi thành chiến dịch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma gật đầu. Anh đặt bút xuống, giữ lại các tuyến còn lại trên bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngày hôm sau sẽ cho họ thêm dữ kiện. Còn tối nay, hai điểm neo đã dạy anh một điều đơn giản: người kia biết nhìn thấy những thứ người gác tưởng là vô hình."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 2."
+}

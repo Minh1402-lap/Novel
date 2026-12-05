@@ -779,11 +779,11 @@
       "title": "Hỏa Ảnh: Quốc Chi Trọng Khí",
       "subtitle": "Kisaragi Souma · Chiến lực chiến lược Konoha",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 1 chương",
+      "statusLabel": "Đang cập nhật · Đã có 2 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 1,
-      "nextChapter": 2,
-      "verifiedFullTextRange": "1–1",
+      "latestVerifiedChapter": 2,
+      "nextChapter": 3,
+      "verifiedFullTextRange": "1–2",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -799,7 +799,8 @@
           "title": "Phần I · Những ngày thời bình",
           "note": "Nguyên văn đã đối chiếu bản lưu cục bộ.",
           "chapterIds": [
-            "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-001"
+            "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-001",
+            "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002"
           ]
         }
       ],
@@ -813,6 +814,16 @@
           "sectionCount": 1,
           "wordCount": 7202,
           "dataPath": "data/chapters/HOA_ANH_QUOC_CHI_TRONG_KHI-ch-001.json"
+        },
+        {
+          "id": "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002",
+          "number": 2,
+          "title": "Dấu neo đầu tiên",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 2702,
+          "dataPath": "data/chapters/HOA_ANH_QUOC_CHI_TRONG_KHI-ch-002.json"
         }
       ]
     }
