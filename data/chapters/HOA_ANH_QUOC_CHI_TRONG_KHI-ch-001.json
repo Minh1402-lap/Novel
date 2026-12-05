@@ -1,0 +1,1744 @@
+{
+  "id": "HOA_ANH_QUOC_CHI_TRONG_KHI-ch-001",
+  "storyId": "HOA_ANH_QUOC_CHI_TRONG_KHI",
+  "number": 1,
+  "title": "Một ngày thời bình",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6877,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-05"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/quocchi-ch001-forest.jpg",
+          "alt": "Con đường giữa những cây tuyết tùng lớn, minh họa phong cảnh cho lối rừng gần làng trong chương.",
+          "caption": "Lối đi trong rừng. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "Daderot — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nikko_forest_walk.jpg",
+          "license": "Public domain — tác giả hiến tặng vào phạm vi công cộng; giữ nguyên ảnh gốc.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiếc xe chở cải bắp mắc ngay giữa cổng làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bánh trái lún xuống rãnh thoát nước. Bánh phải nằm trên mu bàn chân người chủ xe. Con ngựa đứng phía trước, bình thản nhai một mẩu dây cương, trong khi chủ nó cố gắng thuyết phục cả hai người gác cổng rằng đây là tai nạn quân sự và làng phải bồi thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisaragi Souma dừng cách đuôi xe ba bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đã đi từ lúc trời chưa sáng. Bùn khô bám đến đầu gối, cổ áo dính mồ hôi, trong túi còn đúng số tiền đủ cho một bữa nóng tử tế. Giữa anh và bữa ăn ấy là một người buôn rau đang kêu to hơn thương binh bị đứt chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác bỏ tay khỏi thành xe đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người chủ quay lại, nhìn áo giáp xanh dưới lớp áo khoác bụi đường rồi lập tức nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đóng thuế đường đầy đủ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không thu thuế. Bỏ tay ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đặt hai ngón tay lên cọc gỗ bên đường, cúi xuống quan sát rãnh. Dưới đáy có một đoạn ống đất nung đã vỡ. Nếu chỉ nâng xe, đất xung quanh sẽ tiếp tục sụt khi chuyến hàng kế tiếp đi qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đợi người đánh xe chống được nạng gỗ vào trục, rồi kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng lục cục chạy dưới mặt đường. Bùn khô tách thành những vảy mỏng. Phần đất dưới bánh trái nhô lên chậm rãi, không cao quá một gang, trả chiếc xe về mặt đường bằng phẳng. Người chủ rút chân, ngồi phịch xuống ngay lập tức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con ngựa vẫn nhai dây cương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cho xe nặng đi qua rãnh này trước khi thay ống, — Souma nói với người gác cổng. — Nén đất chỉ giữ được một lúc. Nước không có chỗ đi thì nó sẽ đào đường khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người gác cổng cúi ghi vào sổ trực. Đồng đội anh ta bước tới kiểm giấy hồi làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma lấy cuộn công lệnh trong túi áo, đưa qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh lính trẻ nhìn tên, ngước lên rất nhanh rồi nhìn trở xuống. Động tác đổi đi một chút. Bàn tay đang cầm bút dựng thẳng, sống lưng cũng vậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma chìa tay chờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đọc nốt đi. Đừng thấy tên quen rồi đóng dấu đại. Mai có thằng biến thân thành tôi kéo cả xe thuốc nổ vào, cậu định giải thích với Hokage thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tai người lính đỏ lên. Anh ta kiểm lại ảnh, ký hiệu xác nhận và dấu thời hạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở đầu xe, người buôn rau đã đứng được. Ông nhặt hai cây cải rơi, phủi đất bằng tay áo rồi dúi về phía Souma."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cầm lấy. Vừa cắt sáng nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn hai cây cải. Một cây bẹp mất nửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác có bán cho quán nào trong làng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có. Sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đổi sang phiếu ăn được chứ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người gác cổng lớn tuổi bật ho, cúi đầu vào quyển sổ. Chủ xe nhìn Souma như cân nhắc khả năng người này thật sự là thượng nhẫn, cuối cùng thò tay vào túi, lấy ra một tờ giấy nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quán bà Sayo. Một phần cơm rau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhận lấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác là người đầu tiên hôm nay trả công tôi đúng lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đi qua cổng. Sau lưng, người lính trẻ đợi xe rau lăn xa mới hỏi đồng đội một câu rất nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng người đó à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không quay lại. Anh đang đọc dòng chữ dưới phiếu ăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không gồm thịt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thời bình quả nhiên rất biết cách làm nhục con người."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước Học viện đông hơn ngày thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những đứa trẻ chạy trên bậc thềm, vừa chạy vừa sờ miếng kim loại mới trên trán. Một người mẹ cúi chỉnh lại băng bảo hộ cho con trai, sửa đến lần thứ ba vẫn thấy lệch. Người cha đứng cạnh cố tỏ ra nghiêm, khóe miệng không chịu nghe lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma né một cô bé ôm hoa lao qua đường. Mép bó hoa quệt vào áo khoác anh, để lại một vệt phấn vàng trên chỗ bùn đã khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhìn lên sân trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "À. Ngày tốt nghiệp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một khuôn mặt tròn có hai vệt đỏ trên má lướt qua đám người. Bên cạnh là cậu bé nhà Nara đang bị mẹ kéo cổ áo, vẻ mặt giống hệt bố mỗi khi được yêu cầu dự một cuộc họp không có giờ kết thúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma chưa kịp thấy buồn cười đã nhìn thấy chiếc xích đu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto ngồi trên đó, hai bàn chân chạm đất. Không có miếng kim loại mới nào trên trán cậu. Cặp kính bảo hộ cũ vẫn nằm giữa mớ tóc vàng dựng ngược."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu nhìn những đứa trẻ đi ra. Mỗi lần cửa mở, người ngồi trên xích đu lại ngẩng đầu; đến khi một đứa khác được bố mẹ gọi tên, cậu cúi xuống, lấy gót giày cào đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma chậm chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh biết thằng nhóc. Đã gặp ở quán mì vài lần, thường vào những buổi nó vừa gây chuyện xong và không tìm được ai để khoe thành tích. Một lần nó ăn hết phần trứng anh gọi thêm, vừa ăn vừa giải thích rằng làm Hokage tương lai thì cần dinh dưỡng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần ấy Souma đã hỏi Hokage tương lai có thể tự thanh toán không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thằng nhóc bảo sau này sẽ trả bằng ngân sách làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hôm nay nó không khoe gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người đàn bà gần cổng trường liếc về phía xích đu. Bà kéo con mình sang bên kia, bàn tay che trên vai đứa trẻ như tránh một thứ có thể lây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn bà bắt gặp mắt anh. Bà không nói gì, cũng không đợi anh nói, chỉ vội dẫn con đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto ngẩng lên đúng lúc ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— A, chú Souma!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng cậu bật to, nhưng khuôn mặt không theo kịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Về rồi à? Đi đánh nhau ở đâu thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi xem cầu có sập không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chán thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cầu sập thì hết chán. Người trên cầu thường không thích phần đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto nhích người, nhường một chỗ trên chiếc xích đu vốn chỉ đủ cho một đứa trẻ. Souma không ngồi. Bộ xích trông không đủ khỏe để chịu thêm áo giáp và một người ba mươi tuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thi thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé cười, gãi gáy. Ngón tay dừng lại dưới quai kính."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa được. Nhưng lần sau chắc chắn được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh từng nói câu ấy ở những chỗ không có xích đu. Lần sau sẽ giữ được vị trí. Lần sau sẽ đưa đủ người về. Chúng thường được nói bằng đúng cái giọng cố nhẹ đi ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ăn gì chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa đói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bụng Naruto kêu ngay khi cậu nói xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma móc túi, chạm vào tờ phiếu cơm, rồi lấy ra một đồng tiền. Anh đang cân nhắc đưa tiền có khiến thằng nhóc thấy bị thương hại không thì một giọng khác cất lên phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Naruto. Thầy tìm em nãy giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giáo viên tóc bạc nhạt đi xuống bậc thềm. Băng bảo hộ ngang trán, nụ cười vừa phải, áo quần sạch sẽ. Souma nhớ mặt nhưng không nhớ tên. Những đợt kiểm tra lực lượng mấy tháng qua khiến anh quen mặt người gác trạm hơn giáo viên Học viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto ngồi thẳng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy Mizuki?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có vài chuyện về bài thi. Thầy muốn nói riêng với em một chút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mizuki chào Souma. Anh đáp lại, bỏ đồng tiền vào túi rồi lấy phiếu cơm đưa cho Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ăn trước khi về. Đừng để bụng đói rồi tưởng cách giải quyết vấn đề nào cũng là hét to hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé cầm phiếu, đọc rất nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có thịt à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể đem trả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto giấu ngay sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn giáo viên, rồi nhìn cậu bé đã bắt đầu ngẩng mặt lên chờ đợi. Chuyện thi cử thuộc người dạy nó. Anh vỗ nhẹ lên đầu cọc xích đu, chào rồi đi tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Được vài bước, anh nghe Naruto hỏi một câu rất nhỏ, khác hẳn giọng ban nãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em vẫn còn cách tốt nghiệp thật hả thầy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không nghe câu trả lời. Đám phụ huynh vừa ra khỏi cổng trường đã tràn xuống đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đi xuyên qua họ, mùi hoa và mùi cơm trưa chen nhau trong gió."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku không ở sau bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đứng cạnh cửa sổ Ban Chỉ Huy Thượng Nhẫn, dùng một cốc trà lạnh chặn góc bản đồ, tay kia viết gì đó lên mép công văn. Chỗ ngồi trống của ông đã bị giấy tờ chiếm, từ trên mặt bàn xuống đến ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma gõ lên khung cửa đang mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi có nên chào đống giấy trước không? Trông nó vừa được thăng chức."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu cậu báo cáo bằng mồm rồi bỏ đi, nó sẽ được thăng thêm lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku không ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đặt túi tài liệu xuống chỗ duy nhất còn trống: một góc tủ thấp. Anh rót nước từ ấm, uống hết nửa cốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai trạm phía đông đủ người. Trạm ven sông thiếu thuyền. Cầu đá còn dùng được, đường dẫn phía nam hỏng sau mưa. Bản kê vật liệu ở trên cùng. Còn bản bên dưới đừng gửi thẳng cho tài chính, họ sẽ giả chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku đọc tờ đầu, bỏ bút xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu yêu cầu dời kho?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kho lương nằm dưới vệt lũ năm ngoái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Năm ngoái không ngập vào kho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma lấy một viên sỏi trong túi áo, đặt lên bản đồ. Rồi một viên nữa. Chúng mang màu đất khác nhau, một vàng nhạt, một xám đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đào ở hai bên chân đồi. Đất ở đây đã trượt. Mưa lớn nữa, con suối sẽ đổi dòng. Muốn chờ nó ngập vào bao gạo đầu tiên rồi mới dời cũng được, nhưng lúc ấy cậu nhớ cử người biết bơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku nhìn hai viên sỏi một lúc, kéo bản đồ gần hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bao nhiêu ngày?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội công binh nói sáu. Tôi cho rằng tám, tính cả chuyển kho mà không để trống nguồn tiếp tế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ bố trí kiểm tra chéo chiều nay. Nếu xác nhận, cho chuyển từng nửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma gật. Anh không khó chịu vì phải có người kiểm tra lại. Một kho lương không nên được dời chỉ vì anh mang hai cục đất về đặt lên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku lật tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến trang thứ tư, ông ngừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái này phải trình Đệ Tam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết. Tôi định nhờ cậu đi cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để có người kéo cậu về trước khi cậu đề nghị chôn cả con đường à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ đoạn cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku nhìn lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma uống nốt nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu đừng nhìn như thế. Tôi đã ghi phương án rút người trước khi phá."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng Hokage có mùi thuốc lá và gỗ vừa được lau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen ngồi sau bàn, ống điếu đặt trên đĩa sứ. Ông đọc hết trang thứ tư, rồi đọc lại phần ghi chú ở cuối. Shikaku đứng bên tấm bản đồ treo tường. Souma kéo ghế ngồi, duỗi chân phải dưới bàn, nghe khớp gối kêu nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có dấu hiệu ninja nước ngoài? — Hiruzen hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa thấy, — Souma đáp. — Chúng có người biết đặt bẫy, nhưng thợ săn cũng biết. Hai thương nhân bị cướp cùng một đoạn đường trong mười ngày. Một người đi cùng bị chém ở vai, đã đưa tới trạm chữa trị. Chúng rút sang đất bên kia sau mỗi lần ra tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đặt trang giấy xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và cậu muốn phá đường núi nối ba xóm bên kia với bến hàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lối vượt sông của chúng nằm ngay dưới đó. Bẻ đoạn sườn dốc, lấp bến, đưa thư yêu cầu giao người. Bên ấy sẽ có lý do làm việc nhanh hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba xóm đó sống bằng gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma hiểu câu hỏi trước khi ông hỏi hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đánh cá. Đốt than. Đổi lương thực ở bến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu đường bị chặn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ đi vòng qua phía bắc. Thêm hai ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đẩy ngón tay lên mép giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thêm hai ngày với một đội ninja là chuyện nhỏ. Với người gánh cá ra chợ thì không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ngồi yên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở chiến trường, cái bến ấy sẽ không tồn tại quá một buổi sáng. Một nơi giúp đối phương xuất hiện rồi biến mất, tiếp tế được và không bị đuổi tới cùng; để nguyên nó là cho kẻ địch quyền chọn thời gian ra tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không thích phải trả mạng người Hỏa Quốc để giữ đường bán cá cho một nơi dung chứa bọn cướp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trạm của chúng ta đã gửi yêu cầu ba lần, — anh nói. — Mỗi lần đều được trả lời rằng phía họ đang tìm. Người bị chém không thể chờ mãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng không bảo người đó chờ mãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng Hiruzen không cao hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông xoay tờ giấy, nhìn Shikaku."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khả năng phục kích trên đất mình?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku chỉ vào bờ sông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể. Nhưng phải giữ kín thay đổi hộ tống. Nếu tin đến tai toán cướp, chúng sẽ nghỉ một thời gian. Cần hỏi riêng những người biết lịch chuyến hàng, chưa thể kết luận có nội gián."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn theo đầu ngón tay ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dùng chuyến hàng rỗng. Cho người của trạm đi cùng hai ninja cải trang. Người buôn thật tạm đổi lối, bù chênh lệch vận chuyển từ khoản bảo vệ tuyến đường. Tôi đã ghi một chỗ qua được ở trang sáu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen lật tới trang ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khoảng im lặng, từ sân dưới vọng lên tiếng ai gọi người chuyển một chồng thùng. Một bánh xe nghiến trên đá. Souma nghe tiếng trục khô, tự nhiên nhớ cái xe cải bắp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hokage gõ ngón tay vào phương án cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu có cách này ngay từ đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có. Chậm hơn. Tốn quân hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và không bắt những người không cầm dao trả thay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không đáp ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuối cùng anh nói:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu bắt được chúng trên đất mình, tôi muốn người của trạm được biết kết quả. Họ đang phải nhìn mặt thân nhân người bị thương mỗi ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đồng ý. Bắt để thẩm vấn. Nếu chống trả đe dọa tính mạng, xử trí theo nhiệm vụ. Không truy kích sang bên kia khi chưa có lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen gạch một đường qua phương án phá bến, ghi phê duyệt phương án phục kích và chuyển tờ giấy sang Shikaku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn vệt mực đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy tôi xin trở lại nhận việc thù lao cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu mới về được bao lâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ lâu để xác nhận làng vẫn chưa tăng phụ cấp kiểm tra biên phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen dựa lưng ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Công việc đó cần mắt của cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết. Vì thế tôi mới đi. Nhưng mắt của tôi cũng muốn ăn thịt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku khép tập giấy. Lúc quay đi, vai ông rung nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen kéo ngăn bàn, lấy một phong thư để riêng cạnh hộp thuốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn chữ trên mặt thư. Tên một thương hội. Hợp đồng hộ tống dài ngày, đã hẹn anh trả lời sau chuyến về này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ tìm người khác rồi? — anh hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ cần khởi hành hôm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma thở ra, nhận phong thư xin lỗi. Cầm lên đã biết nhẹ. Trong ấy chắc chắn không có tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen đợi anh cất thư mới hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chân thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi được. Không cần gửi tôi sang bệnh viện chỉ vì cái ghế của ngài thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta hỏi vì cậu vừa đi liên tục ba ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma kéo chân về, đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy tối nay tôi về ngủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này, anh nói thật."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không về thẳng nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở quầy chuyển tiền cạnh phố chợ, cô nhân viên mở sổ, tìm tới dòng đã đánh dấu. Souma đưa túi tiền nhiệm vụ vừa nhận từ bộ phận thanh toán. Cô đếm, tách một phần sang bên, rồi ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vẫn hai địa chỉ cũ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhà bên phía tây có gửi lời nhắn. Con trai chị ấy được nhận học việc rồi. Từ tháng sau không cần gửi phần ấy nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma cầm mảnh giấy. Chữ viết trên đó nhỏ, ngay ngắn, có một nét mực bị kéo dài như người viết đã dừng bút hơi lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đọc hết, gấp lại theo nếp cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tháng này cứ gửi. Tháng sau tôi ghé."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô nhân viên viết biên nhận. Không hỏi tại sao, cũng không nói câu nào khiến anh phải giải thích người chết năm ấy là ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma thích làm việc với cô vì điểm đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ra khỏi quầy, anh đếm tiền còn lại một lần, chia sang hai ngăn ví. Ngăn bên trái là sinh hoạt. Ngăn bên phải là khoản định dành mua một căn nhà có sân, bếp không chung vách với chỗ ngủ và mái không dột mỗi mùa mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhìn ngăn phải, chuyển một đồng sang trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tối nay dù thế nào cũng phải có thịt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên đường về, anh đi ngang khu đất đã rào bằng những thanh gỗ mới. Tấm bảng bán nhà treo xiêu vẹo. Người môi giới đang nói chuyện với một đôi vợ chồng trẻ, tay chỉ về khoảng sân trống đủ trồng một cây nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma liếc giá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi anh đi nhanh hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền bối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giọng lười biếng gọi từ trên bờ tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi ngồi đó, một chân thả xuống, quyển sách nhỏ mở bằng một tay. Souma nhìn băng bảo hộ che một mắt, rồi nhìn cánh cổng dưới chân cậu ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu không có chỗ nào đứng đàng hoàng à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có. Nhưng đứng ở đó thường gặp người giao việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khôn đấy. Chỉ tôi cách lên được chỗ ấy mà không bị Shikaku tìm thấy đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi gấp sách, kẹp một ngón tay giữa hai trang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe nói anh vừa về."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu hỏi như thể đang chờ tôi trở về để mời cơm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ định chào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy chào xong rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đi tiếp. Kakashi nhảy xuống, bước bên cạnh một đoạn. Cậu ta không hỏi chuyến biên phòng. Souma cũng không hỏi vì sao một người có thể đi ngang trên dây phơi lại ngồi trước cửa hàng bán nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến ngã tư, Kakashi nhìn về phía Học viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại một khóa tốt nghiệp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh có định nhận ai không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi tránh được ánh nhìn ấy bằng việc mở lại sách."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi hỏi hộ bộ phận nhân sự."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cứ nói với họ tôi không nhận đội học viên. Nếu thiếu người dạy đọc bản đồ, tôi có thể tới một buổi. Nếu muốn tôi đưa ba đứa trẻ đi bắt mèo, hãy tìm một người yêu cuộc sống hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mèo cũng có thể nguy hiểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết. Người nuôi nó còn nguy hiểm hơn, nếu làm hỏng vườn nhà họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ chia tay ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma mua một phần cơm có thịt, ăn hết ngay tại quán trước khi nghĩ ra lý do chuyển tiền thêm lần nữa. Khi anh rời quán, nắng đã tụt xuống dưới mép mái. Mấy đứa trẻ mới tốt nghiệp đi qua đường, tranh nhau nói ngày mai sẽ được xếp đội với ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh về tới căn hộ khi trời vừa tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước trong ấm mới bắt đầu reo thì có tiếng chân dừng ngoài cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn cái ấm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi nhìn cánh cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người bên ngoài gõ đúng nhịp triệu tập của Văn phòng Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh tắt bếp."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phong Ấn Chi Thư đã rời khỏi nơi cất giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mang nó đi là Uzumaki Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng họp nhỏ cạnh phòng Hokage, một người phụ trách trực đêm đang báo cáo những gì xác nhận được. Giọng anh ta khô đi ở cuối mỗi câu. Hai tổ tuần tra đã được điều sang khu nhà phía tây; cổng tăng kiểm tra theo lệnh trực ban, chưa đóng hoàn toàn để tránh gây hỗn loạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng cạnh cửa. Anh chưa cởi áo khoác từ lúc ra khỏi nhà, trong túi còn chiếc chìa khóa và mảnh giấy nhắn ở quầy chuyển tiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nghe hết, đặt câu hỏi ngắn, giao người đi kiểm lại. Không ai trong phòng nói đến chuyện một đứa trẻ có thể đọc được bao nhiêu cấm thuật trong khoảng thời gian đã qua. Chính vì chưa biết, họ càng không thể coi đây là một trò nghịch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai tiếp xúc với nó sau buổi thi? — Souma hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người trực đêm lật sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang tập hợp lời khai. Giáo viên Iruka đã đi tìm. Một số giáo viên khác cũng tham gia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi gặp nó ở Học viện, sau khi kết quả được công bố. Mizuki gọi nó ra nói riêng về bài thi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen ngước lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma kể lại đúng câu mình nghe được, không thêm gì khác. Lúc anh nói xong, căn phòng yên hơn một chút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể chỉ là an ủi sau khi trượt, — người trực đêm nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể, — Souma đáp. — Kiểm tra xem thầy ấy đang tìm ở đâu, đã báo về tổ nào. Và hỏi những giáo viên còn lại có thủ tục thi bổ sung nào tối nay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen quay sang người trực đêm. Người đó nhận lệnh xác minh, rời phòng ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma bước tới bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thằng nhóc không biết cách đưa một cuộn cấm thuật ra khỏi Hỏa Quốc. Nếu có người xúi, người đó phải tính phần đường còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu cho rằng có người tiếp ứng? — Shikaku hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chưa biết. Nhưng các đội đang tìm đứa trẻ ở chỗ nó hay đến. Ta cũng phải giữ những đường có thể dùng mang cuộn thư ra. Đừng kéo hết người gác trạm vào cuộc tìm kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku lấy bút chì đánh dấu ba lối phụ, rồi dừng ở một lối đi qua khu tập luyện cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cầu phía đông đang sửa. Lối này ít người, nối được với đường vận chuyển gỗ. Nếu đi bộ, có thể ra tới kho ngoài trước khi trời sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn Souma."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu kiểm tra đoạn ấy. Cho cậu đội tuần tra của thượng nhẫn Tetsuo, bốn người đã có mặt ở sân dưới. Nhiệm vụ là chặn việc đưa cuộn thư ra ngoài, tìm và bảo vệ Naruto. Nếu gặp người có ý định chiếm đoạt, bắt giữ. Không dùng đại thuật gần khu dân cư."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi cần một người biết phân biệt dấu chân trẻ con với dấu chân người cõng hàng. Còn lại để Tetsuo bố trí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ghi nhớ ba lối phụ trên bản đồ rồi xuống sân nhận đội tuần tra. Phía ngoài cửa sổ, đèn vẫn sáng trên phố, những hàng quán chưa đóng cửa chưa biết có chuyện gì xảy ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi anh chuẩn bị ra cửa, Hiruzen gọi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Souma. Đưa đứa trẻ về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhìn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nghe rõ từ lần đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng giọng anh không còn cái vẻ đùa cợt lúc nói chuyện phụ cấp."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo là người vai rộng, tóc cắt ngắn, có một vết cháy cũ ở mu bàn tay. Anh ta giới thiệu ba người còn lại bằng tên và nhiệm vụ sở trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nghe xong, chỉ lên lối đường gỗ trên bản đồ nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ hai đầu đoạn đường. Không vào rừng đuổi theo tiếng động nếu chưa xác nhận. Nếu có người dân đang đi ra, kiểm tra rồi dẫn họ quay về. Tôi với anh kiểm phần giữa. Anh bố trí người của mình, giữ liên lạc bằng tín hiệu đã dùng trong đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo chia vị trí ngay. Một người chuyên dò dấu đi trước ở khoảng cách đủ thấy tay nhau, hai người còn lại tách về hai đầu đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ không nhảy liên tục qua ngọn cây. Ở khoảng rừng sát làng, cành khô, dây buộc và bẫy tập luyện có thể làm dấu chân chạy trên cao lẫn với cả chục buổi huấn luyện trước. Người dò dấu cần mặt đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đi sau, hạ nhịp thở. Bụng anh vẫn ấm vì cơm tối. Chân phải đã mỏi, chưa tới mức ảnh hưởng tốc độ. Bàn tay trái thỉnh thoảng chạm thân cây khi qua chỗ tối, giữ cảm giác về khoảng cách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rời ánh đèn làng, mùi gỗ ẩm nổi rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lúc sau, người đi đầu giơ hai ngón tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dấu chân nhỏ, cạnh đế có một vết khuyết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo quỳ xuống, soi ánh sáng hẹp qua kẽ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi vào rừng. Có mang vật nặng. Gót lún sâu, khoảng bước không đều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuộn thư lớn hơn nửa người thằng nhóc. Souma đã xem hình minh họa trong hồ sơ kiểm kê; vác nó đi mà còn mong không để lại dấu là việc quá sức một học viên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ở phía bên kia gốc cây, người dò dấu tìm được thứ khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một dấu giày người lớn bị kéo ngang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ta không chạm vào, chỉ đưa ánh đèn lên cao hơn. Có sợi dây mảnh luồn qua đám lá mục. Nó chạy về phía một khúc gỗ đổ sát đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo ra hiệu cả đội dừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ngồi xuống ngoài tầm dây, nhìn phần vỏ gỗ tối hơn chỗ còn lại. Người dò dấu lấy gương nhỏ nghiêng dưới mép khúc cây. Trong hình phản chiếu hiện ra một góc giấy có nét mực đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bùa nổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải loại bẫy có đánh dấu dùng cho học viên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người giữ đường đã tới vị trí chưa? — Souma hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo gửi tín hiệu hỏi. Trong lúc chờ, anh giữ tay người dò dấu lùi lại nửa bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ xa, một tiếng chim ngắn trả lời. Một đầu đã ổn. Đầu còn lại im lặng thêm một lát rồi vang lên hai tiếng, báo đang có dân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn qua tán cây. Đó là hướng kho gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đưa họ ra khỏi đường. Chưa cần giải thích có bùa nổ, chỉ nói kiểm tra an ninh. Đừng cho người tò mò quay lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo truyền lệnh. Souma dịch sang bên, tìm góc nhìn theo sợi dây. Nó không chỉ giữ một lá bùa. Dưới hai khúc gỗ nữa có những điểm buộc tương tự, nối dọc theo lối hẹp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người chạy đuổi theo sẽ đi thẳng vào giữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường rút có chuẩn bị, — Tetsuo nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể. Chưa biết của ai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng động rất lớn bỗng dội qua rừng phía trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải tiếng nổ. Giống hàng trăm người cùng hét, chồng lên nhau, rồi tiếng cành cây gãy ào ào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo quay phắt đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đã lên cành thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh giữ bẫy và đường. Tôi kiểm tra tiếng động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đi nhanh, lần này không cần giữ dấu. Sau ba lần đổi cành, ánh trăng lọt qua một khoảng trống, soi xuống cảnh tượng khiến anh khựng lại đúng một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tóc vàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở dưới đất. Trên cành. Trên tảng đá cạnh nhà gỗ. Cả một đám Naruto đang xô nhau lùi khỏi giữa bãi, vừa thở vừa nói, vài đứa còn chửi một người nằm dưới chân chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đếm đến mười hai rồi bỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở gốc cây đối diện, Iruka quỳ một chân, lưng áo thấm máu. Chiếc băng bảo hộ của thầy không còn ở trên trán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto thật đứng trước thầy, tay nắm vạt áo, mắt đỏ lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong một khoảnh khắc, Souma không nhìn thấy cuộn cấm thuật. Anh chỉ thấy miếng kim loại trên trán đứa trẻ, mới được buộc, còn lệch sang một bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh hạ xuống bãi trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các phân thân gần nhất đồng loạt quay đầu. Một đứa giơ nắm đấm lên rồi nhận ra anh, lập tức kéo đứa bên cạnh xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú Souma?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka ngẩng lên trước. Bàn tay đang ôm vai Naruto nới ra một chút, nhưng không rời hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mizuki xúi em ấy, — thầy nói ngay. — Hắn định lấy cuộn thư. Naruto ngăn hắn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn người nằm giữa bãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mizuki. Nụ cười lịch sự ở Học viện đã biến mất dưới những vệt bầm. Chiếc vũ khí lớn rơi cách đó vài bước, găm một cạnh xuống đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ra hiệu đã nghe, bước tới quỳ bên hắn. Kiểm mạch, kiểm tay, dùng dây khóa khuỷu rồi lật người nghiêng để khỏi sặc. Mizuki còn sống, thở nặng, chưa tỉnh đủ để nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có gì trên khuôn mặt ấy trả lời được tại sao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh rút một cuộn băng nhỏ ném cho Iruka."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ép lên vết thương trước. Người hỗ trợ sẽ tới. Cuộn thư đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto chỉ về phía vách nhà gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ở kia. Cháu không đưa cho hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu nói câu sau rất vội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn cuộn thư, rồi nhìn bàn tay cậu đang run vì kiệt sức."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi thấy rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto mím môi, hít một hơi qua mũi. Các phân thân quanh bãi lần lượt tan đi. Khi cái cuối cùng biến mất, tiếng đêm trở về đột ngột, nghe rõ cả tiếng Iruka xé băng bằng răng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đỡ Mizuki dậy một chút để kiểm phía sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngón tay anh chạm tới đầu một cuộn chỉ giấu dưới đai áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh dừng tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng lúc đó, từ hướng con đường gỗ vang lên tiếng Tetsuo gọi tín hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khẩn cấp."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đặt Mizuki xuống, lấy hai kunai ghim vạt áo hắn vào đất để người tới tiếp nhận nhận rõ vị trí, rồi nhìn Iruka."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ thằng nhóc ở đây chờ người hỗ trợ. Phía đường có bẫy nổ, không đi tắt qua đó. Khi có người nhận Mizuki, nhờ họ đưa hai người về bằng đường vòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không chờ nghe hết câu đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi anh trở về chỗ khúc gỗ đổ, Tetsuo đang giữ một cành cây bằng cả hai tay. Người dò dấu nằm sát đất cách đó hơn một thân người, tay trái đè một mảnh vỏ cây. Một tấm bùa ở mặt dưới đã bắt đầu sáng từ nét mực ngoài cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có dây phụ giấu dưới đất, — Tetsuo nói nhanh. — Đầu kia nối lên cây. Gió làm nó căng khi tôi giữ dây chính. Hai người dân đã rời đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn cành cây đang oằn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải gió đủ mạnh để giật đứt. Cú rung vừa nãy từ hướng trận đánh đã làm một nhánh bị nứt; Tetsuo giữ nó để dây không tiếp tục kéo. Cành đang rịn nhựa ở chỗ gãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người dò dấu ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chặn được một lá. Lá dưới gốc đã kích hoạt, không chạm được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rút tay. Đi về phía tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu buông—"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma bước qua chỗ họ. Hai tay kết ấn, lòng bàn chân bám sâu xuống nền đất. Anh không cố gỡ từng nút dây trong bóng tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khối đất dưới ba khúc gỗ rung lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tiếng gầm dài, không có vách núi trồi khỏi rừng. Một dải đất hẹp tách khỏi mặt đường, nâng cả gốc cây mục và những lá bùa lên như người ta nhấc một tấm ván khỏi nền nhà. Dây phụ căng phựt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lùi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo buông cành, kéo đồng đội về sau. Souma xoay hông, dồn chakra xuống lớp đất sâu hơn. Dải đất vừa nâng gập vào trong. Những mảng sét dày cuộn qua nhau, khép quanh bùa nổ, rồi hạ thấp vào cái hố mới mở giữa đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tia sáng trắng phụt qua khe hẹp cuối cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma siết hai tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng nổ đến dưới chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất giật lên, bụi và lá mục bật khỏi nền. Một đường nứt chạy đến cạnh giày Tetsuo rồi dừng. Ở giữa đường, lớp đất nén phồng lên bằng một chiếc nia, rạn ba vết, phun ra một luồng khói nóng mang mùi giấy cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma giữ nguyên tư thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có tiếng nổ thứ hai, nhỏ hơn. Một hòn đá bật lên, anh nghiêng mặt tránh. Nó cắt một vệt mảnh dưới tai trước khi va vào thân cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đợi thêm hai hơi thở mới thả tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rừng lặng đi. Trong khoảng tối, tiếng người dò dấu ho nghe rất gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo buông vai đồng đội, quay sang kiểm người. Không ai chảy máu. Anh nhìn xuống mặt đường đã biến dạng, rồi nhìn đôi giày Souma lún gần hết đế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn lá nào chưa nổ không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có thể còn, — Souma đáp. — Đánh dấu, giữ người ngoài phạm vi. Xin đội xử lý bẫy tới kiểm nốt, đừng đào lên vì thấy im rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh rút chân khỏi đất, thử dồn trọng lượng lên đầu gối. Vẫn được. Đùi hơi căng vì phải ép khối đất khép nhanh hơn nhịp bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái này tính sửa đường vào đâu? — Tetsuo hỏi, chưa hết thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma cúi nhặt chiếc găng bị đất cắt rách ở lòng bàn tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ghi đúng sự thật. Hư hại do ngăn bẫy nổ trong nhiệm vụ. Đừng ghi thượng nhẫn Kisaragi tự ý đào hố giải trí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuo nhìn anh một cái rồi mới cười được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng chân đáp xuống phía sau. Một ninja thuộc tổ tìm kiếm khác đưa Iruka và Naruto tới, dừng ngoài rìa đường. Anh ta báo đồng đội mình đang canh Mizuki ở bãi, chờ người áp giải, rồi chỉ sang lối vòng vừa đi qua. Họ đang trên đường về làng thì nghe tiếng nổ. Iruka vẫn giữ băng ép, còn Naruto cõng cuộn thư, đứng sát bên thầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé nhìn khối đất bốc khói, miệng hé ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú vừa nhét vụ nổ xuống đất à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhét bùa. Vụ nổ không chịu ngồi yên để tôi nhét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto bước lên một bước. Iruka giữ vai kéo lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em nghe lệnh chưa? Đứng ngoài đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma chỉ về mảnh gỗ còn sót lại trên mép hố."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỗ này chưa sạch bẫy. Muốn học thì việc đầu tiên là đừng bước vào chỗ người khác vừa bảo nguy hiểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé nhìn lại chân mình, rút về."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi cậu nhìn Souma, mắt sáng đến mức anh biết ngay sắp có một câu hỏi rất phiền."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu phân được cả đống người rồi. Chừng nào cháu làm được như thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma liếc miếng băng bảo hộ còn lệch trên trán cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khi nào cháu chịu học phần mà hôm qua cháu cho là chán."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phần gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhiều phần lắm. Thầy Iruka có danh sách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka thở hắt ra. Lần này, dù mặt còn tái, thầy đã có thể cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto quay sang nhìn thầy, nhăn nhó như vừa được thăng cấp thẳng vào một lớp học khó hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma để hai người nói với nhau, đi về phía Tetsuo. Anh muốn xem lại cuộn chỉ tìm thấy trên người Mizuki trước khi khẳng định bẫy này thuộc về hắn. Một sợi giống nhau chưa đủ. Vị trí và thời gian đáng ngờ, nhưng đáng ngờ không phải kết luận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía sau, Naruto bất chợt hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú biết cháu đậu rồi hả?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma ngoái lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé chạm vào miếng kim loại, cố làm như chỉ tiện tay chỉnh nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trên trán cháu có ghi, — anh nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nụ cười lần này tới kịp cả khuôn mặt."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gần nửa đêm, cuộn thư được trả về dưới sự xác nhận của người phụ trách kho và Văn phòng Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mizuki được đưa đi trong tình trạng còn sống. Tetsuo bàn giao tang vật, khoanh khu đường có bẫy và ghi rõ chưa kiểm hết. Iruka sang bệnh viện trước, sau khi bắt Naruto hứa sẽ ngồi yên ở hành lang chờ. Cậu bé hứa rất to, rồi ngủ gục chưa hết một lượt đồng hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng ngoài phòng làm việc, nhìn qua cửa sổ xuống khoảng sân đã vắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bàn sau lưng anh có hai bản báo cáo. Một về cuộn thư. Một về bẫy nổ. Người phụ trách trực đêm đã cho kiểm lại danh sách tham gia tìm kiếm, không còn để giáo viên tự đi mà không báo điểm đến. Việc xác định ai chuẩn bị đường rút phải chờ kiểm tang vật và thẩm vấn; chưa ai được phép viết tên một làng khác vào chỗ còn trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen ký xác nhận tiếp nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Naruto đang ở đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngoài hành lang bệnh viện. Có người trông. Iruka tỉnh, vết thương không nguy hiểm tới tính mạng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hokage đặt bút xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những nếp nhăn ở đuôi mắt ông sâu hơn dưới ánh đèn. Souma nhìn chồng giấy, nhìn chiếc hộp gỗ đã được khóa lại, rồi nghĩ tới câu hỏi ở Học viện mà anh đã bỏ qua vì cho rằng đó là việc của người thầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không có lý do để biết một giáo viên đang lừa học trò. Đến giờ, anh vẫn có thể tự nói điều ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đã có một đứa trẻ hỏi mình còn cách nào để được chấp nhận không, và một người lớn chờ đúng chỗ ấy để đưa tay ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài nên cho kiểm lại cách thông báo kết quả, — Souma nói. — Người nào trượt thì phải có người nói rõ tiếp theo làm gì. Ít nhất đừng để chúng ngồi ngoài sân chờ một kẻ hứa có lối tắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta sẽ làm việc với Học viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma gật. Anh cũng chẳng biết dạy một lớp trẻ con sẽ thế nào. Anh chỉ biết để trống một vị trí thì sẽ có người tìm cách bước vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi anh ra tới cửa, Hiruzen gọi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu chưa ký phần đề nghị thanh toán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma quay lại nhanh hơn cần thiết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đẩy tờ giấy cuối tới. Phần chi phí xử lý khẩn cấp đã có chữ xác nhận, kèm công trực đêm theo nhiệm vụ. Không nhiều. Đủ để buổi tối bị đánh cắp khỏi anh có một cái tên hợp pháp trong sổ lương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ký."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài làm thế từ đầu thì thuộc hạ đã trung thành hơn nhiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu định kém trung thành đến mức nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma suy nghĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ nói xấu cái ghế của ngài với Shikaku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen cười khẽ, lần đầu tiên kể từ lúc cuộn thư mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đặt bút xuống, cúi chào rồi rời phòng."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi anh đi ngang bệnh viện, đèn tầng dưới vẫn sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto đã tỉnh. Cậu ngồi cạnh Iruka ở chiếc ghế sát cửa, hai tay ôm một gói cơm nắm. Băng bảo hộ nằm trên đùi, được cậu lau đi lau lại bằng vạt áo. Một y tá vừa đi qua vừa nhắc nếu còn chạm vào vết khâu thì thầy giáo sẽ phải trở vào trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đứng dưới bậc thềm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu tưởng chú về rồi, — Naruto nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi cũng tưởng vậy từ chiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iruka định đứng lên. Souma giơ tay ngăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngồi đi. Mai còn phải giải thích với Học viện tại sao một giáo viên ra ngoài nguyên vẹn mà trở về phải khâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy ấy bảo mai sẽ mời cháu ăn mì, — Naruto chen vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Có người trả rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé bới trong túi áo cam, lấy ra tờ phiếu cơm đã nhăn, mép dính một ít đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái này cháu chưa dùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma nhìn nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một phần cơm rau. Không gồm thịt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ lấy. Mai ăn trưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng cháu đậu rồi. Có được đổi phần có thịt không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Băng bảo hộ không giảm giá được đâu. Tôi thử nhiều năm rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto bật cười. Iruka cúi đầu, đặt tay lên miếng kim loại trên đùi học trò, giúp cậu luồn lại phần dây vừa bị xoắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma không ở lại lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ra khỏi cổng bệnh viện, anh nghe Naruto nói gì đó về ngày mai. Những lời ấy đuổi theo anh một đoạn, đầy tên món ăn, tên bạn học, chuyện xếp đội và những thứ một đứa trẻ vừa có quyền mong đợi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến ngã tư, Souma lấy tiền công trực đêm khỏi túi, bỏ vào ngăn bên phải của ví."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này anh để nguyên nó ở đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh về nhà, mở cửa, thấy chiếc ấm nguội trên bếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ủng vẫn đầy bùn. Bồn rửa chưa có nước nóng. Ngoài cửa sổ, ánh đèn cuối phố tắt đi, để lại mùi lá ẩm sau một đêm không mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Souma đổ nước vào chậu, ngồi xuống tháo giày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngày mai phải thay cái ống vỡ dưới cổng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kho lương còn chờ người kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và làng Lá vừa có thêm một ninja."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 1."
+}

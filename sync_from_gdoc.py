@@ -8,6 +8,7 @@ from datetime import date
 
 DEFAULT_NOVEL = "hoa-anh-nhung-ke-khong-co-ten"
 NEW_NOVEL = "hoa_anh_menh_lenh_cuoi_cung"
+QUOC_CHI_NOVEL = "HOA_ANH_QUOC_CHI_TRONG_KHI"
 
 def chapter_id(novel, number):
     return f"ch-{number:03d}" if novel == DEFAULT_NOVEL else f"{novel}-ch-{number:03d}"
@@ -164,7 +165,7 @@ def parse_chapter(lines: list[str], spec: dict, novel: str = DEFAULT_NOVEL) -> d
 
 def main():
     parser = argparse.ArgumentParser(description="Sync verified chapters from Google Doc into reader JSON.")
-    parser.add_argument("--novel", choices=[DEFAULT_NOVEL, NEW_NOVEL], default=DEFAULT_NOVEL)
+    parser.add_argument("--novel", choices=[DEFAULT_NOVEL, NEW_NOVEL, QUOC_CHI_NOVEL], default=DEFAULT_NOVEL)
     parser.add_argument("--input", help="Optional local Chapter Archive text export path.")
     args = parser.parse_args()
 
@@ -342,6 +343,14 @@ def main():
             "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Người chết trở về", "note": "Nguyên văn đã xác minh từ bản thảo.", "chapterIds": [c["id"] for c in ordered_chapters]}],
             "chapters": chapters_meta,
         }
+        if args.novel == QUOC_CHI_NOVEL:
+            story.update({
+                "title": "Hỏa Ảnh: Quốc Chi Trọng Khí",
+                "subtitle": "Kisaragi Souma · Chiến lực chiến lược Konoha",
+                "tags": ["Naruto", "Quân sự", "Chính trị", "Chiến đấu"],
+                "synopsis": "Một thượng nhẫn muốn làm giàu, một cố vấn khiến Hokage phải dè chừng mỗi lần trao binh quyền. Giữa thời bình mong manh, Kisaragi Souma trở về Konoha đúng ngày một cậu bé thi tốt nghiệp.",
+                "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Những ngày thời bình", "note": "Nguyên văn đã đối chiếu bản lưu cục bộ.", "chapterIds": [c["id"] for c in ordered_chapters]}],
+            })
         for chapter in ordered_chapters:
             chapter["arcId"] = "arc-01"
         for meta in chapters_meta:
