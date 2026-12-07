@@ -9,6 +9,7 @@ from datetime import date
 DEFAULT_NOVEL = "hoa-anh-nhung-ke-khong-co-ten"
 NEW_NOVEL = "hoa_anh_menh_lenh_cuoi_cung"
 QUOC_CHI_NOVEL = "HOA_ANH_QUOC_CHI_TRONG_KHI"
+SECOND_MASK_NOVEL = "hoa-anh-chiec-mat-na-thu-hai"
 
 def chapter_id(novel, number):
     return f"ch-{number:03d}" if novel == DEFAULT_NOVEL else f"{novel}-ch-{number:03d}"
@@ -165,7 +166,7 @@ def parse_chapter(lines: list[str], spec: dict, novel: str = DEFAULT_NOVEL) -> d
 
 def main():
     parser = argparse.ArgumentParser(description="Sync verified chapters from Google Doc into reader JSON.")
-    parser.add_argument("--novel", choices=[DEFAULT_NOVEL, NEW_NOVEL, QUOC_CHI_NOVEL], default=DEFAULT_NOVEL)
+    parser.add_argument("--novel", choices=[DEFAULT_NOVEL, NEW_NOVEL, QUOC_CHI_NOVEL, SECOND_MASK_NOVEL], default=DEFAULT_NOVEL)
     parser.add_argument("--input", help="Optional local Chapter Archive text export path.")
     args = parser.parse_args()
 
@@ -350,6 +351,14 @@ def main():
                 "tags": ["Naruto", "Quân sự", "Chính trị", "Chiến đấu"],
                 "synopsis": "Một thượng nhẫn muốn làm giàu, một cố vấn khiến Hokage phải dè chừng mỗi lần trao binh quyền. Giữa thời bình mong manh, Kisaragi Souma trở về Konoha đúng ngày một cậu bé thi tốt nghiệp.",
                 "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Những ngày thời bình", "note": "Nguyên văn đã đối chiếu bản lưu cục bộ.", "chapterIds": [c["id"] for c in ordered_chapters]}],
+            })
+        if args.novel == SECOND_MASK_NOVEL:
+            story.update({
+                "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
+                "subtitle": "Kisaragi Jin · Phó tổng chỉ huy ANBU phụ trách tác chiến",
+                "tags": ["Naruto", "ANBU", "Cấm thuật", "Chiến đấu", "Hài hước"],
+                "synopsis": "Kisaragi Jin điều tra một đường dây làm lộ hồ sơ ninja Konoha. Khi những dấu vết dẫn tới Kakashi và các học viên vừa tốt nghiệp, vị phó tổng chỉ huy chuyên dùng cấm thuật bước vào cuộc chiến ngay giữa ngôi làng mình bảo vệ.",
+                "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Những dấu mực trong làng", "note": "Nguyên văn đã đối chiếu bản lưu cục bộ.", "chapterIds": [c["id"] for c in ordered_chapters]}],
             })
         for chapter in ordered_chapters:
             chapter["arcId"] = "arc-01"

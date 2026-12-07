@@ -1,0 +1,2184 @@
+{
+  "id": "hoa-anh-chiec-mat-na-thu-hai-ch-001",
+  "storyId": "hoa-anh-chiec-mat-na-thu-hai",
+  "number": 1,
+  "title": "Người đứng sau chiếc mặt nạ",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 7714,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-07"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Người thứ năm",
+      "blocks": [
+        {
+          "src": "assets/images/ch054-bound-pages.jpg",
+          "alt": "Trang sách Nhật cổ đóng gáy truyền thống, minh họa không khí hồ sơ và tài liệu hạn chế.",
+          "caption": "Những trang giấy có thể dẫn người ta tới một cái bẫy. Ảnh sách cổ minh họa, không phải hồ sơ thật trong truyện.",
+          "source": "Tác giả khuyết danh — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Fukurotoji2.jpg",
+          "license": "Public domain — https://creativecommons.org/publicdomain/mark/1.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người gác cửa nhận ra đội trưởng của mình qua cách ông ta kéo chân trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một nhịp ngắn, một nhịp dài. Vết thương cũ từ mùa đông trước chưa khỏi hẳn. Trong bốn bóng người vừa bước xuống bậc đá, người mang mặt nạ diều hâu vẫn đi cuối, nhường khoảng khô dưới mái hiên cho đồng đội bị thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng thói quen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng mật khẩu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng cả câu chửi lầm bầm khi cánh cửa sắt mắc vào nền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người gác trẻ tên Nao đặt ngón tay lên chốt mở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đứng nguyên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng nói đến từ phía sau lưng cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nao cứng người. Căn phòng trực chỉ có một lối vào, và từ đầu ca tới giờ cậu chưa nghe ai mở cửa. Nhưng trên chiếc ghế cạnh lò sưởi đã có một người đàn ông ngồi đó, áo choàng đen vắt trên đầu gối, tay phải cầm cốc trà của cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ta không đeo mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tóc đen cắt gọn. Một vệt bạc sớm ở thái dương. Khuôn mặt gầy, khó đoán tuổi dưới ánh đèn dầu, với đôi mắt đang nhìn xuyên qua ô quan sát hẹp trên cửa sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nao đã thấy khuôn mặt ấy trong buổi nhận nhiệm vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu lập tức đứng thẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phó tổng chỉ huy…"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông giơ một ngón tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài, đội trưởng Diều Hâu gõ cửa lần thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có chuyện gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẹt chốt — người đàn ông đáp thay Nao. — Các anh đứng xa cửa một chút. Lần trước nó bật ra làm gãy mũi một người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng ông ta nghe rất thành thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ta đặt cốc trà xuống, rút một mảnh giấy trong tay áo rồi viết bốn chữ. Nao cúi nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không được mở cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mảnh giấy tiếp theo có thêm một dòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chốt báo động im lặng. Tay trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nao làm theo. Cậu cố giữ nhịp thở bình thường khi đẩy ngón cái xuống miếng đồng dưới mặt bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kisaragi Jin đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở tuổi ba mươi tư, ông đã giữ chức phó tổng chỉ huy ANBU phụ trách tác chiến đủ lâu để người trong cơ quan phân biệt hai điều: ông đùa rất nhiều, và ông chưa từng dùng giọng vừa rồi để đùa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nao, đúng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em xuống cầu thang phía sau. Tới góc thứ hai thì nằm xuống. Dù nghe thấy gì cũng đừng quay lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng chốt…"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có ta giữ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài cửa, Diều Hâu ngừng gõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đặt bàn tay lên cánh sắt, nghiêng đầu như đang nghe một người nói rất nhỏ ở phía bên kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng mong mình nhầm — ông nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nao chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu vừa chạm đầu gối xuống bậc đá ở góc thứ hai thì phía trên vang lên một tiếng rít. Không giống tiếng kim loại bị xé. Giống một người hít vào quá sâu, tới mức cả căn nhà cũng bị kéo vào lồng ngực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi cửa sắt nổ tung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mảnh vỡ đập xuống cách mặt Nao chưa đầy gang tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu ôm đầu. Bụi tràn xuống cầu thang. Trong tiếng đá rơi và tiếng người quát, cậu nghe giọng Jin, vẫn bình thản đến vô lý."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã bảo rồi. Cánh cửa này có vấn đề."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không đứng sau cửa khi nó nổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đã lùi vào khoảng khuất bên bản lề, để luồng chakra ép từ ngoài vào quật đổ chiếc bàn trực. Cốc trà vỡ trên tường. Bốn bóng người vượt qua khói bụi gần như cùng lúc; người mang cáng bên phải lập tức vung dây thép về cầu thang nơi Nao vừa chạy xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi đoản kiếm của Jin chặn sợi dây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông kéo ngược, quấn nó quanh cổ tay đối phương rồi thúc chuôi kiếm vào khoảng mềm dưới mặt nạ. Một tiếng khục. Người ấy đổ xuống nhưng bàn tay còn lại đã ném ra ba mũi kim."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nghiêng cổ tránh hai mũi. Mũi thứ ba cắm vào cầu vai giáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải hướng nhắm vào cổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng muốn chạm người ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin buông dây, lùi một bước. Người mang mặt nạ Diều Hâu xoay chân trái rất nhanh, hoàn toàn không còn cái dáng kéo lê ngoài cửa. Lưỡi kiếm của hắn lướt qua chỗ Jin vừa đứng; trên sống kiếm có những nét đen mảnh như chân côn trùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một trong ba kẻ còn lại lao thẳng tới lối hành lang phía đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không cần tìm đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin ghi nhớ điều ấy rồi chạm hai ngón tay lên miếng liên lạc ở cổ áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mục tiêu vào trong. Một tên hướng kho đông. Tổ Hạc chặn giao lộ. Không chạm vũ khí bằng tay trần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng đáp khẽ vang lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người mang mặt nạ Diều Hâu đổi thế kiếm. Người giả thương nằm trên cáng bật dậy, mở miệng phun một chùm kim vào mắt Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin quăng áo choàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vải đen hứng kim, rơi xuống giữa ba người. Ông đạp vào vách, chạy ngang qua tường hai bước, chém đứt cây đèn treo. Bóng tối sập xuống. Ngay khi người giả thương quay đầu tìm ông, Jin đã đáp sau lưng hắn, cùi chỏ nện vào gáy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bản phân thân nổ thành khói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ dưới sàn, bàn tay chộp lấy cổ chân ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cắm đoản kiếm xuống khe gạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu bật lên theo mũi thép. Kẻ giấu dưới nền rú một tiếng ngắn rồi kéo chân ông mạnh hơn. Cùng lúc đó, Diều Hâu lao tới, đưa lưỡi kiếm có chữ đen vào thẳng ngực Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không rút chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tay phải ông bắt cổ tay đối phương. Tay trái đè lên khuỷu. Ba chấm mực đen lóe qua dưới lớp găng đã cắt hở đầu ngón, để lại ba dấu nhỏ trên da người kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Diều Hâu giật khuỷu xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn đã thấy động tác ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn biết phải tránh gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi kiếm đổi góc, rạch một đường qua cạnh sườn Jin. Ông buông ngay trước khi cổ tay mình bị bẻ ngược, rút chân khỏi bàn tay dưới nền và đá chiếc bàn gãy vào khoảng giữa hai người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gỗ vỡ tung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Diều Hâu lùi tới cửa. Dưới mặt nạ hắn, một giọng nam khàn bật ra:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kisaragi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Đỡ phần giới thiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chạm cạnh sườn. Vết cắt nông, nhưng vạt áo đã ướt. Ông liếc lưỡi kiếm, rồi nhìn chấm đen đang lan từ vết rách trên găng tay phải của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải độc thông thường. Một ấn dẫn chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng đã chuẩn bị để bắt ông ở cự ly gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài hành lang, tiếng kim loại va nhau vang lên hai nhịp, tiếp đó là tiếng người gọi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chặn được kho đông! Có hỏa phù!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin quay cổ tay, cắt miếng găng bị nhiễm khỏi da, ném vào đống gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đóng cửa ngăn cháy. Mang người ra trước tài liệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Diều Hâu lao vào đúng lúc ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn ra đòn rất tốt. Không thừa một cái xoay vai. Những nhát kiếm nối nhau ép Jin khỏi lối đông, để đồng bọn phía sau có khoảng trống tháo chốt trên một ống kim loại ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không cố đánh bật hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông lùi, nhường thêm một bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối phương tưởng ông đang giữ tay phải khỏi dấu ấn còn sót. Hắn ép sát hơn, chân trái bước vào chính khoảng gạch Nao vẫn ngồi mỗi tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đặt bàn chân lên cạnh viên gạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng cạch nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ khe tường, sợi dây khóa cửa dự phòng bật ra ngang đầu gối. Diều Hâu nhấc chân né được. Nhưng hắn phải ngừng đúng nửa nhịp để giữ thăng bằng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đủ để Jin áp bàn tay trái vào ngực hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dấu thứ tư hiện lên dưới cổ áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đoạn Mạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn dấu mực co lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Diều Hâu hít vào, đột nhiên không nâng nổi cánh tay phải. Chakra dồn tới vai hắn bị ngắt thành từng đợt vụn, làm những chữ đen trên kiếm chớp tắt. Jin vặn cổ tay, giật thanh kiếm khỏi bàn tay mất lực, dùng luôn chuôi kiếm đánh gãy hai ngón tay còn lại đang cố kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn thúc đầu vào mặt ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin né chưa hết. Trán ông bị cạnh mặt nạ quệt rách. Ông đạp vào gối hắn, ghì hắn xuống nền và khóa khuỷu tay sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau vai ông, ống kim loại bật chốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng rít mảnh vang lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin quay đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ thứ tư đang đứng ở miệng cầu thang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới đó là Nao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đưa ngón cái tay trái ấn vào mặt trong cổ tay phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới da, một đường đen chạy ngược về phía khuỷu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp tim thứ nhất đập mạnh đến mức ông nghe thấy nó trong răng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thế giới không chậm lại. Bụi vẫn rơi, bánh cóc trong ống kim loại vẫn quay, kẻ đối diện vẫn đang nghiến hàm. Chỉ có cơ thể Jin thôi chờ những khoảng nghỉ mà nó vẫn dùng để tự bảo vệ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông buông tù binh, đạp nền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vai ông đâm vào kẻ cầm ống. Hướng phóng bị hất lên trần. Chùm kim bắn ra, cắm vào xà gỗ thành một dải trắng. Jin vặn khuỷu hắn, đập bàn tay cầm vũ khí vào góc tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dao găm của kẻ ấy rời tay trái, nhắm vào bụng ông. Jin chặn bằng cẳng tay bọc giáp, áp hắn vào đá rồi dùng đầu gối đánh vào bụng dưới. Không khí và nước bọt phun ra qua khe mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp thứ tư."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chạm cổ tay phải lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đường đen dừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơn đau tới sau, sắc và sâu, chạy từ hai ngón cuối bàn tay trái lên đến khuỷu. Jin thả tay, để hai ANBU vừa tới tiếp quản kẻ bất tỉnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn người — ông nói. — Một dưới sàn, còn sống. Coi chừng miệng. Không cho họ cắn bất cứ thứ gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Diều Hâu lăn về thanh kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin giẫm lên chuôi trước khi hắn chạm tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn ngẩng đầu. Sau mặt nạ vỡ, một con mắt nhìn xuống đường đen vừa tắt trên cổ tay ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghịch Mạch… Mày dám dùng ngay trong làng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cúi xuống, giật mặt nạ khỏi mặt hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người bên dưới khoảng bốn mươi tuổi, quai hàm gầy và sẹo cũ dưới môi. Không phải đội trưởng mà Nao quen."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mày mang một ống kim vào chỗ nhân viên của ta làm việc — Jin nói. — Đừng ngạc nhiên khi dịch vụ tiếp đón có hơi quá tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đưa mặt nạ cho một ANBU."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khóa miệng hắn. Gọi y nhẫn. Ưu tiên người của mình, nhưng ta cần cả bốn tên thở được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở chân cầu thang, Nao ngẩng lên. Cậu thấy Jin chống tay phải lên vách, đợi một thoáng rồi mới bước xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai khác nhìn thấy hai ngón tay trái ông đang run."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em có bị thương không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nao lắc đầu, rồi nhìn vệt máu trên trán ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thưa ngài… trà của em…"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu cũng không hiểu tại sao giữa tất cả những chuyện vừa xảy ra mình lại nói câu ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn chiếc cốc chỉ còn quai nằm trên bậc đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cứ kê vào thiệt hại chiến đấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có được không ạ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu họ không duyệt, bảo người đá vỡ cửa đã uống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đi qua cậu, đẩy cánh cửa dẫn xuống tầng dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong căn phòng lạnh ở đó có một chiếc cáng khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên cáng là thi thể đội trưởng Diều Hâu thật, vừa được một tổ truy tìm đưa về cách đây chưa đầy một giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người chết vẫn đi đôi giày trái đã mòn lệch vì vết thương cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đứng bên cáng một lúc, không nói gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi ông kéo tấm vải lên che mặt người ấy."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Công việc của người còn sống",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "— Anh định khâu ở đây hay định để lại dấu máu suốt hành lang?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn hỏi câu ấy khi Jin vừa bước vào phòng điều hành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phụ nữ mang mặt nạ mèo đặt khay dụng cụ xuống bàn bản đồ. Jin nhìn khay, nhìn tấm bản đồ, rồi nhìn bà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bàn này đắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh cũng thế. Ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà cắt vạt áo bên sườn, lau sạch máu, kiểm tra vết rách. Một nhân viên liên lạc đi tới cửa, thấy cảnh ấy thì do dự. Jin ra hiệu cho cậu vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổ Hạc khống chế được người chạy về kho đông. Không mất tài liệu. Một người của ta trúng kim ở cẳng tay; đã garô và chuyển sang phòng cấp cứu. Hắn chưa kịp đốt hỏa phù."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên dưới sàn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bị thương đùi, còn sống. Đã kiểm tra răng, miệng và toàn thân theo quy trình. Bốn nghi phạm cách ly riêng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người gác ca trước?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang tìm. Cậu ấy rời ca sớm mười phút, có giấy đổi trực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin ngẩng đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giấy do ai ký?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phòng điều hành. Chưa xác minh người ký."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ nguyên giấy, tìm người trước. Có thể cậu ấy cũng bị dẫn đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu liên lạc ghi lệnh, quay ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin gọi lại:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nao ở đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang lấy lời khai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cho uống nước nóng. Đừng để ba người hỏi cùng một câu. Cậu ấy vừa thấy cửa nổ vào mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn kéo mạnh sợi chỉ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin ngừng nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn nhịp? — bà hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà cầm bàn tay trái ông, chạm từng đầu ngón bằng một cây kim nhỏ. Jin nói được ngón cái, trỏ, giữa. Tới ngón áp út, ông nhìn mũi kim thay vì trả lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh lại nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta coi cô làm có đúng không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi làm đúng. Anh mất cảm giác hai ngón rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà đặt tay ông lên tấm đệm, truyền một luồng chakra mỏng dọc cổ tay. Vẻ mặt phía sau mặt nạ không thấy được, nhưng bàn tay bà chậm hẳn khi tới khuỷu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không dùng lại trong bốn mươi tám giờ. Khám lại trước khi mở. Không phải đủ giờ là tự cho phép."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cần tay để ký."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh còn tay phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chữ tay phải xấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã đọc giấy đề nghị mua dụng cụ của anh. Cả hai tay đều xấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cửa phòng mở. Người vừa bước vào không đeo mặt nạ, áo giáp xám dưới chiếc áo khoác tối màu; tóc cắt sát để lộ vết sẹo chạy sau tai phải. Ông cao hơn Jin nửa đầu và có dáng đứng rất thẳng của người đã quen quan sát căn phòng trước khi chọn chỗ ngồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mọi người đứng dậy, trừ người đang bị khâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy ANBU Saegusa Masanori ra hiệu tiếp tục làm việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng hành lễ với người đang cầm kim — ông nói. — Ta không muốn mất phó chỉ huy vì phép lịch sự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe cảm động quá. Tôi sẽ xin tăng phụ cấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori đặt một phong bì xuống trước mặt ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trừ tiền cửa trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn cười một tiếng qua mũi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori ngồi xuống bên kia bàn. Ông không hỏi Jin đã đánh thế nào. Ông nhìn bốn điểm đánh dấu ở hành lang, hỏi lực lượng vòng ngoài còn nguyên không, rồi yêu cầu chuyển người bị thương tới bệnh viện nếu phòng y tế không đủ điều kiện theo dõi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường hầm vẫn do phân đội trực giữ — ông nói. — Không rút họ đi truy bắt. Akitsu tiếp nhận điều hành các nhiệm vụ thường trong đêm nay. Cậu giữ chiến dịch này, báo trực tiếp cho ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là cách ông được đưa ra khỏi những công việc khác mà không để cả ANBU ngừng hoạt động chỉ vì một cánh cửa bị phá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori mở phong bì. Bên trong là bản đối chiếu mật khẩu của bốn tổ trở về trong ba ngày qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thi thể ngoài bìa rừng là người thật. Đội trưởng Diều Hâu mất liên lạc với trạm trung chuyển sau lần báo cáo thứ hai. Người tìm thấy ông ấy nhận ra dấu khắc trên chuôi dao, gửi tin trước khi chuyển thi thể. Vì vậy cậu mới ngồi chờ ở cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ có đủ thời gian đưa kho đông sang chế độ cô lập. Chưa biết chúng định vào kho hay dùng đường ấy thoát ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bây giờ biết chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng chạy đúng hướng ngăn hồ sơ người sống. Không chạm kho mật lệnh cũ. Một tên giữ tôi ở sảnh, một tên mang hỏa phù đi trước. Tôi nghĩ chúng muốn xóa thứ gì đó trong đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hoặc muốn cậu nghĩ vậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin gật lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori đẩy bản đối chiếu sang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã cho thay mật khẩu đêm nay và ngừng tiếp nhận tổ trở về theo lối cũ. Đừng biến việc tìm nội gián thành bắt tất cả người có chữ ký. Ta cần cổng làng hoạt động sáng mai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vâng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn một việc. Hokage muốn gặp hai chúng ta sau khi đối chiếu xong danh mục bị truy cập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn phong bì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có tên nhạy cảm?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori không trả lời ngay. Ông chờ y nhẫn buộc xong mũi chỉ cuối, cảm ơn bà, rồi đợi những người không cần thiết rời phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người cuối cùng bước vào thay họ là một phụ nữ tóc búi thấp, tay ôm ba tập hồ sơ, trên áo không có dấu hiệu của đơn vị chiến đấu. Bà đặt cả ba tập xuống, kéo chiếc ghế trống lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã nói không dùng kho thật làm mồi — bà nói với Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và tôi đã khóa nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh khóa cửa. Chúng mang người có mật khẩu tới phá cửa. Lần sau thử nghe hết câu của tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó tổng chỉ huy phụ trách tình báo Mizuno Sayo lật tập đầu tiên. Bà không cần nói to; nhân viên trực ngoài hành lang vừa nghe giọng đã tự đóng cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không cãi. Ông kéo bản đồ về phía mình, để đủ chỗ cho hồ sơ của bà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo đặt xuống ba tờ giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hatake Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uchiha Sasuke."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uzumaki Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng chỉ còn tiếng lửa cháy rất nhỏ dưới ấm nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không ai lấy toàn bộ hồ sơ — Sayo nói. — Họ dùng quyền tra cứu của các khâu khác nhau, mỗi lần một phần. Lịch điều trị cũ. Địa chỉ hiện tại. Người giám hộ hành chính. Tên người nhận nhiệm vụ giảng dạy sắp tới. Ghép lại mới thấy họ đang dựng một thứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn ba cái tên rất lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa đủ căn cứ — Sayo nói. — Có thể là quan hệ giữa ba mục tiêu. Có thể là người cần tiếp cận. Danh sách phân đội học viên chưa công bố, nhưng hồ sơ phân công giáo viên đã được luân chuyển nội bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori đặt một ngón tay lên tên Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gọi anh ta. Kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cúi xuống tờ cuối. Đường ghi địa chỉ của Naruto ngắn đến mức nom lạc lõng giữa những mục để trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhớ một mái tóc vàng thỉnh thoảng lóe qua trên mái nhà, theo sau là tiếng quát của người bán hàng. Ông biết cậu bé là ai. Biết rất rõ có những sự thật không được phép gọi thành tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng biết một cái tên trong hồ sơ khác với biết người mang cái tên ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cho người dồn về quanh nhà bọn trẻ — ông nói. — Đổi cách theo dõi. Người ngoài nhìn thấy mười mặt nạ thì cũng hiểu chúng ta đang bảo vệ thứ gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo khép tập hồ sơ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã cho người quan sát ở khoảng cách cũ. Không ai tiếp xúc. Còn anh đừng tự biến chuyến ghé thăm thành một cuộc hỏi cung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhướng mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi có vẻ thân thiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo nhìn miếng băng mới dán trên trán ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh đang mang máu người khác ở cổ áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cúi nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế tôi thay áo trước."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Người đến đúng giờ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hatake Kakashi đến trước giờ hẹn hai phút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đứng bên cửa sổ phòng Hokage, nhìn chiếc đồng hồ treo tường, rồi nhìn người vừa xuất hiện ngoài ban công."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta có nên cho kiểm tra mặt ngươi không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi kéo cửa kính."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đi nhầm đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tới đúng chỗ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cuộc đời thỉnh thoảng vẫn tàn nhẫn thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh bước vào, bàn tay không cầm sách. Con mắt duy nhất lộ ra lướt qua băng trên trán Jin, dừng rất ngắn ở bàn tay trái đang đặt trong túi áo, rồi chuyển sang người ngồi sau bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen Sarutobi đặt tẩu xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn đã tới ngay, Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori trải bản sao hồ sơ ra. Sayo đã ở đó, ngồi chếch sang bên để ánh đèn không phản lên mặt giấy. Bà trình bày những phần xác minh được, tách riêng chúng khỏi suy đoán. Bốn kẻ xâm nhập còn sống. Người đổi ca sớm vẫn chưa tìm thấy. Chưa xác định nguồn gốc của bộ ấn trên vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nghe mà không ngắt lời. Khi bà dừng, anh hỏi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ lấy hồ sơ của tôi trước hay của hai đứa trẻ trước?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phần điều trị của anh được truy cập sớm nhất. Nhưng cách đánh dấu không đồng nhất; có thể họ đã lấy phần khác mà chúng tôi chưa phát hiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có những ai ngoài ba người này?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo đưa thêm một danh sách, dài hơn nhiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đọc, đặt ngón tay lên hai cái tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây là người từng phụ trách phiên mã báo cáo ở biên giới. Người này làm ở kho quân nhu. Nếu chỉ nhìn tôi, Naruto và Sasuke thì dễ bỏ qua họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bước khỏi cửa sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi thấy gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các mối nối. Một người biết cách gửi báo cáo, một người biết tài liệu nằm ở đâu, một người biết ai sẽ nhận chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh dừng ở trang ghi người từng phối hợp với mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ lấy những thứ này có thể chưa biết mình muốn bắt ai. Nó đang tìm người dễ tiếp cận nhất để tới được những người còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn Sayo. Bà lấy bút, ghi ngay bên cạnh nhận định cũ, không gạch nó đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen tựa lưng vào ghế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Naruto vừa trải qua một đêm khó khăn. Ta không muốn thằng bé nghĩ việc tốt nghiệp dẫn tới một cuộc thẩm vấn khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai nhắc tên Mizuki. Chuyện ấy còn rất mới, và đôi mắt già của Hokage tối xuống khi ông nhìn chiếc tủ đặt bên tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải thẩm vấn — Jin nói. — Tôi muốn kiểm tra xem có ai tiếp cận cậu ấy dưới danh nghĩa nhà trường hoặc cơ quan làng. Không hỏi về chuyện không liên quan."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn Sasuke?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cùng cách ấy. Nhưng không để hai đứa biết mình bị xếp chung thành một nhóm mục tiêu nếu chưa cần. Tin ấy truyền ra sẽ giúp người đang quan sát chúng ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta muốn anh phối hợp với Jin trong vụ này. Việc nhận học trò vẫn giữ kế hoạch; nếu tình hình buộc phải thay, ta sẽ quyết định sau khi nghe hai người. Đừng thử lòng bọn trẻ bằng cách giấu một nguy cơ mà chúng cần biết để tự bảo vệ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori nhận phần tiếp theo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Jin chỉ huy hoạt động truy bắt trong chiến dịch. Sayo giữ điều tra nguồn lộ và đối chiếu lời khai. Hai người thống nhất qua ta nếu có việc vượt phạm vi. Kakashi phối hợp trực tiếp ở những đầu mối liên quan bản thân và học trò; không rút giáo viên khác khỏi nhiệm vụ khi chưa có điều động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quyền dùng các thuật hạn chế giữ đúng giấy phép hiện hành. Không mở rộng đối tượng thử nghiệm bằng chữ “khẩn cấp”."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhìn ông thêm lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin thở ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu ngươi cũng định nói về tay ta, lấy số sau y nhẫn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi định nói anh vẫn buộc băng xấu như trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bà ấy buộc đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy tôi xin rút nhận xét trước khi nó tới đúng người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhấc tẩu lên nhưng không châm. Khi cả hai ra tới cửa, ông gọi Jin lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng thật có gia đình không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một em gái ở khu tây. Tổng chỉ huy đã cử người báo trước khi có tin đồn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hokage gật chậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tìm những người còn lại của đội ông ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi đang tìm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đóng cửa thật khẽ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bình minh còn xa. Gió trên mái nhà thổi lạnh qua cổ áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đi ngang ông, không cần hỏi đường. Họ cùng nhảy xuống mái thấp hơn, dừng bên một bồn nước có thể nhìn thấy hai ngả phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bao nhiêu nhịp? — Kakashi hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi cũng xếp hàng à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chen."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không nói một câu nào trong mấy giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Họ nhằm vào ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người gác mới. Ta không đuổi kịp nếu còn phải giằng với tên kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh đã cho cậu ấy xuống đó?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn con phố trống bên dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có lời bào chữa đi kèm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi kéo cao cổ áo. Anh đã từng nhận những mệnh lệnh do Jin chuyển xuống khi cả hai còn mang mặt nạ trong cùng một hệ thống, cũng từng kéo người đàn ông này khỏi một con mương đầy bùn sau khi cả hai cùng tính sai đường rút. Có những chuyện họ không cần kể lại để hiểu người kia đang nghĩ gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần tới chia thêm một người giữ cầu thang — anh nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần tới đừng bắt ta đoán trong chưa đầy một giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ địch thường không gửi lịch hẹn. Chắc vì sợ gặp tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bật cười, ngắn nhưng thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi rút trong túi áo một mảnh giấy nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi được báo về buổi phân đội qua hai đường. Một từ văn phòng Hokage, một từ nơi xác nhận hồ sơ học viên. Đường thứ hai thừa một bước, nhưng trước đây từng có chuyện giấy tờ đi vòng nên tôi chưa coi là vấn đề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đưa mảnh giấy ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bây giờ thì có."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không cầm bằng bàn tay trần. Ông mở túi giấy, đợi Kakashi thả thông báo vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai mang tới?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người mặc áo nhân viên chuyển công văn. Tôi chưa gặp trước đó. Anh ta biết đúng tên người ở văn phòng mà tôi thường nhận giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chạm vào ngươi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không. Đặt giấy xuống trước, đứng cách ba bước. Đi rất nhanh sau khi tôi đọc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nghiêng túi dưới ánh trăng. Mép giấy có một đường mực rất nhạt, đứt quãng ở nơi người nhận thường đặt ngón cái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi tới đây bằng đường nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường vòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin ngẩng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi chỉ về hướng khác hẳn tòa nhà Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một phân thân cầm tờ gấp giống thế đang đi dạo ngoài khu nhà cũ. Nếu có người bám theo người nhận từ trước, chúng ta sẽ biết. Còn vệt mực, tôi để anh kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn anh hai giây rồi chạm miếng liên lạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hạc, nhận một đầu mối từ Hatake. Giữ khoảng cách, không vào nhà. Nếu thấy người bám, để họ tới vị trí kín rồi mới khóa đường lui. Hatake sẽ báo nhịp hành động."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhét hai tay vào túi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bây giờ tôi lại được làm mồi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi tự nguyện trước khi gặp ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đấy là khuyết điểm lớn nhất của tình bạn chúng ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta tưởng là tính đúng giờ của ngươi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi rời mái nhà bằng một bước nhảy nhẹ. Jin đợi bóng anh khuất, mở túi giấy lần nữa, chỉ nhìn mà không chạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong đầu ông hiện lại ba mũi kim ở sảnh trực, thanh kiếm có chữ đen, bàn tay giả đội trưởng cố áp vào găng mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những dấu ấn dẫn đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có người đã nghiên cứu cách tiếp cận ninja Konoha rất kỹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khi họ chuẩn bị thứ này cho một jōnin như Kakashi, ông không muốn biết họ đã chuẩn bị gì cho hai đứa trẻ."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Một bát ramen trước giờ mở cửa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Naruto thấy người đàn ông lạ trước khi thấy bát mì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điều ấy khiến cậu hơi khó chịu. Bình thường mùi nước dùng của Ichiraku phải là thứ tới đầu tiên, nhất là lúc bụng cậu đã kêu từ đầu ngõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hôm nay trong quán chỉ có một người ngồi cuối dãy. Áo khoác tối màu, dép ninja, băng nhỏ trên trán và một bên tay để dưới mặt quầy. Người ấy đang nhìn đôi đũa như chúng có thù riêng với mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teuchi ngoái ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Naruto? Sớm thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu sắp thành ninja rồi, phải dậy sớm chứ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu đeo băng trán rồi mà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto lập tức chạm lên trán, cười toe. Cậu vừa nhận được nó chưa lâu; cảm giác lạnh của miếng kim loại vẫn đủ khiến cả ngày tốt lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đàn ông ngồi cuối quầy liếc nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đeo ngược sẽ khó dọa người hơn đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto đông cứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu tháo băng xuống, nhìn mặt trước rồi mặt sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng cười rất khẽ vang lên bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này! Đeo đúng mà!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ. Kiểm tra tác phong trước khi nhận nhiệm vụ. Đạt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teuchi quay đi nhưng vai rung lên. Naruto kéo ghế, trèo lên chỗ cách người kia một chiếc ghế trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú là ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn băng trán của cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dọn những việc người khác để lại qua đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto nhìn chiếc áo khoác sạch sẽ, rồi liếc vệt xước trên giáp cổ tay ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ninja mà phải trực vệ sinh hả?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thỉnh thoảng. Đồng nghiệp của ta làm bẩn rất giỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu cũng từng phải lau tượng đá! Nhưng đó là do…"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu ngừng lại trước ánh mắt của Teuchi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn qua rèm. Mấy quầy hàng còn đóng cửa. Một người kéo xe rau đi ngang, bánh xe kêu cót két. Không có gì trong cách ông nhìn khiến Naruto thấy mình đang bị canh chừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bát như mọi khi? — Teuchi hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto gật mạnh rồi sờ túi tiền. Động tác ấy chậm hơn cái gật một chút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bát của cậu ấy tính cho tôi — Jin nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto lập tức quay sang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúc mừng tốt nghiệp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu nhìn ông nghi ngờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú biết cháu à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đặt đôi đũa xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết tên. Chưa nói chuyện bao giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto bớt cười. Cậu hạ tay khỏi băng trán, nhìn vào khoảng bếp trước mặt. Những câu tiếp theo có lẽ cậu đã nghe nhiều lần dưới đủ kiểu giọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không hỏi về chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cần nhờ một việc nhỏ. Có người trong làng nhận giấy hẹn không đúng nơi gửi. Nếu cháu có nhận giấy xác nhận tốt nghiệp hoặc được ai gọi tới chỗ lạ, ta muốn xem giúp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto cau mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú làm ở văn phòng à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thỉnh thoảng họ còn cho ta ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế chú nói từ đầu đi. Cháu tưởng chú bán gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mới sáng mà đã khó thế này rồi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto thọc tay vào túi áo, lôi ra một tờ giấy gấp bốn, nhàu ở góc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có cái này. Hôm nay trước trưa đem ra nhà kho cạnh bãi tập. Chú đưa giấy nói cần lấy dấu tay để cấp túi dụng cụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không nhìn tờ giấy ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn ngón cái của cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vệt mực xám nằm sát móng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu đã lấy dấu rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người đó thử trước. Bảo để biết giấy có nhận mực không. Nhưng hình như giấy hỏng, cháu chạm rồi mà chẳng thấy gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin lấy chiếc đĩa trống, đặt trước mặt Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để giấy xuống đây. Tay ấy tạm thời đừng dùng chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto nhìn ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này cậu nghe thấy sự thay đổi trong giọng nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có chuyện gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cần kiểm tra dấu mực. Chưa biết nó là gì. Cháu giữ tay bình thường, đừng xoa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chạm lên cổ áo dưới cằm, nói một câu đủ nhỏ để tiếng nước sôi che đi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một dấu tiếp xúc trên người học viên. Ichiraku. Cần tổ phong ấn và y nhẫn. Đừng dồn tới mặt đường. Kiểm tra nhà kho theo tờ hẹn, không cho người nhận nhiệm vụ đi một mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teuchi đã tắt ngọn lửa gần quầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto ngồi thẳng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu bị đầu độc à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa biết. Đừng tự làm mình sợ bằng thứ ta chưa xác minh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin kéo đèn lại gần. Vệt mực có một chỗ gãy mảnh, hình dáng tương tự nét ở mép thông báo Kakashi đưa. Ông đặt tay phải cách ngón cái Naruto một khoảng, dồn một lượng chakra rất nhỏ lên đầu ngón."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vệt xám giật về phía ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto rụt vai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin dừng ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được rồi. Nó phản ứng với chakra từ bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú gỡ được không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong câu hỏi ấy không có sự ngưỡng mộ. Chỉ có một đứa trẻ đang cố không nhìn ngón tay mình quá lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta sẽ giữ nó yên tới khi người chuyên môn tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin lấy một mảnh giấy trắng trong túi, đặt xuống quầy, vẽ một vòng hở bằng mực mang theo. Ông lót nó dưới bàn tay Naruto, để phần ngón cái nằm tách khỏi vòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đây không phải Đoạn Mạch. Không phải thứ gì sẽ cưỡng ép một cơ thể làm việc theo ý ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ là một lớp chắn mỏng, giữ dòng chakra từ ngoài không chạm vào vệt mực khi họ còn chưa biết cơ chế đầy đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto nhìn tay ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tay chú cũng bị gì à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin khựng rất nhẹ. Hai ngón tay trái vẫn không chịu giữ thẳng, dù ông đã giấu chúng dưới mép quầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta làm quá sức."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đánh nhau?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thắng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cửa thua nặng nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto chớp mắt, không hiểu. Nhưng khi Jin dùng tay phải nhấc bát của mình sang bên để có chỗ, cậu nghiêng người giúp kéo tấm đệm giấy lại ngay ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để cháu. Tay này cháu vẫn dùng được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin buông bát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teuchi đặt bát ramen mới trước mặt Naruto, lệch sang bên tay còn rảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ăn đi. Nguội mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu nhìn bát mì, nhìn tay mình, rồi nhìn Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vẫn ăn được hả?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu định nhịn tới trưa để ta phải nghe bụng cháu kêu à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto hít một hơi sâu, cầm đũa bằng tay còn lại. Vụng hơn bình thường, nhưng miếng mì đầu tiên vẫn vào được miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin ngồi cạnh, tay phải giữ đều luồng chakra ở mép tờ giấy. Ông không rời đi khi hai ANBU cải trang làm khách tới quán. Không đọc tờ hẹn thành tiếng. Không hỏi cậu biết những gì về quyển trục bị lấy đêm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lát sau, Naruto ngừng nhai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú có biết người đưa giấy nói gì không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông ta bảo không phải ai cũng nghĩ cháu đủ tư cách, nên phải làm xong sớm. Nếu hỏi lại thầy Iruka thì họ tưởng cháu không tự làm được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơi nóng từ bát mì che bớt khuôn mặt cậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu chỉ muốn nhận đồ như mọi người thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn mẩu giấy hẹn trên đĩa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đã gặp những cái bẫy tinh vi hơn. Dây cước mảnh tới mức chỉ thấy khi đọng sương, mật mã thay ba lớp, xác chết được giấu trong người sống. Nhưng không phải cái bẫy nào cũng cần người thiết kế thật giỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có những cái chỉ cần biết chính xác người bị nhắm tới đang mong điều gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu ngước lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người cần cháu tránh mặt thầy giáo đã giúp cháu tốt nghiệp là người cần bị nghi ngờ trước. Lần sau cứ hỏi Iruka. Nếu ai lấy chuyện đó ra cười, bảo tới gặp ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú đánh họ à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta sẽ hỏi xem họ đã tự làm đúng giấy tờ của mình bao giờ chưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này Naruto bật cười, dù vẫn chưa hiểu cái cửa nào đã gây thù với ông tới mức ấy."
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Chiếc mặt nạ thứ hai",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tổ phong ấn tới sau vài phút, vào từ lối bếp với sự đồng ý của Teuchi. Họ xác nhận dấu mực chưa kích hoạt thành thuật trói. Muốn làm được điều ấy, người điều khiển phải ở gần và nối chakra vào đúng vệt dẫn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin giữ lớp chắn trong lúc người phụ trách bóc vệt mực lên một tấm phù nhận. Khi mảnh cuối cùng rời ngón tay Naruto, cậu giơ tay trước mắt như vừa được trả lại thứ đã mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn kiểm tra, yêu cầu cậu duỗi ngón, nắm tay, truyền thử một lượng chakra nhỏ. Không có bất thường tức thời; bà vẫn dặn theo dõi và báo ngay nếu đau hoặc tê."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhờ người đưa Naruto tới gặp Iruka bằng đường bình thường. Ông nói rõ đó là để kiểm tra những giấy tờ khác và tránh để cậu lại nhận nhầm thông báo. Naruto cau mặt vì chữ “đưa”, nhưng đồng ý khi biết vẫn được tự đi, không cần bị xách qua mái nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước khi rời ghế, cậu quay lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú vẫn nợ bát của chú đấy. Chưa ăn hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn bát mì đã trương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta trả rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu nói ăn kìa. Không ăn thì sao khỏe lại?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người của tổ phong ấn quay mặt vào bếp rất nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhấc đũa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi gặp thầy đi, đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto cười toe trước cách gọi ấy rồi chạy ra, tới đầu đường lại quay đầu giơ tay. Jin đáp bằng tay phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ khi mái tóc vàng khuất sau góc phố, ông mới đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miếng liên lạc ở cổ áo rung khẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có người theo phân thân. Bắt được một tên. Hắn không tới nhà kho, đang mang một gói khác ra khỏi khu dân cư. Tổ Hạc đã khóa đường sau. Tôi giữ hắn ở trạm bơm bỏ hoang, chờ tổ nhận người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bước vào ngõ bên cạnh quán."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có dấu mực?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có. Trong găng. Hắn đốt một tờ ngay khi thấy bị lộ. Tôi giữ được phần còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người đưa giấy cho ngươi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khác mặt. Chưa chắc khác người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ sống. Ta tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh giữ tay trái cho tử tế. Chỗ tôi không có cửa để anh đổ lỗi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin ngắt liên lạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ANBU đeo mặt nạ hạc chờ ông ở cuối ngõ, không phải người đang chỉ huy tổ Hạc. Đây là nhân viên chuyển tin thuộc ca ban ngày; cô đưa ra một túi vải niêm phong cùng bản lệnh ngắn của Masanori."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổng chỉ huy đã cho mở cuộc khám xét nhà kho trong tờ hẹn. Phân đội trưởng phụ trách địa bàn chỉ huy vòng ngoài. Bên trong trống, có vết đặt hộp dụng cụ mới di chuyển. Đang kiểm tra lối thoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đọc rồi gập giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sasuke?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã gặp người tại nhà, xác minh trực tiếp. Cậu ấy cũng nhận giấy hẹn, chưa đi và chưa chạm dấu. Sau khi đối chiếu với giáo vụ, giấy được thu giữ. Không phát hiện dấu trên người lúc kiểm tra sơ bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin thở ra qua mũi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một việc ít nhất đã tới kịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo Tổng chỉ huy: dấu trên Naruto đã tháo, đang theo dõi. Có đầu mối sống tại trạm bơm. Tôi cùng Hatake xử lý phần còn lại; giữ lực lượng dự bị đúng chỗ, chưa cần tăng người."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đưa túi vải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn cái này. Từ y nhẫn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin mở túi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mặt nạ trắng nằm bên trong, hai nét xám mảnh kéo từ khóe mắt xuống gò má. Bên cạnh là băng mới và một tờ giấy ghi rất to: KHÔNG MỞ LẠI."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tên thuật. Bà biết ông hiểu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn tờ giấy, lắc đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi đọc chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Túi niêm phong, thưa ngài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Giữ được bí mật quốc gia rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô đứng yên, nhưng vai khẽ động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhét tờ giấy vào túi ngực, kiểm tra quai mặt nạ. Trước khi mang lên, ông chạm cổ áo liên lạc lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gửi người chăm sóc Nao sau lấy lời khai. Hết ca thì cho về, đừng giữ cậu ấy chờ báo cáo của ta. Và hỏi gia đình đội trưởng Diều Hâu muốn nhận đồ dùng cá nhân theo cách nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhân viên chuyển tin ghi lại, không đáp thừa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nâng mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên phố ngoài kia, hàng quán bắt đầu mở. Tiếng chổi quét sân hòa với tiếng chủ tiệm gọi người bê thùng. Một cậu bé vừa tốt nghiệp đang đi gặp thầy giáo, có lẽ vẫn kể về người đàn ông lừa mình tháo băng trán ngay trong quán mì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin buộc dây sau đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông rời mặt đất trước khi người kéo xe rau quay lại nhìn vào ngõ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trạm bơm nằm bên một con kênh cạn, tường rêu và mái lợp sắt đã gỉ. Kakashi đứng trên bậc xi măng phía sau, một chân chặn cánh tay tù binh. Hai ANBU giữ các góc có thể tiếp cận; ở ngoài xa, người đi chợ vẫn qua cây cầu gỗ mà không biết có cuộc bắt giữ dưới đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ bị bắt ngẩng đầu khi Jin đáp xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bên mắt hắn sưng kín. Hai tay bị khóa riêng, găng đã tháo, miệng có miếng chặn được kiểm tra và cố định. Kakashi giơ lên một tờ giấy cháy dở bằng kẹp gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phần còn lại đủ đẹp để anh mất ngủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhận chiếc kẹp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên giấy là sơ đồ lối đi của một tòa nhà. Phần góc đã cháy, nhưng ông nhận ra đoạn hành lang gấp khúc và hai hốc đèn đối diện nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lối xuống nơi lưu trữ tài liệu hạn chế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải kho đông vừa bị tấn công."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đọc tới hàng chữ nhỏ bên dưới, rồi đưa giấy cho một ANBU giữ. Ông ngồi xuống trước mặt tù binh, cách đúng ngoài tầm một cú húc đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tờ hẹn cho Naruto dẫn tới nhà kho. Ngươi theo Hatake. Bốn người khác tìm cách vào kho của ANBU. Ta muốn biết các ngươi đang nối những việc ấy bằng cách nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhìn bàn tay trái đặt trên đầu gối ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi hắn cười qua miếng chặn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi cúi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã lấy hết thứ trong miệng. Nhưng chuyện hắn muốn nói hay không thì chưa xử lý."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin quan sát vệt mực dính sát chân móng của hắn. Đường nét tương tự dấu trên ngón cái Naruto, nhưng hướng xoáy ngược lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đầu nhận. Một đầu phát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đủ để biết toàn bộ. Đủ để đừng chạm bừa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ra hiệu cho người giữ phong ấn tới xem, rồi đứng dậy cùng Kakashi bước ra mép kênh, tránh để tù binh nghe."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dòng cuối — Kakashi nói. — Anh cũng thấy rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin gật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên phần giấy chưa cháy có tên ông. Dưới tên là vài nét ghi về khoảng tiếp xúc, những dấu ấn ở cổ tay, thời gian theo dõi sau khi sử dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Có cả một dòng sửa bằng mực khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không áp sát khi chưa xác nhận tay trái mất cảm giác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn xuống bàn tay mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm qua đối phương đã gọi đúng tên thuật. Khi đó ông nghĩ có thể chúng biết từ chiến trường, từ người sống sót, từ một mẩu hồ sơ rơi ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dòng chữ này cụ thể hơn thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ gửi ngay cho Sayo — Kakashi nói. — Khoanh những người tiếp cận được hồ sơ điều trị, chưa kết luận cả phòng y tế. Có thể bản này được sao từ lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Kiểm tuổi mực trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng Jin không thay đổi, nhưng Kakashi nhìn thấy ông khép bàn tay phải lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ phía cầu gỗ vọng xuống tiếng trẻ con cãi nhau. Một người mẹ gọi chúng tránh đường để xe qua. Nước còn đọng dưới kênh phản một vệt nắng đầu ngày lên bức tường loang lổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin quay về chỗ tù binh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vẫn nhìn tay trái ông. Cái nhìn của người nghĩ mình đã tìm được một chỗ đau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông kéo ghế gỗ cũ tới, ngồi xuống. Không chạm vào hắn. Không đưa cấm thuật nào lên đầu ngón. Chỉ đặt bản sơ đồ vào túi giữ vật chứng trước mặt, chậm rãi, để hắn nhìn thấy những gì còn lại sau khi đốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi kiểm tra tay ta rất kỹ — ông nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ kia thôi cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin quay sang người phụ trách áp giải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tách hắn khỏi những tên bắt đêm qua. Chưa cho thấy mặt nhau. Ghi nguyên văn mọi câu hắn nói trên đường, kể cả chửi. Người kiểm tra dấu mực đi cùng; không tháo khóa chỉ vì hắn than tê."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi ông nhìn lại tù binh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn lúc này, ta sẽ nghe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đứng bên cửa, nhường lối cho ánh sáng rọi vào căn phòng. Phía sau chiếc mặt nạ trắng, Jin chờ đối phương lựa chọn câu đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài kia, Konoha vừa thức dậy."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 1."
+}
