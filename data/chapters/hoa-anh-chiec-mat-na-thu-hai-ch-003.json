@@ -2,10 +2,10 @@
   "id": "hoa-anh-chiec-mat-na-thu-hai-ch-003",
   "storyId": "hoa-anh-chiec-mat-na-thu-hai",
   "number": 3,
-  "title": "Chuyến xe không có người nhận",
+  "title": "Dưới chân tường nước",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 6715,
+  "wordCount": 7472,
   "source": {
     "docId": null,
     "tabId": null,
@@ -15,651 +15,278 @@
     {
       "id": "sec-1",
       "order": 1,
-      "heading": null,
+      "heading": "I. Đường dành cho người chết",
       "blocks": [
         {
-          "src": "assets/images/ch48-shuinjo.jpg",
-          "alt": "Văn bản Nhật cổ có dấu son vuông và chữ mực đen trên giấy.",
-          "caption": "Giấy thông hành năm 1609, minh họa chủ đề văn bản và dấu xác nhận; không phải hồ sơ trong truyện.",
-          "source": "Nationaal Archief, Hà Lan — https://www.nationaalarchief.nl/onderzoeken/archief/1.04.21/invnr/1A1/file/NL-HaNA_1.04.21_1A1_06",
-          "license": "Public domain — https://creativecommons.org/publicdomain/mark/1.0/ — ảnh giữ nguyên bản.",
+          "src": "assets/images/ch052-mountain-stream.jpg",
+          "alt": "Dòng nước xiết qua những tảng đá, ảnh minh họa cho địa hình giao chiến trong chương.",
+          "caption": "Nước và đá. Ảnh phong cảnh minh họa cho thế trận dưới chân tường nước; không phải địa điểm thực trong truyện.",
+          "source": "Pipimaru — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mountain_stream_japan_001.jpg",
+          "license": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/ — ảnh giữ nguyên bản.",
           "type": "image"
         },
         {
           "type": "paragraph",
-          "text": "Jin ngủ được bốn giờ trên chiếc giường ngắn hơn người mình."
+          "text": "Mũi tên ghim xuyên tấm biển sửa đường, ngay phía trên đầu người thợ đang cười."
         },
         {
           "type": "paragraph",
-          "text": "Khi tỉnh dậy, ông mất một lúc mới hiểu vì sao bàn chân lạnh. Ai đó đã cởi giày giúp nhưng không kéo chăn tới cuối giường. Chiếc mặt nạ vỡ cạnh má đặt úp trên ghế, dưới nó là bao kiếm đã kiểm xong, buộc một sợi chỉ trắng báo sạch. Một bát cháo nguội nằm sát cửa sổ."
+          "text": "Hắn ngừng cười."
         },
         {
           "type": "paragraph",
-          "text": "Ông ngồi dậy quá nhanh. Đường chỉ dưới sườn kéo giật khiến hơi thở mắc lại giữa ngực. Jin chờ cơn đau đi qua, dùng tay phải xỏ giày rồi cúi xuống tìm chiếc còn lại."
+          "text": "Jin vẫn ngồi trên ghế xe, chiếc mũ rơm che nửa khuôn mặt. Bên cạnh ông, Furuya giữ dây cương bằng hai bàn tay đen bụi, không hiểu vì sao người đứng chặn đường lại nhìn lên bức tường dẫn nước thay vì nhìn mũi tên vừa suýt lấy mạng mình."
         },
         {
           "type": "paragraph",
-          "text": "Nó ở trên bệ cửa."
+          "text": "Jin hiểu."
         },
         {
           "type": "paragraph",
-          "text": "Bên trong có mảnh giấy."
+          "text": "Phát bắn ấy không dành cho người thợ. Nó vừa cắt một sợi dây nhỏ vắt ngang sau tấm biển. Đầu dây rơi xuống, kéo theo một chấm mực đỏ đang sáng dần."
         },
         {
           "type": "paragraph",
-          "text": "“Ăn rồi hãy đi.”"
+          "text": "— Xuống xe — ông nói."
         },
         {
           "type": "paragraph",
-          "text": "Không ký tên. Nét bút của y nhẫn mặt nạ mèo đủ dễ nhận ra, nhất là khi viết mệnh lệnh."
+          "text": "Furuya chưa kịp quay đầu."
         },
         {
           "type": "paragraph",
-          "text": "Jin lấy giày xuống, đặt tờ giấy cạnh bát cháo. Hai ngón cuối tay trái vẫn chỉ nhận được cảm giác lờ mờ như có một lớp găng quá dày phủ lên. Ông thử nắm tay một lần rồi thôi. Đã có người trả giá cho một quyết định của ông tối qua. Ông không cần chứng minh thêm rằng mình có thể phớt lờ lời khuyên."
+          "text": "Jin húc vai đẩy ông già khỏi ghế, đồng thời rút thanh kiếm giấu dưới bạt. Một đường gió mỏng bật dọc lưỡi, quét sát tai ngựa."
         },
         {
           "type": "paragraph",
-          "text": "Cháo đặc đến mức thìa dựng được. Ông ăn hết."
+          "text": "Sợi dây dẫn nằm trong khe đá đứt phựt."
         },
         {
           "type": "paragraph",
-          "text": "Ngoài hành lang, một nhân viên đang thay những thẻ nhiệm vụ đã quá ca. Jin nhìn thoáng bảng. Tổ Hạc không còn nằm trong cột sẵn sàng. Bên cạnh tên Lau là một khoảng trống vừa được cạo sạch keo."
+          "text": "Trên sườn dốc, chiếc nêm giữ tấm chắn đá bật ra nửa chừng rồi mắc lại. Khối đá trượt xuống một gang, nghiến những viên sỏi bên dưới thành bột. Nếu dây kéo hết hành trình, nó đã nghiền ngang chỗ hai người vừa ngồi."
         },
         {
           "type": "paragraph",
-          "text": "Nhân viên thấy ông thì đứng thẳng."
+          "text": "— Mẹ kiếp — người thợ nói."
         },
         {
           "type": "paragraph",
-          "text": "— Báo cáo đã gửi tới nhà chưa? — Jin hỏi."
+          "text": "Jin vứt mũ rơm vào mặt hắn."
         },
         {
           "type": "paragraph",
-          "text": "— Người của bộ phận nhân sự đi cùng đại diện đơn vị. Gia đình xin nhận đồ dùng vào chiều nay."
+          "text": "— Làm lại đi. Ta chưa nghe lời chào."
         },
         {
           "type": "paragraph",
-          "text": "— Ai phụ trách?"
+          "text": "Một bóng đen lướt qua bánh xe. Ca đỡ Furuya trước khi đầu ông già đập xuống đường, kéo ông lăn sau đống đá kê chân tường. Mũi tên thứ hai xuyên ghế, mang theo một đoạn gỗ đẫm nhựa. Mũi thứ ba bị kunai gạt lệch, cắm vào thùng tro."
         },
         {
           "type": "paragraph",
-          "text": "Người kia nói một tên. Jin nhắc lại để nhớ, rồi bước tiếp. Bản diễn biến ông viết đã nằm trong phong bì của gia đình. Không có câu nào trong đó giúp người chết trở về."
+          "text": "Người thợ phóng thanh sắt vào ngực Jin."
         },
         {
           "type": "paragraph",
-          "text": "Ở cửa phòng tình báo, Sayo đang tranh luận với một người đàn ông mặc áo xám. Người ấy không đeo mặt nạ, có một vệt mực dài trên cạnh ngón cái và vẻ thiếu ngủ khiến tuổi tác khó đoán."
+          "text": "Ông đạp gãy thanh tựa chân, thả người xuống giữa ghế và thùng. Đầu nhọn xé qua vạt áo. Thanh kiếm ngắn đâm từ dưới lên, Phong chakra rít ngang thân sắt, cắt đứt nó ngay dưới bàn tay đối thủ."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đã cho dừng lò, giữ người và niêm tất cả giấy cùng lô — ông ta nói. — Nếu chị muốn giữ cả tro của mười một ngày trước, tôi phải đào đường ống khói lên."
+          "text": "Nửa thanh sắt rơi xuống. Người thợ không lùi, tay trái đã có dao."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi muốn biết tro nào thuộc lô đó."
+          "text": "Jin thấy trước góc đâm nhưng không kịp rút người đủ xa. Cạnh thùng đập vào sườn, đường khâu bên dưới giật đau. Ông ép vai vào gỗ, để mũi dao trượt qua trước cổ rồi đá đầu gối đối phương."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy chị cần một người biết nói dối giỏi hơn tôi."
+          "text": "Hắn chịu cú đá, ngoác miệng cười trở lại."
         },
         {
           "type": "paragraph",
-          "text": "Jin dừng ngoài cửa."
+          "text": "— Phó tổng chỉ huy mà thế này thôi à?"
         },
         {
           "type": "paragraph",
-          "text": "— Ta đến đúng lúc à?"
+          "text": "Jin liếc bàn tay hắn đang lần tới sợi dây thứ hai dưới mép ghế."
         },
         {
           "type": "paragraph",
-          "text": "Người áo xám nhìn bát cháo trống ông còn cầm."
+          "text": "— Mày thử rẻ thế, còn muốn xem bao nhiêu?"
         },
         {
           "type": "paragraph",
-          "text": "— Nếu anh đến trả đồ ăn thì sai phòng."
+          "text": "Lưỡi kiếm hạ xuống bắp chân."
         },
         {
           "type": "paragraph",
-          "text": "Sayo lấy bát khỏi tay Jin, đặt lên tủ."
+          "text": "Máu quất lên bánh xe. Người giả thợ gục một gối, dao vẫn đâm tới. Jin dùng chuôi kiếm đập vào mũi hắn, nghe một tiếng vỡ giòn rồi chém ngược qua gân chân còn lại, chỉ đủ sâu để chân ấy không bật lên được nữa."
         },
         {
           "type": "paragraph",
-          "text": "— Trưởng trạm bàn giao, Morita. Người đang cứu chúng ta khỏi một kết luận quá dễ."
+          "text": "Một chiếc kunai từ dưới gầm xe ghim xuyên bàn tay đang với dây."
         },
         {
           "type": "paragraph",
-          "text": "Morita kéo chiếc ghế thứ ba ra. Trên bàn không có bản đồ đột kích. Chỉ có ba tờ biên nhận, một dải giấy dài và hai viên đá dùng chặn góc."
+          "text": "Tiếng hét bị đầu gối của người ANBU ép ngược xuống bờ gỗ."
         },
         {
           "type": "paragraph",
-          "text": "— Con dấu bị báo tiêu hủy — ông nói — không có nghĩa mọi dấu của nó được đóng sau ngày tiêu hủy."
+          "text": "— Một sống! — anh báo."
         },
         {
           "type": "paragraph",
-          "text": "Jin ngồi xuống."
+          "text": "— Giữ miệng, Sắt. Chưa hỏi."
         },
         {
           "type": "paragraph",
-          "text": "Trên một tờ biên nhận là vết dấu tím đầy đủ. Trên dải giấy là nửa vết ép ngược lấy từ bìa sổ ở xưởng. Sayo đã đánh dấu một chỗ mẻ rất nhỏ bên ngoài vòng tròn."
+          "text": "Jin vừa nói xong thì mặt đường sau xe dựng đứng."
         },
         {
           "type": "paragraph",
-          "text": "— Cùng dấu — bà nói. — Nhưng bìa có thể đã được đóng từ trước. Mực chưa đủ để định ngày."
+          "text": "Không có dây nổ. Đất tự dồn lên thành một gờ chéo, đẩy bánh sau trượt ngang. Con ngựa hí, cả bộ càng kéo căng. Từ phía tường thấp bên phải, một người đàn ông mặc áo vải xám đang chống hai tay xuống nền."
         },
         {
           "type": "paragraph",
-          "text": "Morita chỉ đầu ngón tay lên một hàng chữ."
+          "text": "Thổ độn."
         },
         {
           "type": "paragraph",
-          "text": "— Kiện do đội Diều Hâu nhận không chứa con dấu. Nó chứa giấy đã đóng dấu của trạm. Con dấu nằm trong túi riêng, do người của trạm mang tới lò cùng ngày. Ai viết báo cáo tối qua đã gộp hai việc thành một chuyến."
+          "text": "Kẻ giữ cao độ đã ra tay."
         },
         {
           "type": "paragraph",
-          "text": "Jin đọc lại. Hai số kiện khác nhau. Hai thời điểm cách nhau gần một giờ. Trên bản tóm lược chúng nằm cùng một dòng."
+          "text": "Jin nhìn vị trí Ca đang kéo Furuya, nhìn bóng cung thủ trên tường, rồi quát:"
         },
         {
           "type": "paragraph",
-          "text": "Một dòng đủ khiến người ta cho rằng đội trưởng đã mang cả công cụ làm giả tới tay địch."
+          "text": "— Đá, chân tường bên trái! Không lên cao!"
         },
         {
           "type": "paragraph",
-          "text": "— Đã sửa bản chuyển lên Tổng chỉ huy chưa?"
+          "text": "Một nhẫn giả ANBU lao từ mái trạm bảo dưỡng xuống. Anh kết ấn trong khi đáp, hai bàn tay ép xuống đất trước lúc chân chạm nền."
         },
         {
           "type": "paragraph",
-          "text": "— Đang chuyển bản đối chiếu — Sayo đáp. — Bản cũ giữ lại, đánh dấu sai. Không ai được lặng lẽ thay nó rồi giả vờ chưa từng viết."
+          "text": "Bức tường đất trồi lên ngay giữa đường tên và người lái xe."
         },
         {
           "type": "paragraph",
-          "text": "Morita đẩy dải giấy tới gần Jin."
+          "text": "Ba mũi tên xuyên được lớp ngoài. Mũi thứ tư mắc giữa bùn, đuôi rung bần bật sát mặt Furuya."
         },
         {
           "type": "paragraph",
-          "text": "— Nhưng có một việc còn tệ hơn."
+          "text": "Đá tì vai vào cạnh tường, mặt nạ xám sẫm bắn đầy đất."
         },
         {
           "type": "paragraph",
-          "text": "Dọc mép giấy là những chấm xanh nhạt, đều nhau, cứ chín chấm lại có một chấm lệch hàng."
+          "text": "— Qua bên này!"
         },
         {
           "type": "paragraph",
-          "text": "— Dây buộc của trạm tôi nhuộm màu theo đợt. Mưa làm nó in sang giấy. Chỗ lệch này do nút nối trên guồng nhuộm mới. Tôi lắp guồng ấy tám ngày trước; dây đợt cũ không có chấm lệch hàng."
+          "text": "Ca đẩy Furuya vào góc chắn. Bà không đứng lại xem tường có đẹp hay không, quay sang chém đứt sợi dây thừng đang giật thẳng về phía bánh xe."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhìn vết xanh trên dải bìa."
+          "text": "Từ sau mái trạm, một người khác bước ra."
         },
         {
           "type": "paragraph",
-          "text": "— Kiện được báo đốt mười một ngày trước."
+          "text": "Hắn kéo khăn khỏi miệng. Hai ngón tay vừa rời ấn cuối, lồng ngực đã phồng lên."
         },
         {
           "type": "paragraph",
-          "text": "— Phải. Nhưng giấy này đã chạm dây mới sau ngày báo đốt. Không thể từ các chấm này biết nó rời trạm bằng chuyến nào. Chỉ biết ít nhất một phần giấy được báo tiêu hủy vẫn còn nguyên khi ấy."
+          "text": "Jin nhìn vệt ướt đen chạy dưới thùng dầu."
         },
         {
           "type": "paragraph",
-          "text": "Ông đặt một biên nhận khác lên trên."
+          "text": "— Lửa! Rời bánh!"
         },
         {
           "type": "paragraph",
-          "text": "Kiện giấy hạn chế được đội Diều Hâu đưa từ kho tới sân lò. Người coi lò ký đã nhận. Chuyến xe rời sân sau đó ghi chở tro và vỏ dụng cụ hỏng, đi về bãi vật tư ngoài khu dân cư."
-        },
-        {
-          "type": "paragraph",
-          "text": "Sayo đặt ngón tay lên chỗ giao nhau giữa hai tờ."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Người coi lò không còn ở địa chỉ đăng ký. Hàng xóm nói ông ta đi từ sáu ngày trước."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Gia đình?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Một mình. Căn nhà chưa có dấu giằng co. Chúng ta đang tìm, chưa kết luận bỏ trốn."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin đọc tên người lái xe."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Đã tiếp xúc chưa?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Có người giữ mắt. Chưa hỏi. Ông ta vẫn chạy tuyến cũ sáng nay."
-        },
-        {
-          "type": "paragraph",
-          "text": "Morita thở ra qua mũi."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Hôm qua các anh đánh một xưởng giấy. Từ lúc rạng sáng tới giờ, người của tôi hỏi nhau ai sẽ bị mang đi trước bữa trưa."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ông muốn chúng tôi dừng?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi muốn nếu mang ai đi thì biết mình mang đúng người. Tôi đã gửi nhà xác ba nhân viên trong mười năm. Tôi không muốn người thứ tư chết vì một tờ tổng hợp viết ẩu."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin không đáp ngay. Sayo cũng để ông nói hết."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ngoài cửa, một chiếc xe nhỏ đẩy dụng cụ lăn qua, bánh gỗ kêu khô. Jin chờ tiếng xe xa rồi mới kéo biên nhận về phía mình."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Cho ta lịch tuyến sáng nay. Bản đang dùng, đừng viết lại cho đẹp."
-        },
-        {
-          "type": "paragraph",
-          "text": "Morita nhìn ông thêm một nhịp, rồi mở túi áo."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "Masanori nghe xong mà không nhìn chữ ký của đội trưởng Diều Hâu lần nào nữa."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ông hỏi về đường xe."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin trải lịch trên bàn. Xe tro đi qua trạm cân, lấy hai thùng dầu cũ ở kho sửa chữa, ra bãi đất phía nam theo lối dành cho hàng bẩn. Một đoạn nằm dưới chân tường dẫn nước. Những nhà gần đó đều dùng cửa sau để tránh mùi."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Nếu hỏi người lái ngay, kẻ theo dõi có thể cắt tuyến — Jin nói. — Nếu để chạy như thường, chúng ta có cơ hội tìm nơi giấy được dỡ. Nhưng người lái không thể vừa là người được bảo vệ vừa là mồi không biết mình đang bị dùng."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Anh định nói với ông ta bao nhiêu?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Có kẻ lợi dụng xe, sáng nay tuyến có thể gặp nguy hiểm. Cho ông ta quyền dừng. Nếu đồng ý tiếp tục, một người của ta đi cùng, không để ông ta tự chịu phần cuối."
-        },
-        {
-          "type": "paragraph",
-          "text": "Sayo đứng bên cửa sổ, hai tay khoanh trước ngực."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Người lái có thể là mắt của họ."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Vậy càng không để ông ta ngồi một mình với cả tuyến đường."
-        },
-        {
-          "type": "paragraph",
-          "text": "Masanori nhìn mốc giờ đầu tiên."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Các tổ tối qua?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Đang nghỉ. Tôi cần một tiểu đội còn đủ ca từ lực lượng Tổng chỉ huy bố trí cho chiến dịch. Một tổ quan sát của Sayo phối thuộc ở tuyến xe. Tôi chỉ huy hướng này, Akitsu tiếp tục phần việc thường theo bàn giao. Điểm tiếp xúc do đội trưởng tại chỗ chọn. Không đánh trong phố nếu còn cách khác."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Mục tiêu?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tìm điểm nhận, giữ người lái và dân thường sống. Bắt người điều hành nếu có cơ hội. Tài liệu đi sau người."
-        },
-        {
-          "type": "paragraph",
-          "text": "Masanori gõ nhẹ lên mép bàn."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Anh sẽ không chạy đuổi một mình."
-        },
-        {
-          "type": "paragraph",
-          "text": "Đó không phải câu hỏi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin gật."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Không."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Cũng không có thuật nào hôm nay được phép biến bốn mươi tám giờ thành một đêm."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi biết đếm."
-        },
-        {
-          "type": "paragraph",
-          "text": "Sayo nhìn xuống hai ngón tay trái ông."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Chúng tôi đang kiểm tra xem anh có chịu dùng khả năng ấy không."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin định đáp, nhưng Masanori đã kéo lịch xe về."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Được. Tôi giao anh chỉ huy nhiệm vụ tuyến vận chuyển tới khi bàn giao mục tiêu. Sayo tổ chức phần quan sát và xác minh, thống nhất đầu nhận với anh trước khi xuất phát. Lực lượng vòng ngoài nhận lệnh qua chỉ huy khu vực. Nếu mất dấu, giữ đường dân đi trước, đừng lấy một cuộc truy đuổi đổi thêm một xưởng đầy người chết."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ông viết lệnh, trao lại."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Đi lấy mặt nạ mới. Cái cũ để người ta nhận ra từ cuối phố."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin sờ cạnh má trống."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi cứ tưởng đó là uy tín."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Uy tín không cần buộc thêm dây để khỏi rơi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Sayo mở cửa trước, tiếng cười rất ngắn tan trong hành lang."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "Người lái xe tên Furuya, đã ngoài năm mươi, có bộ ria cụt và một đầu gối không gập hết được."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ông nghe hết lời cảnh báo trong căn phòng cân hàng rồi hỏi:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Nếu tôi không đi thì người khác có phải đi thay không?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin đứng cạnh cánh cửa đóng. Lúc này ông mặc áo lao động tối màu ngoài giáp mỏng, mặt nạ mới bọc trong vải. Thanh kiếm nằm dưới tấm bạt trên xe, chỗ tay phải có thể với tới."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Chúng tôi sẽ đổi cách làm."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi hỏi có người khác phải ngồi ghế tôi không."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Có thể. Nhưng họ sẽ biết việc mình đang làm."
-        },
-        {
-          "type": "paragraph",
-          "text": "Furuya xoa đầu gối."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi chưa từng mở thùng tro để xem có giấy bên trong không. Không phải vì tôi ngu. Mở ra thì bụi bay vào mắt, người ở trạm lại mắng tôi làm bẩn niêm. Tôi chở thứ gì ghi trên phiếu thôi."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ta chưa nói ông chở giấy."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người lái nhìn ông, mặt sầm đi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Trong khoảng im ấy, Jin nghe tiếng vó con ngựa ngoài sân cọ vào đá. Ông không bước tới."
-        },
-        {
-          "type": "paragraph",
-          "text": "Furuya nói nhỏ hơn:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Có người đã hỏi tôi. Tối qua. Bảo là kiểm lại hàng cũ vì xưởng bị cháy. Tôi nói tôi không biết."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ai?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Mặc áo trạm. Thẻ có dấu. Tôi không nhớ mặt. Người ấy đứng ngoài đèn, hỏi bằng giọng như thể đã biết câu trả lời."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Có đe dọa ông không?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Furuya lắc đầu, rồi dừng."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Hỏi cháu tôi còn học buổi sáng không."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin quay đầu về phía vách. Sau vách, người quan sát của Sayo đã nghe đủ để báo đầu mối bảo vệ. Không cần một màn đập bàn."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Cháu ông ở đâu sáng nay?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Người lái nói địa chỉ. Jin nhắc lại chính xác, chờ tín hiệu gõ một nhịp bên kia tường."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Người của chúng tôi sẽ kiểm tra. Ông không cần lái xe để đổi lấy việc đó."
-        },
-        {
-          "type": "paragraph",
-          "text": "Furuya ngồi xuống ghế. Hai bàn tay đặt trên đùi, móng còn viền đen vì bụi than."
-        },
-        {
-          "type": "paragraph",
-          "text": "Một lúc sau ông hỏi:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Nếu tôi đi, anh ngồi đâu?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Bên cạnh."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Nhìn anh giống người đang chờ tháo chỉ hơn người khuân thùng."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ta khuân bằng miệng. Người khác làm."
-        },
-        {
-          "type": "paragraph",
-          "text": "Furuya nhìn ông thật lâu rồi bật ra một tiếng gần như cười."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Vậy anh giống quản đốc."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin không giục. Mãi khi nhận được tín hiệu xác nhận đứa cháu đã có người bảo vệ kín đáo, ông mới nói lại lựa chọn lần nữa. Furuya đứng dậy, lấy mũ."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi đi tới trạm cân ngoài. Qua đó nếu thấy không ổn thì dừng."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Được."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Anh đừng tự đổi câu ấy giữa đường."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin nhìn thẳng vào mắt ông."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ta không đổi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ngoài sân, đội trưởng mặt nạ sơn ca chờ dưới mái che. Mật danh của bà là Ca, giọng khàn, trên áo có mùi đất ẩm. Bà nghe Jin nói điều kiện của Furuya rồi tự chọn hai vị trí chặn ở đoạn không có nhà dân. Người thứ tư trong tiểu đội đi trước kiểm đường thoát cho xe. Hai người quan sát của Sayo không nhập vào đội, giữ khoảng cách đủ để thấy ai nhìn đoàn xe quá lâu."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Nếu ông ấy dừng trong phố? — Ca hỏi."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Chị đưa người lái ra. Ta giữ xe cùng người còn lại. Không bám tuyến bằng cách ép ông ấy đi thêm."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ca gật một lần rồi biến vào bóng mái."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin trèo lên ghế xe chậm đến mức Furuya phải quay mặt đi để khỏi nhìn."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Quản đốc — ông già nói — ít nhất cũng nên biết bước qua cái bánh."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ghi vào phiếu khiếu nại."
-        },
-        {
-          "type": "paragraph",
-          "text": "Con ngựa kéo xe ra khỏi sân. Bánh phải nện qua một ổ gà. Jin nín thở, quyết định sẽ không hỏi xem có phiếu nào thật hay không."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "Trời sáng hẳn khi họ đi qua khu chợ."
-        },
+          "text": "Một luồng Hỏa độn tràn ngang mặt đường."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Người đã đồng ý lên xe",
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "Các hàng rau vừa trải chiếu. Một người bán cá đổ chậu nước xuống rãnh, mùi tanh hòa với mùi bánh nóng. Không ai biết trên chiếc xe chở thùng bẩn có một phó chỉ huy ANBU đang giữ tay phải gần sợi dây dưới bạt."
+          "text": "Chưa đầy một giờ trước, Furuya còn ngồi trong phòng cân hàng, hỏi Jin có phải đi chuyến này để đứa cháu được bảo vệ không."
         },
         {
           "type": "paragraph",
-          "text": "Jin ngồi hơi khom, mắt theo những gì phản chiếu trên ô kính bên đường."
+          "text": "— Không — Jin đã đáp. — Việc đó không phải tiền công."
         },
         {
           "type": "paragraph",
-          "text": "Một phụ nữ ôm rổ dừng ở hai quầy liên tiếp. Người vá dép ra khỏi mái hiên đúng lúc xe tới. Một cậu bé chạy cắt đầu ngựa rồi bị Furuya mắng. Từng việc đều có thể vô hại. Ông để chúng trôi qua thay vì biến mọi cái nhìn thành dấu hiệu."
+          "text": "Người lái xe từng bị một kẻ mặc áo trạm ghé nhà tối qua. Hắn hỏi mấy chuyến tro cũ, rồi hỏi đứa cháu còn đi học buổi sáng chứ. Hắn không giơ dao. Furuya nhớ rõ hơn mọi vết dao mà ông từng thấy."
         },
         {
           "type": "paragraph",
-          "text": "Ở cuối phố, họ gặp Iruka."
+          "text": "Jin đã chờ người của Sayo xác nhận đứa trẻ an toàn mới nhắc tới tuyến xe."
         },
         {
           "type": "paragraph",
-          "text": "Thầy giáo đang giữ vai Naruto, chỉ về một tờ thông báo dán lệch trên tường. Cậu bé đeo băng trán mới, vẻ tức tối của người bị bắt phải nghe điều mình cho là đã biết."
+          "text": "Ông chỉ cần theo chuyến hàng qua trạm cân. Mấy kiện tài liệu được báo tiêu hủy vẫn xuất hiện ở xưởng giấy. Morita, trưởng trạm bàn giao, chỉ cho họ dấu dây nhuộm mới in trên bìa: dây làm tám ngày trước, kiện được báo đốt mười một ngày trước. Giấy đã sống lâu hơn biên bản khai tử của nó."
         },
         {
           "type": "paragraph",
-          "text": "— Em có hỏi rồi mà!"
+          "text": "Còn con dấu, Morita đã gõ bút xuống bàn để Jin nghe cho rõ: đội Diều Hâu mang giấy đóng dấu, không mang chính con dấu. Hai kiện khác nhau bị gộp vào một dòng báo cáo. Sayo sửa bản tổng hợp, giữ bản sai để đối chiếu. Jin lấy lịch xe thay vì ngồi nghe thêm lần thứ hai."
         },
         {
           "type": "paragraph",
-          "text": "— Em hỏi người bán kẹo có biết ai dán nó không. Thầy bảo hỏi người phụ trách học viện."
+          "text": "Masanori giao ông tuyến vận chuyển tới khi bàn giao mục tiêu. Akitsu giữ các việc thường; Sayo giữ quan sát và xác minh. Quân của đêm xưởng được rút nghỉ. Một tiểu đội mới từ Truy tìm và Thu hồi nhận phần đưa người ra nếu tuyến hỏng."
         },
         {
           "type": "paragraph",
-          "text": "— Nhưng chú ấy đứng ngay đó!"
+          "text": "Đội trưởng Ca nghe xong chỉ hỏi:"
         },
         {
           "type": "paragraph",
-          "text": "Furuya ghìm dây cho hai người qua. Naruto quay đầu, trông thấy Jin."
+          "text": "— Người lái có biết lúc nào được bỏ xe không?"
         },
         {
           "type": "paragraph",
-          "text": "— A, ông chú ở quán mì!"
+          "text": "— Ông ấy có thể dừng bất cứ lúc nào."
         },
         {
           "type": "paragraph",
-          "text": "Jin đưa tay phải lên chào, vừa đủ để Naruto không chạy theo xe."
+          "text": "— Còn ngài?"
         },
         {
           "type": "paragraph",
-          "text": "— Băng trán hợp đấy."
+          "text": "— Ta không biết lái."
         },
         {
           "type": "paragraph",
-          "text": "Cậu lập tức chạm vào miếng kim loại trước trán. Nụ cười tới nhanh đến mức câu phàn nàn với Iruka mất sạch sức nặng."
+          "text": "Ca nhìn hai bàn tay bị thương của ông."
         },
         {
           "type": "paragraph",
-          "text": "— Tất nhiên! Cháu sắp có đội rồi!"
+          "text": "— Tốt. Hôm nay chúng tôi chỉ cần kéo một thứ ngu ngốc có bánh."
         },
         {
           "type": "paragraph",
-          "text": "Iruka nhìn Jin. Ánh mắt ông dừng rất ngắn trên tư thế ngồi cứng và tấm bạt sau ghế, rồi chuyển sang con ngựa."
+          "text": "Bà nói xong đã quay đi giao việc. Tiểu đội bốn người gồm Ca, Đá, Sắt và Tơ. Đá giữ địa hình và đường đưa thương binh ra, Sắt nhận khống chế, Tơ kiểm tuyến trước cùng dây cứu hộ. Hai người quan sát của Sayo đi riêng, không cộng vào quân của Ca."
         },
         {
           "type": "paragraph",
-          "text": "— Đường phía nam có sửa cống — thầy nói. — Cẩn thận xe nặng."
+          "text": "Furuya chỉ đồng ý tới trạm cân ngoài rồi sẽ quyết định tiếp. Jin ngồi cạnh ông, mặc áo lao động ngoài giáp mỏng, mặt nạ mới giấu trong vải."
         },
         {
           "type": "paragraph",
-          "text": "— Cảm ơn."
+          "text": "Qua chợ, họ gặp Iruka đang giữ Naruto trước một tờ thông báo. Cậu bé đeo băng trán mới, vẫy tay gọi ông chú trả tiền mì to tới mức mấy người bán hàng cũng quay lại."
         },
         {
           "type": "paragraph",
-          "text": "Không ai trao đổi thêm. Iruka kéo Naruto sang phía có mái che, để chiếc xe đi tiếp. Cậu còn quay lại hét một điều gì về việc lần tới sẽ tự trả tiền mì."
+          "text": "— Lần sau cháu trả! — Naruto hét."
         },
         {
           "type": "paragraph",
-          "text": "Furuya chờ tới khi qua góc phố mới hỏi:"
+          "text": "Furuya chờ xe qua góc mới hỏi:"
         },
         {
           "type": "paragraph",
@@ -671,191 +298,39 @@
         },
         {
           "type": "paragraph",
-          "text": "— Nó gọi to thế chắc quý anh."
+          "text": "— Vậy nó quý anh lắm."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhìn một sợi dây bạt đang rung."
+          "text": "— Ta trả tiền ăn."
         },
         {
           "type": "paragraph",
-          "text": "— Ta đã trả tiền đồ ăn."
+          "text": "— À. Quý tiền anh."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy là quý tiền anh."
+          "text": "Jin bật cười một tiếng, đủ để sườn nhói. Iruka đưa Naruto sang mái hiên, nhắc họ đường phía nam đang sửa cống."
         },
         {
           "type": "paragraph",
-          "text": "Lần này Jin cười thật. Cơn đau ở sườn khiến nụ cười kết thúc sớm, nhưng ông không tiếc."
+          "text": "Trạm cân không có chuyện. Ba thùng tro, hai thùng dầu cũ từ kho sửa chữa, năm dấu niêm còn nguyên. Người ghi sổ gõ cán bút vào thành thùng rồi đưa phiếu. Jin giữ phiếu trong mép ghế. Hai người quan sát không báo dấu bất thường nào đủ để dừng cả tuyến."
         },
         {
           "type": "paragraph",
-          "text": "Ở mái nhà đối diện, một con chim sẻ vỗ cánh. Người quan sát đã đổi vị trí."
+          "text": "Qua đó, Furuya đồng ý đi tới cây du, nơi ông thường cho ngựa nghỉ."
         },
         {
           "type": "paragraph",
-          "text": "Qua trạm cân, tất cả vẫn bình thường."
+          "text": "Nhưng tới chân tường nước, người giả thợ chỉ vào lối hẹp và bảo ông chạy như mọi lần."
         },
         {
           "type": "paragraph",
-          "text": "Người ghi sổ càu nhàu về việc một bánh xe bị lệch khiến cân lâu đứng. Furuya ký nhận. Jin đếm số thùng bằng mắt: ba từ lò, hai thùng dầu cũ mới lấy. Niêm chì còn nguyên. Người của trạm dùng cán bút gõ vào thùng sát mép, nghe âm thanh rồi ghi một nét vào phiếu."
+          "text": "Furuya biết tuyến ấy chưa bao giờ là đường của mình."
         },
         {
           "type": "paragraph",
-          "text": "Không phải người nào làm động tác có vẻ ám hiệu cũng đang gửi tin. Một thùng rỗng bị nước lọt vào sẽ tính sai trọng lượng; người ghi sổ vẫn luôn gõ như thế, theo bản quan sát sáng sớm."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin nhìn ra lối ngoài."
-        },
-        {
-          "type": "paragraph",
-          "text": "Một chiếc xe bò chở củi đỗ bên gốc cây. Người đánh xe buộc lại dép, đứng lên quá chậm. Khi ngẩng mặt, hắn không nhìn hàng tro. Hắn nhìn đầu gối Furuya."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin thả bàn tay phải xuống, nắm đầu dây dưới ghế."
-        },
-        {
-          "type": "paragraph",
-          "text": "Một giây sau ông lại buông."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người kia trèo lên xe, đi hướng ngược. Không ai vội đuổi. Nếu đó là mắt cảnh giới, nhóm quan sát sẽ giữ hắn. Nếu chỉ là người nhìn một ông già chân đau, sáng nay hắn không đáng bị kéo khỏi xe vì Jin thiếu ngủ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Furuya ngồi im, chờ ông nói."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ông còn muốn đi không?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Người lái nhìn đường đất trước mặt. Hai bên đã vắng nhà."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tới khúc rẽ có cây du. Tôi thường cho ngựa nghỉ ở đó."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Được."
-        },
-        {
-          "type": "paragraph",
-          "text": "Họ đi thêm."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
-        },
-        {
-          "type": "paragraph",
-          "text": "Tới chân tường dẫn nước, Jin thấy sợi dây đầu tiên."
-        },
-        {
-          "type": "paragraph",
-          "text": "Không căng ngang đường. Nó nằm dọc vết nứt đá, lẫn với rêu khô, mảnh tới mức chỉ lộ ra khi một giọt nước bám vào bắt nắng. Một đầu chạy dưới bục kiểm cống. Đầu kia khuất sau chiếc nêm giữ tấm đá nặng trên sườn dốc."
-        },
-        {
-          "type": "paragraph",
-          "text": "Đường xe không bị chặn. Kẻ đặt bẫy muốn chiếc xe đi sâu hơn."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin nhìn cây du cách đó chừng ba chục bước. Một người thợ đang đứng dưới gốc, tay cầm thanh sắt thông cống. Người thứ hai ngồi sau bức tường thấp, chỉ lộ đỉnh mũ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Furuya khẽ hắng giọng."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Hôm qua không có thợ."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Cứ nhìn ngựa."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin gấp góc tờ phiếu cân, kẹp vào mép ghế. Tín hiệu đã thống nhất. Không cần chỉ rõ người nào ở đâu bằng một cái nhìn quá lâu."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người dưới cây giơ tay."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Xe tro dừng kiểm tuyến!"
-        },
-        {
-          "type": "paragraph",
-          "text": "Furuya kéo dây. Con ngựa phì hơi, móng dậm xuống bùn."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Phiếu đã cân rồi — ông già đáp, giọng hơi gắt như thường lệ. — Chặn nữa thì các anh đẩy qua dốc hộ tôi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người kia đi tới."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hắn có áo thợ, thẻ gỗ và đôi ủng sạch quá mức so với chỗ cống vừa đào. Thanh sắt trong tay không dính đất. Jin nhìn đầu thanh, thấy vết xước quanh một lỗ nhỏ dùng luồn dây."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Đổi tuyến. Bánh xe qua đây làm sụt bờ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hắn chỉ vào lối đất hẹp chạy dưới tường dẫn nước."
-        },
-        {
-          "type": "paragraph",
-          "text": "Bức tường cao che hết tầm nhìn từ trạm cân. Nếu xe vào đó, kẻ ngồi sau bờ thấp sẽ có góc bắn từ trên xuống."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin cất tiếng, vẫn giọng người phụ việc mệt mỏi:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Lệnh của trạm nào?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Của đội sửa đường."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Cho xem dấu."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người kia không nhìn ông. Hắn nhìn Furuya."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ông biết đường rồi. Chạy như mọi lần."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin cảm thấy Furuya cứng người bên cạnh."
-        },
-        {
-          "type": "paragraph",
-          "text": "Như mọi lần."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ông chưa kịp quyết định câu nói ấy là thử hay lỡ miệng thì người lái đã buông dây cương."
+          "text": "Ông đã buông dây cương, nói rất nhỏ:"
         },
         {
           "type": "paragraph",
@@ -863,391 +338,944 @@
         },
         {
           "type": "paragraph",
-          "text": "Rất nhỏ. Chỉ đủ hai người nghe."
+          "text": "Jin nghe rõ."
         },
         {
           "type": "paragraph",
-          "text": "Jin kéo sợi dây dưới ghế."
+          "text": "Ông kéo tín hiệu cho Ca, trước lúc mũi tên đầu tiên cắt sợi dẫn."
         },
         {
           "type": "paragraph",
-          "text": "Người thợ lập tức giật thanh sắt."
+          "text": "Giờ chiếc xe vẫn đứng trước lối hẹp đó, một bánh bị Thổ độn hất lệch, còn lửa đang lao tới hai thùng dầu."
         },
         {
           "type": "paragraph",
-          "text": "Dây trong khe đá căng lên, quất qua một giọt nước vỡ thành bụi sáng."
+          "text": "Jin không định cho nó đi thêm một bước."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Gió có thể nuôi lửa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hỏa độn đập vào đất trước bánh xe rồi tràn theo vệt dầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lửa không bay thành một quả cầu gọn gàng. Nó vỡ ra, bò trên mặt đường, liếm dưới gầm như một con vật tìm hơi người. Tấm bạt khô bén từ mép ngoài. Khói bốc lên che mất nửa thân cung thủ trên cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin trườn qua ghế gãy, đạp bật nắp một thùng tro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tro xám trút xuống lửa dưới chân ông. Ngọn cháy nhỏ lụi đi, nhưng phần dầu phía sau xe vẫn bùng đỏ. Ông không dùng gió vào đó. Chỉ một nhát quét sai hướng cũng đủ đẩy lửa vào góc Ca đang giữ người lái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tơ! Chốt đầu ngựa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người ANBU thứ tư phóng dây từ mái thấp. Vòng dây chụp qua trụ đá bên kia đường, căng ra trước đầu con vật, không siết cổ nó. Tơ nhảy xuống giữ dây cương, chuyển đầu ngựa khỏi góc cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sắt vẫn ghì kẻ giả thợ trên xe. Hắn ngóc đầu, mũi bẹp đầy máu, cố cười qua răng gãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mày giữ được mấy người?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin xé mảnh bạt đang cháy khỏi thùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhiều hơn thằng trả tiền cho mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đẩy phần vải cháy xuống đất, đạp tắt mép gần dây cương. Sắt bẻ cánh tay bị ghim ra khỏi chỗ gỗ đang bén lửa, để nguyên kunai và một mảnh ván nhỏ dính dưới lòng bàn tay tù binh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn hét lên. Sắt không bịt miệng bằng giẻ, giữ hàm mở và ép người xuống phần ghế chưa cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên tường thấp, kẻ dùng Thổ độn đổi ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đường bên trái xe bắt đầu rút xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không cố đè chết họ. Hắn đang kéo phần bánh có ngựa ra khỏi chỗ Đá dựng tường. Khi xe nghiêng đủ, phía dưới gầm sẽ mở thẳng vào luồng lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn cánh tay kẻ kia, nhìn bờ đất gồ lên sau lưng hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đá, cho hắn nâng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đá đang giơ tay, khựng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nâng bên phải! Đừng giữ đất!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh hiểu ở câu thứ hai. Hai bàn tay đập xuống nền, nhưng lần này không chống lại lực kéo bên dưới xe. Anh đẩy một bậc đất ở ngoài bánh phải, kê vào đúng hướng chiếc xe đang nghiêng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gờ đất của đối phương tự nâng gầm lên khỏi vệt cháy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một nhịp đủ dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin xoay kiếm trong tay phải, kê phần cuối chuôi vào mặt trong khuỷu trái để giữ hướng. Ông không cần hai ngón tê siết lấy nó. Chakra Phong tụ dọc sống thép, tiếng rít bị tiếng lửa nuốt gần hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ phun lửa thấy lưỡi kiếm, cười lộ cả lợi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổi đi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn phun đợt thứ hai, rộng hơn. Lửa cuộn qua mặt đường, chực ăn luồng gió của Jin rồi vỗ vào chiếc xe đang treo lệch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không chém vào lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chém phần dây chằng trên hai thùng dầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phong nhận lướt khỏi mũi kiếm, cắt liên tiếp hai sợi dây ở khoảng cách vài bước. Sắt dùng vai đẩy. Hai thùng lăn qua mép xe, rơi xuống bậc đất Đá vừa nâng, rồi theo độ dốc trượt thẳng về chân tường thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người dùng Thổ độn thấy muộn hơn người phun lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nhấc tay để đổi thế, nền đất vừa kéo mất điều khiển. Chiếc xe sập trở lại, bánh nghiến mảnh đá kê thành một tiếng nổ nhỏ. Từ phía bên kia, hai thùng dầu đập vào nhau, vỡ đường hàn cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hỏa độn tràn tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lửa bùng lên ở chính chân bậc tường của địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ phun lửa cắt hơi, lùi vội. Người dùng Thổ độn dựng một phiến đất che thân, bị dầu nóng bắn qua mép. Hắn thét, chụp bàn tay lên cổ áo đang bén."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không nhìn hắn cháy. Ông đã quay về phía cung thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi tên tiếp theo lao qua khói, không nhắm ông mà nhắm sợi dây trước ngựa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chém hụt đầu tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi gió cắt trúng cán phía sau. Mũi nhọn vẫn bay, sượt qua tai con vật. Ngựa dựng lên, dây cương quất khỏi tay Tơ. Chiếc xe giật lùi, càng gỗ kêu răng rắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cắt càng! — Jin quát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sắt đẩy tù binh xuống phía Ca, lăn khỏi bánh rồi chặt dây buộc quanh chốt liên kết. Chốt mắc cứng vì sức kéo, chưa tháo được. Tơ nhảy bám dây cương lần nữa. Đá rời tường, lao tới đè vai vào đầu càng đang quét về mép đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở dưới dốc có hai người của trạm bảo dưỡng, vừa chạy ra vì thấy cháy. Nếu càng quay hết vòng, cả con ngựa sẽ bị kéo xuống đè lên họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lùi! — Đá hét với dân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh kết một ấn ngắn, đẩy chân xuống đất. Một mô đất nhô lên dưới bánh, hãm chiếc xe chậm lại. Tơ chém dây chằng phía ngoài, kéo đầu ngựa về phía cao; phần càng chịu tải vẫn chưa rời thân xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Furuya bật khỏi chỗ Ca giữ, tay giơ theo con vật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà túm cổ áo ông, kéo giật xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nó chưa chết. Ông muốn đổi chỗ à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mũi tên ghim vào đỉnh tường đất, ngay khoảng đầu ông già vừa nhô lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Furuya thở hắt, ngồi sụp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đã đeo mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lúc khuôn mặt sứ quay lên phía cao, cung thủ hạ người sau máng dẫn nước. Hắn biết giờ người trên xe đã thôi đóng vai phụ việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ca, giữ người lái. Tơ, ép hắn rời mép! Sắt đưa tù xuống sau tường!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai chiếc kunai của Tơ bay từ hai góc khác nhau, nối bằng sợi chỉ thép. Cung thủ rụt xuống tránh nhát đầu, rồi phải nhảy sang trái khi nhát thứ hai kéo ngang chỗ nấp. Hắn đáp trên thành máng, giương cung không cần ngắm lâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chờ đúng lúc khuỷu tay hắn nâng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiếm ngắn chỉ lên, gió rít dọc lưỡi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phong nhận đánh vỡ mép đá trước bàn chân cung thủ. Mảnh vỡ cào qua ống chân hắn. Hắn chệch phát bắn, mũi tên văng vào đám lửa cạnh tường thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không phóng đòn thứ hai ngay. Ông giữ nguyên tư thế, để người kia phải chờ một nhát chém chưa tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đằng sau tường thấp, kẻ dùng Thổ độn bỏ áo cháy, ép bàn tay phồng rộp xuống đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt nền dưới chân Jin rung lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông thả người sang bên trước khi cọc đất xuyên qua sàn xe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi cọc xé tấm bạt và đáy một thùng tro, phóng cao ngang đầu người. Nếu ông giữ thế kiếm thêm nửa nhịp, nó đã đâm xuyên bụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đáp bằng một đầu gối, sườn đập vào cạnh xe. Hơi thở thoát ra như bị ai bóp phổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ phun lửa từ bờ tường nhảy xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không phun nữa. Dao cong trong tay hướng thẳng vào gáy người đang quỳ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ca tung kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối phương gạt được, nhưng nhát dao mất góc. Jin xoay vai vào trong, dùng giáp cổ tay chặn sát cán thay vì lưỡi. Hai người va nhau ở khoảng cách nghe rõ tiếng răng nghiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mùi dầu cháy trên người hắn làm Jin nhớ xưởng đêm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không lùi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đầu gối đập lên bụng dưới. Chuôi kiếm nện vào thái dương. Hắn vẫn giữ được dao, thúc trán vào mặt nạ Jin khiến một vệt đỏ mờ ra phía trong hốc mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đòn nữa vào sườn sẽ đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin biết hắn đang chờ mình chống tay trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông giẫm lên chân hắn, đẩy thân kiếm nằm ngang dưới khuỷu rồi nghiêng cả trọng lượng người xuống. Khớp tay địch bật một tiếng khô. Dao cắm vào đất cạnh giày Jin, bàn tay vẫn bấu trên cán nhưng cẳng tay đã gập sai hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn rống lên, đạp mạnh hất ông ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ca không có góc đánh thứ hai. Sau lưng bà, Furuya đang run và tù binh cố trườn khỏi Sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ dùng Thổ độn lại đặt tay xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bờ đất dựng lên giữa Jin và người của mình."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Cái giá của một khoảng trống",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jin không leo bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông áp lưng vào nó, nghe đất còn rào rào ở mặt bên kia. Đối thủ dùng thuật nâng quá gấp; bờ chưa nén cứng, chân nó đang đẩy lớp sỏi quanh một rãnh thoát nước cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phun lửa lắc cánh tay gãy, rút dao bằng tay còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không mở cái thuật ở cổ tay à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn băng bên phải mình. Chúng biết chỗ đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông giữ giọng bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mày mua thiếu trang rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tao thấy tay mày run."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy nhìn cho kỹ. Đừng chết rồi lại tưởng mình bị đánh lén."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn lao tới, thấp hơn lần trước, mũi dao nhắm khoảng không có giáp dưới nách. Jin dịch chân một nửa bước, cắm kiếm qua khe đất sát rãnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đầu dao rạch vạt áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông đánh chuôi kiếm vào cạnh xương hàm, không cố thắng tay đối thủ. Khi hắn nghiêng đầu tránh, Jin dùng vai ép hắn vào đúng mép đất vừa dựng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ca! Chân bờ, bên rãnh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía kia đáp lại bằng tiếng thép cắm xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ca không phá cả tường. Bà xuyên kunai vào đường nối giữa lớp đất mới với đá cũ, thả một phù nổ nhỏ đã cuộn gọn vào khe rồi lùi sau mặt tường của Đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin kéo người đối phương chúi xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng nổ đánh bật chân bờ ngay sau lưng hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đất vụn đập vào hai người. Kẻ dùng Hỏa độn quay đầu theo phản xạ, cánh tay gãy nhấc lên che mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi kiếm Jin đi dưới cánh tay đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có một đường sáng dài. Chỉ một khoảng thép ngắn biến mất giữa hai xương sườn, rồi tiếng hơi bị cắt ở cổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối phương húc ông vào mảng đất còn lại, dao quờ vào giáp. Jin xoay chuôi, rút lưỡi ngang. Máu nóng phun lên găng tay và bờ đất trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vẫn đứng được một nhịp, mắt nhìn xuống chỗ áo mở ra như chưa hiểu cái gì vừa rời cơ thể mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đẩy hắn ngã khỏi lối đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ dùng Thổ độn ở ngoài tường thấy người cùng mũi gục, lập tức hạ tay xuống thấp hơn. Hai cọc đá nở khỏi nền cạnh hông Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông trượt qua khe bờ vừa mở, không quay lưng cho hắn. Mũi đá đầu cào rách vạt áo, mũi thứ hai đâm vào thi thể người dùng Hỏa độn, nâng nó bật lên rồi thả xuống."
         },
         {
           "type": "paragraph",
-          "text": "Jin húc vai vào Furuya, đẩy ông khỏi ghế về phía trái. Bàn tay phải ông rút kiếm dưới bạt. Phong chakra bật dọc lưỡi thép, chém chéo qua khoảng trống trước đầu ngựa."
+          "text": "Sắt nghiến răng chửi một tiếng."
         },
         {
           "type": "paragraph",
-          "text": "Một tiếng phựt rất gọn."
+          "text": "Jin nhận ra ý đồ tiếp theo qua phần nền đang lún dưới chân tường nước."
         },
         {
           "type": "paragraph",
-          "text": "Dây dẫn đứt. Chiếc nêm phía dốc nhảy khỏi vị trí chưa hết hành trình rồi mắc lại, tấm đá trên cao chỉ trượt xuống một gang. Nhưng từ phía sau bức tường thấp, ba mũi tên đã lao tới."
+          "text": "— Tất cả rời chân máng! Hắn khoét móng!"
         },
         {
           "type": "paragraph",
-          "text": "Ca xuất hiện ngay cạnh người lái, kéo ông già lăn sau bánh xe. Một mũi tên xuyên ghế đúng chỗ cổ ông vừa ở. Mũi thứ hai ghim vào thùng. Mũi cuối bị kunai gạt bật, rơi kêu xuống đá."
+          "text": "Không ai kịp đáp."
         },
         {
           "type": "paragraph",
-          "text": "Kẻ cầm thanh sắt bỏ mục tiêu, phóng thẳng về Jin."
+          "text": "Cung thủ trên cao đã kéo một dải phù từ chỗ nấp. Hắn giật nó dọc khe ghép đá, đốt liền hai điểm đỏ đã đặt sẵn. Khối Thổ độn dưới chân tường hút đất ra đúng lúc hai tiếng nổ đánh vào phần nối."
         },
         {
           "type": "paragraph",
-          "text": "Ông không nhảy khỏi ghế để đón hắn. Ông đạp vỡ thanh gỗ tựa chân, thả người xuống phía trong xe. Mũi nhọn lướt qua vai áo. Kiếm ngắn từ dưới bạt đâm lên, chặn khuỷu tay đối thủ, rồi Phong chakra xé đứt cán sắt ngay dưới bàn tay hắn."
+          "text": "Máng dẫn nước gãy một đoạn."
         },
         {
           "type": "paragraph",
-          "text": "Hắn rút dao bằng tay trái."
+          "text": "Khối nước trên cao đổ xuống như một mái nhà bị lật úp."
         },
         {
           "type": "paragraph",
-          "text": "Jin nghiêng người, chịu cạnh thùng đập vào sườn thay vì nhận lưỡi dao vào cổ. Ông chém ngang bắp chân đối thủ. Hắn gục một gối, vẫn cố nhoài tới dây dẫn còn đung đưa."
+          "text": "Jin thấy Đá quay đầu. Bộ càng vẫn níu con ngựa vào xe, đầu gỗ dài mắc ở trụ đá bên cạnh anh. Hai người thợ phía dưới mới lùi tới mép rãnh, chưa qua hết đường xe có thể đổ. Đá có thể nhảy lên cao. Anh lại ghì vai vào càng, giữ con vật khỏi bị xe kéo xuống phía họ."
         },
         {
           "type": "paragraph",
-          "text": "Một chiếc kunai cắm xuyên bàn tay đó xuống bờ gỗ."
+          "text": "Tơ lao theo, chém đứt phần dây thắng cuối khi Đá nâng càng đủ cao để giải phóng dây."
         },
         {
           "type": "paragraph",
-          "text": "Thành viên tiểu đội Ca từ dưới gầm xe trườn ra, ghì khuỷu tay kẻ tấn công, dùng đầu gối ép gáy hắn xuống."
+          "text": "Con vật vọt qua mô đất, cào hai móng lên đường khô."
         },
         {
           "type": "paragraph",
-          "text": "— Một sống! — anh báo."
+          "text": "Nước đập vào xe."
         },
         {
           "type": "paragraph",
-          "text": "Con ngựa hí dựng lên."
+          "text": "Thanh càng mắc trụ bị bẻ gãy, quất ngang."
         },
         {
           "type": "paragraph",
-          "text": "Bánh xe lùi khỏi hòn đá chèn, bắt đầu kéo cả thùng hàng trượt xuống con dốc vừa đi qua."
+          "text": "Nó xuyên qua đùi Đá, đóng anh vào mép đất phía dưới."
         },
         {
           "type": "paragraph",
-          "text": "Jin chụp dây cương bằng tay phải. Lực giật truyền qua cánh tay đang băng khiến mắt ông tối một thoáng. Ông thả ngay, quấn dây qua trụ ghế gãy rồi ghì bằng cả cẳng tay. Không thể thắng trọng lượng chiếc xe bằng một bàn tay."
+          "text": "Tiếng hét của anh bị nước nuốt một nửa."
         },
         {
           "type": "paragraph",
-          "text": "— Cắt càng! — ông gọi."
+          "text": "Ca buông tù binh cho Sắt, phóng dây xuống. Móc đầu tiên bật khỏi khe đá. Tơ đạp nó vào chỗ khác, ghì dây bằng hai cẳng tay."
         },
         {
           "type": "paragraph",
-          "text": "Người dưới gầm lăn sang bên, chặt dây thắng dự phòng theo hướng Ca đã chỉ. Một nhẫn giả khác lao xuống giữ đầu ngựa, tháo chốt càng. Con vật thoát khỏi xe đúng lúc bánh phải trượt khỏi mép đường."
+          "text": "Jin bị sóng đẩy trượt bốn bước. Ông cắm chân vào bậc mà Đá vừa nâng, hạ thấp người, để nước tràn qua vai thay vì lật ngửa."
         },
         {
           "type": "paragraph",
-          "text": "Năm thùng hàng đổ nghiêng."
+          "text": "Một thùng vỡ lăn tới."
         },
         {
           "type": "paragraph",
-          "text": "Từ phía trên tường, có tiếng quát ngắn. Người bắn tên đã bỏ cung, giật một dải giấy dài dọc chân tường dẫn nước."
+          "text": "Ông nghiêng đầu, mặt thép quệt qua sứ để lại một vết xước. Nắp bung, từ trong không đổ tro mà xổ ra những bó giấy bọc dầu, cuốn sát mặt nước về miệng cống."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhìn thấy mực đỏ trên mặt giấy."
+          "text": "Bàn tay phải Jin chạm được đầu dây một bó."
         },
         {
           "type": "paragraph",
-          "text": "Không phải để giết chiếc xe nữa."
+          "text": "Đá kêu lần nữa."
         },
         {
           "type": "paragraph",
-          "text": "— Rời tường!"
+          "text": "Bờ đất dưới lưng anh đang rã. Thanh gỗ xuyên đùi bị dòng nước xoay, mỗi nhịp rung lại kéo miệng vết thương mở rộng. Máu vừa ra đã loãng thành vệt hồng, cuốn xuống chỗ cống tối."
         },
         {
           "type": "paragraph",
-          "text": "Ca đã đưa Furuya qua đoạn khuất. Bà quay đầu thấy chỗ nối đá phồng lên trước khi tiếng nổ bật ra."
+          "text": "Jin bỏ bó giấy."
         },
         {
           "type": "paragraph",
-          "text": "Mảnh đá văng xuống đường. Một nhịp sau, cả khối nước đục tràn khỏi đường dẫn, cuốn đất ở chân dốc thành dòng. Kẻ địch không cần phá cả công trình. Chỉ một lỗ đủ rộng cũng khiến đường rút biến thành máng nước."
+          "text": "Ông rút kiếm khỏi nước, đâm vào khe đá ngang vai rồi lấy nó làm điểm tựa nhích qua."
         },
         {
           "type": "paragraph",
-          "text": "Nhẫn giả giữ đầu ngựa chém dây cuối, xua con vật về khoảng cao. Jin bám cạnh xe khi nó nghiêng thêm, rồi buông tay trước khi thùng sắt đè qua."
+          "text": "Trên cao, cung thủ đưa mũi tên xuống theo đầu ông."
         },
         {
           "type": "paragraph",
-          "text": "Ông rơi xuống bờ đất, đầu gối đập đá. Nước lạnh tràn vào cổ áo."
+          "text": "Sắt không rời tù binh để đuổi. Anh ném hai kunai lên mép máng. Cung thủ lùi vào góc chết. Đòn bắn bị chậm một nhịp, vẫn đủ để mũi tên cắm xuyên phần áo ngoài sát vai Jin xuống bùn."
         },
         {
           "type": "paragraph",
-          "text": "Một thùng tro lăn sát mặt, nắp bung, bụi đen chưa kịp bay đã bết vào dòng chảy. Thùng bên cạnh nứt đường hàn. Từ trong đó không có tro."
+          "text": "Ông giật vạt áo rách ra, không phí sức kéo đầu tên."
         },
         {
           "type": "paragraph",
-          "text": "Các bó giấy bọc dầu đổ ra, dạt xuống miệng cống dưới dốc."
+          "text": "Khoảng cách tới Đá còn nửa cánh tay."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhoài một bước, chạm được góc bó gần nhất."
+          "text": "— Luồn dây dưới nách! — Ca gọi."
         },
         {
           "type": "paragraph",
-          "text": "Rồi ông nghe tiếng người kêu."
+          "text": "Vòng dây quăng xuống. Jin đón bằng cổ tay trái, ép nó vào đá rồi luồn từng đoạn qua sau vai người lính. Hai ngón cuối không chịu khép. Ông dùng ngón trỏ kéo phần dây lỏng qua, đẩy bằng cổ tay thay vì nắm chặt."
         },
         {
           "type": "paragraph",
-          "text": "Bên kia dòng nước, nhẫn giả vừa thả ngựa bị một thanh gỗ càng xe ghim ngang đùi. Bờ đất dưới lưng anh sụt dần. Tay anh đang bấu vào gốc cỏ, trượt từng chút về phía miệng cống tối."
+          "text": "Đá thấy cánh tay ông run, cố nhấc vai."
         },
         {
           "type": "paragraph",
-          "text": "Bó giấy đập vào cổ tay Jin."
+          "text": "— Đừng nhúc nhích — Jin nói."
         },
         {
           "type": "paragraph",
-          "text": "Ông bỏ nó."
+          "text": "— Gỗ… mắc dưới đá…"
         },
         {
-          "type": "scene_break",
-          "marker": "***"
+          "type": "paragraph",
+          "text": "— Ta thấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kéo lên là nó xé chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta cũng thấy, thằng khốn. Ngươi muốn làm y nhẫn thì sống qua buổi sáng đã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đá bật ra một hơi vừa đau vừa như cười. Hai bàn tay anh vẫn cào đất tìm điểm bám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ca kéo thử dây. Nó căng, ngừng được phần trượt của thân người nhưng không đưa được chân bị ghim ra. Trên bờ, móc sắt bắt đầu cong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tơ báo một tiếng gắt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Neo không chịu được!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đổi sang gốc du! — Ca đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang kéo người!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà quấn phần dây thừa quanh thân cây, đặt nó qua vai mình rồi chuyển tải từng nhịp. Móc cong trượt khỏi mép đá sau lúc sợi dây mới đã căng. Nó văng qua má Tơ, cắt một đường nông trên lớp sứ mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không nhìn lên. Ông đang kê vai dưới nách Đá, giữ thân người lính khỏi xoắn theo thanh gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kẻ dùng Thổ độn bước lên mép dốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chỉ còn một tay đặt xuống được; tay kia bỏng co lại trước ngực. Hắn nhìn hai người ở dưới, rồi nhìn lớp đá đang giữ chân Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ca ném kunai. Hắn dựng đất chặn, không còn đủ tốc độ để phản công bà ngay, nhưng vẫn có thể bẻ chỗ bám của người dưới nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin thấy cát trôi khỏi kẽ đá cạnh giày mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần này ông không nhường nền cho địch nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ca! Đếm ba rồi ép bên trái hắn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông khép hai bàn tay trước ngực. Hai ngón trỏ dựng, ngón cái nối thành một thế ấn hẹp; hai ngón tê được giữ sát lòng bàn tay, không phải gánh lực. Đó không phải chuỗi ấn ông đang đủ nhanh để làm giữa một cuộc đấu tay đôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng Ca cho ông ba nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp đầu, bà ném một chùm thép vào phía trái đối thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp hai, Tơ giật sợi dây đã móc vào mảnh tường vỡ, kéo nó sập xuống phần đường duy nhất hắn có thể đứng để giữ đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp ba, Jin hít vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sườn đau khiến hơi hụt ở cuối. Ông không cố lấy đầy thêm. Luồng chakra được ép thành một dải thấp, theo hơi thở phóng qua sát mặt nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phong độn — Hoành Phong!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gió đập chéo lên bờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải cơn bão cuốn cả dòng nước ngược dốc. Nó trải rộng bằng một thân xe, nâng lớp nước mặt thành một màn bụi trắng rồi đẩy thẳng vào mắt người đứng ở mép. Cát và sỏi nhỏ bật theo, gõ ràn rạt lên phiến đất hắn vừa dựng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn che mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay điều khiển rời nền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ca qua tường đất ngay lúc ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chân bà đạp vào phần cổ tay chưa bỏng, ghim nó xuống. Người kia giật đầu tránh mũi kunai, nhận chuôi vào hàm rồi cố húc cả hai xuống dốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ca đổi chân. Bà để hắn lao qua hông, vòng tay ra sau cổ và cắt một đường ngắn dưới tai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu phun thành vệt trên mép đất. Hắn còn cố bấu vào giáp bà, nhưng lực tắt trước lúc các ngón khép hết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ca đẩy xác khỏi đường cứu hộ."
         },
         {
           "type": "paragraph",
-          "text": "Nước không sâu tới ngực, nhưng chạy xiết trên nền dốc trơn đủ để kéo người mất chân. Jin cắm kiếm vào khe giữa hai tảng đá, vươn tay về phía cổ áo người bị thương."
+          "text": "Gió của Jin đã dừng. Ông hít lại, trong ngực rát như vừa nuốt cát, nhưng chỗ bám dưới chân không còn bị kéo rời."
         },
         {
           "type": "paragraph",
-          "text": "Khoảng cách còn thiếu nửa cánh tay."
+          "text": "— Giữ dây! — ông gọi."
         },
         {
           "type": "paragraph",
-          "text": "Ông hạ thấp người thêm. Vết khâu sườn kéo căng đến mức hơi thở không vào được. Nhẫn giả bên kia nhìn thấy bàn tay ông, cố vươn lên, rồi giật lại khi thanh gỗ xuyên đùi mắc vào mép đá."
+          "text": "Kiếm cắm ở cạnh vai được rút ra. Ông đặt sống lưỡi sát thanh càng xuyên đùi Đá, dùng góc nghiêng che phần thịt đang rách khỏi đường chém."
         },
         {
           "type": "paragraph",
-          "text": "— Đừng kéo thẳng! — anh hét. — Chân!"
+          "text": "Không nhắm vào đoạn nằm trong người."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhìn xuống. Đầu gỗ đã chẹn dưới tảng đá đang nghiêng. Nếu kéo thân người lên, phần xuyên qua thịt sẽ xé dọc cả đùi."
+          "text": "Phong chakra nén dọc nửa đầu lưỡi, cắt đứt phần gỗ đang mắc dưới tảng đá."
         },
         {
           "type": "paragraph",
-          "text": "Từ trên cao, một lưỡi dao quăng xuống, cắm sát vai Jin."
+          "text": "Đá hét lên vì rung động. Jin giữ vai anh, chờ một nhịp rồi chém phần gỗ dài còn lại bên ngoài, giảm đoạn bị dòng nước kéo."
         },
         {
           "type": "paragraph",
-          "text": "Người bắn tên còn ở đó."
+          "text": "— Bây giờ kéo! Chậm!"
         },
         {
           "type": "paragraph",
-          "text": "Ông không ngẩng mặt. Một tay phải đang giữ kiếm, tay trái không đủ tin cậy để túm người qua dòng nước. Muốn kết ấn, ông phải buông chỗ bám cuối cùng."
+          "text": "Ca và Tơ căng dây cùng lúc. Sắt dùng một chân ghì tù binh, tay còn lại bắt đoạn dây phụ qua gốc cây, giữ nó khỏi cọ vào cạnh đá."
         },
         {
           "type": "paragraph",
-          "text": "— Đưa dây qua nách! — Ca gọi."
+          "text": "Jin đẩy bằng vai, từng bậc một."
         },
+        {
+          "type": "paragraph",
+          "text": "Bó giấy ông vừa buông trôi ngang cổ tay. Lần này ông không quay đầu."
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Mặt nạ ở đầu dòng",
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "Một cuộn dây rơi xuống, đầu dây có vòng sẵn. Jin chụp bằng cổ tay trái, ép nó vào đá để khỏi trôi rồi luồn qua dưới vai nhẫn giả."
+          "text": "Đá được kéo lên bờ với thanh gỗ vẫn xuyên đùi."
         },
         {
           "type": "paragraph",
-          "text": "Trên bờ, Ca cột đầu còn lại quanh gốc cây. Bà kéo thử một nhịp. Người bị thương ngừng tụt."
+          "text": "Ca đặt anh nằm ở phần đất cao. Máu ứa qua chỗ gỗ chẹn, đỏ sẫm ở mặt trước, đùn từng nhịp ở mặt sau. Bà ép gạc quanh vết thương, không rút dị vật."
         },
         {
           "type": "paragraph",
-          "text": "— Giữ thế! — Jin nói."
+          "text": "— Tơ, gọi y nhẫn. Sắt, đổi góc giữ tù!"
         },
         {
           "type": "paragraph",
-          "text": "Ông rút kiếm khỏi khe, cắm chân vào chỗ kiếm vừa chặn, dùng bờ vai ghì người lính ổn định. Lưỡi kiếm phủ gió chỉ vừa đủ, ông cắt phần gỗ nhô ra ngoài chỗ mắc đá. Không chạm phần còn xuyên qua chân."
+          "text": "Đá túm cổ tay bà."
         },
         {
           "type": "paragraph",
-          "text": "Nhát đầu nứt gỗ. Nhát thứ hai đứt hẳn."
+          "text": "— Ngựa…"
         },
         {
           "type": "paragraph",
-          "text": "Lực nước lập tức bẻ cả hai lệch sang bên. Dây kéo căng dưới nách người bị thương. Jin thả kiếm vào vỏ buộc bên hông, ôm ngang vai anh để đầu không đập đá."
+          "text": "— Lên rồi."
         },
         {
           "type": "paragraph",
-          "text": "Ca cùng người còn lại kéo."
+          "text": "Anh không buông."
         },
         {
           "type": "paragraph",
-          "text": "Họ lên được bờ bằng cách rất xấu: người bị thương lăn sấp, Jin quỵ một gối rồi phải chống cằm xuống đất mới giữ nổi mình khỏi trượt lại."
+          "text": "Furuya bò tới bằng đầu gối, chỉ qua mô đất. Con ngựa đang đứng run, Tơ đã cột dây cương vào trụ cao trước lúc quay lại cứu người. Sườn nó phập phồng, một tai rách nhỏ, không có thùng hay càng kéo phía sau."
         },
         {
           "type": "paragraph",
-          "text": "Ca xé lớp vải quanh đùi đồng đội, kiểm vị trí thanh gỗ, ép gạc bên cạnh mà không rút nó ra. Jin nhả một ngụm nước bùn, ngẩng lên nhìn tường."
+          "text": "— Nó lên rồi — ông già nói. — Tôi thấy rồi."
         },
         {
           "type": "paragraph",
-          "text": "Người bắn tên đã biến mất."
+          "text": "Đá thả tay Ca."
         },
         {
           "type": "paragraph",
-          "text": "Một tín hiệu ngắn từ phía xa báo có người bám. Nhóm quan sát của Sayo vẫn ở ngoài vòng đánh, không tất cả cùng lao xuống cứu chiếc xe."
+          "text": "Jin lên bờ sau cùng. Lòng bàn tay phải bị dây cắt toạc qua lớp băng. Nước rơi từ tóc xuống mặt nạ, mang một vệt đỏ nhạt ở bên thái dương. Ông tháo nửa dây sứ, nhấc nó lên để lấy hơi rồi nhìn về đỉnh tường."
         },
         {
           "type": "paragraph",
-          "text": "— Đừng qua lỗ vỡ — Jin nói qua hơi thở đứt. — Hắn còn đường dẫn khác. Giữ mắt, chờ tổ chặn."
+          "text": "Cung thủ không còn ở chỗ cũ."
         },
         {
           "type": "paragraph",
-          "text": "Ca chuyển lệnh bằng ám hiệu rồi quay lại."
+          "text": "Một trong hai người quan sát báo đã thấy hắn rời mái máng, nhảy qua nhà bảo dưỡng về tuyến thoát nước phía tây. Họ đang bám, chưa giữ được."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đã gọi y tế và người giữ nước. Vòng ngoài đang đóng hai đầu đường hàng."
+          "text": "— Không xuống lối hẹp theo hắn — Jin nói. — Giữ mắt, báo chỗ cuối. Đầu nhận chặn sẽ tới từ ngoài, đừng đâm vào sau lưng nhau."
         },
         {
           "type": "paragraph",
-          "text": "Jin gật, nhìn bàn tay phải mình."
+          "text": "Ông vừa dứt câu, một mũi tên đập xuống nền cách cáng Đá chưa đầy hai bước."
         },
         {
           "type": "paragraph",
-          "text": "Máu thấm qua băng cũ. Ông chưa biết từ cánh tay hay từ lòng bàn tay bị dây cắt. Cần biết, nhưng chưa cần biết ngay lúc này."
+          "text": "Mực đỏ trên thân tên bắt sáng."
         },
         {
           "type": "paragraph",
-          "text": "Furuya bò từ sau gốc cây tới, mặt trắng bệch."
+          "text": "Jin chụp áo lao động đã rách, quăng phủ lên rồi đá cả mũi tên vào dòng nước."
         },
         {
           "type": "paragraph",
-          "text": "— Thùng của tôi — ông nói."
+          "text": "Tiếng nổ đánh bắn một cột bùn. Ca ôm đầu Đá ép thấp, Sắt che tù binh bằng phần giáp vai mình. Mảnh gỗ nhỏ cắm vào lưng áo anh, không xuyên qua lớp bảo vệ."
         },
         {
           "type": "paragraph",
-          "text": "— Ông ở nguyên đó."
+          "text": "— Hắn vòng lại! — Tơ gọi."
         },
         {
           "type": "paragraph",
-          "text": "— Không, tôi nói thùng. Chúng đã đổi thùng!"
+          "text": "Cung thủ hiện trên mái nhà bảo dưỡng, cách đầu tường cũ một khoảng không quá xa. Hắn đã chọn góc thấp hơn để bắn vào người đang nằm. Phía sau mái có vườn phơi thuốc và đường ra ngõ; hắn chưa bỏ đường thoát."
         },
         {
           "type": "paragraph",
-          "text": "Jin quay lại."
+          "text": "Jin nhặt kiếm, đứng vào phía ngoài cáng."
         },
         {
           "type": "paragraph",
-          "text": "Người lái chỉ xuống chiếc thùng rách mắc giữa hai bánh xe."
+          "text": "Đối phương nhận ra ông ngay."
         },
         {
           "type": "paragraph",
-          "text": "— Thùng tro lò có quai ngang. Tôi buộc dây lúc nhận, tôi biết. Cái kia có quai dựng. Cân vẫn đúng. Tôi không nhìn bên dưới bạt sau khi lấy dầu."
+          "text": "Hắn giương cung."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhớ người ghi sổ gõ vào vách thùng."
+          "text": "Không có cuộc đấu tốc độ mà tay Jin có thể thắng lúc này. Ông không giơ kiếm lên đỡ một mũi tên chưa rời dây. Ông bước sang phải, để hàng bậc đá giữa mình và mái nhà thẳng thành một đường chéo."
         },
         {
           "type": "paragraph",
-          "text": "Âm rỗng khác nhau. Một nét trên phiếu."
+          "text": "— Tơ. Mái bên phải, cột ngoài."
         },
         {
           "type": "paragraph",
-          "text": "Ông đưa phiếu cân cho Ca."
+          "text": "Tơ nhìn góc ông chọn, rút chùm dây khác."
         },
         {
           "type": "paragraph",
-          "text": "— Báo giữ người ghi sổ, theo lệnh chiến dịch. Khám dấu trước khi hỏi. Kiểm tất cả thùng đã qua bàn cân sáng nay, đừng cho đoàn xe sau tiếp tục."
+          "text": "Mũi tên bắn."
         },
         {
           "type": "paragraph",
-          "text": "Ca nhìn nét mực, rồi nhìn khúc đường phía trạm."
+          "text": "Jin hạ thấp đầu sau trụ, mũi thép sượt qua phía trên. Ông nghe tiếng nó cắm vào đất, quay kiếm nằm ngang ở độ cao gối rồi chém."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi cho hai đầu giữ xe, không kéo quân qua dòng nước."
+          "text": "Phong nhận cắt một đường mảnh qua chân cột ngoài nhà bảo dưỡng."
         },
         {
           "type": "paragraph",
-          "text": "Bà ra hiệu. Một người quan sát rời mái xa, chuyển về trạm cân."
+          "text": "Không đủ đổ mái."
         },
         {
           "type": "paragraph",
-          "text": "Ở dưới dốc, những bó giấy vẫn xoay quanh miệng cống. Một bó rách, bung ra thành những cánh trắng. Jin nhìn theo rồi quay mặt về người bị thương."
+          "text": "Đủ tạo vết nứt."
         },
         {
           "type": "paragraph",
-          "text": "— Tên?"
+          "text": "Tơ ném dây móc trúng chỗ cột gặp xà. Anh kéo bằng cả thân người, chân bám trụ đá. Thớ gỗ đã bị gió cắt rời bật ra, một góc mái trũng xuống."
         },
         {
           "type": "paragraph",
-          "text": "Nhẫn giả mở mắt sau mặt nạ."
+          "text": "Cung thủ phải đổi chỗ đứng."
         },
         {
           "type": "paragraph",
-          "text": "— Mật danh Đá."
+          "text": "Jin đợi đầu gối hắn gập để nhảy, mới vung kiếm lần thứ hai."
         },
         {
           "type": "paragraph",
-          "text": "— Ta hỏi để gọi cậu cho đúng, không hỏi điền giấy. Nhìn ta, Đá. Y nhẫn đang tới."
+          "text": "Luồng gió đánh vào phần ngói dưới chân."
         },
         {
           "type": "paragraph",
-          "text": "Người kia gật rất nhẹ."
+          "text": "Ngói nổ vụn, không cắt đôi đối phương giữa trời. Một mảnh lớn rạch ống chân hắn đúng chỗ đã trúng đá lúc trước. Hắn đáp hụt, lăn qua mái nhà rồi rơi khỏi tầm nhìn."
         },
         {
           "type": "paragraph",
-          "text": "— Ngựa?"
+          "text": "Tơ nhấc chân định đuổi."
         },
         {
           "type": "paragraph",
-          "text": "Furuya nghẹn giọng đáp trước:"
+          "text": "— Giữ cáng — Jin nói."
         },
         {
           "type": "paragraph",
-          "text": "— Lên rồi. Nó lên rồi."
+          "text": "Giọng đủ thấp để người ANBU nghe giữa tiếng nước, đủ chắc để anh dừng ngay."
         },
         {
           "type": "paragraph",
-          "text": "Đá thở ra. Ca vẫn giữ gạc, mắt nhìn dòng máu không ngừng thấm."
+          "text": "Trên mái xa, người quan sát tiếp tục bám. Jin không gọi cả đội bỏ người bị thương để đổi lấy một lưng áo đang chạy."
         },
         {
           "type": "paragraph",
-          "text": "Jin biết ánh mắt đó. Ông chuyển sang phía đầu người lính, kê áo gấp dưới gáy để Ca có cả hai tay làm việc."
+          "text": "Ca ngước lên nhìn ông. Jin kéo áo gấp kê dưới gáy Đá, nhường bà chỗ ép gạc. Máu đã ngấm qua lớp đầu, nóng trên tay dù gió ngoài bờ đang lạnh."
         },
         {
-          "type": "scene_break",
-          "marker": "***"
+          "type": "paragraph",
+          "text": "— Đá — ông gọi."
         },
         {
           "type": "paragraph",
-          "text": "Họ không đuổi kịp người bắn tên."
+          "text": "Người lính mở mắt."
         },
         {
           "type": "paragraph",
-          "text": "Nhóm quan sát giữ được hắn qua hai mái nhà và một vườn phơi thuốc. Ở đoạn ngõ thấp sát đường thoát nước, hắn quăng áo thợ lại rồi biến vào một đám bụi vôi đã đổ sẵn. Tổ chặn tới sau chưa đầy một phút. Trong ngõ có ba cửa, một giếng cạn và đường ngầm cũ chưa nằm trên bản sửa chữa mới."
+          "text": "— Nhìn ta. Đếm ngón."
         },
         {
           "type": "paragraph",
-          "text": "Người báo tin không dùng chữ “biến mất”. Anh chỉ rõ chỗ cuối cùng nhìn thấy, hướng chân và vị trí áo bỏ lại."
+          "text": "— Một."
         },
         {
           "type": "paragraph",
-          "text": "Jin nghe ở chân dốc, khi người của trạm nước đang đóng van từ thượng nguồn. Mực nước giảm dần, để lộ những vệt bùn dài trên thân xe."
+          "text": "— Tốt."
         },
         {
           "type": "paragraph",
-          "text": "— Giữ ngõ và lối ngầm — ông nói. — Chuyển chó truy dấu theo đầu mối chiến dịch. Không cho người chui xuống một mình."
+          "text": "— Ngài… giơ có một."
         },
         {
           "type": "paragraph",
-          "text": "Kẻ bị ghim tay còn sống. Chuyên viên phong ấn đi cùng lực lượng hỗ trợ đã tới, kiểm trước miệng, tai và các vùng da bị vá. Chưa ai hỏi hắn lấy một câu."
+          "text": "— Vậy đừng có chết rồi khoe mình thông minh."
         },
         {
           "type": "paragraph",
-          "text": "Furuya nhìn quá trình ấy, hai bàn tay run đến mức không cầm nổi cốc nước."
+          "text": "Môi anh run, cố nhấc một bên. Ca kéo tấm phủ qua ngực anh, cắt vạt quần còn lại để kiểm mặt sau vết thương."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi nói dừng."
+          "text": "Jin không hỏi lần thứ hai cùng một câu. Ông quay sang Furuya, thấy ông già ngồi ôm cốc nước chưa uống, mắt không rời thanh gỗ."
         },
         {
           "type": "paragraph",
-          "text": "Jin ngồi xuống cạnh ông trên hòn đá."
+          "text": "— Tôi nói dừng — Furuya nhắc."
         },
         {
           "type": "paragraph",
@@ -1255,283 +1283,485 @@
         },
         {
           "type": "paragraph",
-          "text": "— Sau đó nó vẫn nổ."
+          "text": "— Sau đó vẫn thành thế này."
         },
         {
           "type": "paragraph",
-          "text": "— Phải."
+          "text": "Jin nhìn ghế lái bị tên xuyên, giờ mắc ngược dưới bờ."
         },
         {
           "type": "paragraph",
-          "text": "Người lái ngẩng đầu, mắt đỏ nhưng không khóc."
+          "text": "— Nếu đi tiếp, ông đã ở sau tường với cả bốn người ấy. Chúng tôi không đưa ông ra được như vừa rồi."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy khác gì tôi đi tiếp?"
+          "text": "Furuya cắn môi dưới, nhìn Đá rồi nhìn con ngựa."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhìn chiếc ghế bị tên xuyên, đang mắc ngược bên bờ."
+          "text": "— Anh đừng nói với cháu tôi là tôi ngu."
         },
         {
           "type": "paragraph",
-          "text": "— Nếu đi tiếp, ông sẽ ngồi đúng dưới góc bắn trên tường. Chúng tôi không chắc đưa ông ra kịp."
+          "text": "— Nó sẽ hỏi vì sao xe gãy."
         },
         {
           "type": "paragraph",
-          "text": "— Còn người kia?"
+          "text": "— Tôi bảo ngựa ngu."
         },
         {
           "type": "paragraph",
-          "text": "Cáng của Đá đã đi qua mấy phút trước. Jin biết người lái hỏi gì."
+          "text": "Jin không cười. Ông ngồi xuống cạnh người lái, chờ bàn tay cầm cốc bớt run."
         },
         {
           "type": "paragraph",
-          "text": "— Bị thương nặng. Đã đưa đi chữa. Tôi chưa có kết quả."
+          "text": "Tiếng bước chân tới từ đường cao. Một tổ hỗ trợ đưa y nhẫn và chuyên viên phong ấn qua lối mà Tơ đã kiểm. Phía sau, ninja của làng chặn hai đầu đường dân sự, hướng người tò mò đi vòng khỏi vùng máng có thể sập tiếp."
         },
         {
           "type": "paragraph",
-          "text": "Furuya bóp cốc, rồi tự nới tay khi thấy miệng cốc méo."
+          "text": "Người tới không tràn cả vào quanh Đá. Y nhẫn nhận chỗ Ca, người khác đỡ cáng và kiểm nhịp thở. Chuyên viên phong ấn đi thẳng tới tù binh, bắt đầu từ miệng, sau tai rồi các vùng da có dấu vá."
         },
         {
           "type": "paragraph",
-          "text": "— Cháu tôi không được biết tôi làm chuyện này."
+          "text": "Người giả thợ đã hết cười. Hắn nhìn xác người dùng Hỏa độn mắc ở chân bờ, nhìn phần máu còn bám găng tay Jin, nuốt một tiếng nghe khô."
         },
         {
           "type": "paragraph",
-          "text": "— Chúng tôi sẽ giữ kín phần nhiệm vụ. Nhưng nó sẽ thấy ông phải thay xe."
+          "text": "Jin ngồi xuống trước mặt hắn."
         },
         {
           "type": "paragraph",
-          "text": "Một lúc lâu sau, người lái cười khan."
+          "text": "— Nhìn ta."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi sẽ nói ngựa ngu."
+          "text": "Hắn ngẩng lên."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhìn con vật đứng dưới cây, sườn vẫn phập phồng."
+          "text": "— Chưa ai hỏi ngươi. Khi hỏi thì trả lời đúng câu. Nếu còn bẫy trên người, báo người đang tháo, đừng chờ nó chọn hộ ngươi."
         },
         {
           "type": "paragraph",
-          "text": "— Nó có quyền khiếu nại."
+          "text": "— Mày giết…"
         },
         {
           "type": "paragraph",
-          "text": "Lần này Furuya không cười. Ông đưa mu bàn tay lên mắt, quay đi. Jin ngồi cạnh thêm một lúc rồi để nhân viên bảo vệ dẫn ông tới chỗ khô, chờ đưa về cùng gia đình."
+          "text": "Jin đặt kiếm xuống đất, ngoài tầm chân hắn."
         },
         {
           "type": "paragraph",
-          "text": "Không ai yêu cầu ông lái nốt tuyến."
+          "text": "— Hai người của ngươi chết rồi. Đứa bắn tên bỏ ngươi. Ta đang giữ người của ta sống; ngươi muốn sống thì để y nhẫn làm việc."
         },
         {
           "type": "paragraph",
-          "text": "Tới gần trưa, người ghi sổ trạm cân bị giữ."
+          "text": "Sắt giữ đầu tù binh quay theo chỉ dẫn của chuyên viên. Không ai đập thêm vì câu chửi chưa nói hết."
         },
         {
           "type": "paragraph",
-          "text": "Trong lớp đế dép của hắn có một mẩu giấy dầu ghi hai mức trọng lượng. Sau khi chuyên viên tháo một dấu dẫn nhỏ ở chân tóc, hắn còn sống, có thể nói và quyết định không nói. Hắn chỉ đòi biết ai đã bán mình."
+          "text": "Từ phía máng, người thợ trạm nước báo đã có người lên đóng van thượng nguồn. Nước sẽ còn đổ một lúc trước khi giảm, chưa thể xuống lục dưới xe."
         },
         {
           "type": "paragraph",
-          "text": "Sayo tới tận nơi nhận người."
+          "text": "Jin chỉ hai thi thể và mép đá vỡ."
         },
         {
           "type": "paragraph",
-          "text": "Bà nghe câu ấy rồi nhìn chiếc xe gãy."
+          "text": "— Kiểm bẫy trước khi mang lên. Giữ người sống tách khỏi xác, đừng đặt cùng một cáng."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi cũng muốn biết ai đã mua anh."
+          "text": "Ca nhìn ông, một mảng máu khô đã sẫm trên cổ tay bà."
         },
         {
           "type": "paragraph",
-          "text": "Bà không hỏi tiếp ở ngoài đường. Tù binh được tách, đổi người hộ tống, đưa đi bằng tuyến đã kiểm. Người thợ bị bắt không đi cùng xe."
+          "text": "— Tôi đi với Đá tới đầu bàn giao."
         },
         {
           "type": "paragraph",
-          "text": "Jin trao phiếu cân bản gốc cho bà. Trong lúc ấy, tổ thu hồi dưới dốc vớt được hai bó giấy còn nguyên lớp dầu và một túi dụng cụ kim loại. Phần còn lại đã trôi vào cống hoặc rách nát trong bùn. Có thể tìm thêm, chưa thể tính đủ."
+          "text": "— Đi. Sắt và Tơ giữ ở đây tới lúc được thay, rồi cả đội rút. Ta nhận phần còn lại."
         },
         {
           "type": "paragraph",
-          "text": "Morita tới sau, ống quần xắn cao, nhìn chiếc thùng quai dựng mà không cần ai giải thích."
+          "text": "— Không đủ người nếu cung thủ quay lại."
         },
         {
           "type": "paragraph",
-          "text": "— Thùng của kho sửa chữa — ông nói. — Trạm tôi không dùng loại này."
+          "text": "Jin nhìn mái nhà thấp, chỗ ngói vừa vỡ."
         },
         {
           "type": "paragraph",
-          "text": "Ông quỳ xuống cạnh một vành thép, dùng móng tay cạo lớp sơn đen. Dưới đó có hai chữ số màu trắng."
+          "text": "— Hắn đã thử. Lần sau hắn phải mang thêm người."
         },
         {
           "type": "paragraph",
-          "text": "— Họ không mang giấy ra ngoài bằng chuyến tro đầu tiên — Jin nói. — Họ giữ nó ở đâu đó rồi đổi vào xe sau."
+          "text": "Ca không cãi. Bà nhặt chiếc móc cong, quấn vào phần dây thừa rồi đưa cáng lên đường cao."
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "order": 6,
+      "heading": "VI. Người đứng sau cái cân",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Họ không đuổi kịp cung thủ."
         },
         {
           "type": "paragraph",
-          "text": "Sayo gật."
+          "text": "Hai người quan sát giữ được hắn qua vườn phơi thuốc, tới đoạn ngõ thấp có bụi vôi đổ sẵn. Hắn quăng áo thợ, đập đổ một giàn phơi rồi biến khỏi tầm mắt giữa ba cửa, một giếng cạn và lối ngầm cũ chưa cập nhật trên bản sửa chữa."
         },
         {
           "type": "paragraph",
-          "text": "— Và sau vụ xưởng, họ muốn đưa nốt phần còn lại đi. Hoặc hủy luôn tuyến cùng người lái."
+          "text": "Jin nghe báo vị trí cuối, yêu cầu giữ lối ra và chuyển chó truy dấu theo đầu nhận chiến dịch."
         },
         {
           "type": "paragraph",
-          "text": "— Vì sao còn để ông ấy sống tới hôm nay?"
+          "text": "Chưa tới một khắc sau, người ghi sổ trạm cân bỏ chỗ làm."
         },
         {
           "type": "paragraph",
-          "text": "— Có lẽ họ cần một chiếc xe thật qua trạm thật. Nhưng đó mới là cách giải thích, chưa phải lời khai."
+          "text": "Hắn không biết Sayo đã cho giữ mắt từ lúc mũi phục kích nổ. Morita chỉ cho họ nơi ký phiếu: giữa kho và cổng cân, người ghi sổ là người biết chiếc xe còn đủ năm thùng."
         },
         {
           "type": "paragraph",
-          "text": "Morita nhìn tờ lịch đã lấm nước trong tay Jin."
+          "text": "Hắn rời bàn bằng lối sau, mang túi tiền, không mang sổ."
         },
         {
           "type": "paragraph",
-          "text": "— Bãi phía nam sáng nay không có người nhận hàng."
+          "text": "Một người quét sân đặt chổi tựa tường, đi theo."
         },
         {
           "type": "paragraph",
-          "text": "Jin nhìn ông."
+          "text": "Tới bờ kênh, hắn thấy người ấy trong bóng nước, bẻ cổ tay về phía chân tóc."
         },
         {
           "type": "paragraph",
-          "text": "— Đó là điều bình thường à?"
+          "text": "Sayo bước ra từ mái che trước mặt."
         },
         {
           "type": "paragraph",
-          "text": "— Không. Bãi phải có người ký. Nếu bỏ ca thì trạm báo về tôi."
+          "text": "— Đứng yên."
         },
         {
           "type": "paragraph",
-          "text": "Ông nuốt khan."
+          "text": "Người ghi sổ ném túi tiền vào mặt bà, nhảy xuống kênh."
         },
         {
           "type": "paragraph",
-          "text": "— Chưa có báo nào cả."
+          "text": "Túi rách, tiền đồng tung thành một màn lấp lánh. Sayo nghiêng vai, không đưa tay bắt. Dưới màn tiền là một con dao nhỏ bay thẳng tới cổ bà."
         },
         {
           "type": "paragraph",
-          "text": "Jin không đứng bật dậy."
+          "text": "Bà gạt bằng cán kunai."
         },
         {
           "type": "paragraph",
-          "text": "Ông gọi Ca, hỏi lực lượng tại hai đầu đường, rồi yêu cầu báo Tổng chỉ huy để điều mũi kiểm bãi. Tiểu đội bà có người đã lên cáng, những người còn lại đang giữ hiện trường và tù binh."
+          "text": "Kẻ chạy đã chạm mặt nước bằng hai bàn chân, định dùng nó làm đường tới miệng cống phía đối diện. Người quét sân từ sau ném một cuộn dây xuống, chặn lối ấy."
         },
         {
           "type": "paragraph",
-          "text": "Sayo ra hiệu người mang hai bó giấy đi. Jin nhìn lớp dầu đen bết trên dây buộc."
+          "text": "Hắn kết ấn."
         },
         {
           "type": "paragraph",
-          "text": "Mười một ngày trước, một đội trưởng đã ký nhận thứ ông được giao mang đi đốt. Sáng nay, một người lái xe cũng ký nhận thứ ghi trên phiếu của mình."
+          "text": "Nước dưới chân dựng thành một mũi nhọn lao lên bờ."
         },
         {
           "type": "paragraph",
-          "text": "Giữa hai chữ ký ấy có cả một con đường."
+          "text": "Sayo không đón nó bằng ngực hay dựng một thứ lớn hơn. Bà lùi ngang dưới mép mái. Mũi nước xuyên chỗ bà vừa đứng, đâm thủng ván che và vỡ thành một trận mưa ngắn."
         },
         {
-          "type": "scene_break",
-          "marker": "***"
+          "type": "paragraph",
+          "text": "Người ghi sổ lợi dụng màn nước đổi hướng."
         },
+        {
+          "type": "paragraph",
+          "text": "Bóng áo quét sân đuổi theo trước mặt hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn rút dao thứ hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi dao xuyên qua người đuổi, không gặp thịt. Bóng ấy xẹp xuống, vỡ thành nước tràn trên cánh tay hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thủy phân thân của người quét sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thật vẫn ở trên bờ, đầu dây trong tay đã căng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vòng dây dưới mặt nước khóa mắt cá người ghi sổ. Hắn chúi tới, hai tay bung thế ấn. Sayo nhảy qua đầu hắn, một chân ghì vai, tay giữ cổ tay đang tìm lên chân tóc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt hắn đập xuống bậc đá chứ không chìm vào kênh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai chiếc răng văng ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng — bà nói khi ngón tay hắn cố co."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vẫn co."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo bẻ ngón trỏ ra khỏi góc điều khiển, ép cánh tay ra sau lưng. Một tiếng nấc thoát qua miệng đầy máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người quét sân tới giữ chân. Bà dùng phần khăn khô ép lên vùng dấu ở chân tóc, không tuyên bố đã tháo được nó. Chuyên viên đợi sẵn ở đầu kênh được gọi tới; hắn bị cố định trước khi vùng mực ấy được kiểm bằng dụng cụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo ngồi xổm trên bậc, để hắn nhìn thấy bà chứ không chỉ thấy dép."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai đã bán tao? — hắn hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà nhìn đế dép đã bong ở gót, mảnh giấy dầu lộ một góc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh nên hỏi người mua có định trả đủ không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn ngậm miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đến khi được đưa đi, hắn vẫn còn sống. Mẩu giấy trong đế dép ghi hai mức trọng lượng. Người hộ tống đưa hắn khỏi bậc kênh; mấy cánh cửa sổ trên cao vẫn còn người đứng nhìn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở chân tường nước, mực nước đã giảm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đứng trên phần nền còn nguyên, chỉ cho người thu hồi đoạn thùng sắt mắc dưới khung xe. Hai bó giấy bọc dầu và một túi dụng cụ kim loại được vớt lên trước. Phần khác đã rách, trôi vào cống hoặc lẫn bùn; không ai hứa sẽ tìm đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita tới, ống quần xắn quá đầu gối, vừa nhìn vành thùng đã chửi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải thùng trạm tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông dùng móng tay cạo lớp sơn đen. Hai chữ số trắng hiện bên dưới, cạnh quai dựng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kho sửa chữa. Thùng tro quai ngang. Tôi bảo thay quai mấy lần mà chúng nó không chịu, giờ lại tiện cho các anh nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đưa phiếu cân còn gấp trong túi áo. Giấy ướt mép, dòng số ở giữa đọc được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita nhìn tổng cân, rồi nhìn những bó giấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đổi ruột, giữ cân — ông nói. — Thế mà sáng nào cũng đứng đó gõ bút cho có tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người ghi sổ đang được giữ — Sayo nói từ đầu đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà tới cùng người mang hộp chứng cứ, không đi cùng tù binh. Jin thấy một vệt máu trên ống tay bà, không hỏi của ai trước mặt Morita."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn sống?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn. Đã giữ riêng với người ở đây. Chưa có lời khai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita nhìn tới tấm cáng trống mà người hỗ trợ đang gấp lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Người của các anh?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã đưa đi chữa — Jin đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita gật, chưa dám hỏi thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morita ngồi xuống hòn đá, hai bàn tay bám bùn xòe trên đầu gối. Trước mặt ông, một nhân viên đang tháo mảnh áo thợ khỏi thi thể người dùng Hỏa độn để kiểm dấu. Phần vải dính vào máu, kéo theo một vệt đen sẫm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông quay mặt đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bãi phía nam không có người ký nhận sáng nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn Sayo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bình thường có báo bỏ ca không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phải có — Morita đáp. — Không có báo nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin gọi đầu nhận của Masanori xin một mũi khác tới bãi. Ông giữ đội Ca ở hiện trường, chờ thay người và tin từ cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy trả lệnh qua người phụ trách điều động. Mũi kiểm bãi đi theo tuyến riêng, có đầu nhận và giờ báo lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đặt phiếu cân vào túi chứng cứ của Sayo, nhìn xuống lòng bàn tay. Máu ở chỗ dây cắt đã thấm qua lần băng tạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh còn định đi đâu nữa? — bà hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỗ có người biết quấn cái này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có tiến bộ. Sáng nay anh còn tưởng mình là cái tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhìn đoạn máng gãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tường kia cũng thua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo kéo miệng túi lại, không đỡ câu ấy. Bà đứng cạnh ông tới lúc người tiếp nhận hiện trường xác nhận đủ đầu việc rồi mới cùng rời đi."
+        }
+      ]
+    },
+    {
+      "id": "sec-7",
+      "order": 7,
+      "heading": "VII. Phần dưới",
+      "blocks": [
         {
           "type": "paragraph",
           "text": "Đá giữ được chân."
         },
         {
           "type": "paragraph",
-          "text": "Tin tới khi Jin vừa thay băng xong. Y nhẫn không hứa về tốc độ hồi phục, chỉ nói mạch chính chưa bị cắt, mất máu đã kiểm soát, phải chờ qua đêm. Ông ghi nhận đúng từng chữ, không đổi thành “không sao” khi chuyển cho Ca."
+          "text": "Tin tới khi Jin đang rửa máu khỏi chỗ da quanh băng. Người báo nói mạch chính chưa bị cắt, mất máu đã kiểm soát, phải chờ qua đêm. Jin gửi đúng lời ấy cho Ca, không đổi thành “không sao”."
         },
         {
           "type": "paragraph",
-          "text": "Tay phải ông bị dây cắt lòng bàn tay, vết cũ ngoài cánh tay rỉ lại. Đường khâu sườn chưa bung nhưng có một khoảng bầm mới. Y nhẫn mặt nạ mèo kiểm cảm giác tay trái, ghi lại kết quả không đổi rồi buộc nút băng cuối."
+          "text": "Y nhẫn kiểm lại hai ngón trái. Cảm giác vẫn không trở về. Tay phải rách lòng bàn tay, vết cũ ngoài cánh tay rỉ lại; sườn có thêm một khoảng bầm nhưng đường chỉ chưa bung. Bà không phải nhắc tới Nghịch Mạch. Hôm nay ông đã không mở nó."
         },
         {
           "type": "paragraph",
-          "text": "Từ phòng bên có tiếng cáng đưa vào. Bà dặn người phụ việc mang băng sạch, thu dụng cụ rồi đi ngay."
+          "text": "— Anh dùng hơi thở đẩy Phong khi sườn thế này? — bà hỏi."
         },
         {
           "type": "paragraph",
-          "text": "Jin ngồi lại, lần đầu trong buổi sáng không có ai cần một quyết định từ mình."
+          "text": "— Một lần."
         },
         {
           "type": "paragraph",
-          "text": "Ông nhớ bó giấy quệt vào cổ tay dưới dòng nước. Có thể trên đó là một cái tên sẽ chết vì ông đã buông. Cũng có thể chỉ là giấy trắng dùng độn trọng lượng. Lúc ấy ông không biết."
+          "text": "Bà kiểm nhịp thở, để ông hít chậm rồi mới buộc nốt băng."
         },
         {
           "type": "paragraph",
-          "text": "Ông vẫn đã buông."
+          "text": "— Nếu ho ra máu hoặc đau tăng thì báo ngay. Đừng tự ghi “một lần” rồi coi như không tính."
         },
         {
           "type": "paragraph",
-          "text": "Ở cửa, Masanori gõ hai nhịp lên khung."
+          "text": "Jin gật. Không có câu nào đáng để cãi ở đây."
         },
         {
           "type": "paragraph",
-          "text": "— Đội ở bãi tìm thấy hai người bị trói trong hố kiểm hàng. Một còn sống, một chết. Đang xác minh danh tính. Không có dấu hiệu đội anh cần tới đó."
+          "text": "Khi bà đi, ông ngồi một mình, nhớ bó giấy đã lướt qua cổ tay trong dòng nước."
         },
         {
           "type": "paragraph",
-          "text": "Jin gật, chờ phần sau."
+          "text": "Ông không biết trên đó có cái tên nào sẽ trả giá vì nó trôi mất. Ông biết Đá đã nhìn thấy bàn tay mình và cố vươn tới."
         },
         {
           "type": "paragraph",
-          "text": "— Sayo đã mở lớp dầu của hai bó giấy. Có thứ anh nên xem."
-        },
-        {
-          "type": "scene_break",
-          "marker": "***"
+          "text": "Lúc ấy lựa chọn không mất lâu như những lời giải thích người ta có thể viết sau này."
         },
         {
           "type": "paragraph",
-          "text": "Không phải danh sách cấm thuật."
+          "text": "Masanori gõ cửa, mang tin từ bãi kiểm hàng."
         },
         {
           "type": "paragraph",
-          "text": "Trên bàn Sayo là những tờ phiếu xuất kho, lịch bảo dưỡng và bản sao bàn giao. Nhiều trang chẳng có tên ninja nào. Chỉ có con số, ngày tháng, ký hiệu cửa và thời gian xe đi qua."
+          "text": "Hai người bị trói trong hố, một sống, một chết. Người sống đang được đưa về chữa. Người chết được xác định là người coi lò đã rời nhà sáu ngày trước. Chưa có kết luận về người bắt họ hoặc thời điểm chết."
         },
         {
           "type": "paragraph",
-          "text": "Jin đứng sau ghế, đọc từ trên xuống."
+          "text": "— Không cần anh tới đó — Tổng chỉ huy nói."
         },
         {
           "type": "paragraph",
-          "text": "Một lượt giao dầu bị ghi muộn nửa giờ. Một ca đổi người ở sân lò. Hai lần xe vật tư không quay về đúng chốt. Những sự việc rời rạc đã đủ để người ngoài biết khi nào một kiện hàng không có ai kiểm bằng mắt."
+          "text": "Jin gật, nhận tờ báo để đọc tên đầu nhận, rồi trả lại."
         },
         {
           "type": "paragraph",
-          "text": "Sayo kéo ra trang thứ ba."
+          "text": "— Người ở tuyến đều bàn giao xong?"
         },
         {
           "type": "paragraph",
-          "text": "Ở mép dưới có nét bút chì: “Diều Hâu yêu cầu cân lại. Chưa giao phần dưới.”"
+          "text": "— Xong. Sayo có thứ cần anh xem trước khi gặp gia đình Diều Hâu."
         },
         {
           "type": "paragraph",
-          "text": "Jin không chạm vào giấy."
+          "text": "Trong phòng bên, bà đã trải hai mảnh giấy hong khô."
         },
         {
           "type": "paragraph",
-          "text": "— Chữ ai?"
+          "text": "Bà chỉ giữ lại hai dòng ghi chú tìm thấy trong số giấy vớt khỏi xe."
         },
         {
           "type": "paragraph",
-          "text": "— Chưa biết. Cùng tay viết các ghi chú tuyến. Không phải chữ đội trưởng theo mẫu chúng ta có."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Phần dưới là gì?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Chưa tìm được trang chỉ rõ. Có thể là đáy kiện, có thể là một phần hàng. Tôi không muốn đoán thay người viết."
-        },
-        {
-          "type": "paragraph",
-          "text": "Bà đưa thêm một mảnh giấy nhỏ. Lần này có số hiệu thẻ nhiệm vụ và một dòng ngắn đã bị gạch."
+          "text": "“Diều Hâu yêu cầu cân lại. Chưa giao phần dưới.”"
         },
         {
           "type": "paragraph",
@@ -1539,75 +1769,39 @@
         },
         {
           "type": "paragraph",
-          "text": "Jin đọc lại ngày."
+          "text": "Dòng thứ hai đề hai ngày trước lúc đội trưởng được mang về. Nét ghi chú cùng tay với những trang tuyến hàng, chưa xác định tác giả, không phải chữ Diều Hâu theo mẫu đang giữ."
         },
         {
           "type": "paragraph",
-          "text": "Hai ngày trước khi đội trưởng Diều Hâu được mang về."
+          "text": "— Có cơ sở rằng anh ấy gặp chuyện trong lúc bàn giao — Sayo nói. — Chưa đủ biết đã phát hiện những gì. Tôi dừng cách hỏi gia đình như thể đã có kết luận phản bội."
         },
         {
           "type": "paragraph",
-          "text": "Ông đã không chết chỉ vì tình cờ cầm một kiện giấy. Ít nhất, có người đã chú ý tới việc ông yêu cầu cân lại. Nhưng từ đó tới kết luận ông phát hiện toàn bộ đường dây vẫn còn một khoảng rất dài."
+          "text": "— Chưa gặp người em?"
         },
         {
           "type": "paragraph",
-          "text": "Sayo thu hai trang vào bìa riêng."
+          "text": "— Chưa. Anh vẫn muốn đi cùng?"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi sẽ sửa đánh giá. Có căn cứ cho hướng ông ấy gặp vấn đề trong lúc bàn giao. Không đủ để tuyên vô can, cũng không còn chấp nhận được cách hỏi gia đình như thể đã có kẻ phản bội."
+          "text": "Jin nhìn bàn tay vừa quấn lại, nghĩ một lát."
         },
         {
           "type": "paragraph",
-          "text": "— Ai đang gặp người em?"
+          "text": "— Có. Với tư cách người nhận báo cáo về cái chết của anh cô ấy. Phần hỏi do chị làm. Nếu cô ấy không muốn ta ngồi trong nhà, ta ở ngoài."
         },
         {
           "type": "paragraph",
-          "text": "— Chưa bắt đầu. Tôi cho chờ bản này."
+          "text": "Sayo thu một mảnh, để lại mảnh có chữ “phần dưới”."
         },
         {
           "type": "paragraph",
-          "text": "Jin kéo ghế, ngồi xuống thật chậm."
+          "text": "Người đưa tin từ phòng điều trị tới ngay lúc ấy."
         },
         {
           "type": "paragraph",
-          "text": "— Ta đi cùng sau khi bàn giao hiện trường xong."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Với tư cách gì?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Ông nhìn bà."
-        },
-        {
-          "type": "paragraph",
-          "text": "Sayo không né mắt. Một chỉ huy đi cùng nhân viên hỏi tin có thể khiến mọi lời chia buồn trở thành sức ép. Bà muốn câu trả lời trước khi bước tới nhà người đã chết."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Người nhận báo cáo cuối của anh cô ấy — Jin nói. — Phần hỏi nghiệp vụ do người của chị làm. Ta không ngồi trong phòng nếu cô ấy không muốn."
-        },
-        {
-          "type": "paragraph",
-          "text": "Sayo gật."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ngoài cửa, một nhân viên dừng lại, thở chưa đều. Anh không mang tin từ bãi hay đường cống."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Phòng điều trị. Người được cứu ở xưởng đã tỉnh một lúc. Y nhẫn chỉ cho nói một câu rồi phải ngừng."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin đứng lên, nhưng người chuyển tin đã đưa tờ giấy được viết tại chỗ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Chỉ có vài chữ, nét bút vội của người nghe."
+          "text": "Người cùng đội Diều Hâu được cứu ở xưởng vừa tỉnh. Y nhẫn chỉ cho hỏi một câu, đã ghi nguyên câu trả lời và lần gật đầu xác nhận trước khi anh lại mê."
         },
         {
           "type": "paragraph",
@@ -1615,47 +1809,31 @@
         },
         {
           "type": "paragraph",
-          "text": "Bên dưới là câu hỏi đã hỏi lại và phần xác nhận bằng một lần gật đầu. Không có tên kẻ giữ họ, không có lời giải cho những thùng giấy. Người bệnh lại mê đi trước khi nói thêm."
+          "text": "Jin đặt tờ giấy cạnh ghi chú vừa hong."
         },
         {
           "type": "paragraph",
-          "text": "Jin đặt tờ giấy cạnh biên nhận có chữ ký thật."
+          "text": "Một người ký giao kiện."
         },
         {
           "type": "paragraph",
-          "text": "Một người ký đã giao kiện hàng."
+          "text": "Một người sống sót nói ông không đi cùng chuyến xe sau đó."
         },
         {
           "type": "paragraph",
-          "text": "Một người sống sót nói ông không lên xe."
+          "text": "Vậy thứ ông ở lại để giữ là gì?"
         },
         {
           "type": "paragraph",
-          "text": "Vậy sau khi ký, đội trưởng Diều Hâu đã đi đâu?"
+          "text": "Ngoài cửa sổ, đội giữ đường đã cho người đi qua trở lại. Tiếng bánh xe mới lăn trên phiến đá nghe đều như chưa có ai vừa phải chém một thanh gỗ xuyên qua đùi đồng đội."
         },
         {
           "type": "paragraph",
-          "text": "Masanori bước tới cửa đúng lúc ấy, mang theo báo cáo từ mũi kiểm bãi. Ông nhìn hai tờ giấy, nghe Sayo nói lại câu vừa nhận rồi đặt báo cáo của mình xuống."
+          "text": "Jin kéo tấm mặt nạ mới về phía mình, ngón tay dừng ở vết xước do vành thùng cào."
         },
         {
           "type": "paragraph",
-          "text": "— Người chết ở hố kiểm hàng là người coi lò."
-        },
-        {
-          "type": "paragraph",
-          "text": "Căn phòng yên đi."
-        },
-        {
-          "type": "paragraph",
-          "text": "Jin nhìn lịch xe sáng nay lần cuối. Những con đường vẫn nằm ngay ngắn trên giấy, từ lò tới trạm cân, từ trạm cân ra bãi. Bất kỳ ai nhìn vào cũng có thể tưởng công việc chỉ là theo hết một tuyến đã vẽ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ông gập lịch lại."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Giữ các nhân chứng còn lại — ông nói. — Lần này chúng ta tìm người đã nhìn thấy anh ấy sau lúc bàn giao."
+          "text": "— Giữ những người còn sống — ông nói. — Chúng ta cần biết anh ấy đã gặp ai sau khi giao kiện."
         }
       ]
     }

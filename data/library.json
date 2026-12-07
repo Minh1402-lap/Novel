@@ -917,11 +917,11 @@
         {
           "id": "hoa-anh-chiec-mat-na-thu-hai-ch-003",
           "number": 3,
-          "title": "Chuyến xe không có người nhận",
+          "title": "Dưới chân tường nước",
           "arcId": "arc-01",
           "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6715,
+          "sectionCount": 7,
+          "wordCount": 7472,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-003.json"
         },
         {
