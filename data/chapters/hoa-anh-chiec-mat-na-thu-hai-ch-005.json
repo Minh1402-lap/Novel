@@ -1,0 +1,800 @@
+{
+  "id": "hoa-anh-chiec-mat-na-thu-hai-ch-005",
+  "storyId": "hoa-anh-chiec-mat-na-thu-hai",
+  "number": 5,
+  "title": "Cáng trống và khoang nước cạn",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 8857,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-08"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "src": "assets/images/ch05-canal.jpg",
+          "alt": "Tranh mộc bản kênh dẫn nước uốn lượn qua vùng ngoại ô trong bộ Trăm cảnh Edo của Utagawa Hiroshige.",
+          "caption": "Kênh dẫn nước vùng ngoại vi. Tranh Utagawa Hiroshige (1857) minh họa không khí tuyến nước dẫn ra rìa làng; không phải địa điểm thật trong truyện.",
+          "source": "Utagawa Hiroshige — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:100_views_edo_033.jpg",
+          "license": "Public domain — https://creativecommons.org/publicdomain/mark/1.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đi trước đặt tờ chuyển buồng lên mặt chăn gấp ở đầu cáng. Ngón tay gã không run, nhưng cổ tay áo y tế bên trái vướng nhẹ vào quai bình nước, làm chiếc bình bằng gốm tráng men trượt đi nửa tấc rồi khựng lại. Không có tiếng nước sóng sánh bên trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bình rỗng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không nhìn tờ giấy. Mắt ông dừng ở đôi dép rơm đế mỏng của cả hai kẻ đứng sau tay đẩy. Mũi dép sạch, không dính bùn cống hay mạt đá khu tây, nhưng gót dép bên phải của tên đi sau hơi vẹt vào trong theo kiểu người quen dồn trọng tâm để rút ngắn bước khi áp sát. Không phải dáng đi của nhân viên y tế trực hành lang từ sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lùi ba bước — Masanori nói, giọng không cao hơn tiếng nói chuyện bình thường nhưng đủ dội lại trên vách đá hành lang hẹp. — Hai tay đặt lên thành cáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đi trước hơi nghiêng đầu, giữ nụ cười nhạt của một nhân viên vừa bị kiểm tra nhầm ca."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thưa ngài, bệnh nhân ở buồng bốn khu điều trị có lệnh chuyển sang phòng hồi sức phía nam trước giờ đổi gác. Tôi có chữ ký xác nhận của tổ hộ tống..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã không nói hết câu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cổ tay phải của gã giật xuống dưới lớp chăn gấp nhanh hơn một cái chớp mắt. Không phải rút dao. Gã bóp vỡ một ống thủy tinh kẹp sẵn trong lòng bàn tay dưới nếp vải, cùng lúc hất tung cả tấm chăn dày về phía trước để che tầm nhìn. Một luồng bột trắng xám bùng ra, không phát nổ nhưng tỏa mùi hăng gắt xộc thẳng vào xoang mũi — thứ bột gây cay mắt và tê niêm mạc họng dùng để cắt liên lạc trong không gian kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đi sau không lao tới. Gã đạp mạnh vào thanh ngang dưới gầm cáng, đẩy chiếc cáng trống nặng trịch lao thẳng về phía Masanori như một khối gỗ chắn đường, còn bản thân gã xoay người lộn ngược ra sau góc rẽ, định chạy thoát về phía cầu thang phụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori không lùi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy chỉ nhích nửa bước sang trái, dùng cạnh bàn tay phải gõ gọn một nhịp vào góc khung gỗ của chiếc cáng đang lao tới. Lực gõ không lớn nhưng đánh trúng điểm mất cân bằng khiến chiếc cáng đang trớn văng lệch sang vách tường, bánh sắt nghiến trên nền đá tóe lửa rồi kẹt cứng giữa khung cửa gỗ của buồng trực cũ. Bàn tay trái của Masanori đồng thời vung ra, một luồng khí nén mỏng từ đầu ngón tay hất ngược tấm chăn đang bay cùng đám bột trắng dạt hẳn về phía tên đi trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng hít sâu — Masanori nhắc ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đã nín thở từ khoảnh khắc cổ tay tên kia cử động. Ông không lao xuyên qua đám bột mà đạp mũi chân vào chân tường bên phải, bật người lên cao ngang dầm xà gỗ hành lang để vượt qua màn khói trắng. Tay trái ông vẫn tê hai ngón cuối, các khớp ngón chỉ bám hờ lấy mép xà để giữ thăng bằng, còn tay phải rút thanh kiếm ngắn khỏi bao bên hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đi trước bị chính đám bột của mình tạt ngược vào mặt, mắt cay xè nhưng phản xạ không hề chậm. Gã rút hai thanh đoản côn từ trong ống tay áo y tế rộng thùng thình, gạt ngang lên đầu để đỡ đòn chém từ trên xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không chém thẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thanh kiếm ngắn trong tay phải ông khẽ rung lên, một lớp Phong chakra mỏng bén chạy dọc sống lưỡi, dài thêm chừng hai gang tay. Lưỡi kiếm chém sượt qua thanh đoản côn bên trái của địch không để đọ lực, mà lách vào khoảng trống ngay cổ tay áo, rạch đứt cả dải vải buộc giấu ám khí lẫn gân gấp cổ tay trái. Tên kia rít lên một tiếng ngắn qua kẽ răng, tay trái buông thõng, thanh đoản côn rơi xuống nền đá loảng xoảng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã không chịu khuất. Chân phải gã đá mạnh vào ống đồng Jin để tạo khoảng trống, đầu gối còn lại thúc lên bụng — đúng vào vùng sườn trái đang quấn băng của ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin xoay hông né nửa nhịp. Gối của địch vẫn sượt qua lớp áo đen trơn, chạm vào mép băng sườn khiến cơn đau nhói lên buốt óc như có kim đâm thẳng vào vết khâu cũ. Ông cắn chặt hàm, không lùi, dùng chính mũi chuôi kiếm nện thẳng vào xương quai xanh đối phương, đồng thời áp lòng bàn tay trái — nơi chỉ có ngón cái, ngón trỏ và ngón giữa còn đủ cảm giác — ấn mạnh xuống bả vai phải của gã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một dấu Đoạn Mạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên địch nhận ra ngay cảm giác lạnh buốt bất thường tại điểm chạm. Gã vặn người định đập đầu gối vào mặt Jin để cắt tiếp xúc, nhưng Masanori đã xuất hiện ngay sau lưng gã như một cái bóng không tiếng động. Hai ngón tay của Tổng chỉ huy điểm trúng huyệt sau gáy, rồi xoay nhẹ cổ tay khóa khớp khuỷu của gã ra sau lưng. Tên địch giật mình, hàm dưới bỗng cứng lại, định cắn vào răng hàm bên trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ hàm! — Jin quát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không kịp đặt đủ bốn dấu Đoạn Mạch. Ngay khoảnh khắc thấy gân cổ đối phương căng lên, Jin dồn lực tay phải, đấm thẳng cạnh nắm đấm vào khớp hàm dưới của gã từ dưới lên. Tiếng xương trật khớp khẽ khục một tiếng khô khốc. Miếng bọt trắng pha máu trào ra từ khóe miệng tên địch nhưng viên thuốc độc giấu trong kẽ răng hàm văng tuột ra ngoài, lăn trên nền đá trước khi kịp vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở đầu hành lang bên kia, một tiếng nổ nhỏ vang lên như tiếng pháo tép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên thứ hai — kẻ định chạy về phía cầu thang phụ — không thoát được ra ngoài. Hai bóng áo đen của đội trực gác nội khu đã chặn sẵn đầu cầu thang từ lúc tiếng bánh xe cáng bị hất vào tường. Gã bị dồn ép phải quay đầu, rút một lá phù nhỏ trong vạt áo định ném về phía cửa sổ thông gió để báo tin hoặc phá tường, nhưng một sợi dây thép mảnh đã quấn chặt lấy cổ tay gã từ phía trần hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng giết — Masanori nói vọng ra khi vẫn đang giữ chặt tên thứ nhất, đầu gối ép sát xuống bả vai gã trên nền đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng tên thứ hai điên cuồng hơn nhiều. Bị dây thép kéo giật lại, gã không tìm cách gỡ dây mà tự húc mạnh thái dương vào cạnh góc tường đá nhô ra ở khúc ngoặt hành lang, đồng thời dùng tay còn lại bóp nát một viên nén nhỏ giấu trong vạt cổ áo. Lần này không phải thuốc độc uống. Một làn khói xanh nhạt bốc ra từ cổ áo gã, kèm mùi thịt cháy khét lẹt rất nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ANBU trực gác lao tới đạp ngã gã xuống sàn, giật phăng vạt áo đang bốc khói ném ra xa, nhưng hơi nóng từ phản ứng hóa học đã làm cháy sém toàn bộ phần cổ và cằm dưới của tên địch. Gã co giật hai nhịp rồi nằm im bất động, đồng tử giãn rộng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hành lang chìm vào khoảng lặng nặng nề trong vài giây, chỉ còn tiếng thở dốc khàn khàn của kẻ bị trật khớp hàm dưới gối Masanori và tiếng bước chân gấp gáp của tổ y tế từ khu điều trị chạy ra sau khi nghe động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đứng dựa nhẹ lưng vào vách tường đá, tay phải vẫn nắm chuôi kiếm ngắn chưa tra vào vỏ. Vết đau ở sườn trái giật từng cơn theo nhịp tim, ẩm ướt dưới lớp áo đen trơn. Có lẽ một mũi chỉ vừa bị kéo căng, hoặc rỉ máu nhẹ. Tay trái ông buông thõng bên hông; hai ngón cuối vẫn tê dại như khối gỗ thừa, nhưng ba ngón còn lại không run."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kiểm tra buồng bốn và toàn bộ tầng điều trị — Masanori ra lệnh cho tổ trưởng trực nội khu vừa chạy tới, mắt không rời tên tù binh đang nằm sấp. — Đổi người gác ngoài cửa, giữ nguyên vị trí bệnh nhân, không chuyển buồng ai khi chưa có lệnh trực tiếp của tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô — Masanori nhìn sang y nhẫn mặt nạ mèo vừa bước ra từ buồng trực gần đó, tay vẫn cầm khay băng sạch. — Kiểm tra tên còn sống. Lấy thứ vừa rơi khỏi miệng hắn niêm lại. Và kiểm tra cổ tên chết ở góc cầu thang, xem có phải cùng loại dấu diệt khẩu với trạm bơm không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải dấu dưới da — y nhẫn mặt nạ mèo liếc nhanh sang xác tên thứ hai nơi tổ trực đang đứng vây quanh, chỉ thấy vệt cháy sém bên ngoài cổ áo. — Thứ đó là thuốc phù đốt từ vỏ áo. Gọn và bẩn hơn nhiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà quay lại, bước tới chỗ Jin, ánh mắt sau lớp mặt nạ mèo lướt một vòng từ đầu gối đến tay phải đang rỉ máu thấm qua băng cũ, rồi dừng ở mạng sườn trái của ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cởi áo — bà nói cộc lốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần. Chỉ bị kéo chỉ thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không hỏi ý kiến anh, Phó tổng chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori đứng dậy sau khi hai nhân viên trực nội khu tới còng tay, khóa chakra và bịt miệng tên tù binh còn sống để đưa xuống phòng giam tầng dưới. Ông nhặt tờ chuyển buồng rơi gần chiếc cáng bị lật, phủi nhẹ lớp bụi bột trắng bám trên mép giấy, nheo mắt nhìn kỹ con dấu mực đỏ ở góc dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dấu thật — Masanori nói chậm rãi. — Không phải dấu khắc giả. Là con dấu xuất kho của tổ hộ tống chuyển nhân chứng hôm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin giật mình, quên cả cơn nhói ở sườn khi cởi khuy áo đen trơn ngoài để y nhẫn kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chữ ký trên đó là của ai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa rõ nét, mực bị nhòe chỗ gập. Nhưng mẫu mã số ca trực khớp với tổ hộ tống đã nhận bản mã cuối cùng bên ngoài trước giờ đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghĩa là không chỉ có kẻ giả mạo — Jin nói, giọng trầm hẳn xuống. — Hoặc tổ hộ tống đã bị đánh úp dọc đường và bị lấy mất bộ dấu, hoặc trong đám hộ tống chuyển nhân chứng có kẻ đã bán tờ giấy này ra ngoài từ trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sayo đang kiểm đầu văn thư phía đông và người giao mã còn ở phòng — Masanori gấp tờ giấy lại, kẹp vào trong vạt áo. — Tôi sẽ cho gọi tổ hộ tống về đối chất riêng từng người. Còn anh, sau khi bà ấy dán lại chỗ sườn, mang người sang phòng họp nhỏ. Không đứng ngoài hành lang nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y nhẫn mặt nạ mèo đã kéo vén lớp áo lót bên trong của Jin lên. Vết khâu ở sườn trái đỏ tấy xung quanh mép, hai mũi chỉ ngoài cùng hơi rỉ huyết thanh hồng nhạt nhưng chưa bung hẳn. Bà không nói nhiều, dùng nhíp chấm dung dịch sát khuẩn lạnh buốt ấn thẳng vào vết thương khiến cơ bụng Jin siết cứng lại, rồi quấn thêm một vòng băng ép chắc hơn quanh eo ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vẫn chưa hết bốn mươi tám giờ — bà nói nhỏ, chỉ đủ để ông nghe khi quấn lại băng cổ tay phải. — Và tôi thấy hai ngón tay trái của anh vẫn cứng đờ lúc bám xà. Nếu anh còn nhảy nhót kiểu đó thêm một lần nữa trước sáng mai, tôi sẽ viết thẳng giấy báo cáo lên Tổng chỉ huy để treo tên anh khỏi danh sách tác chiến ít nhất một tuần."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bà viết thử xem — Jin đáp, giọng đều đều nhưng hơi khàn vì bụi cay vẫn còn vướng trong cổ họng. — Xem lúc đó ai ký lệnh cho tổ của bà đi nhận thuốc bổ sung."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổng chỉ huy ký — bà đáp tỉnh bơ, siết nút băng ở cổ tay phải mạnh hơn mức cần thiết nửa phần lực khiến Jin khẽ nhếch mép. — Xong rồi. Đừng để dính nước."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng họp nhỏ ở tầng giữa yên tĩnh hơn hẳn khu điều trị, chỉ có ánh đèn dầu vàng vọt hắt lên chiếc bàn gỗ dài đặt đầy vật chứng đã niêm phong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo đã có mặt ở đó từ vài phút trước. Phó tổng chỉ huy phụ trách tình báo không mặc áo choàng xám bạc rộng mà chỉ mặc bộ giáp lưới và áo tay ngắn gọn gàng, bên hông đeo hai túi hồ sơ nhỏ. Khi Jin bước vào, bà đang đối chiếu chiếc hộp thiếc có hai lỗ bẻ của tiệm sửa cân với một bản vẽ sơ đồ các trạm cân và kho hàng khu bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nghe chuyện dưới hành lang rồi — Sayo không ngẩng đầu lên ngay, giọng bình thản nhưng ánh mắt sắc như dao cạo. — Hai kẻ mặc áo y tế. Một chết vì đốt thuốc cổ áo, một bị anh đánh trật hàm. Khá gọn, trừ việc lại để mất một đầu mối biết nói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn tự đập đầu vào tường trước khi dùng thuốc — Jin kéo ghế ngồi xuống đối diện bà, đặt thanh kiếm ngắn lên bàn bên cạnh tay phải. — Không phải lúc nào cũng kịp khóa hàm cả hai tên cùng lúc, Sayo. Nếu cô thích bắt sống tuyệt đối, lần sau tôi nhường cô đứng chặn đầu cầu thang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo ngẩng lên, liếc nhìn dải băng mới quấn lộ ra dưới cổ tay áo phải của Jin, rồi khẽ nhếch môi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi phụ trách tình báo, không phải lá chắn thịt ở cửa cầu thang. Mà anh nhìn thảm hại hơn lúc trưa rồi đấy, Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vẫn đủ sức đi dạo thêm một vòng trước khi ngủ — Jin tựa lưng vào thành ghế, hất cằm về phía đống hồ sơ trên bàn. — Có gì mới?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayo đẩy hai tờ giấy sang phía ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ nhất, kết quả từ hộp thiếc thu ở tiệm ông Gen. Lá thiếc có hai lỗ bẻ kia không phải mảnh vụn bình thường. Chuyên viên kỹ thuật vừa khớp nó với phần gờ khóa của thùng cân lưu động dùng tại trạm cân khu tây — loại thùng được thiết kế có hai đáy giả để tráo trọng lượng mà không làm lệch kim đồng hồ bên ngoài. Diều Hâu mượn quả cân chuẩn của ông Gen bốn ngày trước để tự kiểm lại mức chênh lệch của thùng hàng mà anh ta ký nhận. Anh ta đã nghi ngờ từ lúc đó, nhưng chưa kịp báo lên trên thì bị rút đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn vụ \"người ở dưới\" mà thằng bé phụ lò khai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kết hợp với lời khai của tên mang lệnh giả ở kho củi — Sayo chỉ ngón tay lên bản đồ khu bắc Konoha. — Tên ở kho củi dù chưa khai danh tính người giao lệnh, nhưng lộ trình hắn định chuyển mũi cơ động tới là **trạm nước bắc**. Bọn tôi vừa lục lại hồ sơ công trình ngầm của làng từ hai mươi năm trước. Trạm nước bắc không chỉ có hệ thống bơm mặt đất. Bên dưới bể lắng số hai có một đường cống bảo trì cũ bị niêm phong từ thời chiến tranh lần ba, nối thông ra vùng mương cạn ngoài rìa rừng phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin chồm người tới, mắt quét dọc theo những nét mực đỏ đánh dấu đường ống trên bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường cống đó đủ lớn để chở người hoặc hàng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ cho hai người đi song song, thậm chí đẩy xe trượt nhỏ — Sayo gõ nhẹ đầu ngón tay lên điểm giao giữa trạm nước và đường hào cũ. — Và trùng hợp làm sao, cách đây hai tiếng, một tổ tuần tra an ninh làng báo về có nhóm công nhân bảo trì xin sửa van khóa phụ ở trạm nước bắc vào ca tối. Giấy xin phép có dấu của một phòng hậu cần bên ngoài, hoàn toàn hợp lệ về mặt giấy tờ, nhưng không đi qua lịch bảo trì định kỳ của làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori bước vào phòng đúng lúc Sayo vừa dứt lời. Tổng chỉ huy đã thay một chiếc áo choàng trắng ngà khác, hai viền rộng sạch sẽ, gương mặt không lộ vẻ mệt mỏi dù đã đứng suốt từ trưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổ hộ tống chuyển nhân chứng đã bị giữ lại để tách cung — Masanori nói ngay khi đóng cửa phòng. — Người đội trưởng tổ hộ tống xác nhận lúc nhận mã cuối cùng ở trạm chuyển, có một nhân viên văn thư phụ đã xin mượn sổ đối chiếu để đóng dấu xác nhận ca. Kẻ đó biến mất khỏi chốt nửa tiếng sau. Đó là mắt xích nối thẳng tới hai kẻ đẩy cáng lúc nãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Văn thư phụ đó là người mới chuyển về trong tháng này? — Jin hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng. Hồ sơ lý lịch sạch sẽ, không nằm trong diện nghi vấn ban đầu của Phản gián — Masanori nhìn thẳng vào Sayo. — Cô cho Nứa và Sậy khoét sâu đường này. Kiểm tra lại toàn bộ những người được điều chuyển vào các tổ văn thư, hậu cần và trạm chuyển trong ba tháng gần đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã cho người làm rồi — Sayo gật đầu. — Tên giả học việc bị đâm dưới cống vẫn đang hấp hối ở phòng cấp cứu, nhưng đội của Sậy đã lấy được mẫu vân tay và chất keo đặc biệt trên áo hắn. Không phải hàng của làng ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Masanori quay sang Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn trạm nước bắc. Ta không thể để chúng dọn sạch dấu vết dưới khoang ngầm trước nửa đêm. Nếu đúng như lời thằng bé phụ lò nói, \"người ở dưới\" đang nằm ở đó — hoặc là đầu mối sống còn lại của đội Diều Hâu, hoặc là nơi chúng tập kết toàn bộ hồ sơ và tang vật trước khi tuồn ra khỏi làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đi — Jin đứng dậy, động tác dứt khoát nhưng vẫn giữ chừng mực để không làm vết thương ở sườn kéo căng. — Cho tôi một mũi cơ động gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiểu đội của Ca đang rút nghỉ theo lệnh, không động vào — Masanori nhắc rõ ràng, không nhân nhượng. — Đá đang nằm điều trị, Hạc và Lửng không tái điều. Bấc vừa tiếp nhận điểm cống xong nhưng cả cụm của cậu ta đã chạy từ chiều. Anh lấy một tiểu đội dự bị từ Phân đội Hộ vệ và Phản ứng đang trực ca tối, cộng thêm một người của Phản gián để khóa dấu và nhận diện hiện trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Năm người hỗ trợ, thêm cụm trưởng nữa? — Jin nhẩm tính."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ dùng cho một trạm nước. Không đánh động cả khu phố bắc, không để dân thường thấy ANBU kéo quân rầm rộ — Masanori nhấn mạnh. — Cụm trưởng Bấc biết rõ địa hình cống khu vực đó, tôi cho cậu ta đi cùng anh với tư cách trinh sát và chỉ huy mũi kẹp đường thoát, nhưng lực lượng chính vẫn là tiểu đội trực của Hộ vệ và Phản ứng. Chấp nhận không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chấp nhận — Jin đáp. — Thời gian xuất phát?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nửa tiếng nữa. Nhưng trước khi anh tới điểm tập kết ở cổng sau khu bắc — Masanori dừng lại một nhịp, ánh mắt hơi nheo lại — ghé qua đầu đường gần khu học viện một chút. Kakashi vừa nhắn tin qua chim truyền tin nội bộ. Cậu ta có việc muốn đưa tận tay anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhíu mày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sao cậu ta không gửi thẳng về tổng bộ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu ta bảo chuyện này liên quan đến hai đứa trẻ trong danh sách hồ sơ bị truy cập — Masanori đáp gọn. — Và cậu ta không muốn tin này chạy qua bàn giấy của bất kỳ tổ văn thư nào nữa."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trời chạng vạng tối hẳn khi Jin rời cơ sở ANBU qua lối phụ phía tây. Ông đã thay bộ đồ tác chiến đen trơn, không đeo áo choàng xám bạc của Phó tổng chỉ huy, trên mặt chỉ đeo chiếc mặt nạ trắng có hai nét vạch chéo màu đỏ sẫm quen thuộc — nhưng lúc đi qua con hẻm vắng sau dãy nhà gỗ khu dân cư, ông tạm đẩy mặt nạ lên lệch sang một bên thái dương để dễ thở hơn trong cái gió lạnh đầu đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con đường nhỏ dẫn ra rìa bãi tập cũ của học viện ninja vắng người qua lại vào giờ cơm tối. Ánh đèn từ các quán ăn phía xa hắt ra những vệt vàng ấm áp, tương phản hoàn toàn với mùi thuốc sát trùng và mùi khói cháy khét vẫn còn vương trên vạt áo của Jin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi đang ngồi vắt vẻo trên hàng rào gỗ thấp cạnh gốc cây thông già, một tay cầm cuốn sách bìa cam quen thuộc, mắt còn lại lười biếng nhìn xuống mặt đường đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chậm mất bốn phút so với giờ tôi nhắn — Kakashi nói mà không ngẩng đầu lên, lật qua một trang sách. — Đừng nói với tôi là anh già đến mức leo hai tầng cầu thang cũng phải nghỉ lấy hơi nhé, Phó tổng chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bước tới, đứng dừng lại dưới bóng cây, không thèm giấu vẻ mệt mỏi trên khóe mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chậm vì có hai thằng khốn mặc áo y tế vừa đẩy cáng trống vào định dọn sạch khu điều trị — Jin đáp, giọng lạnh tanh. — Nên nếu cậu gọi tôi ra đây chỉ để đọc sách và sủa mấy câu vô thưởng vô phạt thì cất cái bản mặt lười đó về nhà mà ngủ đi, Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khựng tay lật trang, gập cuốn sách lại nhét vào túi sau áo vest xanh lá của Jōnin. Gã nhảy xuống khỏi hàng rào, hai tay đút túi quần, đi vòng nửa bước để nhìn kỹ cánh tay phải đang quấn băng mới của Jin và phần hông hơi cứng của ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Áo y tế? — Con mắt duy nhất lộ ra của Kakashi nheo lại, giọng đùa cợt biến mất trong tích tắc. — Chúng vào được tận khu điều trị?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có dấu thật của tổ hộ tống chuyển nhân chứng. Một tên chết tại chỗ vì tự đốt thuốc cổ áo, một tên tôi đánh trật hàm giữ lại rồi — Jin dựa nhẹ vai vào thân cây thông, tay phải vô thức chạm vào chuôi kiếm. — Nhưng chuyện đó Tổng chỉ huy và Sayo đang siết. Cậu có gì? Đừng nói là cậu tìm thấy thêm giấy hẹn giả."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải giấy hẹn giả — Kakashi rút từ trong ngực áo ra một mảnh vải thô màu xám sẫm, gói một chiếc kunai cũ đã gãy mất phần vòng đuôi. — Khoảng một tiếng trước, lúc tôi lượn qua khu rừng tập gần trạm nước bắc để xem trước địa hình cho mấy đứa nhóc sắp nhận lớp, tôi thấy có hai tên mặc đồ thợ sửa đường ống đứng rình ở rìa bờ rào. Không phải lính của làng. Cách chúng giấu trọng tâm và đặt tay gần túi hông rất giống đám bám đuôi phân thân của tôi ở trạm bơm hôm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin cầm lấy mảnh vải, mở ra xem. Trên lưỡi thép xỉn màu của chiếc kunai gãy có một vệt keo mờ màu nâu xám — giống hệt loại keo dẫn chất mà chuyên viên mặt nạ chồn từng tìm thấy trên bìa hồ sơ và găng tay địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu đụng độ với chúng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không. Tôi chỉ ném hòn đá thử phản xạ rồi lùi ra chỗ sáng để chúng tưởng là người dân đi lạc, nhưng trước đó tôi thấy một tên khác đứng trên mái kho chứa phía bắc đưa mắt nhìn về phía dãy nhà trọ khu này — Kakashi hất đầu về phía con đường dẫn về khu căn hộ cũ của Naruto. — Hồ sơ của Naruto, Sasuke và tôi đều nằm trong tập tài liệu bị truy cập. Thằng nhóc Naruto chiều nay vừa chạy ngang qua tiệm tạp hóa đầu dốc, miệng còn lải nhải chuyện ngày mai chia đội. Tôi không nghĩ đám chuột đó rảnh rỗi đến mức đứng ngắm phong cảnh gần nhà một Jinchūriki và đứa trẻ cuối cùng của tộc Uchiha chỉ để hóng gió đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin im lặng vài giây. Ông gói chiếc kunai lại, nhét vào túi trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bọn tôi chuẩn bị đánh vào trạm nước bắc ngay bây giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhìn thẳng vào ông, ánh mắt bỗng trở nên sắc sảo khó đoán."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một mình anh? Với cái tay trái còn chưa khép nổi hai ngón út kia à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mắt cậu tinh nhỉ — Jin nhếch mép, cười khẩy một cái đầy chua chát. — Đéo đến lượt thằng suốt ngày trễ hẹn như cậu phải lo cho tay của tôi. Tôi có một tiểu đội của Phân đội Hộ vệ và Phản ứng đi cùng, cộng thêm cụm trưởng Bấc kẹp đường cống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— À, thế thì may — Kakashi thở dài một hơi giả tạo, tay gãi gãi sau gáy. — Chứ tôi sợ ngày mai vừa nhận đám nhóc Đội 7 xong lại phải đi dự thêm một đám tang nữa, phiền phức chết đi được. Mà nói thật nhé, Jin... anh có chắc cái đầu của anh hôm nay còn tỉnh để chỉ huy hiện trường không đấy? Vết sườn đêm đột nhập chưa lành, trưa nay lại mới va chạm ở tường nước, giờ lại thêm vụ hành lang. Anh định chứng minh cái gì với Masanori, hay định tự viết tên mình vào danh sách bệnh nhân dài hạn luôn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Câu nói chọc trúng đúng chỗ nhạy cảm. Jin trừng mắt nhìn Kakashi, giọng gắt hẳn lên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câm mẹ cái miệng lại đi, Kakashi. Nếu cậu rảnh quá không có việc gì làm thì tự đi mà giữ cửa cho hai thằng nhóc kia, đừng đứng đây giảng đạo lý y đức cho tôi nghe. Tôi biết giới hạn của mình ở đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết giới hạn mà suýt nữa phải dùng tới Nghịch Mạch ở hành lang nếu Masanori không đứng chắn sẵn? — Kakashi phản đòn không chớp mắt, giọng vẫn đều đều nhưng từng chữ rơi xuống như đá tảng. — Đừng tưởng tôi không biết thói quen của anh lúc bị dồn góc, Jin. Hồi còn chạy chung tổ ở biên giới Thảo Quốc, lần nào sườn bị rách là tay anh cũng tự động đưa về cổ tay trái. Hồi đó còn có tôi đứng bên cạnh chặt ngang tay anh lại. Bây giờ anh làm tới chức Phó tổng chỉ huy rồi, dưới trướng cả trăm thằng lính nhìn vào, không ai dám chặt tay anh đâu. Nên nếu anh ngu đến mức bật cái thuật chó chết đó thêm lần nữa khi tay chưa hồi, thì người phải dọn xác anh không phải địch đâu, mà là lão Tổng chỉ huy đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin khựng lại. Câu mỉa định bật ra nghẹn lại nơi cuống họng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn Kakashi vài giây dưới bóng thông tối thẫm. Thằng nhóc năm nào giờ đã là một Jōnin tinh anh bậc nhất làng, vẫn cái vẻ lười biếng chết tiệt đó, nhưng khi nó nói thẳng vào mặt thì lại đâm đúng chỗ đau nhất mà không ai trong ANBU dám nói với ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chưa dùng — Jin nói khẽ hơn, kéo lại chiếc mặt nạ trắng vạch đỏ che kín khuôn mặt, chỉ để lộ đôi mắt lạnh lẽo sau hai khe hở. — Và tôi cũng không có ý định dùng. Cậu giữ mắt ở khu dân cư và gần chỗ thằng nhóc Naruto đêm nay đi. Nếu có kẻ nào mò tới thử lại dấu vết hoặc tiếp cận nó với Sasuke trước sáng mai, đừng nương tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần anh dặn — Kakashi quay người, bước lùi vào bóng tối của con hẻm. — Đánh xong trạm nước thì nhớ lết xác về phòng y tế mà nằm, đồ cứng đầu. Đừng để tới lúc tôi dẫn học trò đi làm nhiệm vụ đầu tiên lại thấy Phó tổng chỉ huy ANBU phải chống nạng ra cổng tiễn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biến đi — Jin đáp gọn, rồi phóng người lên mái ngói thấp, biến mất về phía bắc trước khi Kakashi kịp nói thêm câu nào."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Điểm tập kết nằm cách trạm nước bắc hai trăm bước chân, khuất sau bức tường đá rêu phong của một kho trữ than bỏ trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Jin đáp xuống khoảng sân tối, sáu bóng người trong bộ đồ đen trơn đã đứng sẵn theo hai hàng dọc gọn ghẽ, hoàn toàn không phát ra tiếng thở thừa hay tiếng va chạm vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cụm trưởng Bấc — người vừa trở về từ điểm chặn cống buổi chiều — bước lên một bước, khẽ cúi đầu. Áo đen trơn trên người gã vẫn còn hơi ẩm của sương đêm và một vệt bùn khô nơi gấu quần chưa kịp thay, nhưng ánh mắt sau chiếc mặt nạ gỗ sẫm hoàn toàn tỉnh táo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Phó tổng chỉ huy — Bấc nói nhanh, giọng thấp. — Đường cống thoát từ bể lắng số hai của trạm nước bắc thông ra mương cạn phía rừng thông vẫn còn vết mở mới. Tôi đã cho người đặt hai chốt ngầm chặn hai đầu mương ngoài rìa rừng, đề phòng có kẻ chuồn qua đường ống trước khi ta áp sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin gật đầu, liếc sang năm người còn lại đứng phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn người mặc đồng phục tác chiến gọn gàng, không đeo áo choàng dài, bên hông phải đều treo thêm ống khói báo hiệu ngắn và dây khóa thép đặc chủng của Phân đội Hộ vệ và Phản ứng. Người đứng đầu hàng — tiểu đội trưởng với một viền chỉ mảnh màu xám nhạt ở cổ áo đen — đeo bao tay da gia cố thép, dáng đứng chắc nịch kiểu người chuyên mở đường đầu mũi. Người thứ năm đứng tách nhẹ sang bên, mang túi dụng cụ phong ấn và cặp ống thủy tinh thu mẫu của Phản gián."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt — Jin nói ngắn gọn, trải nhanh bản vẽ sơ đồ trạm nước bắc lên nắp thùng gỗ cũ, chỉ ngón tay trỏ trái vào hai điểm đỏ. — Mục tiêu của ta là khoang ngầm nằm dưới bể lắng số hai. Theo báo cáo an ninh làng, có một nhóm giả danh công nhân bảo trì đang ở bên trong từ đầu giờ tối. Không loại trừ khả năng chúng đã gài bẫy nước hoặc phù nổ quanh đường ống giống vụ ở cống chiều nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông nhìn thẳng vào tiểu đội trưởng Phân đội Hộ vệ và Phản ứng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiểu đội của anh giữ mặt đất và cửa chính nhà bơm. Nhiệm vụ: cắt đường liên lạc, cô lập lối vào từ cửa sổ mái và chặn mọi kẻ định thoát lên phía trên. Không cho bất kỳ ai chạm vào van xả chính — nếu chúng xả toàn bộ bể lắng xuống khoang ngầm, ta sẽ mất sạch cả tang vật lẫn người ở dưới nếu còn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ. Tôi sẽ giữ van xả bằng hai người đầu mũi, hai người còn lại khóa nóc và cửa sau — tiểu đội trưởng đáp ngay, không hỏi thừa nửa câu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cụm trưởng Bấc, anh cùng người của Phản gián theo tôi xuống đường ống bảo trì từ phía hông bể lắng số một — Jin tiếp tục, giọng lạnh đi. — Đường đó hẹp hơn nhưng ít bị để ý nhất. Nếu chúng có người canh lối xuống, tôi mở đường. Bấc khóa hậu và chặn rút. Phản gián giữ phía sau, ưu tiên cắt dấu diệt khẩu và thu mẫu ngay khi khống chế được mục tiêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ — Bấc gật đầu, kiểm tra lại dây buộc chuôi dao ngắn bên hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không dùng hỏa phù bừa bãi trong đường ống khí ẩm — Jin dặn thêm câu cuối, mắt quét qua cả đội. — Vào vị trí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không một tiếng hô, cả bảy bóng đen chia làm hai mũi, men theo bóng tường rêu ẩm áp sát trạm nước bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trạm nước bắc nằm ở rìa khu dân cư cũ, bao quanh bởi bức tường gạch cao quá đầu người và một khoảng sân bê tông ẩm ướt lúc nào cũng vang tiếng nước chảy ầm ì từ các máy bơm thủy lực cổ. Dưới ánh trăng mờ bị mây che khuất quá nửa, tòa nhà chính lù lù như một khối đá xám nặng nề. Không có ánh đèn hắt qua khe cửa sổ, nhưng từ ống thông gió thấp sát mặt đất lại tỏa ra mùi dầu đốt đèn và mùi ẩm mốc của đất mới đào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiểu đội Hộ vệ và Phản ứng tản ra cực nhanh. Hai người bám theo đường ống sắt dọc tường ngoài leo thẳng lên mái ngói rêu, không một tiếng sột soạt. Tiểu đội trưởng cùng người còn lại áp sát cửa thép bên hông phòng van chính, rút thanh nêm thép mỏng lách vào khe khóa không cần dùng sức mạnh phá cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía bên kia sân, Jin dẫn Bấc và nhân viên Phản gián lướt qua khoảng tối sau bể lắng số một. Nắp cống bảo trì bằng gang nặng chừng nửa tạ đã bị ai đó nhấc lệch sang một bên từ trước, để lộ miệng hố sâu hun hút dẫn xuống bậc thang sắt gỉ sét. Từ dưới lòng đất vọng lên tiếng bước chân kéo lê rất khẽ và tiếng gỗ va vào nhau côm cốp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng đang chuyển đồ. Hoặc chuẩn bị đốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin ra hiệu bằng hai ngón tay phải hướng xuống dưới. Bấc lập tức thả một mảnh vải nhỏ thấm dầu vào khe nắp cống để triệt tiêu tiếng động nếu nắp bị sập lại, rồi gật đầu sẵn sàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không trèo theo bậc thang sắt. Ông bám mũi chân vào vách tường gạch ẩm của giếng xuống, trượt dọc theo bóng tối như một con nhện, tay phải giữ thanh kiếm ngắn đã rút khỏi vỏ, tay trái áp nhẹ vào mặt tường để định hướng. Độ sâu chừng bốn thước. Xuống tới đáy giếng là một hành lang ngầm xây bằng đá xanh, rộng vừa hai người đi ngang, trần vòm thấp đến mức người cao lớn phải hơi khom vai nếu muốn vung tay mạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách họ chừng hai mươi bước chân, ở khúc ngoặt dẫn vào khoang ngầm dưới bể lắng số hai, ánh đèn dầu vàng vọt hắt ra trên nền đá ướt sũng. Có ít nhất ba bóng người đang đứng đó, lưng quay về phía hành lang. Một tên đang cúi xuống buộc chặt dây thừng quanh một chiếc hòm gỗ dài bọc vải dầu. Hai tên còn lại đứng gác gần cửa khoang, tay giữ sẵn thanh sắt và túi nhẫn cụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tiếng nói chuyện. Chỉ có tiếng nước nhỏ giọt *tách... tách...* từ trần vòm xuống vũng nước đọng dưới chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bỗng tên đứng gác bên trái khựng lại, mũi khẽ hít một hơi. Gã quay ngoắt đầu về phía hành lang tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có mùi... — gã vừa mở miệng, chưa kịp hét báo động thì mặt trên trần khoang bỗng vang lên hai tiếng *bịch* khô khốc, theo sau là tiếng kính cửa sổ mái vỡ toang và tiếng bước chân rầm rập từ phòng van chính dội xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiểu đội Hộ vệ và Phản ứng đã nổ phát súng đầu tiên đúng thời điểm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Địch! Khóa cửa hầm! — tên gác bên phải gầm lên, tay vung mạnh về phía tường đá để giật cần gạt sập cánh cửa sắt ngăn cách hành lang với khoang ngầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Muộn rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đạp mạnh chân vào vách đá phía sau, lao thẳng tới như một mũi tên đen xuyên qua ánh sáng mờ nhạt. Không có lời mỉa mai, không có khoảng dừng vô ích. Thanh kiếm ngắn trong tay phải ông vung ngang, luồng Phong chakra bén lẹm phóng ra trước lưỡi kiếm thêm nửa sải tay, chém đứt phăng thanh sắt nối với cần gạt cửa hầm ngay trước khi ngón tay tên địch kịp kéo xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên gác bên trái lập tức kết ấn cực nhanh — không phải Thủy Độn bình thường mà là một làn sương dày đặc có mùi tanh nồng phụt ra từ miệng gã, lấp kín toàn bộ nửa đầu khoang ngầm chỉ trong một nhịp thở để che tầm nhìn cho đồng bọn phía trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Vụ Ẩn chi Thuật! — Bấc từ phía sau Jin quát cảnh báo, đồng thời phóng ra ba chiếc kunai gắn dây thép về phía góc tường nơi tên buộc hòm vừa biến mất vào màn sương trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ nguyên đội hình, đừng tiến sâu khi chưa rõ bẫy dưới chân — Jin ra lệnh gọn, hai chân dừng lại ngay mép màn sương, tai căng ra nghe từng tiếng động nhỏ nhất giữa tiếng nước chảy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong màn sương đặc quánh, hai luồng ám khí bén ngót xé gió lao thẳng vào ngực Jin và vai Bấc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bấc nghiêng người né, thanh dao ngắn trong tay gã gạt tung một chiếc shuriken văng vào tường đá tóe lửa. Cùng lúc đó, một tên địch khác bất ngờ lao ra từ bên hông màn sương, không tấn công người đứng trước mà ném thẳng hai lá phù nổ về phía vòm trần hành lang ngay sau lưng tổ ANBU — định đánh sập đường rút và chôn sống cả mũi vào!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không kịp chạy lại chặn phù bằng tay. Đôi chân ông trụ chặt xuống nền đá ướt, tay phải thu kiếm về ngang sườn, còn tay trái — với ba ngón lành lặn — nhanh chóng đặt thế ấn hẹp với ngón cái và ngón trỏ áp sát vào nhau ngay trước miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Phong Độn: Hoành Phong!**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một dải gió nén mỏng nhưng cực gắt, bề ngang vừa đúng bằng một thân xe, quét ngang từ dưới lên trên dọc theo hành lang hẹp. Luồng gió không thổi bay cả căn hầm, nhưng đủ lực hất tung hai lá phù nổ chưa kịp kích hoạt dính ngược vào mảng tường bên trong khoang ngầm, đồng thời xé toạc nửa màn sương dày trước mặt thành hai mảng rách nát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tiếng nổ *ẦM! ẦM!* dội vang liên tiếp bên trong khoang ngầm ngay sau đó, làm rung chuyển cả trần đá phía trên. Khói đen hòa lẫn bụi vữa sụp xuống rào rào, để lộ bốn bóng địch — ba tên lúc nãy cộng thêm một tên thứ tư vừa chui ra từ đường ống thoát nước hẹp ở góc tường đối diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên thứ tư chính là kẻ nguy hiểm nhất. Gã mặc áo giáp lưới kín cổ, trên tay đang cầm sẵn một trục cuốn nhỏ bọc da sẫm màu và một cây trường côn bằng thép đen. Thấy màn sương bị xé toạc và đồng bọn bị sức ép vụ nổ làm choáng váng, gã không bỏ chạy mà gầm lên một tiếng, đạp mạnh xuống nền đá để tung đòn Thổ Độn nâng một dải tường đá sắc nhọn chắn ngang miệng khoang, định câu giờ để chui vào đường ống hẹp thoát ra mương cạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bấc, chặn đường ống! — Jin quát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không đợi tường đá mọc cao quá thắt lưng. Ông bật người vượt qua mép tường vừa nhô lên, mắt quét nhanh qua ba tên địch đang loạng choạng đứng dậy giữa lớp bụi mù và vũng nước cạn. Một tên đang rút phù kích hủy chiếc hòm gỗ dài bọc vải dầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không thể để chiếc hòm bị đốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khoảnh khắc lơ lửng giữa không trung, Jin hít sâu một hơi, luồng chakra mang tính chất **Hỏa** nóng rực cuộn lên từ đan điền lên tới lồng ngực — làm vết thương ở sườn trái nhói lên một nhịp đau thấu xương vì áp lực khí nén. Đã lâu ông chưa dùng Hỏa Độn trong không gian hẹp có đồng đội ở sau lưng, và ông phải kiểm soát chặt phạm vi để không tự nướng chín cả nhóm mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngón cái và ngón trỏ tay phải — đang cầm chuôi kiếm kẹp ngược — khẽ khép lại theo ấn bán phần cùng tay trái tạo thành hình chữ *Tị*."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Hỏa Độn: Hỏa Xà Tuyến!**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một dải lửa đỏ sẫm không bung rộng thành biển lửa, mà cuộn xoắn thành một đường roi hẹp dài gần năm thước, rít lên tiếng cháy xèo xèo khi lướt qua không khí ẩm ướt. Đầu ngọn lửa tạt chính xác vào khoảng trống giữa hai tên địch đang đứng cạnh chiếc hòm gỗ, ép gã cầm phù phải ném bỏ lá phù cháy dở và lăn vội sang góc tường ẩm để tránh bị thiêu cháy mặt. Sức nóng dữ dội làm hơi nước trong khoang ngầm bốc lên thành từng cuộn hơi mù mịt; ngay khi thấy tên cầm phù lăn ra xa, Jin chủ động cắt dòng chakra sớm và hất lệch đầu roi lửa sang mảng tường đá ẩm bên cạnh để giữ nguyên chiếc hòm bọc vải dầu chỉ cách vệt cháy ba gang tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bây giờ! — Jin quát khi vừa tiếp đất xuống nền đá ướt, hai đầu gối chùng xuống nén cơn đau buốt từ vết va chạm ban chiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cụm trưởng Bấc đã phi người qua đầu bức tường đá thấp từ trước khi ngọn lửa tắt hẳn. Hai lưỡi dao ngắn trong tay gã xoay ngược, lao thẳng vào tên dùng Thủy Độn lúc nãy đang định kết ấn lần hai. Tên địch giơ tay đỡ, nhưng lực tay của Bấc nặng hơn hẳn dự đoán. Lưỡi dao thứ nhất rạch toạc lớp giáp cổ tay địch, lưỡi thứ hai găm thẳng vào bả vai khiến gã khuỵu xuống nền nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhân viên Phản gián đi cùng không lao vào chém giết. Gã tung ra hai lá bùa lưới màu xám nhạt, dán thẳng lên ngực tên địch đang lăn dưới đất cạnh chiếc hòm gỗ để khóa tức thì dòng chảy chakra, đồng thời lao tới giật lấy lá phù cháy dở ném vào vũng nước đọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đối đầu trực diện với tên cầm trường côn thép đen — kẻ đang đứng chắn ngay trước miệng đường ống thoát nước hẹp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã địch xoay cây trường côn một vòng cực nhanh, đầu côn quét ngang tầm đầu Jin với lực gió rít mạnh. Jin cúi thấp người né qua đường quét, dùng thanh kiếm ngắn tay phải chém ngược lên thân côn. Tiếng kim loại va chạm chói tai vang lên khắp khoang ngầm. Lực chấn động dội ngược vào lòng bàn tay phải làm thanh kiếm hơi rung lệch nhịp, còn tay trái ông phải chuyển sang bám hờ vào mép tường đá giữ thăng bằng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã địch nhận ra ngay cánh tay đánh kiếm của Jin không còn đủ lực đè."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một thằng què mà dám xuống đây một mình à? — gã gầm lên, thu ngắn cây trường côn lại rồi đâm thẳng liên tiếp ba mũi vào ngực và sườn trái của Jin, tốc độ nhanh đến mức tạo thành ba bóng thép mờ ảo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không lùi nổi vì sau lưng là mép tường đá mới nhô lên. Ông nghiêng vai né mũi đầu tiên, dùng sống kiếm gạt mũi thứ hai lệch sang bên, nhưng mũi thứ ba vẫn sượt qua lớp áo đen ở mạn sườn phải. Ngay khoảnh khắc cây trường côn vừa lao hết đà, Jin bước thẳng vào trong khoảng cách sát thân — nơi cây trường côn dài trở nên vướng víu nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tay phải ông xoay ngược cổ tay, đâm mũi kiếm sượt qua đùi trái đối phương để ép gã hạ trọng tâm, còn phần gốc bàn tay trái đập thẳng liên tiếp vào hai điểm huyệt trên cổ tay và khuỷu tay cầm côn của địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không cần đủ bốn dấu Đoạn Mạch. Một cú nện xương trúng vào dây thần kinh quay ở khuỷu tay đã đủ làm năm ngón tay của gã địch đột ngột mở toang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cây trường côn rơi xuống vũng nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng tên địch này lì lợm hơn gã áo y tế ở hành lang. Mất vũ khí, gã không tìm cách bỏ chạy vào đường ống nữa mà giật mạnh chốt cài ở phần trục cuốn bọc da đeo bên thắt lưng, định tự kích nổ hủy luôn cả tài liệu mang theo người lẫn hai kẻ đứng sát bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng hòng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin không dùng tay trái nữa. Ông đá mạnh gót chân vào đầu gối gã khiến gã quỵ xuống một bên, đồng thời dồn toàn bộ sức mạnh còn lại vào cú xoay vai phải, chém gọn sống kiếm vào gáy đối phương trước khi ngón tay gã kịp kéo bung sợi dây chốt của trục cuốn. Tên địch gục xuống bất tỉnh, đầu đập nhẹ xuống vũng nước nông, hơi thở vẫn còn nhưng đã hoàn toàn mất ý thức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ phía trên trần khoang ngầm, nắp cửa thông khí bật mở. Hai bóng người của Phân đội Hộ vệ và Phản ứng nhảy xuống gọn lẹ, ánh mắt sắc lạnh quét nhanh một vòng xác nhận cục diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mặt đất đã sạch — tiểu đội trưởng báo cáo gọn khi đáp xuống cạnh mép tường đá bị phá. — Hai tên giả thợ canh cửa phòng van: một tên bị khống chế sống, tên kia cố rút phù nổ nên tôi buộc phải hạ tại chỗ. Van xả chính an toàn. Không có tiếng động lọt ra khu phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bấc vừa khóa chặt cổ tay và bịt miệng hai tên tù binh còn sống bằng dây phong ấn của Phản gián, ngẩng đầu lên nhìn Jin đang đứng thở dốc nhẹ bên vách tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt sống ba trên bốn tên ở dưới này — Bấc nói, giọng vẫn bình tĩnh dù vai áo bên trái của gã vừa bị mảnh vỡ đá từ vụ nổ sượt qua rách một đường dài. — Tên thứ tư chết do vết thương cũ từ vụ nổ phù lúc nãy hay sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin liếc nhìn tên buộc hòm lúc nãy. Gã nằm sấp ở góc tối nhất của khoang, nửa mặt bị mảnh đá văng từ vụ nổ phù của chính đồng bọn cắm sâu vào thái dương, máu loang đỏ cả một mảng vũng nước cạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chết vì tự làm tự chịu — Jin đáp, tra thanh kiếm ngắn vào vỏ bên hông rồi ép nhẹ cánh tay phải vào cạnh sườn cho bớt căng. — Kiểm tra cái trục cuốn trên thắt lưng tên cầm côn này trước. Cẩn thận bẫy dây chốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhân viên Phản gián lập tức tiến tới, rút một chiếc kẹp phong ấn nhỏ tháo rời phần trục cuốn khỏi thắt lưng tên địch bất tỉnh, đặt vào hộp chì chuyên dụng. Sau đó gã bước tới bên chiếc hòm gỗ dài bọc vải dầu mà bọn chúng chưa kịp chuyển vào đường ống thoát nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí trong khoang ngầm bỗng trở nên đặc quánh đến lạ thường. Ngay cả tiếng nước nhỏ giọt từ trần vòm cũng như chậm lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin bước tới, đứng cạnh Bấc và tiểu đội trưởng Hộ vệ. Chiếc hòm gỗ dài chừng một thước tám, rộng vừa bằng vai một người trưởng thành, trên nắp có đóng một dãy số kiểm kê bị cạo mất hai chữ số đầu bằng dao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mở ra — Jin nói, tay vẫn đặt sẵn trên chuôi kiếm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhân viên Phản gián dùng thanh sắt dẹt kiểm tra kỹ bốn góc nắp hòm xem có dây kích nổ hoặc ống thủy tinh độc gài ngầm không. Sau khi xác nhận an toàn, gã nạy mạnh chiếc chốt gỗ bật ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong không có hồ sơ. Cũng không có vũ khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một người đàn ông mặc bộ đồ lót xám sẫm của ANBU nằm co quắp bên trong, hai cổ tay và cổ chân bị trói chặt bằng dây thừng tẩm nhựa cây cứng, miệng bị bịt kín bằng dải vải dày thấm máu khô. Đôi mắt người đó nhắm nghiền, hơi thở yếu ớt đến mức lồng ngực gần như không phập phồng, trên bả vai trái — sát vị trí hình xăm ANBU Konoha — bị một vết cắt sâu nham nhở cố tình rạch nát phần da thịt để xóa dấu hiệu nhận diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng chiếc mặt nạ vỡ một nửa đặt ở góc hòm, với vệt sơn xanh thẫm hình cánh chim gãy nơi thái dương, thì không thể nhầm đi đâu được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn sống — nhân viên Phản gián áp hai ngón tay lên động mạch cổ người đàn ông, giọng bỗng khàn đi. — Mạch rất yếu, mất máu và bị đánh thuốc mê liều cao. Đây... là một thành viên khác của đội Diều Hâu thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bấc siết chặt nắm tay, khớp ngón tay kêu rắc một tiếng nhỏ. Tiểu đội trưởng Hộ vệ lập tức tháo bình nước ấm và gói thuốc cấp cứu cơ bản từ túi hông xuống để hỗ trợ sơ cứu trước khi đưa người lên mặt đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin đứng im nhìn xuống người đồng đội đang thoi thóp trong chiếc hòm gỗ lạnh lẽo, không nói một lời nào trong vài giây dài. Dưới lớp mặt nạ trắng vạch đỏ, hàm ông cắn chặt đến mức nổi rõ đường gân."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Người ở dưới.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba chữ mà cậu bé phụ lò Tetsu nghe được ở trạm cân không phải là mật mã cho kiện hàng, càng không phải hồ sơ bị đánh cắp. Nó là người sống — những người cuối cùng của đội Diều Hâu bị bọn chúng giữ lại dưới lòng đất để lấy dấu vân tay, lấy chữ ký giả, lấy từng mảnh thông tin xác thực nhằm mở cửa vào tận kho tài liệu mật và khu điều trị của Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đưa anh ta lên trên trước — Jin nói, giọng trầm và lạnh như nước giếng sâu dưới chân họ. — Gọi tổ y tế đón ở cổng sau khu bắc. Không cho bất kỳ tổ hộ tống bên ngoài nào chạm vào người này. Bấc đi kèm trực tiếp cho tới khi vào thẳng phòng cấp cứu của Tổng chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — Bấc đáp ngay, ra hiệu cho hai người của đội Hộ vệ nâng người thương binh ra khỏi hòm thật nhẹ nhàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi nhân viên Phản gián nhấc tấm vải dầu bọc dưới đáy hòm lên để kiểm tra xem còn giấu gì bên dưới không, một mảnh phiếu kiểm hàng bị xé lệch một góc từ nếp vải rơi xuống nền đá. Mặt giấy đã ố nước một nửa, nhưng những dòng ghi chép ngắn bằng nét mực đen cứng cỏi vẫn còn đọc rõ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "*“Kiện số 4 — chuyển ra cầu bắc trước giờ Hợi. Phần hồ sơ năm đứa trẻ giao thẳng cho tổ nhận ngoài cửa cống; bỏ qua trạm chuyển.”*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở góc dưới bên phải nơi tờ phiếu bị xé rách, nửa con dấu đóng mực đỏ thẫm còn sót lại không phải ký hiệu của đội tuần tra hay trạm cân nào, mà là đường viền răng cưa đặc trưng của một cơ quan hành chính nội bộ làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jin nhặt mẩu phiếu ướt sũng lên, ngón tay cái lướt nhẹ qua nửa con dấu đỏ thẫm bị xé lệch. Ngoài cửa khoang ngầm, tiếng nước bơm thủy lực của trạm nước bắc vẫn ầm ì chạy đều đặn trong đêm tối, như thể bên dưới lòng đất Konoha chưa từng có máu chảy."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 5."
+}

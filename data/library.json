@@ -865,11 +865,11 @@
       "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
       "subtitle": "Kisaragi Jin · Phó tổng chỉ huy ANBU phụ trách tác chiến",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 4 chương",
+      "statusLabel": "Đang cập nhật · Đã có 5 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 4,
-      "nextChapter": 5,
-      "verifiedFullTextRange": "1–4",
+      "latestVerifiedChapter": 5,
+      "nextChapter": 6,
+      "verifiedFullTextRange": "1–5",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -889,7 +889,8 @@
             "hoa-anh-chiec-mat-na-thu-hai-ch-001",
             "hoa-anh-chiec-mat-na-thu-hai-ch-002",
             "hoa-anh-chiec-mat-na-thu-hai-ch-003",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-004"
+            "hoa-anh-chiec-mat-na-thu-hai-ch-004",
+            "hoa-anh-chiec-mat-na-thu-hai-ch-005"
           ]
         }
       ],
@@ -933,6 +934,16 @@
           "sectionCount": 7,
           "wordCount": 8080,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-004.json"
+        },
+        {
+          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-005",
+          "number": 5,
+          "title": "Cáng trống và khoang nước cạn",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 8857,
+          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-005.json"
         }
       ]
     }
