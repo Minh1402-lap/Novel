@@ -5,6 +5,14 @@
 const STORAGE_SETTINGS_KEY = "anbu_reader_settings_v1";
 const STORAGE_PROGRESS_KEY = "anbu_reader_progress_v1";
 
+const THEME_ORDER = ["anbu-dark", "slate-dusk", "paper-light", "antique-paper"];
+const THEME_LABELS = {
+  "anbu-dark": "Tối Ám Bộ",
+  "slate-dusk": "Xám Đêm",
+  "paper-light": "Giấy Ngà",
+  "antique-paper": "Giấy Cổ",
+};
+
 const DEFAULT_SETTINGS = {
   theme: "anbu-dark",
   font: "serif",
@@ -616,11 +624,11 @@ function bindEvents() {
 
   // Quick theme cycle
   els.btnQuickTheme.addEventListener("click", () => {
-    const order = ["anbu-dark", "slate-dusk", "paper-light"];
-    const next = order[(order.indexOf(state.settings.theme) + 1) % order.length];
+    const next = THEME_ORDER[(THEME_ORDER.indexOf(state.settings.theme) + 1) % THEME_ORDER.length];
     state.settings.theme = next;
     applySettings();
     saveSettings();
+    showToast(`Nền đọc: ${THEME_LABELS[next] || next}`);
   });
 
   // Settings Panel

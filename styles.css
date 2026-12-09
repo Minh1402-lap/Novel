@@ -67,6 +67,22 @@ html[data-theme="paper-light"] {
   --shadow: 0 12px 32px rgba(30, 25, 15, 0.12);
 }
 
+/* Theme 4: Giấy Cổ (Warm aged yellow parchment, low-glare) */
+html[data-theme="antique-paper"] {
+  --bg: #e9dcb9;
+  --surface: #e0d1aa;
+  --surface-2: #d6c59a;
+  --border: #c5b284;
+  --text: #33291e;
+  --text-strong: #1e1710;
+  --muted: #63543f;
+  --accent: #8f322c;
+  --accent-soft: rgba(143, 50, 44, 0.12);
+  --accent-text: #7d2822;
+  --header-bg: rgba(233, 220, 185, 0.92);
+  --shadow: 0 12px 32px rgba(45, 33, 12, 0.16);
+}
+
 html[data-font="serif"] {
   --reader-font: var(--font-serif);
 }
@@ -947,22 +963,22 @@ body {
 
 .theme-options {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 8px;
 }
 
 .theme-chip {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  gap: 6px;
-  padding: 8px 6px;
+  gap: 8px;
+  padding: 8px 10px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   background: var(--surface-2);
   color: var(--text);
   font-family: inherit;
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   cursor: pointer;
 }
 
@@ -973,15 +989,17 @@ body {
 }
 
 .swatch {
-  width: 22px;
-  height: 22px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
   border: 1px solid rgba(128, 128, 128, 0.4);
+  flex-shrink: 0;
 }
 
 .swatch-anbu { background: #141619; }
 .swatch-slate { background: #1f2329; }
 .swatch-paper { background: #f3efe6; }
+.swatch-antique { background: #e9dcb9; }
 
 .segmented-control {
   display: grid;
