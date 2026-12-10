@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–56",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–57",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 56,
-      "nextChapter": 57,
-      "verifiedFullTextRange": "1–56",
+      "latestVerifiedChapter": 57,
+      "nextChapter": 58,
+      "verifiedFullTextRange": "1–57",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương 56).",
+          "note": "Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương 57).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -99,7 +99,8 @@
             "ch-053",
             "ch-054",
             "ch-055",
-            "ch-056"
+            "ch-056",
+            "ch-057"
           ]
         }
       ],
@@ -663,6 +664,16 @@
           "sectionCount": 5,
           "wordCount": 6003,
           "dataPath": "data/chapters/ch-056.json"
+        },
+        {
+          "id": "ch-057",
+          "number": 57,
+          "title": "Bốn trái tim trên cỏ cháy",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 6,
+          "wordCount": 6645,
+          "dataPath": "data/chapters/ch-057.json"
         }
       ]
     },
@@ -810,11 +821,11 @@
       "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
       "subtitle": "Kirishima Shun (Lân) · Phó tổng chỉ huy ANBU phụ trách tác chiến",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 4 chương",
+      "statusLabel": "Đang cập nhật · Đã có 5 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 4,
-      "nextChapter": 5,
-      "verifiedFullTextRange": "1–4",
+      "latestVerifiedChapter": 5,
+      "nextChapter": 6,
+      "verifiedFullTextRange": "1–5",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -834,7 +845,8 @@
             "hoa-anh-chiec-mat-na-thu-hai-ch-001",
             "hoa-anh-chiec-mat-na-thu-hai-ch-002",
             "hoa-anh-chiec-mat-na-thu-hai-ch-003",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-004"
+            "hoa-anh-chiec-mat-na-thu-hai-ch-004",
+            "hoa-anh-chiec-mat-na-thu-hai-ch-005"
           ]
         }
       ],
@@ -878,6 +890,16 @@
           "sectionCount": 4,
           "wordCount": 6387,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-004.json"
+        },
+        {
+          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-005",
+          "number": 5,
+          "title": "Sương mù bờ hồ và ngọn lửa đốt đá",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6712,
+          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-005.json"
         }
       ]
     }
