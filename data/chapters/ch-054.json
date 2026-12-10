@@ -1,0 +1,644 @@
+{
+  "id": "ch-054",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 54,
+  "title": "Ngôi chùa không tiếng chuông",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6636,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-10"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Hai mươi mũi tên trên bản đồ",
+      "blocks": [
+        {
+          "src": "assets/images/ch057-open-gate.jpg",
+          "alt": "Cánh cổng gỗ cũ bên rìa khu rừng vắng, ảnh phong cảnh minh họa cho điểm trạm giữa rừng.",
+          "caption": "Cánh cổng gỗ bên rìa rừng hướng đông nam. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "Gillian Thomas — Wikimedia Commons/Geograph: https://commons.wikimedia.org/wiki/File:Wooden_Gate_into_Amberwood_Inclosure_-_geograph.org.uk_-_2777074.jpg",
+          "license": "CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ trưa ngày sáu tháng tư, tiếng cánh cửa phòng Hokage bật mở nặng nề cắt ngang bầu không khí vốn đã căng như dây đàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ vừa bàn giao xong hai tiểu đội Vũ và Lang về cho Sơn cho nghỉ trọn ca, thay nhanh lớp băng sạch ở khu y liệu nội bộ rồi bước thẳng lên tầng trên Tháp mà không tháo chiếc mặt nạ hồ ly sứ trắng vân đỏ. Trên bàn làm việc bằng gỗ sồi của Tsunade, hai tờ mật tín đặt cạnh nhau: một từ chim ưng báo khẩn của Jiraiya gửi hồi sáng sớm, và một vừa được một nhà sư áo rách đẫm máu từ Hỏa Tự chạy gãy chân mang về tới cổng đông bắc mười phút trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hỏa Tự đã bị san phẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần lớn tăng lữ tử nạn ngay tại sân chính điện. Sư trụ trì Chiriku — cựu thành viên Thập Nhị Hộ Vệ Nhẫn Giả — đã tử trận, và thi thể ông bị hai kẻ mặc áo choàng đen thêu mây đỏ mang đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade đứng chống hai tay lên bản đồ Hỏa Quốc, đốt ngón tay trắng bệch vì siết chặt. Quanh bàn có Bộ trưởng Cục Ám Bộ đứng phía bóng râm sát cửa sổ, Thượng nhẫn Ban trưởng Nara Shikaku, Ưng, cùng bốn người thuộc mũi chính quy đầu tiên: Sarutobi Asuma, Nara Shikamaru, Hagane Kotetsu và Kamizuki Izumo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt Asuma tối sầm lại, điếu thuốc kẹp giữa hai ngón tay chưa từng được châm lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lệnh tổng động viên Nhị Thập Tiểu Đội có hiệu lực ngay bây giờ, — Tsunade nói, giọng đanh như sắt nện. — Hai mươi tiểu đội chính quy giăng lưới khắp tuyến đông và đông bắc Hỏa Quốc, chặn mọi cửa biên giới cùng toàn bộ các điểm đổi xác ngầm. Bắt sống nếu có thể, tiêu diệt nếu chúng chống cự. Không được để hai tên Akatsuki đó mang thi thể Chiriku ra khỏi biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội của Asuma gồm Shikamaru, Kotetsu và Izumo tiến thẳng về Hỏa Tự nắm hiện trường rồi bám dấu sang trạm đổi xác gần nhất, — Shikaku chỉ ngón tay lên cụm đường mòn đông nam trên bản đồ, giọng điềm tĩnh nhưng nặng trĩu sức ép. — Theo lời khai từ tù binh Cục Tình báo vừa đối chiếu sáng nay với tin của Jiraiya, hai kẻ này nhắm tới tiền thưởng ba mươi triệu ryō. Chúng buộc phải ghé một trong ba trạm đổi xác quanh tuyến đông nam Hỏa Tự trước khi rút khỏi Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ góc tường tối, Bộ trưởng Cục Ám Bộ lên tiếng, giọng trầm thấp không chút dao động:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ban Thượng nhẫn giữ trục chính diện và lưới vây rộng. Phân bộ Tác chiến đặc biệt sẽ tung một mũi cơ động bám vòng ngoài trục Hỏa Tự – trạm đổi xác, giữ nhiệm vụ khóa góc đánh chặn, cắt viện binh hoặc hỗ trợ đổi thế nếu địch lộ năng lực cấp S chưa rõ cơ chế. Ưng, triển khai ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng quay nửa đầu nhìn sang Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ huy Cụm hai đã bàn giao quyền tác chiến hai tiểu đội Ảnh và Trùng lượt này cho cậu. Xuất phát sau một khắc, hiệp đồng trực tiếp với mũi của Thượng nhẫn Asuma tại vùng Hỏa Tự."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — Hồ nhận thẻ lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Họ không nán lại phòng Hokage thêm một giây. Ngoài hành lang đá dẫn ra cửa phụ phía đông, bốn người mũi chính quy đi song song với Hồ. Kotetsu và Izumo bận kiểm lại dây buộc cặp đại đao bản rộng sau lưng, Asuma đi trước vài bước giữ vẻ im lặng nặng nề; chỉ có Shikamaru đi chậm lại ngang vai Hồ, hai tay đút sâu trong túi quần, đôi mắt hẹp liếc sang lớp mặt nạ sứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này, Phó Chỉ huy, — Shikamaru lên tiếng, ánh nhìn sắc bén khác hẳn dáng vẻ lững thững. — Nếu mục tiêu là hai tên Akatsuki đủ sức san phẳng cả Hỏa Tự, sao Ám Bộ không ghép thẳng vào đội hình chính diện của thầy Asuma mà cứ nhất quyết tách ra giữ vòng ngoài ở mấy trạm đổi xác? Chia lực lượng trước đối thủ cấp S là chuyện phiền phức chết người đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn thẳng con đường hành lang phía trước, giọng lạnh và đều:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dồn mười ba người vào một cái sân hẹp trước hai đối thủ chưa rõ năng lực là tự xếp hàng cho chúng quét một lượt. Cậu định vác cả chín người bên tôi đứng làm bia chung với bốn người các cậu à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru nhướng mày, tặc lưỡi một cái:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói thì nghe hay lắm. Nhưng nếu chúng tôi chạm trán chúng ngay giữa đường trước khi tới trạm đổi xác, hai đội vòng ngoài của anh chạy tới trễ nửa phút thì chẳng khác nào tới nhặt xác hộ chúng tôi. Nếu đã phối hợp thì ít nhất một đội trinh sát của anh phải bám sát trục đi của thầy Asuma, đội còn lại mới cắt đường sang đón đầu trạm đổi xác chứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bước chân Hồ khựng nhẹ lại một thoáng, rồi anh quay nửa mặt nạ nhìn cậu thiếu niên tóc buộc chỏm bên cạnh. Đúng là con trai của Nara Shikaku — tay vẫn đút túi quần mà nhìn một lần đã bóc trúng kẽ hở duy nhất của phương án tách vòng, chẳng thèm nể nang chức vụ Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đút tay túi quần lững thững như đi dạo chợ mà soi cũng sắc phết đấy, — Hồ nói chẳng hề khách sáo, rồi gật đầu. — Hợp lý. Sau khi kiểm hiện trường Hỏa Tự, đội Trùng sẽ bám cách trục chính của các cậu ba trăm thước làm mắt dò chakra tầm gần. Tôi cùng đội Ảnh khóa vòng ngoài và đón đầu trạm đổi xác theo đường chim báo của Kén. Đổi lại, nếu các cậu thấy địch dùng thứ thuật nào vượt ngoài dự tính mà vẫn cố lao đầu đánh đôi công lấy mạng đổi mạng, tôi không nể mặt Ban Thượng nhẫn đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru nhún vai, khóe miệng kéo lên một đường rất ngắn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe được đấy. Miễn đừng tới muộn là ổn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cửa rừng phía đông, tám người trong quân phục tối màu của hai tiểu đội Ảnh và Trùng đã đứng chờ dưới tán thông. Đội trưởng Ảnh bước lên nhận tín hiệu, cạnh hắn là đội phó Kén đã buộc sẵn dải băng da bảo vệ cổ tay; bên cạnh là đội trưởng Trùng trầm lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai nói thêm lời thừa. Mười ba shinobi chia làm hai cánh trước sau, lao vào rừng sâu hướng đông bắc dưới bầu trời trưa bắt đầu kéo mây xám."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Đống đổ nát giữa mùi hương cháy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ rưỡi chiều, mùi gỗ cháy và tro hương ướt đã xộc vào mũi cả hai mũi quân từ cách cổng Hỏa Tự hơn một dặm đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngôi cổ tự từng đứng sừng sững hàng trăm năm giữa sườn núi giờ chỉ còn là một mảng đổ nát lạnh lẽo. Cánh cổng gỗ lớn bị xé toác như bị thú khổng lồ húc qua, hai hàng tượng đá vỡ vụn lăn lóc dọc bậc thang. Giữa sân chính điện rộng lớn, vệt cháy đen loang lổ xen lẫn những mảng máu đã sậm màu khô cứng trên nền gạch nứt; vài nhà sư sống sót đang lặng lẽ khiêng xác đồng môn đặt thành hàng dưới hiên tây. Không tiếng tụng kinh, không tiếng chuông chiều — chỉ có tiếng gió núi lùa qua mái ngói vỡ kêu ù ù như tiếng khóc nghẹn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma dừng chân ngay giữa bậc thềm chính điện vỡ nát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới mũi giày ông là một mảnh chuông đồng nứt toác và dải vải cà sa rách tả tơi dính đầy bùn máu vắt ngang bậc đá. Một nhà sư già tay băng vải thô đang quỳ bên cạnh mảnh chuông, ngước đôi mắt đỏ ngầu nhìn lên dải vải thêu chữ Hỏa buộc ngang hông Asuma. Ông không khóc, chỉ khẽ chạm đầu ngón tay run rẩy lên dấu vết của một bàn tay chưởng khổng lồ in lõm sâu vào bậc đá trước cửa điện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sư trụ trì đã dùng toàn lực đón đòn trước cửa chính điện để bọn tiểu tăng kịp chạy qua cửa sau, — giọng nhà sư già khàn đặc như cọ qua cát. — Lực chưởng của ngài đánh lùi được cả hai kẻ đó hai lần... nhưng tên tóc bạc bị đâm vẫn không chịu ngã, còn tên bịt mặt chỉ một quyền đã phá nát cột đá sau lưng ngài..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma cúi xuống, đặt bàn tay dày chai sạn lên vai vị sư già, ngón tay ông siết mạnh tới mức gân xanh nổi rõ trên mu bàn tay. Không một lời an ủi nào thốt ra khỏi cổ họng ông — chỉ có hơi thở nặng trĩu và ánh mắt sâu hoắm đóng chặt một cơn giận lạnh buốt dưới lớp tro tàn. Kotetsu và Izumo cúi đầu đứng cách thầy vài bước, tay nắm chặt quai đeo đại đao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không tiến lại gần bậc thềm. Trong cảnh tang thương của người vừa mất tri kỷ, bất kỳ lời nào cũng thừa thãi. Anh ra hiệu tay phân việc ngay: đội Trùng tỏa ra soát bốn góc sân chính điện; còn đội trưởng Ảnh giữ Kén lại cùng Hồ, lập tức tách hai đội viên còn lại của đội Ảnh vòng trước xuống hướng đông nam dò động tĩnh ở trạm đổi xác gần nhất. Trước lúc hai người đó rời cổng chùa, Kén rạch nhẹ đầu ngón tay, chấm lên dấu khế ước cổ tay kết năm ấn thả con chim cắt vằn bay thấp theo tuyến khe núi để nhận tín hiệu màu báo về."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng Trùng! — Hồ bước tới chân một cột đá lớn phía đông chính điện, nơi có một lỗ thủng tròn sâu hoắm xuyên thủng lớp đá dày hơn ba thước, ngay sát vết in lõm của đòn chưởng lực phòng thủ mà Chiriku từng tung ra. — Xem thử dấu chakra còn đọng quanh đây không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Trùng hạ bàn tay xuống khe đá vỡ. Vài con bọ cánh cứng nhỏ đen bóng bò ra khỏi ống tay áo, tỏa dọc theo vết nứt trên nền gạch. Chưa đầy một phút sau, đội trưởng Trùng khẽ nhíu mày sau lớp mặt nạ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dấu chakra ở lỗ thủng này rất quái dị, Phó Chỉ huy. Không phải lực nổ của bùa, mà là cú đấm cơ bắp bọc Thổ Độn nén cực đặc, kèm theo dấu dư của một luồng chakra tách nhánh như nhiều đường mạch chạy song song trong cùng một thân thể. Mấy con bọ vừa chạm vào rìa dấu khí đó đã co rúm lại. Còn ở giữa sân kia... có mùi máu không tự nhiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sống lưng Hồ thoáng lạnh đi. Anh đã gặp vô số hiện trường của sát thủ phản nhẫn, nhưng một luồng chakra tách nhánh kiểu đó chưa từng xuất hiện trong bất kỳ hồ sơ nào của Cục Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ và Shikamaru cùng bước tới khoảng đất trống chếch về bên trái chính điện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa một vệt máu đã khô đen, ai đó đã dùng mũi chân hoặc đầu vũ khí quẹt thành một hình vẽ kỳ dị trên nền đá: một hình tam giác đều nằm bên trong một vòng tròn khép kín. Xung quanh hình vẽ hoàn toàn không có văn tự phong ấn, không có tàn tro bùa giấy, càng không phải trận pháp thông linh của bất kỳ đại quốc nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru ngồi xổm xuống cạnh vòng tròn, hai ngón tay chạm nhẹ mép đá nứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hình vẽ này được vạch ra ngay giữa lúc giao chiến, — cậu nói trầm, mắt dõi theo những giọt máu bắn tung tóe xung quanh. — Không phải để phong ấn xác chết, vì nhiều vết máu bắn rơi đè lên sau khi hình vẽ đã có sẵn. Tên cầm lưỡi hái đã đứng lì ngay trong vòng tròn này giữa trận đánh với ngài Chiriku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ghi chặt hình tam giác nội tiếp vòng tròn ấy vào đáy mắt, rồi lướt sang vết xích thép kéo lê dài gần hai trượng trên bậc thềm vỡ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một kẻ bị đâm không ngã, đánh trận lại vẽ vòng tròn máu đứng lì một chỗ. Kẻ còn lại đấm xuyên cột đá ba thước bằng Thổ Độn nén và mang mạch chakra bất thường. Cả hai tên này đều không tuân theo quy luật nhẫn thuật bình thường. Đừng đánh cược bằng phản xạ cũ khi đụng chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con chim cắt vằn của Kén bất ngờ sà xuống đậu trên cành thông khô sát tường rào vỡ, thả ra mẩu vải buộc dây đỏ rồi vút bay vào khoảng trời chiều đang chuyển xám. Kén nhặt mẩu vải, báo ngắn cho Ảnh và Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người của đội Ảnh đi trinh sát trước ở tuyến đông nam vừa gửi dấu đỏ về. Trạm đổi xác gần Hỏa Tự nhất — ngôi nhà kho bỏ hoang dưới chân dốc suối phía đông nam — có dấu chân mới của hai người vừa bước vào cách đây chưa tới một khắc. Mạng lưới trong đó vừa đóng kín toàn bộ cửa chớp mặt trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma lúc này đã đứng dậy rời khỏi bậc thềm. Đôi mắt ông đỏ ngầu nhưng đã lấy lại hoàn toàn sự tỉnh táo sắc bén của một Thượng nhẫn kỳ cựu. Ông rút điếu thuốc đặt lên môi, giọng khàn đặc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng đang đổi xác Chiriku ngay lúc này. Nếu để chúng bước ra khỏi căn nhà đó và tản vào rừng đêm, hai mươi tiểu đội cũng khó mà vây kịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn chân trời đang chuyển sang sắc tím sẫm, rồi nhìn thẳng vào Asuma và Shikamaru:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ đây sang dốc suối đông nam chạy hết tốc lực mất chưa tới một khắc. Đội của Thượng nhẫn Asuma đánh thẳng mặt trước cổng sân trạm đổi xác — Ảnh Mô Phỏng của Shikamaru cần khoảng sáng rõ trước khi trời tối hẳn để khóa chân mục tiêu. Mũi của tôi chia hai cánh: đội Trùng giữ sườn trái sát mái kho chặn đường tên bịt mặt lao ra cứu viện; tôi và đội Ảnh hội quân khóa sườn phải cùng lối sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhớ rõ một điều, — Asuma nhìn thẳng vào chiếc mặt nạ của Hồ. — Mục tiêu có thể đổi xác xong bất cứ lúc nào. Nếu tên mang lưỡi hái ở ngoài canh cửa, đội tôi sẽ khóa chặt và kết liễu hắn trong đòn đầu tiên để rút ngắn trận đánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng chủ quan với vòng tròn máu kia, — Hồ nhắc, tay trái siết nhẹ chuôi kiếm dài. — Hễ thấy tên tóc bạc vạch bất cứ thứ gì xuống đất, đừng để hắn đứng yên trong đó dù chỉ một giây."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Kẻ cười giữa hai lưỡi đại đao",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Khi bóng tối chưa kịp nuốt hẳn vệt sáng cuối ngày, khu nhà kho cũ dưới chân dốc suối hiện ra sau màn cây thưa — một công trình tường gạch xám xịt không biển hiệu, nằm trơ trọi cạnh con suối cạn đầy đá cuội. Đằng trước là khoảng sân đất nện rộng chừng hai chục bước, bao quanh bằng bức tường thấp đã sứt mẻ nhiều chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dù cánh cửa chớp bằng gỗ đóng kín mít, gió chạng vạng thổi qua khe cửa vẫn mang theo mùi máu tươi lẫn mùi tiền giấy cũ ẩm mốc — mùi của một cái chợ thịt nơi xác một bậc cao tăng vừa bị đặt lên bàn cân định giá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng như dự đoán của mũi trinh sát, gã bịt mặt cao lớn đã vào hẳn bên trong cánh cửa gỗ nặng nề để giao xác và đếm tiền thưởng. Còn ngồi bệt ngay bậc thềm gỗ ngoài cổng là tên tóc bạc vuốt ngược mặc áo choàng đen thêu mây đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn tựa lưng vào cột hiên, cây lưỡi hái ba lưỡi đỏ dựng chéo cạnh vai, miệng không ngừng làu bàu chửi rủa đồng bọn nghe rõ mồn một sang tận rặng cây:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mẹ kiếp cái lão già tham tiền Kakuzu! Đếm có ba mươi triệu mà ngồi lì trong đó cả tiếng đồng hồ không chịu thò mặt ra! Hết lễ nghi của tao tới nơi rồi, đồ dị giáo chết tiệt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakuzu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nằm ép thấp trên cành tùng dày bên sườn phải cách sân trạm chừng bốn chục thước, ghi chặt cái tên vừa bật ra khỏi miệng kẻ địch. Cách anh mười bước dọc bức tường đổ bên phải là đội trưởng Ảnh, Kén và hai đội viên vừa hội quân đầy đủ, ánh mắt dán chặt vào mảng bóng đổ dài từ mái nhà kho xuống sân đất; bên sườn trái đối diện, đội trưởng Trùng cùng ba người đã giấu mình sau tảng đá lớn bên mép suối, sẵn sàng cắt góc lối ra chính diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở chính giữa hướng cổng trước, Asuma ra dấu tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru không chần chừ một hơi thở. Hai bàn tay cậu khép ấn hình vuông quen thuộc — một vệt bóng đen mảnh dài vút ra từ chân bức tường vỡ, luồn êm ru qua nền đất nện mà không gây tiếng động, bám chặt lấy bóng đôi giày của tên tóc bạc đang ngồi gác chân ngoài hiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ảnh Mô Phỏng thành công."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên tóc bạc giật mình định nhổm dậy nhưng cả thân người bỗng cứng đờ như tượng gỗ. Hắn trợn tròn mắt nhìn xuống mũi chân mình rồi ngẩng lên thấy bóng Shikamaru đứng giữa cổng sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái quái gì thế này?! Thằng ranh Làng Lá nào dám..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chưa kịp chửi hết câu thì hai bóng áo vest xanh đã phóng vọt ra từ hai bên trụ cổng như hai mũi tên. Hagane Kotetsu và Kamizuki Izumo đồng loạt vung cặp đại đao bản rộng hình vỏ sò, không chút khoan nhượng đâm thẳng từ hai bên sườn xuyên ngập lưỡi thép qua lồng ngực tên tóc bạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "PHẬP!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai mũi đao thép sáng loáng xuyên thủng lớp áo choàng mây đỏ, nhô hẳn ra phía sau lưng kẻ địch, máu đỏ sẫm trào ra ướt đẫm bậc thềm gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma từ phía sau cổng đã rút cặp Phi Yến sẵn sàng tiến lên chốt hạ. Trên cành cây bên sườn phải, Hồ khẽ nheo mắt — quá dễ. Một kẻ vừa góp phần san phẳng Hỏa Tự sáng nay không thể chết dễ dàng như một tên hạ nhẫn mới ra trường thế này được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và đúng khoảnh khắc ý nghĩ ấy vừa lóe lên trong đầu Hồ, điều rợn người nhất xảy ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi mắt tên tóc bạc — kẻ vừa bị hai thanh đại đao to bản đâm xuyên qua cả tim lẫn phổi — không hề mờ đi. Trái lại, khóe miệng hắn ngoác rộng ra trong một nụ cười điên dại, đầu ngửa ra sau bật lên một tràng chửi thề vang rền cả khoảng sân:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Á Á Á! ĐAU CHẾT TIỆT! MẤY THẰNG CHÓ ĐẺ LÀNG LÁ ĐÂM XUYÊN NGỰC TAO RỒI ĐẤY À?! ĐAU SƯỚNG QUÁ ĐI MẤT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kotetsu và Izumo chết trân tại chỗ, sắc mặt cắt không còn giọt máu. Hai bàn tay nắm cán đao của họ run lên khi tên tóc bạc — vẫn đang bị hai thanh đao cắm xuyên ngực — thản nhiên nhếch mép nhìn thẳng vào mặt họ, giọng lanh lảnh đầy thú tính:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đứng ngây ra đấy làm gì?! Có giỏi thì đâm sâu thêm chút nữa đi! Thần Jashin thích mấy màn đổ máu thế này lắm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rút lui ngay! Hắn không chết đâu! — Hồ gào cảnh báo từ trên tán cây, nhưng cùng nhịp đó, cánh cửa gỗ dày của nhà kho phía sau lưng tên tóc bạc bỗng nổ tung thành hàng trăm mảnh vụn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thân hình cao lớn đồ sộ lao vọt ra từ làn bụi gỗ. Gã bịt mặt — Kakuzu — chỉ lộ đôi mắt xanh lục với lòng mắt đỏ rực đầy sát khí. Cánh tay phải gã đột ngột biến sắc đen sẫm bóng loáng như thép nguội vì Thổ Độn: Thổ Mâu, nện một cú đấm kinh thiên động địa xuống nền sân đất giữa Kotetsu và Izumo!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất nứt toác thành mạng nhện, sóng chấn động hất văng cả hai Chūnin kỳ cựu lộn nhào ngược ra xa hơn năm bước, buộc họ phải buông phắt cán đao khỏi ngực tên tóc bạc. Cũng chính cú đập đó cắt ngang đường bóng dưới đất, giải phóng hoàn toàn Ảnh Mô Phỏng của Shikamaru."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đồ ngu Hidan, — Kakuzu rít lên bằng chất giọng khàn đặc vô cảm. — Suốt ngày lơ là để bọn chuột chui tới tận cửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Im đi lão già! Tại mày đếm tiền lâu quá chứ bộ! — Tên tóc bạc Hidan vừa chửi vừa thản nhiên dùng tay không rút phăng hai thanh đại đao khỏi ngực mình quẳng sang bên như rút hai cái dằm gỗ, máu từ lỗ thủng trên áo chảy ròng ròng xuống mặt đất mà dáng đứng chẳng hề lay chuyển nửa phân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Izumo vừa lăn một vòng lấy lại thăng bằng liền lao sang kéo tay đỡ Kotetsu đang choáng váng đứng dậy, cả hai lập tức giơ kunai cảnh giới cánh trái bên cạnh Shikamaru."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng Kakuzu không cho ai thời gian thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cổ tay phải của gã đột ngột tách rời khỏi khuỷu tay — nối với cánh tay bằng hàng chục sợi chỉ đen quái dị đặc quánh như dây gân sống — bắn vọt ra xa hơn bốn trượng, nhắm thẳng vào cổ họng Kotetsu vừa mới chống gối đứng lên!"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Phá vòng máu",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hồ đạp mạnh cành thông, lao xuống cắt ngang đường bay của cánh tay nối chỉ đen như một lưỡi dao trắng. Thanh kiếm dài tay trái anh vung hết lực kèm luồng Phong chakra sắc mảnh chém thẳng vào khớp cổ tay đang bay tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "KENG!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng va đập chói tai như chém vào tảng thép nguyên khối vang lên giữa sân. Lớp da đen bóng của Thổ Mâu cứng đến mức lưỡi kiếm dài của Hồ chỉ rạch được một vệt xước trắng mờ trên mu bàn tay đối thủ, còn lực đẩy khủng khiếp từ cú bắn tay của Kakuzu dội ngược qua chuôi kiếm làm cả cánh tay trái anh tê rần, vết khâu ở bả vai phải giật buốt lên một hồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng chừng đó đã đủ đánh lệch cú chộp chết người nửa thước — cánh tay nối chỉ đen cày nát mảng tường gạch ngay cạnh đầu Kotetsu và Izumo rồi giật ngược rút về gắn phắt lại vào khuỷu tay Kakuzu như chưa từng đứt lìa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ám Bộ? — Đôi mắt xanh lục của Kakuzu liếc sang lớp mặt nạ sứ của Hồ, giọng lạnh lẽo như đang định giá một món hàng. — Đám chuột trong bóng tối của Konoha cũng kéo tới đủ bộ rồi à."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía bên kia sân, Hidan đã vung sợi xích sắt quấn cây lưỡi hái ba lưỡi lao tới Asuma."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mày có cái dải vải Thập Nhị Hộ Vệ giống hệt cái lão trọc ở ngôi chùa sáng nay! — Hidan cười rú lên, lưỡi hái quét một vòng đỏ rực cực nhanh ép Asuma phải bật lùi hai bước đỡ bằng cặp Phi Yến. — Tuyệt quá! Thần Jashin gửi thêm một món đồ tế phẩm thượng hạng tới tận cửa rồi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khốn nạn! — Asuma gầm lên, cặp lưỡi gió Phi Yến chém ngược đánh văng mũi lưỡi hái, rồi ông lập tức lao áp sát cắt góc kéo xích, buộc Hidan phải xoay cổ tay thu vũ khí phòng thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai hiệp cận chiến tóe lửa diễn ra dồn dập giữa sân trạm đổi xác. Đao gió của Asuma bén hơn hẳn tốc độ xoay cồng kềnh của cây lưỡi hái, chém sượt rách vạt tay áo mây đỏ của Hidan — nhưng tên điên kia chẳng hề sợ trúng đòn, cố tình đưa vai đón một vết chém nông để lấy khoảng trống vung sợi xích quất ngược vào mặt Asuma! Izumo và Kotetsu lập tức tung loạt shuriken cắt ngang dây xích từ cánh trái để yểm trợ thầy rút chân về, còn Asuma xoay người phun một luồng Hỏa Độn: Hôi Tích Thiêu phủ thẳng lên mặt Hidan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khói tro đen vừa cuộn lên, Hidan không đánh liều lao qua đám tro mà bật lùi nhanh ra khoảng đất sạch cạnh vách tường vỡ. Máu từ hai vết đâm xuyên ngực vẫn đang nhỏ tong tỏng xuống mũi giày hắn; theo thói quen chuẩn bị sân tế ngay từ đầu trận để chỉ cần liếm được một giọt máu đối thủ là kích hoạt tức thì, Hidan đạp mạnh mũi chân phải thấm đẫm máu xuống đất, quẹt gấp một đường vòng cung đỏ sẫm mở đầu hình tam giác trong vòng tròn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng Ảnh! — Hồ gọi ngắn, đồng thời buông giọng lạnh nhạt mà độc địa chọc thẳng vào giữa cơn điên của tên tóc bạc: — Này cái thằng mặc áo rách đẫm máu kia! Cái thần Jashin gì của mày nghèo rớt mồng tơi tới mức bắt tín đồ vừa đánh nhau vừa phải cúi xuống lấy ngón chân quẹt máu vẽ bùa à? Chém còn không trúng nổi ai mà cứ đứng múa may như lên đồng thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hidan khựng phắt mũi chân, đôi mắt trợn ngược đỏ vằn quay ngoắt sang lườm Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Con mẹ thằng chó đeo mặt nạ nào vừa sủa bậy xúc phạm thần Jashin?! Tao lột sống da mày tế trước thằng râu xồm kia luôn bây giờ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn nổi điên quất mạnh sợi xích sắt phóng cây lưỡi hái chém ngang về phía Hồ — bỏ lửng nét vẽ vòng máu mới quẹt được nửa vòng trên đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó chính là nửa giây Hồ cần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ bóng râm bức tường đổ bên phải, chiếc bóng đen của đội trưởng Ảnh vươn dài tới bắt chặt lấy bóng đôi chân đang dừng lại của Hidan, hợp sức cùng dải bóng thứ hai từ tay Shikamaru vừa kịp nối sang để kìm cứng tốc độ thu lưỡi hái của hắn trong đúng một hơi thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ lách người tránh mũi lưỡi hái quét sát vạt áo choàng, cắm nhanh thanh kiếm dài xuống nền đất bên chân trái, hai tay kết bốn ấn Địa Động Hạch dồn thẳng xuống đúng khoảnh đất nơi Hidan vừa quẹt dở vòng máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất nện dưới mũi giày Hidan bất ngờ nứt lở rồi sụp lõm xuống sâu hoắm, xé tan đường máu đỏ thành từng tảng đất tơi lởm chởm. Mất sạch điểm trụ, Hidan trượt ngã sóng soài xuống mép hố làm cây lưỡi hái đập cạch xuống nền sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mẹ kiếp! Thằng mặt cáo khốn nạn! Mày vừa phá hỏng sân tế của tao! — Hidan rống lên điên cuồng hơn cả lúc bị hai thanh đại đao đâm xuyên ngực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru nhìn cái phản ứng phát điên thái quá đó của Hidan thì đôi mắt sáng rực lên như tia chớp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không sai rồi! — Shikamaru hô lớn cho cả Asuma lẫn Hồ nghe rõ. — Hắn bị đâm xuyên ngực không chết, nhưng hắn cực kỳ sợ bị phá cái hình vẽ máu trên mặt đất kia! Năng lực của hắn chắc chắn gắn chặt với vòng tròn đó — tuyệt đối không để hắn đứng yên hoàn thành hình vẽ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma chớp ngay khoảnh khắc Hidan vừa lồm cồm chống tay dậy trong chỗ đất sụp của Hồ, lao vọt tới bằng tốc độ tối đa của Thượng nhẫn chính quy. Đôi lưỡi Phi Yến dẫn đầy Phong chakra chém xả xuống như cuồng phong, xé rách toạc mảng vai áo choàng mây đỏ của Hidan, ép hắn phải bỏ mặc chỗ đất vỡ lăn ngược ra xa để tránh bị chặt lìa đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngay lúc Asuma và Shikamaru dồn ép được Hidan về cánh trái sân, bầu không khí bên sườn phải nơi Hồ và đội Ảnh đứng bỗng đặc quánh lại bởi thứ sát khí khủng khiếp hơn gấp nhiều lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakuzu đã hoàn toàn không còn đứng xem nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phá nhịp giỏi lắm, tên Ám Bộ, — giọng Kakuzu trầm khàn vang lên sau lớp vải bịt kín mặt. — Ta vốn không muốn phí sức với mấy tên không có tiền thưởng trong sổ đen. Nhưng giữ mày sống thêm hai phút nữa thì rắc rối to."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn người tiểu đội Trùng đang giữ cánh trái sát mái kho bỗng đồng loạt giật mình. Một bầy bọ dò chakra nhỏ vừa bay lướt quanh thân Kakuzu rơi rụng lả tả xuống đất như bị luồng áp suất đen nghiền nát. Đội trưởng Trùng gào khẩn về phía Hồ, giọng lần đầu tiên pha lẫn sự kinh hoàng thật sự:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phó Chỉ huy! Đừng cận chiến với gã bịt mặt! Bọ của tôi cảm nhận trong lồng ngực hắn không có một trái tim duy nhất — bên trong có ít nhất bốn, năm luồng mạch đập chakra khổng lồ tách biệt nhau hoàn toàn như nhiều sinh vật sống nhét chung một xác!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Câu báo cáo làm sống lưng Hồ lạnh buốt. Nhiều mạch chakra cấp cao tách biệt trong cùng một cơ thể — không trách sao cú đấm của hắn lại nặng như quái vật và cánh tay có thể bắn rời bằng sợi chỉ đen sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakuzu không nói thêm lời nào. Cả hai cánh tay gã hóa đen kịt bởi Thổ Mâu, bùng nổ tốc độ đáng sợ vượt xa vóc dáng to lớn, lao sầm tới ngay trước mặt đội hình đội Ảnh và Hồ!"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Cổng sắt chắn trời",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "— Tản ra hai bên! Không đỡ trực diện! — Hồ quát, tay trái nhổ thanh kiếm dài cắm bên chân lên, nhưng tốc độ của Kakuzu quá kinh khủng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đội viên đội Ảnh đứng gần mép tường nhất vừa kịp nhảy lui thì cánh tay trái bọc Thổ Mâu của Kakuzu đã nối sợi chỉ đen bắn vọt tới quét ngang sườn anh ta như một thanh xà sắt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "BỐP!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội viên đội Ảnh văng đập mạnh vào bức tường gạch vỡ, hộc ra một ngụm máu tươi trượt xuống đất; chiếc mặt nạ vỡ toác một góc. Đội phó Kén lao tới kéo đồng đội lùi về sau rặng cây để tránh đòn bồi tiếp theo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, cánh tay phải của Kakuzu bung mở từ cổ tay, hàng chục sợi chỉ đen quấn xoắn như một đàn rắn độc lao sát mặt đất định quấn chặt lấy cổ chân Hồ kéo anh vào tầm đấm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không kịp xoay kiếm dài ở góc thấp sát chân. Tay trái anh cắm ngược kiếm dài trượt về vỏ bên hông, đồng thời xoay cổ tay rút đoản đao tantō sau lưng chém xéo xuống mớ chỉ đen. Lưỡi thép dẫn Phong chakra chỉ cắt đứt được vài sợi ngoài cùng — phần lõi chỉ đen bên trong dai và trơn quái dị như gân thú, giật ngược làm cổ tay anh rung mạnh! Hồ buộc phải bật lùi hai bước dứt khoát, tra gọn đoản đao về sau lưng rồi đứng chắn thẳng giữa hướng lao tới của Kakuzu với chỗ Kotetsu, Izumo và hai người đội Ảnh đang giữ mép tường!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai bàn tay trống không của Hồ nối nhanh sáu ấn, dập mạnh xuống mặt sân dựng một bức Thổ Lưu Bích dày gấp đôi bình thường trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đối thủ trước mặt anh không phải đám đánh thuê ở Hẻm Đá Gan hay toán săn tiền thưởng ở đồi gió."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakuzu lao thẳng vào bức tường đất như một quả đạn pháo, cánh tay bọc Thổ Mâu nện một cú duy nhất phá nát cả mảng tường đất dày hai thước thành mưa bụi! Không dừng ở đó, trên lưng chiếc áo choàng mây đỏ rách toạc của gã bỗng bật tung ra những bó chỉ đen đặc quánh; vươn lên từ sau vai phải Kakuzu là một chiếc mặt nạ trắng khắc hoa văn đỏ rực há rộng miệng — một luồng Hỏa Độn khổng lồ đỏ trắng cháy rừng rực với uy lực nghiền nát cả vạt rừng lập tức tụ đặc lại, chuẩn bị quét phẳng toàn bộ nửa sân nơi Hồ, Kotetsu, Izumo và hai người đội Ảnh đang đứng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái quái gì sau lưng hắn thế kia?! — Kotetsu kinh hãi thốt lên, Izumo kéo vai bạn lùi lại nhưng cả hai đều biết không kịp thoát khỏi phạm vi quét rộng hơn chục bước của luồng lửa sắp nổ ra!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thổ Lưu Bích vừa vỡ vụn như bùn khô. Vô Thanh Đoạn Không chỉ rút khí bán kính bốn năm thước, không thể nuốt nổi biển Hỏa Độn cấp S sắp phóng ra từ cái mặt nạ quái dị kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong một phần mười giây sinh tử, Hồ không lùi nửa bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Trùng lập tức hiểu ý chỉ huy khi thấy Hồ cắn phập đầu ngón cái tay trái rướm máu tươi. Toàn bộ bốn người đội Trùng đồng loạt ném tung chuỗi bom khói trộn cát đá cùng bầy bọ dày đặc quất thẳng vào tầm mắt chiếc mặt nạ đỏ sau lưng Kakuzu, câu kéo được đúng hơn một giây quý giá trước khi luồng lửa rời miệng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giây rưỡi là đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ quệt vệt máu đỏ dọc lòng bàn tay trái, hai bàn tay nối liền chuỗi mười ấn thông linh cỡ lớn với tốc độ ép sát giới hạn — vết khâu ở bả vai phải đau nhói như bị kéo rách chỉ, lượng chakra lớn rút òa khỏi thân thể khiến hai thái dương anh giật lên từng nhịp nặng trịch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh dập mạnh cả hai bàn tay đẫm máu xuống mặt sân đất nện ngay trước mặt Kotetsu, Izumo và hai người đội Ảnh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thông Linh: La Sinh Môn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất giữa sân trạm đổi xác rung chuyển dữ dội với tiếng xích sắt nghiền lên từ lòng sâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vòng ấn chú đen kịt đường kính hơn năm thước bung rộng dưới lòng bàn tay Hồ, khói trắng bùng lên che kín nửa khoảng trời đang sập tối — và từ trong làn khói dày đặc, một cánh cổng sắt khổng lồ cao hơn mười thước mang khuôn mặt quỷ dữ tợn đổ ầm xuống cắm sâu vào nền đất ngay chính diện luồng Hỏa Độn của Kakuzu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giây sau, biển lửa đỏ trắng khổng lồ từ chiếc mặt nạ sau lưng Kakuzu ập thẳng vào mặt quỷ sắt của La Sinh Môn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng va chạm long trời lở đất làm rung chuyển cả sườn núi phía sau. Ngọn lửa cấp S bị mặt cổng sắt dày nặng cong vòm hất tạt dạt sang hai bên rìa sân, thiêu rụi sạch hai hàng cây thông bên ngoài tường rào nhưng hoàn toàn không chạm nổi lấy một sợi tóc của Hồ, Kotetsu, Izumo hay hai người đội Ảnh đứng sau cổng. Sức ép nhiệt khủng khiếp làm mặt sắt trước cánh cổng đỏ ửng lên, khói trắng bốc nghi ngút, những vết nứt nhỏ chạy dọc khóe miệng khuôn mặt quỷ bằng thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía cánh trái sân nơi vẫn đang giữ thế ấn ghìm bóng Hidan, Shikamaru thoáng ngước mắt nhìn cánh cổng sắt khổng lồ chắn ngang biển lửa. Ánh mắt cậu thiên tài nhà Nara co rút lại trong một nhịp cực ngắn khi nhận ra tầm cỡ thực sự của vị Phó Chỉ huy Ám Bộ — rồi cậu lập tức dồn lại toàn bộ tập trung xuống mặt đất để giữ đường bóng khỏi đứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài cánh cổng sắt đang bốc khói nghi ngút, đôi mắt xanh lục của Kakuzu nheo lại — kể từ đầu trận, đây là lúc gã quái vật già đời của Akatsuki tỏ ra thực sự để tâm trước đối thủ trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cổng sắt của Đệ Nhất... — Kakuzu trầm giọng, lớp áo choàng rách toạc phía sau lưng gã động đậy khi thêm những bó chỉ đen tách mở dưới lớp vải. — Mày đáng giá hơn mấy thằng nhóc kia nhiều đấy, tên đeo mặt nạ cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ chống tay trái lên đầu gối sau bóng cánh cổng sắt đang dần tan vào làn khói trắng sau khi gánh trọn đòn hủy diệt, thở ra một hơi nóng rát. Chi phí mở một cổng sắt lớn chống thẳng đại chiêu cấp S đã rút đi một mảng lớn chakra của anh, còn bả vai phải đã thấm một vệt đỏ lớn xuyên qua lớp vải giáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đúng khoảnh khắc ấy, thứ tai họa không ai ngờ tới ập xuống cánh trái sân!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh lửa đỏ trắng cực chói hất dạt ra hai bên rìa từ mặt cổng La Sinh Môn vừa quét lòa qua bức tường đá nơi Shikamaru dựa bóng. Mảng bóng tối dưới chân Hidan đột ngột bị ánh lửa cường độ mạnh đánh loãng mất trong chưa đầy nửa giây — đường Ảnh Mô Phỏng đứt phựt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hở bóng rồi! Thầy Asuma, lùi lại! — Shikamaru gào thét khản giọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khoảng cách giữa Asuma và Hidan lúc đó quá gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vừa cảm thấy hai cổ chân nhẹ tênh, Hidan bật cười điên loạn, xoay cổ tay giật ngược sợi xích sắt khiến cây lưỡi hái đang nằm sau lưng vọt tới với góc đánh cực hiểm! Asuma kịp nghiêng đầu tránh nhát chém chí mạng vào cổ họng, nhưng mũi lưỡi hái ngoài cùng vẫn quẹt sượt qua má trái ông, rạch một đường đỏ tươi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giọt máu nhỏ đọng ngay trên đầu mũi thép đỏ sẫm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hidan không ham đánh bồi. Hắn bật lùi hai bước về khoảng đất bằng sát bậc thềm nhà kho, mũi chân phải dính đẫm máu từ vết thương ngực xoay xoẹt một vòng tròn khép kín nối ba nét tam giác gọn lỏn trên mặt đất — rồi ngay trước con mắt trừng lớn đầy dự cảm chẳng lành của Asuma, Shikamaru và Hồ, hắn đưa đầu lưỡi liếm trọn giọt máu của Asuma trên mũi lưỡi hái!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay giữa ánh lửa tàn bập bùng quanh trạm đổi xác đổ nát, toàn bộ làn da trên mặt và thân thể Hidan đột ngột chuyển sang màu đen tuyền, chạy dọc theo những vệt xương trắng ghê rợn như một tử thần bước ra từ địa ngục."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xong nghi lễ rồi!! — Hidan ngửa cổ cười man rợ, rút bật dài cây giáo thép thu gọn từ bên hông áo choàng chĩa thẳng mũi nhọn vào chính lồng ngực mình trong khi đôi mắt điên dại khóa chết lấy Asuma. — Chuẩn bị cảm nhận nỗi đau tuyệt vời nhất đời mày đi, thằng râu xồm Làng Lá!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Và ở phía đối diện, chiếc áo choàng mây đỏ trên lưng Kakuzu rách toạc rơi xuống đất, để lộ thêm ba cái mặt nạ quái dị nữa đang chậm rãi trồi ra trên những bó sợi chỉ đen ngọ nguậy như rắn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hai quái vật của Akatsuki vừa mới thực sự mở màn."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 54."
+}
