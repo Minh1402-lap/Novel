@@ -1,0 +1,581 @@
+{
+  "id": "hoa-anh-chiec-mat-na-thu-hai-ch-008",
+  "storyId": "hoa-anh-chiec-mat-na-thu-hai",
+  "number": 8,
+  "title": "Dòng vàng ngoài Điền Quốc và nét mực Đệ Nhị",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6924,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-10"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Đợt bàn giao thứ hai và cuốn sổ mật mã",
+      "blocks": [
+        {
+          "src": "assets/images/mn2-ch08-ancient-scroll.jpg",
+          "alt": "Cuộn giấy thư pháp cổ bằng mực đen trên nền giấy sẫm màu — gợi hình ảnh hai tờ nháp Thời–Không của Đệ Nhị trong kho tầng ba",
+          "caption": "Nét mực cổ trên tờ giấy gai — dấu vết nghiên cứu Thời–Không của Đệ Nhị mà Lân lần theo suốt mười đêm dưới kho tầng ba",
+          "source": "Fujiwara no Yukinari — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Four_Poems_from_the_Sekido_Version_of_the_Collection_of_Poems_Ancient_and_Modern_(Sekido-bon_Kokin_wakash%C5%AB)_MET_LC-2020_88_sr1-015.jpg",
+          "license": "Public domain (CC0 1.0) — http://creativecommons.org/publicdomain/zero/1.0/deed.en — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chín giờ tối ngày thứ mười bảy, hơi ẩm của muối biển còn vương trên vạt áo choàng tác chiến đen vừa trút bỏ trong phòng thay đồ của trụ sở ngầm ANBU."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau hơn mười tiếng rẽ sóng qua eo biển rồi chạy xuyên rừng đêm trở về Konoha, Lân cùng bốn thành viên Tiểu đội Dơi đã đưa nguyên vẹn Okamoto và tên quản lý cảng Kawabata vào sâu dưới tầng giam giữ thứ hai. Cả hai tù binh đều đã được chuyên viên y tế tiếp nhận; dải bùa Trấn Chú Tỏa Ấn trên ngực Okamoto vẫn giữ chặt vòng mực đen sì dưới hõm cổ, không một kẽ hở chakra nào rò rỉ suốt chặng đường áp giải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài phòng bàn giao vật chứng, Điệp vừa đóng dấu niêm phong lên chiếc cặp da sờn mép thu được từ Kawabata, còn Phân bộ trưởng Đại Bàng đứng bên cạnh ký xác nhận vào sổ thu hồi quân số cho cả bốn người Tiểu đội Dơi được rút về ca nghỉ bù bốn mươi tám tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vất vả rồi, Dơi — Đại Bàng gật đầu ngắn gọn với vị Tiểu đội trưởng vừa tháo bao tay sờn chỉ, rồi quay sang Lân bằng giọng trầm đục đặc trưng. — Bốn người của đội cậu giữ kỷ luật tốt, không để lộ dấu vết trước Đội 7 lẫn dân làng Sóng Quốc. Tuy nhiên, bộ đồ tác chiến của hai cậu dưới gầm cầu cháy sém hết gấu áo rồi đấy; lát nữa nhớ tự qua kho của Phó hậu cần viết phiếu đổi đồ mới kẻo lão Quy lại lèm bèm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không viết phiếu hộ đâu — Lân đáp thản nhiên, tháo thanh đoản kiếm bên hông trái đặt lên bàn lau sơ lớp muối biển bám trên vỏ thép. — Tiền áo choàng cứ ghi thẳng vào danh mục hao mòn chiến dịch Sóng Quốc. Ngài Đệ Tam vừa thu được nguyên một gã môi giới vùng biển với một tên quản lý cảng, tiếc gì hai mét vải đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ cửa kho hồ sơ sát hành lang, Quy bước ra không chậm nửa nhịp, trên tay kẹp sẵn một bảng theo dõi y tế bọc bìa xanh nhạt đưa ra trước mặt hai người:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai mét vải thì tôi không tiếc, nhưng bốn dải bùa cưỡng chế anh xài ở Sóng Quốc đã tốn nửa bình mực phong ấn đặc chủng rồi. Còn tên Okamoto bị Đoạn Mạch Ấn cộng thêm Trấn Chú Tỏa Ấn ép kinh mạch nặng lắm, tổ y tế trực tầng này phải truyền dịch bổ trợ mất hai tiếng hắn mới tỉnh táo đủ sức mở miệng cho bên Điệp hỏi cung đấy. — Quy gõ nhẹ ngón tay lên tờ giấy. — Ký xác nhận phần sử dụng phong ấn cưỡng chế vào đây đi rồi hãy nói chuyện mở kho tầng ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn khai gì chưa? — Lân hỏi thẳng, đưa tay phải cầm bút mực ký xoẹt một nét dứt khoát xuống góc tờ giấy rồi đẩy trả lại cho Quy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mới qua lượt hỏi đầu tiên của tổ Thẩm vấn — Điệp tựa nhẹ vai vào khung cửa thép, đôi mắt đen sau khe mặt nạ bướm đêm ánh lên tia sắc bén. — Lão béo Kawabata nhát như thỏ đế, chưa tới lượt dùng biện pháp mạnh đã khai sạch bách lịch tàu buôn lậu của Gatō trong một năm qua. Còn Okamoto lì đòn hơn nhiều, nhưng khi đối chiếu phù hiệu sóng nước sẫm trên áo hắn với mấy trang mật mã hàng hải trong cặp da của Kawabata, phòng giải mã bên Phân bộ Tình báo & Phản gián vừa tách ra được một dãy số tọa độ cực kỳ thú vị."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ở đâu? — Đại Bàng hỏi gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải ở Sóng Quốc hay Thủy Quốc — Điệp gõ nhẹ ngón tay lên gáy cuốn sổ bọc da. — Toàn bộ số tiền hai mươi vạn lượng dùng để thuê Yanagi, Rikuto và sáu tên nhẫn giả mặc áo choàng dầu đều không đi ra từ két sắt của Gatō. Kawabata ghi nhận ba chuyến tàu chở vàng thỏi không dấu đúc cập bến Sóng Quốc trong hai tháng nay từ hướng bắc bờ biển Hỏa Quốc — vùng cảng nhỏ giáp ranh đường bộ dẫn thẳng lên Điền Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân khẽ nheo mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điền Quốc. Một tiểu quốc nghèo khó nằm kẹp giữa ranh giới phía bắc Hỏa Quốc, lâu nay vốn chỉ có vài gia tộc võ sĩ nhỏ và không hề có ẩn thôn chính quy nào đủ lực đúc vàng lậu hay thuê nhẫn giả cấp A như Rikuto."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một kẻ đủ tiền tung ra hàng chục vạn lượng vàng không dấu đúc để thăm dò sơ hở quanh Jinchūriki Cửu Vĩ, lại còn kéo theo một nhánh nhẫn giả mặc áo dầu lùng bắt đứa trẻ tộc Uchiha ngay trên cầu lớn Sóng Quốc... — Lân hạ giọng trầm xuống, đầu óc xâu chuỗi lại toàn bộ mắt xích từ ngày Đội 7 mới thành lập. — Chuyện này chắc chắn không dừng lại ở mấy tên môi giới chợ đen đâu, Điệp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi cũng nghĩ vậy — Điệp gật đầu, cầm chặt tập tài liệu chuẩn bị quay xuống tầng hầm hỏi cung. — Đêm nay và suốt ngày mai tổ Thẩm vấn sẽ ép nốt miệng Okamoto để lấy danh tính người nhận hàng bên trong Konoha từng liên hệ với cảng Gatō. Còn anh, Lân, Tổng chỉ huy Kình dặn xong việc bàn giao thì nghỉ ngơi cho lại sức. Chín giờ sáng ngày mười chín lên gặp Tổng chỉ huy và ngài Đệ Tam nghe kết quả giải mã hoàn chỉnh — tiện thể sang kho tầng ba của lão rùa già kia mà nhận cuộn giấy anh đòi suốt tuần qua đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy hừ nhẹ một tiếng sau chiếc mặt nạ mai rùa, xoay người bước trở vào hành lang dẫn về Phân bộ Kỹ thuật, Y tế & Huấn luyện nhưng vẫn kịp ném lại một câu nhắc khô khan:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghỉ ngơi cho kỹ vào, ngài Dân chơi cấm thuật. Bước chân vào kho tầng ba rồi thì đừng hòng trốn được mấy bài kiểm tra kinh mạch của y nhẫn trực tầng ba đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân không buồn đáp lại câu kháy của vị Phó hậu cần, chỉ khẽ phất tay rồi bước ra khỏi khu giam giữ ngầm theo lối hành lang phụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gió đêm ngoài con hẻm vắng sau khu chợ tây Konoha thổi mát rượi qua gương mặt không còn lớp sứ trắng che phủ. Kirishima Shun chỉnh lại cổ áo sơ mi vải thô màu xám sẫm che kín hình xăm trên bắp tay trái, rảo bước qua những mái nhà yên ắng đang say giấc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trận cầu lớn Sóng Quốc đã khép lại không một vết xước nào trên người bốn thầy trò Kakashi. Nhưng sau màn tuyết trái mùa đó, những sợi dây vô hình nối từ hành lang tây Tháp Hokage tới vùng đất nghèo khó mang tên Điền Quốc mới bắt đầu lộ rõ đường nét."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Vàng không dấu đúc và vết mực kho tầng ba",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chín giờ sáng ngày thứ mười chín, không khí trong phòng làm việc trên đỉnh Tháp Hokage nặng trĩu hơn hẳn mọi khi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mặt bàn gỗ rộng của Sarutobi Hiruzen lúc này không chỉ có tẩu thuốc và xấp báo cáo thường nhật, mà còn trải kín bốn trang giấy giải mã đối chiếu từ cuốn sổ hàng hải của Kawabata cùng bản khẩu cung dài gần hai mươi trang của Okamoto vừa được hoàn tất rạng sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy Kình đứng yên bên giá bản đồ phía trái, bộ áo choàng trắng ngà hai viền bạc rộng bất động như tạc vào nền tường. Đối diện bàn giấy, Lân, Điệp và Quy đứng thành một hàng ngang ngay ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sau hơn ba mươi sáu tiếng khai thác liên hoàn kết hợp tra chéo lời khai của Matsuoka Kōzō, Yanagi, Kawabata và Okamoto, toàn bộ đường dây tài chính phía đông nam đã hiện hình — Điệp báo cáo rành rọt, ngón tay chỉ thẳng vào đường mực đỏ nối từ vịnh Sóng Quốc vòng lên vùng duyên hải đông bắc rồi đâm thẳng vào vùng núi Điền Quốc trên tấm bản đồ Hỏa Quốc. — Nhóm khách hàng đặt mua lịch trình Đội 7 không phải một tổ chức đơn lẻ, nhưng phần tiền vàng không dấu đúc chảy qua cảng của Gatō đều xuất phát từ một mạng lưới kho chứa ngầm vừa mọc lên tại Điền Quốc trong vòng nửa năm gần đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen khẽ nhíu đôi lông mày rậm, rít một hơi tẩu thuốc dài:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Điền Quốc? Từ sau khi gia tộc Fūma suy tàn, vùng đất đó đâu có thế lực nhẫn giả nào đủ tầm tung vàng thỏi ra thao túng cả tuyến buôn lậu biên giới?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó chính là điểm đáng ngờ nhất, thưa ngài Hokage — Điệp đặt thêm một tờ mật báo mỏng xuống mép bản đồ. — Hai trinh sát của Phân bộ Tình báo & Phản gián đóng ở trạm giáp ranh phía bắc vừa gửi chim truyền tin về tối qua. Suốt bốn tháng qua, nhiều nhẫn giả lưu vong từ các ẩn thôn nhỏ và một số kẻ mất tích từng có liên hệ nghiên cứu cấm thuật bỗng xuất hiện rải rác quanh vùng thung lũng Điền Quốc. Thậm chí có tin đồn vùng đất đó vừa xin phép các lãnh chúa địa phương thành lập một ngôi làng nhẫn giả mới, đang chuẩn bị gửi danh sách hạ nhẫn tới Konoha tham dự Kỳ thi Chūnin tháng tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn phòng bỗng chùng xuống một nhịp lạnh lẽo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân nhìn chằm chằm vào khoảng đất trống mang tên Điền Quốc trên tấm bản đồ. Một ngôi làng nhẫn giả mới mọc lên trong chưa đầy nửa năm, nhưng lại dư dả vàng không dấu đúc để thuê người thăm dò kẽ hở bảo vệ quanh Uzumaki Naruto ngay từ ngày đầu tiên cậu nhóc bước chân ra khỏi Học viện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn đầu mối chuyển tiền ngay trong Konoha mà Kawabata ghi lại trong sổ mật mã? — Lân hỏi trầm giọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điệp lật sang trang thứ ba của bản giải mã, giọng lạnh hẳn đi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mã hàng hải chỉ ghi một tên gọi tắt là thương hội Kuroki ở phố nam — một cửa tiệm buôn thuốc nhuộm và giấy mực tầm trung đã hoạt động hơn mười năm. Tổ Phản gián đã cho người giám sát kín từ xa hai ngày nay mà chưa vội bắt giữ: chủ tiệm là một lão thương nhân tầm thường, nhưng cứ mỗi đầu tháng lại có một nhân viên kho lưu trữ cũ từng thuộc biên chế hậu cần thời Đại chiến thứ ba ghé qua kiểm sổ sách bằng giấy gai dầu lô cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy Kình quay mặt nạ phẳng lặng sang nhìn Hokage Đệ Tam:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thưa ngài, chuỗi bằng chứng đã khép gần sát tuyến liên lạc giữa cửa tiệm Kuroki và nguồn giấy cũ của Hội đồng cố vấn. Nhưng chỉ với cửa tiệm đó, nếu chạm mạnh tay lúc này, kẻ phía sau lập tức cắt bỏ mắt xích ngay như đã từng làm với hòm thư số bảy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không đánh động tiệm Kuroki vội — Hiruzen gõ nhẹ tẩu thuốc lên gạt tàn sứ, ánh mắt già nua trầm tĩnh đến đáng sợ. — Điệp, cô giao Phân bộ trưởng bên Tình báo cắt một tổ trinh sát bám ngầm cửa tiệm đó hai mươi bốn trên hai mươi bốn giờ, ghi lại mặt mũi và tuyến di chuyển của từng kẻ ra vào nhận hàng nhưng tuyệt đối cấm tiếp cận. Ta muốn xem trước khi Kỳ thi Chūnin khai mạc, con rắn trong làng này định bắt tay với đám khách mới từ Điền Quốc theo đường nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa ngài Hokage — Điệp cúi đầu nhận lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen nhìn sang Lân, ánh mắt dịu xuống đôi chút:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lân, cậu và Tiểu đội Dơi đã hoàn thành xuất sắc nhiệm vụ ở Sóng Quốc, vừa giữ trọn mạng sống cho bốn thầy trò Kakashi vừa cắt đứt mũi bắt cóc của Okamoto mà không phá vỡ bài rèn luyện thực chiến của tụi nhỏ. Hai ngày nay cậu tạm bàn giao công tác tuần tra biên giới lại cho Phân bộ trưởng Đại Bàng điều phối theo quy trình; tập trung rà soát kế hoạch bảo vệ vòng ngoài cho Kỳ thi Chūnin sắp tới. Đội 7 xây xong cầu sẽ về Konoha trong ít ngày nữa, khi đó ta sẽ cần cậu phối hợp chặt hơn với lực lượng Thượng nhẫn chính quy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nắm rõ — Lân đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn chuyện kia — Hiruzen mở ngăn kéo bàn làm việc, lấy ra một chiếc chìa khóa đồng đen có khắc ký hiệu phong ấn chữ cổ đặt nhẹ sang phía Quy. — Ta giữ đúng lời hứa trước khi cậu đi Sóng Quốc. Quy, anh mở phòng niêm phong tầng ba cho Lân tiếp cận hai cuộn ghi chép sơ thảo về điểm neo không gian của ngài Đệ Nhị. Nhưng nhớ quy định: chỉ được đọc tại chỗ bên trong kết giới phong ấn, không được chép mang ra ngoài, và phải có chuyên viên y tế – phong ấn giám sát toàn bộ thời gian cậu ấy thử nghiệm thực hành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy đón lấy chiếc chìa khóa đồng bằng hai tay, khẽ gật đầu đáp lễ rồi liếc xéo sang Lân một cái không rõ là nhắc nhở hay hả hê:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe rõ quy định rồi chứ, Lân? Lần này không có chuyện ký giấy nợ sau khi đốt rừng nữa đâu. Trượt một bước trong kho tầng ba là tôi khóa cửa nhốt anh lại chờ y nhẫn kiểm tra xong mới thả ra đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lo mà pha sẵn trà với thuốc bổ đi, ông thầy thuốc — Lân đáp gọn, quay người hành lễ cùng Điệp và Quy trước khi theo chân vị Phó hậu cần bước xuống cầu thang xoắn dẫn sâu xuống tầng hầm thứ ba dưới lòng đất Konoha."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ trưa cùng ngày, tầng hầm thứ ba của Phân bộ Kỹ thuật, Y tế & Huấn luyện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác hẳn khu giam giữ ẩm lạnh ở tầng hai, tầng hầm thứ ba rộng lớn, khô ráo và tĩnh lặng tuyệt đối. Từng bức tường đá khối dày hơn hai mét đều được khắc kín những dải bùa phong ấn ngăn rò rỉ chakra. Đứng chờ sẵn trước cánh cửa sắt bọc đồng của phòng lưu trữ mật là một người đàn ông trung niên thấp đậm mang mặt nạ hải ly xám sẫm, khoác áo choàng xám tro ba viền mảnh — Phân bộ trưởng Phân bộ Kỹ thuật, Y tế & Huấn luyện mật danh Hải Ly, cùng một chuyên viên phong ấn mặc áo choàng ngắn trắng viền xanh mang mặt nạ tắc kè sứ trắng nét lục nhạt có mật danh là Tắc Kè, người duy nhất trong phòng nghiên cứu được giữ giấy phép hỗ trợ Phó hậu cần mở kho mật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau khi Quy kiểm tra ba lớp dấu niêm phong và xoay chiếc chìa khóa đồng mở tung cánh cửa sắt nặng nề, một chiếc rương gỗ bách cổ bọc sắt được khiêng ra đặt lên bàn đá giữa phòng đọc cách ly."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong chiếc rương chỉ chứa đúng hai cuộn giấy da dê đã ngả màu vàng sẫm theo thời gian, mép giấy sờn rách được ép cố định giữa hai tấm kính mỏng có khắc trận đồ bảo quản. Ở góc phải mỗi cuộn giấy, nét bút mực đen cứng cáp, sắc lạnh như kiếm khí của Hokage Đệ Nhị Senju Tobirama vẫn còn rõ mồn một bên cạnh những ký hiệu công thức Thời–Không rối rắm đến mức nhìn lâu quá mười giây là thấy hoa mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy đặt một đồng hồ cát lớn lên mép bàn đá, giọng nói trở nên nghiêm túc hiếm thấy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe kỹ đây, Lân. Hai cuộn sơ thảo này không phải bí kíp hoàn chỉnh của Phi Lôi Thần chi Thuật. Bản hoàn chỉnh đã nằm trong kho niêm phong tuyệt mật của Đệ Tứ sau khi ngài ấy hy sinh, ngay cả bản thân ta hay Đại Bàng cũng không đủ quyền mở. Hai cuộn này chỉ là tập ghi chép nháp từ thời kỳ đầu khi ngài Đệ Nhị thử nghiệm cách gắn tọa độ chakra lên vật thể cố định để bẻ hướng đường bay của ám khí và rút ngắn bước di chuyển qua khe không gian."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không có ý định học Phi Lôi Thần — Lân kéo chiếc ghế gỗ lại gần bàn đá, đôi mắt sau lớp mặt nạ Kỳ Lân sứ trắng dán chặt vào những đường nét công thức cổ xưa trên cuộn giấy da. — Thần tốc của Đệ Tứ đòi hỏi cảm nhận không gian bẩm sinh lẫn lượng chakra khổng lồ để duy trì ấn ký vĩnh viễn. Tôi chỉ cần hiểu nguyên lý neo tọa độ và cách ép khe hở không gian trong phạm vi vài mét để bẻ hướng đòn đánh hoặc đổi vị trí trong tích tắc sinh tử."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chuyên viên phong ấn Tắc Kè đứng bên cạnh bàn khẽ nghiêng mặt nạ nhìn xuống nét mực cổ, nói thêm bằng giọng chuyên môn cẩn trọng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thưa Phó tác chiến, phần nguy hiểm nhất trong bản nháp của ngài Đệ Nhị nằm ở tỷ lệ nén chakra khi tạo khe rẽ không gian. Nếu lượng chakra truyền vào hai đầu điểm neo lệch nhau quá ba phần trăm, khe không gian sẽ không mở ra mà sụp ngược lại ngay tại lòng bàn tay người thi triển, gây phản chấn xé rách gân mạch cổ tay tức thì. Đệ Nhị từng ghi chú ở mép dưới rằng phải mất ít nhất nửa năm thuần hóa độ ổn định ấn chú mới dám đưa vào thực chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân đưa ngón tay trỏ tay phải lướt nhẹ phía trên mặt kính bảo vệ, đọc từng dòng chú giải chi chít ký tự cổ. Từng nét vẽ điểm neo, góc nghiêng trận đồ, độ trễ nhịp thở khi rót Phong chakra trộn vào dòng phong ấn... tất cả như mở ra một cánh cửa hoàn toàn mới trước mắt người đàn ông đã quen dùng sức ép khí áp và lửa đất suốt hơn mười lăm năm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không còn sự cợt nhả thường thấy, giọng Lân trầm hẳn xuống:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuẩn bị giúp tôi một buồng tập luyện cách ly ở cuối hành lang tầng ba và mười tấm bia gỗ gắn bùa neo tiêu chuẩn. Bắt đầu từ tối nay sau giờ trực, tôi sẽ thử nghiệm bước đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy gật đầu ra hiệu cho Phân bộ trưởng Hải Ly và Tắc Kè chuẩn bị dụng cụ theo yêu cầu, rồi đứng tựa cạnh cửa đồng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tối đa hai tiếng mỗi đêm, dưới sự giám sát trực tiếp của y nhẫn và chuyên viên phong ấn. Hễ thấy đầu ngón tay mất cảm giác hoặc mạch cổ tay nhảy loạn là phải dừng ngay, không được cậy mình có kinh nghiệm cấm thuật mà ép liều."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết rồi, ông quản gia — Lân đáp gọn, ánh mắt vẫn chưa hề rời khỏi nét mực cổ của vị Hokage Đệ Nhị."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Mười đêm vỡ dấu ấn dưới lòng đất",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười ngày tiếp theo trôi qua trong nhịp làm việc căng như dây đàn tại Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ban ngày, Lân đeo mặt nạ Kỳ Lân ngồi bàn điều phối cùng Tổng chỉ huy Kình và Phân bộ trưởng Đại Bàng, rà soát từng trục tuần tra ngoại vi chuẩn bị đón các đoàn hạ nhẫn từ các ẩn thôn láng giềng sắp đổ về dự Kỳ thi Chūnin. Chiều tối, ông nhận báo cáo ngắn từ Điệp về tiệm buôn Kuroki ở phố nam — nơi vẫn đang giữ vẻ bình yên giả tạo dưới mắt hai đội trinh sát nằm vùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và cứ đúng chín giờ tối mỗi ngày, Lân lại bước vào căn phòng đá gia cố bùa phong ấn rộng hai mươi mét ở cuối tầng hầm thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm đầu tiên là một thất bại thảm hại. Khi Lân rót chakra theo đúng sơ đồ điểm neo thứ nhất vẽ trên mặt sàn đá và ném thanh kunai có quấn bùa neo thứ hai về phía tấm bia gỗ cách đó năm mét, khe không gian không hề mở ra. Toàn bộ luồng chakra vừa nén bị dội ngược trở lại xuyên thẳng qua khe ngón tay phải của ông với một tiếng nổ \"tách\" khô khốc, đốt phồng rộp một mảng da lớn giữa lòng bàn tay ngay cả qua lớp găng da dày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm thứ tư, Lân thử hạ phạm vi xuống chỉ còn một mét rưỡi giữa hai tấm bùa dán trên mặt bàn đá. Thanh kunai biến mất được khoảng một phần ba thân lưỡi rồi đột ngột bị dòng không gian xoắn gãy làm đôi, mảnh thép bắn ngược lại sượt rách vạt áo giáp vai trái của ông trước khi cắm sâu vào bức tường phong ấn phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới đêm thứ bảy, mùi mực phong ấn cháy khét quyện với mùi thuốc mỡ sát trùng đặc quánh trong căn phòng đá cách ly."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau gần hai tiếng thử nghiệm liên tiếp không thành công, Lân dừng tay bước lại gần mặt bàn kính đặt bản sao ghi chú trận đồ của Hokage Đệ Nhị. Mười ngón tay ông râm ran nhức mỏi, mảnh băng trắng quấn quanh lòng bàn tay phải đã hằn thêm một vết sờn cháy mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ giờ quy định rồi đấy, Lân — tiếng Quy vang lên bình tĩnh sau ô cửa kính chịu lực, bên cạnh ông là chuyên viên phong ấn Tắc Kè đang ghi chép tốc độ sụp khe rẽ vào sổ theo dõi. — Tối nay mạch cổ tay phải của anh lệch nhịp tới bốn lần rồi. Thử thêm một lần nữa là gân tay phải sưng phồng lên ngay trước ngày Đội 7 về làng đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không thử thêm nữa — Lân lắc đầu, nhưng ánh mắt vẫn dán chặt vào một dòng chữ nhỏ viết xiên nơi mép giấy nháp của ngài Đệ Nhị. — Tắc Kè, soi lại giúp tôi độ chênh xung động ở hai lần ném vừa rồi. Tại sao lúc tôi kết ấn nạp khí vào hai điểm neo, phía điểm neo thứ hai luôn hụt mất gần năm phần trăm áp lực so với điểm thứ nhất?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tắc Kè lập tức lật nhanh tập giấy ghi chép chỉ số cảm biến trên bàn, đáp rành mạch:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Phó tác chiến, cả hai bùa điểm neo đều không lỗi. Độ chênh xảy ra ngay tại hai bàn tay của ngài lúc kết ấn: tay phải thuận của ngài quen phát lực Phong–Hỏa bạo liệt nên dòng chakra thoát ra ở đầu ngón tay phải quá gắt và nhanh; trong khi bàn tay trái lại xả chậm hơn nửa tích tắc, khiến hai đầu điểm neo bị lệch pha ngay trước lúc phóng kunai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân đứng im lặng ba giây, từ từ nâng cả hai bàn tay lên ngang tầm mắt nhìn kỹ từng vết chai mỏng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tháng qua ông miệt mài rèn lại phản xạ tay trái chỉ để gạt đao và đỡ kim trong cận chiến — chưa từng nghĩ chính sự tinh tế và nhịp kiểm soát mềm hơn ở bàn tay trái lại là chìa khóa cho bài toán cân bằng của Hokage Đệ Nhị."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hiểu rồi — Lân nói khẽ, đặt hai bàn tay xuống cạnh bàn gỗ. — Đêm mai tôi sẽ không ép tay phải ném và nạp đồng thời nữa. Tôi sẽ tách nhịp kết ấn điều tiết bằng cả hai tay cho cân bằng trước khi xuất ám khí, dùng độ nhạy của tay trái để ghìm bớt xung lực bạo phát của tay phải ngay tại cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy nhìn ông một thoáng qua lớp kính dày, giọng hạ xuống thực tế nhưng sắc lạnh đúng chất người nắm y tế toàn ANBU:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tùy anh điều chỉnh công thức, nhưng nhớ lấy giới hạn cơ thể mình: kỳ thi Chūnin sắp mở cửa đón hàng chục đội ninja ngoại thôn, chưa kể bóng dáng của Danzō lẫn đám người từ Điền Quốc. Nếu anh tự làm rách kinh mạch hai tay trong phòng tập này trước khi trận đánh thật nổ ra, tôi sẽ tự tay viết tờ trình xin Tổng chỉ huy Kình treo giò anh khỏi danh sách tác chiến luôn đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không ngốc tới mức tự chặt tay mình trước giờ G đâu — Lân gật đầu đáp gọn rồi bước ra khỏi phòng tập để y nhẫn trực tầng ba thay băng cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba đêm tiếp theo, bằng cách ghìm nhịp xuất lực ở tay phải cho khớp hoàn toàn với độ nhạy điều tiết của tay trái, tỷ lệ gãy vụn kunai giảm hẳn xuống còn một phần tư."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới đêm thứ mười — hai ngày trước khi Đội 7 dự kiến đặt chân về tới cổng làng Konoha — căn phòng tập tầng ba vẫn vang lên tiếng thở đều đặn trong không khí nặng mùi mực phong ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân đứng giữa sàn đá, hai bàn tay trần đều đã dán vài dải băng vải mỏng chống phồng rộp ở lòng bàn tay phải và cổ tay trái. Trước mặt ông đúng hai mét là hai bệ gỗ đặt song song: bệ bên trái dán tấm bùa điểm neo số một vẽ hình bán nguyệt ngược; bệ bên phải đặt nghiêng một góc bốn mươi lăm độ, dán tấm bùa điểm neo số hai đối xứng. Còn trên giá đỡ gỗ thấp đặt ngang tầm hông bên phải là một thanh kunai thép đặc chủng có khắc sẵn hai nét mực dẫn chakra dọc sống lưỡi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía sau lớp kính quan sát, Phân bộ trưởng Hải Ly và chuyên viên Tắc Kè đều nín thở dõi theo nhịp tay của vị Phó tổng chỉ huy tác chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân hít sâu một hơi, ép nhịp tim xuống trạng thái tĩnh lặng tuyệt đối. Ông đưa cả hai bàn tay lên trước ngực, kết trọn bốn ấn phong ấn phức tạp nối tiếp hai ấn nén Phong chakra cực mảnh — nhịp truyền khí từ hai bàn tay lần này mượt mà và cân bằng đến mức hai tấm bùa điểm neo phía trước đồng loạt phát ra một vầng sáng bạc mờ cùng một tích tắc không lệch một phần trăm nào!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ép bạo lực. Không dồn sức ép vỡ không khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi ấn thứ sáu vừa khóa xong chu kỳ nén ổn định giữa hai điểm neo, tay phải Lân chớp nhoáng nhấc phăng thanh kunai trên giá đỡ phóng thẳng về phía tấm bia trống phía trước — hoàn toàn lệch hướng so với bệ gỗ bên phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc mũi thanh kunai vừa lướt qua phía trên tấm bùa bán nguyệt thứ nhất trong bán kính một gang tay, bàn tay trái Lân lập tức ấn thẳng hai ngón trỏ và giữa xuống dấu ấn dẫn trên dải bùa kẹp ở thắt lưng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chiết Hướng Ấn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "XẸT!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng xé vải sắc mảnh như tiếng tia điện đánh qua không khí vang lên cực ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay phía trên tấm bùa điểm neo thứ nhất, khoảng không khí rộng bằng bàn tay bỗng nhăn nhúm lại thành một vết rạn mờ đục chỉ tồn tại chưa tới một phần mười giây! Toàn bộ thân thanh kunai đang bay thẳng tắp biến mất hoàn toàn vào khe rạn đó, rồi ngay trong cùng một tích tắc xuất hiện lại ngay phía trên tấm bùa điểm neo thứ hai cách đó hai mét theo đúng góc nghiêng bốn mươi lăm độ, lao vút xuyên thủng hồng tâm của tấm bia gỗ phụ phía bên phải!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phập!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đuôi thanh kunai rung lên bần bật giữa tâm bia gỗ dày năm phân, xuyên ngập sâu quá nửa lưỡi thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài lớp kính chịu lực, chuyên viên Tắc Kè khẽ buông một tiếng thở hắt đầy kinh ngạc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thành công rồi... Dịch chuyển bẻ hướng ám khí qua hai điểm neo cố định ở cự ly hai mét! Không có độ trễ vật lý!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng bên trong buồng tập, Lân lại không hề tỏ ra vui mừng vội vã. Ông đứng yên tại chỗ suốt ba nhịp thở, rồi chậm rãi cúi xuống nhìn lòng bàn tay phải của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lớp băng vải mỏng quấn quanh lòng bàn tay phải đã thấm một vệt máu đỏ sẫm do áp lực phản chấn của khe rạn không gian cắt rách lớp da non vừa đóng vảy từ mấy hôm trước. Trữ lượng chakra trong cơ thể ông cũng hụt đi một mảng tương đương một nhẫn thuật cấp B chỉ để bẻ hướng duy nhất một thanh kunai nặng chưa tới hai lạng qua khoảng cách hai mét!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vẫn quá tốn sức và tầm hoạt động quá ngắn — Lân tự đánh giá lạnh lùng, gỡ miếng băng thấm máu ra để y nhẫn bước vào xử lý. — Muốn dịch chuyển cả thân người qua điểm neo hoặc bẻ hướng đòn đánh của đối thủ cấp cao, công thức cân bằng hai đầu vẫn phải rút gọn thời gian kết ấn xuống một nửa nữa. Hiện tại thứ này mới chỉ là phôi thô, tuyệt đối chưa thể đem ra làm át chủ bài giữa trận thực chiến được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy bước qua cánh cửa sắt vừa mở, nhìn vết rách mới trên lòng bàn tay phải Lân rồi liếc sang thanh kunai vẫn còn rung nhẹ trên tấm bia gỗ bên phải, khẽ gật đầu công nhận:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mười đêm mà đã mở được khe rẽ hai mét cho ám khí không gãy vỡ giữa đường, ngay cả mấy chuyên viên phong ấn kỳ cựu nhất dưới tay Phân bộ trưởng Hải Ly cũng chưa chắc làm nổi trong một tháng đâu. Nhưng tôi cảnh cáo trước: tạm dừng lại ở đây đi. Lòng bàn tay phải của anh vừa rách hai lần liên tiếp rồi, nếu cứ cố ép tiếp trước Kỳ thi Chūnin, tới lúc đụng chuyện thật anh cầm nổi chuôi đoản kiếm mới là lạ đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết chừng mực — Lân chìa bàn tay phải cho y nhẫn bôi thuốc mỡ lạnh rồi quấn lại một lớp băng gạc trắng gọn gàng. — Với lại hai ngày nữa Đội 7 cũng từ Sóng Quốc về tới làng rồi. Đã tới lúc ra ngoài phố thở chút không khí mặt đất thay vì chui rúc dưới hầm đá của ông suốt ngày."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Bát mì ngày trở về và những vị khách dưới cổng làng",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười giờ sáng hai ngày sau, nắng đầu hạ vàng rực trải dài trên đại lộ chính dẫn từ cổng lớn Konoha vào khu phố chợ sầm uất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong quán mì Ichiraku quen thuộc, hơi nước từ nồi nước dùng hầm xương bốc lên nghi ngút quyện mùi tương miso thơm lừng. Kirishima Shun ngồi ở góc bàn quen thuộc cạnh vách gỗ, mặc lại bộ áo sơ mi xám sẫm dài tay che kín bắp tay trái. Lòng bàn tay phải của ông lúc này được quấn một vòng băng vải trắng mỏng trông chẳng khác gì vết xước do làm việc tay chân thường ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shun vừa gắp xong miếng thịt xá xíu cuối cùng trong bát mì thì tấm rèm vải xanh ngoài cửa bị vén mạnh sang một bên kèm theo tiếng cười nói ồn ào quen thuộc dội thẳng vào quán:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông chủ Teuchi! Cho cháu một bát miso thịt quay cỡ đại! Cháu về tới làng rồi đây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đoàn người Đội 7 vừa từ Sóng Quốc trở về bước thẳng vào dưới mái hiên quán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đi đầu là Uzumaki Naruto trong bộ đồ cam sờn bụi đường nhưng gương mặt rạng rỡ hơn hẳn ngày rời làng; cậu nhóc vừa leo phắt lên ghế đẩu bên cạnh Shun vừa vung tay múa chân kể lể oang oang cho hai người bạn đồng hành nghe về cây cầu khổng lồ bắc qua biển vừa được dân làng Sóng Quốc đặt tên là Cầu Lớn Naruto. Theo sát phía sau là Haruno Sakura đang vừa cười vừa lắc đầu trước cái miệng không biết nghỉ của cậu bạn, Uchiha Sasuke bước lặng lẽ đứng tựa bên cột gỗ ngoài hiên với đôi mắt đen trầm tĩnh hơn trước rất nhiều, và đi cuối cùng là Hatake Kakashi tay đút túi quần lững thững như vừa đi dạo công viên về."
+        },
+        {
+          "type": "paragraph",
+          "text": "— A! Chú mua mì! — Naruto vừa quay sang thấy Shun ngồi bên cạnh liền sáng rực hai mắt lên, quên luôn việc gọi mì mà vỗ vai ông đen đét. — Chú ơi! Cháu vừa đánh bại cả một tên quỷ đáng sợ ngoài Sóng Quốc đấy! Bây giờ bên đó có hẳn một cây cầu mang tên cháu luôn rồi! Siêu ngầu đúng không?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ghê thế cơ à? — Shun bật cười khẽ, quay sang gọi với vào trong quầy cho ông chủ Teuchi: — Ông chủ ơi, bát miso cỡ đại của thằng nhóc này tính vào sổ tôi nhé, coi như mừng Đội 7 đi làm nhiệm vụ hạng C lành lặn trở về!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông chủ Teuchi sau quầy cười khà khà bốc mì thả vào nồi nước sôi, trong khi Kakashi thong thả kéo ghế ngồi xuống sát bên kia Shun, con mắt phải nửa khép cong lên đầy vẻ thích thú:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chà, bạn nhậu của tôi hôm nay hào phóng bất thường thế? Hết mời mì trước giờ nhận lớp lại tới mời mì ngày về, anh không sợ mấy đứa nhỏ hiểu lầm là anh đang tìm cách mua chuộc học trò của người khác à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi thấy thầy dẫn đội của tụi nhỏ mặt mũi sạm nắng thế kia, sợ cậu cạn sạch tiền lương ở ngoài biển chưa kịp lĩnh phụ cấp nên mới thương tình trả hộ bát mì cho thằng nhóc thôi — Shun đáp không chút nể nang, tay trái nhấc chén trà xanh nhấp một ngụm. — Mà nhiệm vụ bắt sơn tặc hạng C gì mà kéo dài hơn nửa tháng mới lết xác về được tới cổng làng thế, Thượng nhẫn lừng danh? Bộ cậu lại lạc đường trên đường về à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nhún vai tỉnh bơ, nhưng ánh mắt sắc bén lại lướt cực nhanh xuống miếng băng vải trắng quấn quanh lòng bàn tay phải Shun vừa đặt trên mặt quầy gỗ — dừng lại đúng nửa giây rồi lập tức buông một câu móc ngược trúng ngay chỗ hiểm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuyện ngoài đảo thì dài lắm, nói ra sợ bạn nhậu yếu ớt của tôi nghe xong lại mất ngủ cả tuần. Mà sao tay phải anh lại quấn băng trắng thế kia? Đừng bảo trong lúc tôi vắng mặt nửa tháng, anh ở nhà tự thái rau mà cũng cắt rách tay mình đấy nhé?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shun khựng nhẹ đầu ngón tay trên quầy gỗ nửa tích tắc rồi thản nhiên thu bàn tay phải về đút xuống đùi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dạo này đóng lại mấy cái kệ gỗ trong nhà kho nên quệt phải cạnh đinh rỉ thôi. Không phải ai cũng có thời gian ra biển hóng gió nửa tháng như cậu đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu có biết đâu chú ơi! Không phải sơn tặc thường đâu, tụi cháu gặp hẳn đại đao Vụ Ẩn cơ! — Naruto vừa nhận bát mì nóng hổi từ tay ông chủ Teuchi liền xì xụp húp một ngụm nước dùng rồi hào hứng chen ngang, vô tình cắt ngang màn đấu mắt âm thầm của hai người lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khẽ cười sau lớp khẩu trang đen, cầm đũa gắp thử một miếng măng trên bát mì của Naruto mặc cho cậu nhóc gào lên phản đối, rồi bất ngờ hạ giọng xuống một tông rất nhẹ vừa đủ hai người lớn nghe thấy giữa tiếng ồn ào của quán:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ăn xong nhớ nghỉ ngơi cho bàn tay lành hẳn đi, Shun. Nghe bảo tháng tới làng sắp đón hàng loạt đoàn hạ nhẫn ngoại thôn tới dự Kỳ thi Chūnin, ngay cả quán mì đầu ngõ này cũng sắp chật kín khách lạ mặt rồi đấy. Đừng để tới lúc đó đóng kệ gỗ lại quệt rách thêm lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt Shun dừng lại trên con mắt phải nửa khép của Kakashi hai giây. Không cần nói thẳng, gã đồng đội cũ này vừa nhắc khéo rằng anh ta biết chuyện ở Sóng Quốc không hề êm ả và sắp tới Konoha sẽ còn chật chội hơn nhiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lo cho ba đứa học trò của cậu trước khi bước vào kỳ thi tháng tới đi — Shun đáp gọn, đặt tiền hai bát mì lên quầy gỗ cho ông chủ Teuchi rồi đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc ông quay người bước ra khỏi tấm rèm xanh quán Ichiraku, ánh mắt Shun bắt gặp Uchiha Sasuke đang đứng khoanh tay sát cột hiên nhìn chằm chằm vào vòng băng gạc trắng quanh lòng bàn tay phải của ông. Đứa trẻ tộc Uchiha liếc nhanh từ vết băng đó sang bóng lưng Kakashi vừa quay đi phía sau, khẽ hừ nhỏ một tiếng trong cổ họng rồi xoay bước rảo theo thầy và hai đồng đội hướng về phía Tháp Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shun khẽ nhíu mày khi bước ra nắng trưa. Gần một tháng trước ở Sân tập số 3, cậu nhóc này đã từng bắt gặp mép băng cổ tay trái của ông; hôm nay vừa về làng lại nhìn thấy băng mới ở lòng bàn tay phải cùng ánh mắt dò xét của Kakashi — sự tinh ý của đứa trẻ mang huyết mạch Uchiha đó quả thật chẳng dễ qua mặt chút nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông gạt suy nghĩ đó sang một bên, rảo bước ngược về phía cổng lớn Konoha để dạo một vòng theo thói quen trước khi trở về trụ sở ngầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi còn cách dãy trạm gác cổng làng chừng năm mươi mét, bước chân Kirishima Shun bất chợt chậm hẳn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới bóng cổng gỗ khổng lồ khắc chữ Hỏa rực nắng, dòng người ra vào đang tách ra hai bên nhường lối cho hai nhóm thiếu niên đeo băng trán ngoại thôn vừa làm thủ tục nhập cảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhóm thứ nhất gồm ba thiếu niên mặc trang phục phong cách sa mạc của Làng Cát — một cô gái tóc buộc bốn chùm vác chiếc quạt sắt khổng lồ sau lưng, một thiếu niên mặc đồ đen trùm kín đầu vác ngang vai một khối bọc vải lớn, và đi sau cùng là một cậu nhóc tóc đỏ trán khắc chữ Ái có đôi mắt xanh nhạt quầng thâm đen kịt, đeo một hồ lô cát to lớn sau lưng tỏa ra một luồng áp lực lạnh lẽo, nặng nề khiến không khí xung quanh trạm gác cổng như đông cứng lại mỗi bước cậu ta đi qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đi cách nhóm Làng Cát vài chục bước phía sau là một đội ba người khác trông có vẻ bình thường hơn nhiều — nhưng ánh mắt Kirishima Shun bỗng đông cứng lại khi nhìn thấy biểu tượng khắc trên miếng băng trán kim loại của cả ba tên đó: một ký hiệu hình nốt nhạc hoàn toàn xa lạ mà ông chưa từng thấy trong bất kỳ sổ sách ẩn thôn nào trước đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kỳ thi Chūnin sắp sửa mở màn — và những vị khách đến từ ngôi làng mới ở Điền Quốc kia đã đặt chân vào trong tường thành Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shun thu ánh nhìn lại ngay trước khi bất kỳ ai trong hai nhóm ngoại thôn đó kịp để ý tới một người dân thường mặc sơ mi xám đang đi bộ ngang qua ven đường. Nhưng ngay khoảnh khắc ông xoay người rẽ vào con hẻm nhỏ dẫn về phía khu chợ, khóe mắt phải sắc bén của ông thoáng bắt gặp hai bóng người ẩn mình sâu trong góc khuất sau cửa chớp tầng hai một căn nhà gỗ đối diện trạm gác cổng — chỉ lộ thoáng qua mép một chiếc mặt nạ trắng trơn không họa tiết và phần cổ áo choàng đen tuyền hoàn toàn không có đường viền bạc của ANBU chính quy, lặng lẽ dõi theo cả đoàn Làng Cát lẫn nhóm nốt nhạc lạ mặt kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "ROOT của Danzō cũng đã bắt đầu nhúng tay vào bàn cờ rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kirishima Shun đút hai tay vào túi quần, bước nhanh vào khoảng bóng râm mát lạnh của con hẻm vắng. Sau cánh cửa sắt nặng trịch nơi đáy cầu thang đá phía trước, chiếc mặt nạ Kỳ Lân sứ trắng lạnh buốt đang chờ sẵn để đón ông trở lại với cuộc đối đầu thực sự sắp sửa phủ bóng lên toàn bộ Konoha."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 8."
+}
