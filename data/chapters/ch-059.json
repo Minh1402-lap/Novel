@@ -1,0 +1,632 @@
+{
+  "id": "ch-059",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 59,
+  "title": "Rượu đắng trước mùa mưa",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6619,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-10"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Hiền nhân lặng tiếng",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/mn2-ch04-mist-forest.jpg",
+          "alt": "Những sườn núi rừng thông rậm rạp chìm dưới tầng mây sương xám trắng, ảnh phong cảnh minh họa dải núi biên giới giáp ranh màn mưa Vũ Quốc.",
+          "caption": "Dải núi mù sương sát biên giới vùng mưa — ảnh phong cảnh minh họa không khí Hẻm Cột Đá bên rìa Vũ Quốc, không phải địa điểm thực trong truyện.",
+          "source": "Grendelkhan — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Forest_covered_hills_on_Yakushima.jpg",
+          "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — ảnh giữ nguyên bản."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rạng sáng ngày mười bảy tháng tư, sương mù còn giăng trắng xóa trên những mái ngói ngậm hơi đêm của Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên khoảng hiên gỗ hẹp phía sau văn phòng Hokage, Tsunade không ngồi sau bàn giấy mà đứng tựa tay lên lan can đá, nhìn xuống con phố chính vừa lác đác ánh đèn của vài hàng bánh sáng. Cách bà ba bước, Jiraiya ngồi vắt vẻo trên gờ tường thấp, tay cầm chén trà nóng bốc khói mờ, vẻ bồn chồn giấu sau nụ cười hờ thường ngày chẳng qua nổi mắt người bạn cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi ba bóng áo choàng bám đầy bùn khô đáp nhẹ xuống mặt hiên gỗ không gây ra lấy một tiếng động, Tsunade quay phắt lại. Không cần đợi lễ nghi rườm rà, Kakashi rút ngay mảnh giấy dầu từ lớp áo giáp trong đặt vào tay Jiraiya, còn Hồ đứng lùi nửa bước bên trái, hai tay buông thẳng, hơi thở nặng hơn thường lệ sau chặng chạy xuyên đêm từ biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kajiwara Sen và hai rương sổ sắt đã được đội bên Cú áp giải thẳng vào hầm Cục Tình báo trước chúng tôi gần một canh giờ, — Kakashi nói gọn, giọng khàn vì gió lạnh. — Nhưng thứ này không chờ nổi tới lúc Ibiki thẩm vấn xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya mở mảnh giấy dầu nhòe mực ra dưới ánh trời tờ mờ sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mắt vị Tam Nin lướt nhanh qua dòng chữ run rẩy nhắc tới hai tên dẫn đường mất tích, tới dấu ấn của Thiên Sứ, và câu cảnh báo ngắn ngủi về những cơn mưa soi tới tận xương trong nội thành Vũ Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng hiên gỗ rơi vào sự im lặng nặng trĩu. Gió sớm thổi qua làm mái tóc trắng dài của Jiraiya khẽ lay, nhưng đôi tay dày sẹo cầm mảnh giấy lại bất động như tượng đá. Một hồi lâu sau, ông mới từ từ gấp tờ giấy dầu lại, khẽ thở ra một hơi trắng đục trong cái lạnh đầu ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mưa gắn cảm tri chakra phủ kín cả vùng biên... — giọng Jiraiya trầm xuống, không còn chút cợt nhả nào. — Thảo nào đợt mật thám ta cài vào từ đầu tháng tư tới giờ bặt vô âm tín không để lại lấy một mảnh áo, còn hai đường dây cũ trước đó cũng chết yểu ngay khi thử áp sát nội thành. Bọn chúng không bị bắt vì sơ hở lúc hỏi thăm đường; chúng bị phát hiện ngay từ khoảnh khắc đầu tiên bước chân qua màn mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade bước tới giật lấy mảnh giấy dầu đọc lướt một lần, sắc mặt tái đi một bậc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Jiraiya, bỏ chuyến đi này đi! Kẻ đứng sau thứ thuật đó không còn là hạng nhẫn giả bình thường nữa. Nếu toàn bộ cơn mưa trong Vũ Ẩn đều là tai mắt của hắn, ông bước chân vào đó khác gì tự chui đầu vào rọ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Càng biết rõ như vậy thì ta càng không thể giao việc này cho ai khác, Tsunade, — Jiraiya ngẩng lên, ánh mắt nâu thẫm bình tĩnh đến lạnh lòng. — Nếu thủ lĩnh Akatsuki thực sự là kẻ nắm giữ thứ sức mạnh đó, Konoha không thể ngồi yên chờ hắn kéo quân tới tận cổng làng mới biết mặt mũi hắn ra sao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya quay đầu nhìn thẳng sang chiếc mặt nạ hồ ly sứ trắng vân đỏ đang đứng im lặng bên mép hiên. Ánh nhìn của vị Cáp Mô Tiên Nhân không còn chút gai góc thử thách như trưa hôm kia nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu hôm kia ta không nghe cậu lùi lại ba ngày, cuối tuần này có lẽ ta đã thành bia tập bắn giữa trời mưa Vũ Ẩn rồi, — Jiraiya nói thẳng, không màu mè. — Cảm ơn, Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng vội cảm ơn bằng miệng, ngài Jiraiya, — Hồ đáp đều, giọng lạnh tỉnh. — Biết trước cơn mưa có mắt chỉ giúp ngài khỏi chết ngay cửa ngõ, không giúp ngài bước vào trong mà không bị ướt áo. Trừ khi ngài có cách đi xuyên qua màn mưa mà không để một giọt nước nào chạm vào luồng chakra của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuyện đó thì lão già này vẫn còn vài ngón nghề chưa rỉ sét đâu, — khóe miệng Jiraiya nhếch lên một nét cười khô khốc. — Nếu chỉ cần tránh tiếp xúc trực tiếp với nước mưa và đợi kết quả thẩm vấn xem đường cống ngầm nào còn khô, ta có cách thu mình trong kết giới của loài cóc để lọt qua màng chắn bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vào được là một chuyện, rút ra được lại là chuyện khác, — Hồ bước lên một bước, đứng ngang hàng với Kakashi. — Tôi giữ nguyên lời hôm kia: tôi không đòi theo ngài vào Vũ Ẩn làm gánh nặng. Nhưng ngay ngoài rìa màn mưa, bên phía dải núi đá giáp ranh Thảo Quốc, Ám Bộ cần lập một chốt nghe ngóng và tiếp ứng kín. Ngài để lại một con cóc liên lạc cỡ nhỏ tại chốt đó. Khi bên trong xảy ra biến cố khiến ngài không thể rút về theo đường cũ, chỉ cần ngài vượt được qua đường biên màn mưa, chốt ngoài sẽ đón ngay lập tức thay vì để ngài lết bộ hơn một ngày đường về tới Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade nhìn chằm chằm vào Hồ trong thoáng chốc, rồi quay sang ép mắt vào Jiraiya:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phương án này không làm lộ dấu chân của ông trong Vũ Ẩn. Đừng có gàn dở mà từ chối nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn lướt qua cả hai người, rồi khẽ cười lắc đầu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người tung hứng với nhau ăn ý quá đấy. Được thôi. Đợi Ibiki và Inoichi moi xong đường cống từ tên chưởng quỹ kia, ta sẽ bàn tiếp điểm đặt chốt với cậu, Hồ. Còn bây giờ — Jiraiya liếc xuống vệt bùn khô đóng vảy dọc ống quần và bàn tay trái hơi khép lại giữ mạn sườn của Hồ — cả ba người về tắm rửa rồi ngủ cho thẳng giấc đi. Mặt mũi Yamato sắp biến thành gỗ mục tới nơi rồi kìa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato khẽ ho một tiếng, cười khổ gật đầu. Tsunade phất tay cho cả ba lui xuống nghỉ ngơi chờ tin từ hầm Cục Tình báo."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Quán nướng bên rìa khu tập",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chiều ngày mười bảy tháng tư, nắng tháng tư đổ xuống những mái hiên gỗ khu phố đông một màu vàng dịu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong quán thịt xiên nhỏ nằm khuất cuối con hẻm sát bãi tập Ám Bộ — nơi ít dân thường lui tới vì chủ quán là một lão cựu nhẫn giả mất một bên tai, tính tình gắt gỏng nhưng ướp thịt cực khéo — mùi than hoa và nước tương nướng bốc lên thơm lừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren ngồi ở chiếc bàn gỗ sát góc trong cùng, mặc bộ thường phục áo dài tay màu xám tro sạch sẽ che kín hình xăm bắp tay trái. Sau gần mười tiếng ngủ vùi bù lại chặng chạy xuyên đêm, sắc mặt anh đã đỡ xám xịt đi nhiều, dù cổ họng vẫn còn hơi khàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối diện anh là ba gương mặt quen thuộc không đeo mặt nạ: Vũ ngồi thẳng lưng, rót trà nóng vào bốn chiếc chén gốm nhỏ bằng động tác điềm tĩnh như thường lệ; Thạch chống một tay lên mặt bàn, tay kia cầm que thịt xiên gặm dở; còn Miêu ngồi sát vách gỗ, mắt lơ đãng nhìn ra khoảng sân nắng ngoài cửa hẻm. Đáng lẽ bàn này đủ bốn người của đội Vũ, nhưng Chốt vẫn đang nằm dưỡng thương sườn ở khu y liệu nội bộ thêm vài ngày nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe bên trực ban xì xào bảo hôm qua có ông Phó Chỉ huy nào đó dẫn hai Thượng nhẫn ra tận Bến Sậy, dựng liền bốn bức tường đất giữa lòng sông bùn, — Thạch nuốt miếng thịt, nheo mắt nhìn Ren đang chậm rãi nâng chén trà bằng tay phải. — Mới hôm mười bốn còn cạn sạch chakra đi không vững, sang ngày mười sáu đã nhảy xuống sông đánh nhau rồi. Chắc xương cốt của Phó Chỉ huy rèn bằng thép nguội chứ không phải xương người nhỉ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhấp một ngụm trà nóng, đặt chén xuống bàn rồi nhìn thẳng vào Thạch bằng vẻ mặt tỉnh bơ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Miệng cậu dạo này rảnh quá nên chuyển sang làm cái mõ báo tin cho trực ban đấy à? Hôm mười bốn ngoài rừng thưa, hai người cậu với Miêu kéo lệch lưỡi gió hộ tôi là để tôi còn mạng mà đi làm việc tiếp, chứ không phải để các cậu ngồi đây tính sổ thay y nhẫn đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thạch định mở miệng phản pháo nhưng Miêu đã chen ngang bằng giọng lạnh tanh, mắt vẫn hướng ra ngoài sân:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh nói cứng thế thôi, chứ lúc nãy kéo ghế ngồi xuống vẫn phải tì tay trái lên mép bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren liếc sang cô gái trẻ ít nói nhất đội, tặc lưỡi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mắt cô để dùng đi trinh sát kẻ địch chứ không phải soi lưng cấp trên ngồi ăn bữa chiều đâu, Miêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần Miêu soi đâu, — Vũ cuối cùng mới lên tiếng, đẩy đĩa dưa muối sang phía Ren, giọng bình thản mà câu nào rơi xuống cũng trúng chỗ hiểm. — Sáng nay Sơn đã ghé qua trực ban xem sổ bàn giao của bên Cú rồi. Anh ấy bảo nếu cậu còn tự ý nhận mũi đánh cận chiến khi chưa đủ ca nghỉ, anh ấy sẽ đích thân báo lên Ưng điều cậu về ngồi duyệt sổ trực tuần cùng Hạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đang cầm đũa gắp miếng thịt nướng thì khựng hẳn lại giữa không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngồi duyệt sổ trực tuần cùng Hạc — con người có thể ngồi sáu tiếng liền chỉ để soi từng lỗi chính tả và từng con số lương thảo lẻ trong sổ phân bộ — đúng là thứ cực hình còn đáng sợ hơn cả việc đứng chắn bão lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đặt đũa xuống, thở hắt ra một hơi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lão Sơn dạo này học đâu ra cái thói mách lẻo với Ưng thế không biết. Được rồi, tôi biết chừng mực mà. Chuyến biên giới sắp tới không phải đánh vỗ mặt — tôi cần một đội khỏe để giữ chốt chứ không định tự mình nhảy vào đọ sức nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bọn tôi đang thiếu Chốt, chưa đủ bốn người xuất kích đâu, — Vũ đáp gọn, ánh mắt nghiêm túc trở lại. — Chốt sáng nay đã ngồi dậy đi lại được rồi, y nhẫn bảo nghỉ hết tuần này là rút băng được. Trước lúc đó, nếu bên Ưng cần một đội đủ quân rành địa hình biên giới phía tây bắc, chỉ có đội Lang là vừa hết ca tĩnh tuyến tây nam chiều nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren khẽ gật đầu. Anh vốn cũng đã nhắm tới đội Lang — bốn người lành lặn, lại có phó tiểu đội mang Bạch Nhãn cực kỳ hợp cho việc rà bẫy và lập chốt nghe ngóng ngoài rìa màn mưa Vũ Ẩn. Nhưng việc điều đội Lang ra khỏi tuyến tây nam phải đi đúng qua tay Ưng và Sơn để xoay người thay chốt, anh không cần tự mình vội vã tính trước ở bàn ăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, một bóng đen lướt nhẹ qua mái ngói đầu hẻm. Một liên lạc viên của Cục Tình báo trong thường phục sẫm màu bước nhanh vào quán, không nói thừa nửa lời, chỉ đặt một phong thư nhỏ đóng dấu sáp đen xuống cạnh chén trà của Ren rồi quay gót rời đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí quanh bàn ăn trầm hẳn xuống. Thạch thôi cười cợt, Miêu thu ánh nhìn từ ngoài sân về, còn Vũ khẽ gõ ngón tay lên mép bàn ra hiệu cho hai đội viên đứng dậy trước để trả lại không gian kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren bóc nhanh lớp sáp đen, lướt mắt qua đúng hai dòng chữ ngắn của Inoichi viết tay:"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Kajiwara đã khai. Có biến động lớn ở tuyến biên giới phía nam — lên hầm Cục Tình báo ngay tối nay.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren gập mảnh giấy nhét vào túi áo trong, đặt mấy đồng xu lẻ xuống bàn trả tiền nướng rồi đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba người ăn nốt đi, tối nay tôi có việc dưới hầm, — anh nói ngắn gọn. — Nhắn Chốt cứ nằm cho lành hẳn, đừng có học cái thói trốn giường của ai đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câu đó anh tự nói với gương thì hợp hơn đấy, — Thạch gọi với theo sau lưng anh, giọng nửa đùa nửa thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không quay đầu lại, chỉ giơ tay trái vẫy nhẹ một cái rồi rẽ nhanh vào con hẻm đổ bóng chiều."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Hai ngọn lửa ở hai đầu biên giới",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tối ngày mười bảy tháng tư, căn phòng họp kín dưới tầng hầm Cục Tình báo sáng rực ánh đèn kết ấn. Khác với vẻ lạnh lẽo đầy mùi thuốc sát trùng của phòng giải phẫu hai hôm trước, ở đây sặc mùi giấy cũ, mực tàu và mùi thuốc lá nhạt vương lại trên áo choàng của vài nhân viên giải mã vừa tăng ca suốt ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quanh chiếc bàn gỗ lớn trải hai tấm bản đồ đối xứng nhau: một tấm là vùng đầm lầy tây bắc giáp ranh Thảo Quốc — Vũ Quốc; tấm còn lại là dải rừng núi phía nam hướng sang Âm Quốc và các mật cứ cũ của Orochimaru."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade, Jiraiya, Kakashi và Hồ đứng quanh bàn. Bên cạnh là Yamanaka Inoichi cầm hai tập hồ sơ dày cộp mới đóng gáy tạm, còn Morino Ibiki đứng khoanh tay gần cửa, trên mu bàn tay phải vẫn còn vệt đỏ nhạt chưa rửa sạch hẳn sau nửa ngày làm việc trong phòng thẩm vấn số một."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kajiwara Sen cứng miệng hơn ta tưởng, — Ibiki mở lời trước, giọng khàn đục mà phẳng lì. — Hắn chịu đòn khá tốt, lại còn giấu thêm một mảnh kim tẩm độc dưới kẽ răng hàm bên phải đúng như cậu nhắc. May mà người của ta rà kỹ trước khi nắn lại khớp hàm, không thì hắn đã kịp đi gặp Diêm Vương từ trưa rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ chỉ khẽ gật đầu sau lớp mặt nạ sứ, không đáp lời khen ngầm đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng tới chiều, khi Inoichi đưa đội đọc ký ức vào đánh thẳng vào tầng ý thức đang mỏi nhừ của hắn, cộng thêm hai rương sổ sắt các cậu thu được làm bằng chứng khóa miệng, hắn không còn đường chối nữa, — Ibiki nói tiếp, chỉ ngón tay cái về phía tấm bản đồ tây bắc. — Có hai tin. Tin tốt trước: hắn đã khai ra cửa luồn thực sự vào Vũ Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi bước tới, đặt một bản vẽ phác thảo sơ đồ cống ngầm xuống sát mép bản đồ Vũ Quốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cống Đá Xám. Nó nằm cách ranh giới Thảo — Vũ khoảng ba dặm về phía tây nam, vốn là một đường thoát nước ngầm bằng đá tảng xây từ thời Hanzō còn cầm quyền, nối thẳng từ rìa rừng đá bên ngoài xuyên dưới lớp tường thép chạy vào khu ổ chuột tầng thấp của Vũ Ẩn. Điều quan trọng nhất mà Kajiwara xác nhận từ các tay dẫn đường cũ: thuật cảm tri mưa của kẻ cầm đầu chỉ kích hoạt khi hạt mưa chạm trực tiếp vào luồng chakra lạ ngoài trời. Bên trong lòng cống đá khô ráo, hoặc dưới lớp vỏ kết giới cách ly nước mưa hoàn toàn, \"mắt mưa\" sẽ bị mù."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya cúi sát xuống bản phác thảo Cống Đá Xám, mắt sáng lên rõ rệt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba dặm luồn dưới vòm đá khô, rồi trồi lên ngay khu dân nghèo nhiều mái che... như thế ta tiết kiệm được hơn nửa chặng tiếp cận mà không phải đụng độ đội tuần tra mặt đất ngay cửa khẩu. Nhưng Kajiwara đã bị bắt từ tối qua; đám Vũ Ẩn có biết cửa cống này bị lộ chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rất có thể là sắp biết, — Inoichi đáp, sắc mặt nặng xuống. — Trong rương sổ thứ hai có ghi lịch đổi mật hiệu của trạm gác cửa cống là vào đêm ngày mười tám — tức là đêm mai. Nếu Kajiwara không gửi tiền hối lộ và mật hiệu mới tới tay gã gác cống trước nửa đêm mai, rất có khả năng đội thanh trừng biên giới của Vũ Ẩn sẽ được điều ra khóa cứng Cống Đá Xám và dọn sạch các tay dẫn đường quanh vùng đệm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghĩa là ta phải vượt qua Cống Đá Xám ngay trong đêm mai, trước khi chúng kịp bịt miệng cửa cống, — Jiraiya chốt dứt khoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khoan đã, — Tsunade giơ tay chặn lại, ánh mắt chuyển từ tấm bản đồ tây bắc sang tấm bản đồ phía nam. — Inoichi, nói nốt tin thứ hai đi. Thứ vừa gửi từ chốt biên giới phía nam về chiều nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi đặt xuống giữa bàn một tờ mật báo mỏng có đóng dấu đỏ của Cục Tình báo tuyến nam, giọng ông trầm hẳn xuống:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáng hôm qua, hai chốt trinh sát xa của chúng ta dọc biên giới Âm Quốc đồng loạt ghi nhận dấu hiệu hỗn loạn bất thường tại ba căn cứ cũ của Orochimaru. Tới chiều nay, một nguồn tin chợ đen từng giao dịch trong mạng lưới của Kajiwara xác nhận hai nhà ngục thí nghiệm phía bắc của Orochimaru đã bị phá tung, tù nhân tản đi khắp nơi, còn bản thân hệ thống liên lạc của tên phản nhẫn đó im bặt hoàn toàn. Tin đồn đang lan nhanh khắp các trạm đổi tin chợ đen rằng... Orochimaru đã chết. Và kẻ giết hắn là Uchiha Sasuke."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả căn phòng họp đông cứng lại trong vài giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khẽ siết chặt nắm tay bên sườn, con mắt duy nhất lộ ra dưới băng trán nheo lại đầy cảnh giác. Ngay cả Jiraiya cũng hơi khựng người, lông mày chau lại sâu hoắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Uchiha Sasuke đã giết Orochimaru... — Tsunade lặp lại khẽ, ngón tay gõ mạnh xuống mặt bàn gỗ. — Chưa có xác để kiểm chứng, nhưng hai nhà ngục thí nghiệm bị phá bỏ cùng lúc là sự thật. Nếu thằng nhóc đó thực sự đã thoát khỏi tay Orochimaru, mục tiêu tiếp theo của nó chắc chắn là anh trai nó — Uchiha Itachi, kẻ cũng nằm trong Akatsuki."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thưa Hokage, — Kakashi lên tiếng ngay, giọng bình tĩnh mà sắc bén. — Nếu Sasuke đang đi săn Itachi, thì đây là cơ hội gần nhất để chúng ta lần theo dấu vết cả hai người họ. Đội 7 hiện tại Naruto vẫn còn bó băng tay phải nhưng cử động bình thường, cộng thêm Đội 8 có năng lực truy dấu của Kiba, Shino và Hinata. Tôi xin phép tập hợp lực lượng kiểm chứng ngay tin tức phía nam và lên phương án truy tìm dấu vết Sasuke."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade trầm ngâm một thoáng rồi gật đầu dứt khoát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuẩn y. Kakashi, cậu cùng Yamato lập tức sang văn phòng ta sau cuộc họp này để chốt đội hình truy dấu tuyến nam. Nhưng tuyệt đối không được điều động quá tay làm hổng phòng thủ làng — nhớ kỹ là chúng ta đang phải đối phó hai mặt trận cùng lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà xoay người nhìn sang Jiraiya và Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mặt trận phía nam giao cho nhóm Kakashi lo. Còn tuyến tây bắc — Vũ Ẩn — không thể lùi thêm một ngày nào nữa. Bộ trưởng Ám Bộ đã phê duyệt phương án hộ tống và lập chốt tiếp ứng biên giới của Ưng: Hồ sẽ dẫn đội của Cụm Ba do Sơn bố trí đi cùng Jiraiya tới dải Hẻm Cột Đá sát biên giới Thảo — Vũ ngay trong ngày mai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade dừng lại một nhịp, giọng bà đanh thép:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhiệm vụ của Hồ và đội Lang có hai phần rõ ràng: một là quét sạch mọi tai mắt hoặc đội thanh trừng cản đường ngoài rìa màn mưa để Jiraiya lọt qua Cống Đá Xám trong im lặng; hai là giữ chốt nghe ngóng và tiếp ứng tại Hẻm Cột Đá trong năm ngày, tuyệt đối không tự ý bước qua ranh giới mưa trừ khi có tín hiệu cầu cứu khẩn cấp từ con cóc liên lạc của Jiraiya. Hết năm ngày, Sơn sẽ điều đội khác lên thay chốt. Rõ chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa Hokage, — Hồ cúi đầu gọn gàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn sang Kakashi rồi nhìn sang Hồ, nở một nụ cười nửa bất đắc dĩ nửa nhẹ nhõm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy là chia hai ngả thật rồi. Kakashi, lo giữ thằng nhóc Naruto đừng để nó lại nổi điên tự phá nốt cánh tay còn lại nhé. Còn Hồ — sáng mai giờ Mão gặp nhau ngoài cổng tây bắc. Ta đi trước một đoạn kiểm tra lại mấy lá bùa cách ly nước mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi mọi người lần lượt rời khỏi căn phòng dưới lòng đất, Hồ nán lại một thoáng cuối cùng nhìn hai tấm bản đồ nằm song song trên bàn gỗ. Một bên là nét mực đỏ khoanh tròn miệng Cống Đá Xám dưới màn mưa Vũ Ẩn; một bên là ba dấu gạch chéo đen sẫm đánh dấu những mật cứ vừa tắt tiếng của Orochimaru ở phương nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai vết nứt cùng mở ra ở hai đầu biên giới, và Konoha không còn khoảng trống nào để thở nữa."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Hẻm Cột Đá không ánh lửa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Đêm ngày mười tám tháng tư, trăng bị mây dày che khuất hoàn toàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách biên giới Vũ Quốc chừng năm dặm về phía đông nam, Hẻm Cột Đá hiện ra như một vết nứt khổng lồ xẻ dọc triền núi đá vôi khô khốc. Hai bên vách đá dựng đứng cao gần mười trượng, lòng hẻm lởm chởm những cột đá đen xỉn bị gió núi bào mòn qua hàng trăm năm. Phía cuối hẻm, triền đất đổ dốc thẳng xuống vùng đầm lầy đen ngòm — nơi bức tường mưa trắng xóa của Vũ Ẩn đang đổ xuống ầm ầm như thác nước, tách biệt rạch ròi với khoảng trời khô ráo bên này bằng một đường ranh giới gió lạnh đến rợn người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nép sát sau một tảng đá lớn trên đỉnh vách phía bắc, năm bóng áo choàng đen Ám Bộ cùng vóc dáng cao lớn của Jiraiya đứng im như hòa vào bóng tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh Hồ, phó tiểu đội đội Lang — gã trinh sát phân gia Hyūga dáng người gọn gàng — khẽ khép ấn, những đường gân xanh nổi rõ quanh hốc mắt sau hai khe mặt nạ sứ trắng. Đôi Bạch Nhãn quét xuyên qua bóng đêm và tầng đá vôi phía dưới lòng hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Phó Chỉ huy, — anh hạ giọng cực thấp, chỉ vừa đủ sáu người nghe thấy. — Có bốn mục tiêu nằm phục ở nửa cuối lòng hẻm, cách lối rẽ xuống Cống Đá Xám chưa đầy trăm thước. Đều mang ống thở đặc trưng của nhẫn giả Vũ Ẩn, trên lưng đeo ô sắt dài. Hai tên đang giăng dây cước nối chuông đồng và bùa báo động ngang lối mòn; hai tên còn lại phục trên mỏm đá cao bên trái, một tên cầm sẵn ống pháo hiệu màu đỏ. Nền chakra cả bốn đều cỡ Trung nhẫn cao cấp, riêng tên cầm pháo hiệu mạnh tương đương Thượng nhẫn đặc biệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng như Inoichi đoán, — đội trưởng Lang nói khẽ, bàn tay đặt sẵn lên chuôi đoản đao. — Kajiwara mất liên lạc quá hạn, bọn chúng lập tức điều đội thanh trừng ra khóa đường xuống Cống Đá Xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nheo mắt nhìn xuống lòng hẻm tối om, hai tay khẽ giơ lên định kết ấn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn tên thôi à? Để ta xuống dọn nhanh bằng một cú Loạn Sư Tử Phát hay một quả Viêm Đạn, trong nháy mắt là sạch đường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bàn tay bọc găng đen giơ ngang chặn trước ngực vị Tam Nin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya khựng lại, liếc sang chiếc mặt nạ hồ ly."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không dùng Hỏa Độn, cũng không dùng chiêu gây tiếng động lớn, — Hồ nói lạnh và dứt khoát, không hề hạ giọng vì đối phương là Tam Nin. — Đài gác ngoài rìa Vũ Ẩn cách đây chưa tới năm dặm đường chim bay. Giữa đêm mây thấp thế này, chỉ một quầng lửa Viêm Đạn hay một tiếng nổ lớn bật lên trong hẻm đá, bọn gác tháp sẽ nhìn thấy ngay và kéo cả trung đội ra bịt kín Cống Đá Xám trước khi ngài kịp chui xuống. Chuyến đi của ngài coi như vứt đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn sâu vào đôi mắt lạnh lẽo sau lớp mặt nạ sứ, rồi chậm rãi hạ hai tay xuống, khẽ nhếch mép:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu nói đúng, ta hơi quen tay đánh lớn rồi. Vậy sân khấu này nhường cho Ám Bộ các cậu diễn đấy. Nhớ kỹ: chỉ cần một tên trong bốn đứa đó kịp bắn pháo hiệu hoặc chạy ngược vào màn mưa báo tin, cửa cống này coi như bỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có tên nào kịp kéo cò đâu, — Hồ quay phắt sang đội Lang, giọng hạ xuống sắc bén như dao rạch giấy. — Nghe phân công. Nền đá ở đây cứng, không dùng bẫy sụt đất lớn được. Chúng ta đánh khóa miệng từ trên cao xuống, tuyệt đối không để lóe lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh chỉ nhanh về phía cuối hẻm nơi đường mòn đổ xuống màn mưa:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lang, cậu cùng hai đội viên vòng theo sống đá phía nam cắt đứt hoàn toàn đường rút về phía màn mưa. Bạch Nhãn giữ vị trí cao phía sau, bám chết vị trí tên cầm pháo hiệu và báo hiệu bằng tay nếu chúng thả Thủy Phân Thân lừa góc. Tên cầm pháo hiệu trên mỏm đá trái và hai tên giăng dây dưới lòng hẻm giao cho tôi dẫn nhịp đầu. Khi tôi cắt đứt ánh pháo hiệu trên mỏm trái, ba người dưới lòng hẻm lập tức khép vòng khóa cổ, không bắt sống, giết gọn không để kêu thành tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Lang gật đầu một cái, không hỏi thừa nửa câu. Chỉ một cử chỉ tay nhẹ, ba bóng áo choàng đen trượt dọc theo khe đá phía nam, biến mất vào màn đêm không một tiếng sỏi lăn. Phó tiểu đội mang Bạch Nhãn cũng lùi nửa bước vào góc khuất, hai ngón tay đặt sẵn tín hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya đứng khoanh tay tựa lưng vào tảng đá lớn, ánh mắt trầm tĩnh hướng thẳng xuống lòng hẻm tối om."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ hít vào một hơi sâu, bình chakra đã hồi hơn chín phần, đầu óc lạnh buốt như đá đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh không nhảy thẳng xuống lòng hẻm ngay. Một ấn chéo gọn gàng — một Ảnh Phân Thân tách ra lặng lẽ không tiếng khói nổ, trượt xuống khe đá thấp áp sát phía sau hai tên đang giăng dây dưới lòng hẻm. Còn bản thể thực sự của Hồ lại bám ngược lên vách đá cao bên trái, men theo đúng góc mù phía trên đầu gã chỉ huy Vũ Ẩn đang ôm ống pháo hiệu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba mươi giây trôi qua trong tĩnh lặng tuyệt đối. Chỉ có tiếng gió hú khe khẽ qua những cột đá đen và tiếng mưa rì rào vọng tới từ xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ góc khuất phía trên, phó tiểu đội Bạch Nhãn khẽ hạ hai ngón tay xuống — tín hiệu đội Lang đã khóa xong đường rút phía sau hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ thả mình rơi xuống như một chiếc lá đen không trọng lượng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng khoảnh khắc ấy, phía dưới lòng hẻm, Ảnh Phân Thân của anh ném một hòn sỏi nhỏ đập lách tách vào vách đá phía đối diện. Hai tên Vũ Ẩn đang cúi xuống buộc chuông đồng quay phắt đầu lại, đồng loạt giương chiếc ô sắt trên lưng xoay tít — định tung ra cơn mưa kim độc càn quét góc tối!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng kẻ đầu tiên gặp họa lại là gã chỉ huy đứng trên mỏm đá cao bên trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nghe tiếng động dưới hẻm, gã Vũ Ẩn lập tức giơ tay phải lên cao, ngón cái đã đặt thẳng vào chốt bật của ống pháo hiệu đỏ, miệng rít khẽ qua mặt nạ lọc khí:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có biến! Bắn..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa kịp dứt chữ thứ hai, một luồng gió mảnh như lưỡi kim vô hình đã xé không khí từ trên cao chém xuống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Độn: Châm Phong!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba mũi kim gió trong suốt nối đuôi nhau cắm phập vào cổ tay phải đang cầm ống pháo hiệu của gã chỉ huy Vũ Ẩn! Gân cổ tay hắn đứt phựt không một tiếng nổ, ống pháo hiệu tuột khỏi bàn tay bê bết máu rơi xuống — và ngay trước khi nó kịp chạm vào mặt đá gây ra tiếng động, một bàn tay bọc găng đen từ trên cao lao xuống đã chụp gọn lấy ống đồng giữa không trung!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái quái...! — tên đồng bọn đứng sát bên cạnh trên mỏm đá giật mình vung chiếc ô sắt nặng trịch quét ngang, đồng thời xoay chốt trục phóng ra hàng chục mũi kim thép tẩm độc theo hình quạt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ném ống pháo hiệu xuống kẽ rêu bên chân, bàn tay phải rút phắt thanh kiếm dài từ vỏ bên hông trái, chân đạp mạnh lên sống đá né gọn làn kim đầu tiên. Vừa đáp chân xuống mỏm đá hẹp, anh đã cắm nhẹ mũi chân chặn trục ô sắt đối phương, tay trái tì vào sống lưỡi kiếm đẩy lệch vòng kim ra ngoài khoảng không, rồi mượn đà vặn hông chém một đường ngọt lịm bằng tay phải xuyên ngang mặt nạ lọc khí của tên Vũ Ẩn thứ hai!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy bị đứt gân tay phải không chịu chết dễ dàng. Hắn đạp mạnh vào vách đá bật lùi lại, tay trái rút phắt hai thanh kunai bọc Thủy Độn lao thẳng vào sườn trái Hồ — đồng thời há miệng phun ra một màn nước đen mỏng định che tầm nhìn rồi lao xuống hẻm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cơn đau âm ỉ thoáng nhói lên ở mạn sườn trái khi Hồ vặn người né mũi kunai trong gang tấc. Thay vì lùi bước, anh tra nhanh thanh kiếm dài vào vỏ bên hông trái trong một nhịp thở, hai tay nối gọn năm ấn Phong Độn ngay trước ngực!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Độn: Chân Không Ba!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không tạo tiếng nổ chói tai như Hỏa Độn — chỉ một tiếng rít trầm ngắn ngủi như lưỡi liềm quét qua cỏ khô. Một dải sóng gió trong suốt hình lưỡi liềm quét ngang mỏm đá, xé toạc màn nước đen và chém gãy đôi cả hai thanh kunai trên tay trái gã chỉ huy Vũ Ẩn! Trước khi hắn kịp lăn khỏi mép đá hét báo động, thân ảnh Hồ đã lướt sát tới bằng Phong Ảnh Bộ, tay phải rút thanh đoản đao tantō đeo ngang sau lưng đâm ngập vào gáy hắn, tay trái bịt kín lấy chiếc mặt nạ lọc khí để chặn trọn tiếng rên cuối cùng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hai tên trên mỏm đá cao đổ gục xuống nền đá lạnh chỉ trong chưa đầy sáu nhịp thở. Không một tia lửa, không một tiếng hét lọt ra khỏi lòng hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng lúc đó, ở dưới lòng hẻm sâu, hai tên Vũ Ẩn giăng dây vừa kịp xoay ô sắt bắn tan Ảnh Phân Thân của Hồ thì một bức tường Thổ Lưu Bích thấp đột ngột dựng chắn ngang lối mòn phía sau lưng chúng — do đội trưởng Lang thi triển từ góc khuất để cắt sạch đường nhìn ra phía màn mưa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mất đường lùi, hai tên sát thủ Vũ Ẩn chưa kịp đổi đội hình thì hai bóng áo choàng đen của đội Lang đã lao từ hai bên vách đá xuống như cắt kéo. Tiếng thép va chạm khô khốc vang lên hai nhịp ngắn ngủi rồi tắt lịm. Chỉ mười giây sau khi hòn sỏi đầu tiên rơi xuống, toàn bộ đội thanh trừng bốn người của Vũ Ẩn đã nằm im lìm giữa những cột đá đen, ngay cả dây chuông đồng chúng giăng dở cũng chưa kịp rung lên lấy một tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên đỉnh vách đá phía bắc, Jiraiya nhìn xuống lòng hẻm tối om vừa trở lại vẻ tĩnh mịch như chưa từng có ai đi qua. Vị Tam Nin khẽ huýt một tiếng sáo rất nhỏ, nhảy nhẹ xuống lòng hẻm nơi Hồ vừa lau sạch lưỡi tantō tra ngược ra sau lưng, còn đội Lang đang nhanh chóng thu dọn xác địch nhét vào khe đá sâu và rắc bột khử mùi máu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta rút lại câu nói đùa ba hôm trước, Hồ, — Jiraiya đứng cạnh xác gã chỉ huy Vũ Ẩn, liếc nhìn vết chém cực gọn đứt đúng gân cổ tay phải mà không làm bật chốt pháo hiệu. — Nếu để ta xuống đánh, chắc nửa cái hẻm này đã cháy rụi rồi. Bóp nghẹt cả một đội thanh trừng trong im lặng như thế này, đúng là thứ nghề mà ta chẳng bao giờ làm sạch tay bằng cậu được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghề của ngài là đánh những trận mà chúng tôi không gánh nổi, — Hồ đáp tỉnh bơ, nhặt ống pháo hiệu màu đỏ dưới kẽ rêu bỏ vào túi đồ để mang đi hủy. — Đường xuống Cống Đá Xám đã sạch. Đội trưởng Lang, cho hai người kiểm tra lại cửa cống lần cuối và gỡ sạch dây cước; hai người còn lại thiết lập điểm nghe ngóng trên hốc đá phía đông bắc theo đúng phương án."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — đội Lang tản ra làm việc trơn tru không chút chần chừ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Chén rượu bên rìa màn mưa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gần nửa đêm, khi bốn thành viên đội Lang đã ổn định vị trí chốt kín trên hốc đá cao hướng gió và gỡ sạch toàn bộ bẫy dây dọc lối mòn, Hồ dẫn Jiraiya đi nốt đoạn dốc đá cuối cùng xuống sát rìa vùng đầm lầy biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ cách chân họ chưa đầy hai chục bước về phía trước, màn mưa xám lạnh của Vũ Quốc đổ xuống dày đặc như một bức rèm nước không đáy. Ở khoảng cách này, tiếng mưa đập rào rào xuống nền đất đá và những vũng nước đục nghe lớn đến mức át cả tiếng gió núi. Xa tít phía sau màn mưa mù mịt, những đường nét mờ ảo của các tòa tháp thép cao vút chọc thẳng lên bầu trời đen đặc như những chiếc kim khổng lồ cắm xuống đất chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay bên trái chân vách đá, ẩn dưới tán dây leo khô rậm rạp, miệng Cống Đá Xám lộ ra như một hàm răng đá đen ngòm rộng hơn hai thước, bên trong tối đen và khô ráo nhờ mái vòm đá dày hàng trượng che kín khỏi cơn mưa bên trên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya dừng chân ngay sát ranh giới giữa mặt đá khô và vùng đất ướt sũng nước mưa. Ông đưa tay vào lớp áo haori, lôi ra một chiếc bình gốm nhỏ bằng nắm tay đựng loại rượu gạo đắng vùng biên, rút nút gỗ nhấp một ngụm lớn rồi khẽ khà một tiếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếp đó, ông rút từ túi ngực ra một cái hộp tre đục lỗ nhỏ có lót rêu ẩm, đưa sang cho Hồ. Bên trong, một chú cóc nhỏ màu xanh thẫm cỡ hai đốt ngón tay đang chớp đôi mắt vàng rực lười biếng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây là giống cóc tín hiệu tầm trung của núi Myōboku, — Jiraiya nói nhẹ, không còn vẻ trịnh trọng mà giống lời dặn dò của một người đi xa. — Đừng cho nó ăn thịt nướng hay đồ mặn đấy, chỉ cần ít rêu ẩm với vài con bọ rừng là đủ. Nếu bên trong Vũ Ẩn ta gặp chuyện không rút thẳng về được, hoặc moi được tin sống còn cần chuyển gấp về cho Tsunade mà ta bị giữ chân, con cóc ở chỗ ta sẽ truyền ngược tín hiệu về đây. Thấy cổ họng nó phồng đỏ lên ba lần liên tiếp nghĩa là báo động cấp một — lúc đó cậu biết phải làm gì rồi đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhận lấy chiếc hộp tre cất gọn vào túi hông áo choàng, động tác cẩn trọng khác hẳn vẻ lạnh lùng thường ngày:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chốt của đội Lang sẽ giữ tại Hẻm Cột Đá đủ năm ngày, sau đó có đội khác của Cụm Ba lên thay. Miễn là ngài còn thở bước ra khỏi cửa cống này, tôi bảo đảm sẽ có người kéo ngài về tới đất Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya nhìn chiếc mặt nạ hồ ly dưới ánh mây mờ, bỗng tung chiếc bình rượu gốm nhỏ sang cho anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ giơ tay trái chụp gọn lấy chiếc bình ấm hơi người. Anh không tháo mặt nạ, chỉ giữ chiếc bình trong lòng bàn tay một thoáng rồi ném trả lại cho vị Tam Nin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đang làm nhiệm vụ không uống rượu, — giọng Hồ đều đều mà vững chắc. — Ngài giữ lại đi. Đợi lúc bước ra khỏi màn mưa đó rồi uống nốt nửa bình còn lại cũng chưa muộn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jiraiya chụp lấy chiếc bình gốm, nụ cười quen thuộc có phần bất cần nhưng lại thoáng chút trầm lắng hiện lên trên gương mặt đầy vết thời gian của ông. Ông đóng nút gỗ nhét lại vào trong áo, giơ hai ngón tay lên ngang trán chào Hồ một cái gọn lỏn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhớ giữ lời đấy, Phó Chỉ huy Hồ. Lần tới mà ta bước ra còn nguyên vẹn, cậu đừng có kiếm cớ trực ban mà trốn chầu rượu với ta nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không đợi Hồ đáp lời, Jiraiya xoay người bước nhanh về phía miệng Cống Đá Xám. Khi tới sát mép nước mưa đang hắt từng hạt lạnh buốt vào chân vách đá, hai tay vị Tam Nin kết nhanh một ấn duy nhất. Một luồng khói trắng nhỏ phụt ra khẽ khàng ngay dưới tán dây leo khô — thân ảnh cao lớn của vị Cáp Mô Tiên Nhân thu gọn biến mất vào bên trong lớp kết giới ẩn thân của một con cóc nhỏ màu xám đất, lặng lẽ nhảy tọt vào lòng vòm đá khô sâu hun hút của Cống Đá Xám, tan biến hoàn toàn vào bóng tối dẫn thẳng vào lòng Vũ Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đứng im trên gờ đá lạnh thêm một hồi lâu, nhìn dòng nước mưa chảy tràn ngang trước mũi giày mà không bước qua lằn ranh ẩm ướt ấy nửa tấc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong túi hông áo choàng, chú cóc tín hiệu nhỏ khẽ kêu lên một tiếng cực khẽ rồi nằm im trên lớp rêu ẩm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ quay lưng lại với bức tường mưa trắng xóa, đạp nhẹ mũi chân nhảy ngược lên vách đá cao về phía hốc chốt của đội Lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm ngày chờ đợi trên rìa đất chết vừa mới bắt đầu."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 59."
+}

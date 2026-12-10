@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–58",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–59",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 58,
-      "nextChapter": 59,
-      "verifiedFullTextRange": "1–58",
+      "latestVerifiedChapter": 59,
+      "nextChapter": 60,
+      "verifiedFullTextRange": "1–59",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương 58).",
+          "note": "Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương 59).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -101,7 +101,8 @@
             "ch-055",
             "ch-056",
             "ch-057",
-            "ch-058"
+            "ch-058",
+            "ch-059"
           ]
         }
       ],
@@ -685,6 +686,16 @@
           "sectionCount": 5,
           "wordCount": 8163,
           "dataPath": "data/chapters/ch-058.json"
+        },
+        {
+          "id": "ch-059",
+          "number": 59,
+          "title": "Rượu đắng trước mùa mưa",
+          "arcId": "arc-03",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 6619,
+          "dataPath": "data/chapters/ch-059.json"
         }
       ]
     },
