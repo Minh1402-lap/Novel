@@ -355,10 +355,10 @@ def main():
         if args.novel == SECOND_MASK_NOVEL:
             story.update({
                 "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
-                "subtitle": "Kisaragi Jin · Phó tổng chỉ huy ANBU phụ trách tác chiến",
+                "subtitle": "Kirishima Shun (Lân) · Phó tổng chỉ huy ANBU phụ trách tác chiến",
                 "tags": ["Naruto", "ANBU", "Cấm thuật", "Chiến đấu", "Hài hước"],
-                "synopsis": "Kisaragi Jin điều tra một đường dây làm lộ hồ sơ ninja Konoha. Khi những dấu vết dẫn tới Kakashi và các học viên vừa tốt nghiệp, vị phó tổng chỉ huy chuyên dùng cấm thuật bước vào cuộc chiến ngay giữa ngôi làng mình bảo vệ.",
-                "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Những dấu mực trong làng", "note": "Nguyên văn đã đối chiếu bản lưu cục bộ.", "chapterIds": [c["id"] for c in ordered_chapters]}],
+                "synopsis": "Dưới chiếc mặt nạ Kỳ Lân trắng–xám, Phó tổng chỉ huy Lân là “dân chơi cấm thuật” khiến cả ANBU lẫn địch ngoài biên giới phải dè chừng. Giữa ngày chia Đội 7, một vụ phục kích mang dấu mực mật nội bộ Konoha kéo ông vào cuộc săn chuột cống ngay dưới ánh sáng ban ngày.",
+                "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Bóng Kỳ Lân dưới tán rừng tây", "note": "Nguyên văn bản khởi tạo lại đã đối chiếu bản lưu cục bộ.", "chapterIds": [c["id"] for c in ordered_chapters]}],
             })
         for chapter in ordered_chapters:
             chapter["arcId"] = "arc-01"
