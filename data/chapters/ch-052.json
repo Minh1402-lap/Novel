@@ -1,0 +1,859 @@
+{
+  "id": "ch-052",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 52,
+  "title": "Hầm đá đổi chủ",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 7945,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-10"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Phòng thẩm vấn số bốn",
+      "blocks": [
+        {
+          "src": "assets/images/ch052-mountain-stream.jpg",
+          "alt": "Khe núi đá phủ rêu và rừng cây rậm rạp tại Nhật Bản, ảnh phong cảnh minh họa vùng đồi đông bắc Hỏa Quốc.",
+          "caption": "Đường rừng qua khe đá hướng đông bắc. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "Pipimaru — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mountain_stream_japan_001.jpg",
+          "license": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám giờ rưỡi sáng ngày ba mươi mốt, mùi sắt lạnh và hơi đá ẩm dưới tầng ngầm Cục Tình báo Konoha bám đặc dọc hành lang không cửa sổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren vừa ghé khu y liệu cắt nốt hai sợi chỉ trên đệm ngón cái tay phải trước khi tới đây; lớp da non còn hơi căng dưới miếng băng mỏng nên anh vẫn giữ găng tay phải cài thắt lưng, chỉ xỏ găng nửa ngón cho bàn tay trái. Trước chốt canh tầng dưới, anh áp chiếc mặt nạ hồ ly lên mặt rồi đẩy cửa bước vào phòng quan sát đặt sát phòng thẩm vấn số bốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qua tấm kính một chiều dày cộp, gã mặt sẹo bị bắt ở khe đá Khô hai hôm trước đang bị khóa chặt trên ghế sắt. Hàm dưới của hắn đã được nắn lại nhưng vẫn quấn vải trắng vòng qua đỉnh đầu, con mắt trái sưng húp dán vào ngọn đèn treo trần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morino Ibiki đứng dựa lưng vào cạnh bàn gỗ trong phòng quan sát, hai tay khoanh trước ngực áo choàng đen dài. Ngồi đối diện ông là Cục trưởng Cục Tình báo Yamanaka Inoichi, ngón tay gõ nhịp chậm rãi lên một xấp bản chép còn thơm mùi mực mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trình độ giữ tù binh của Phân bộ Tác chiến đặc biệt dạo này tiến bộ ghê, — Ibiki mở miệng trước, vết sẹo dài vắt ngang sống mũi nhăn lại theo cái cười khẩy của người đứng đầu Ban Thẩm vấn. — Bẻ trật quai hàm, tháo khớp vai trái, cắt đứt gân cổ tay phải. Nửa ngày đầu mang về đây, nó chỉ ú ớ được như con vịt mắc thóc. Cậu tính mang người tới cho tôi hỏi cung hay mang thịt sang gửi ướp muối?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ kéo ghế ngồi xuống cạnh bàn, mắt sau lớp sứ nhìn điềm nhiên về phía Ibiki."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm đó miệng nó ngậm sẵn viên độc bọc sáp, tay còn lại vung xích Lôi định kéo chết chung. Tôi giữ được cái đầu còn dính trên cổ mang về đây là làm phúc lắm rồi. Nếu trưởng ban Ibiki thích tù binh răng lợi nguyên vẹn để ngồi đàm đạo, lần sau cứ xin Bộ trưởng cho đi cùng tôi ra rừng mà tự tay gài kẹp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki chẳng hề nổi nóng, trái lại nhướng một bên lông mày nhìn xuyên qua hai hốc mắt tối của chiếc mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ra rừng làm gì cho nhọc? Tôi đọc biên bản vụ khe đá hôm kia rồi. Cậu kéo cả hai tiểu đội Cụm hai đi bắt năm thằng cò mồi, vậy mà để xổng một thằng ôm ống tin chạy xuống rãnh cạn, cuối cùng phải mượn phân thân của một genin nhảy vào đạp bẫy hộ mới lấy được hàng về. Thế mà giờ ngồi đây lên giọng dạy tôi cách giữ tù binh à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng quan sát lặng đi hai nhịp thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi bật cười khẽ, đẩy xấp bản chép sang giữa bàn trước khi hai người cãi nhau tới tận trưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thôi hai ông tướng. Cậu ấy mang về đủ ba miệng sống với cái ống tre còn nguyên dấu sáp là cứu được nửa việc rồi. Đọc phần này đi, Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren hơi siết nhẹ hàm sau mặt nạ — biết rõ mình vừa bị Ibiki chọc đúng chỗ ngứa, anh bỏ qua không cãi cùn mà cúi xuống đọc những hàng chữ mực đậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên mặt sẹo cực kỳ lì đòn, sau khi nắn hàm vẫn chỉ phun ra mấy câu chửi thề. Người bị bẻ gãy trước tiên là tên trinh sát vách tây bị bắt dưới rãnh cạn. Trong đầu hắn có cài một lớp chú ấn ngăn đọc ký ức, nhưng là loại ấn rẻ tiền cài vội nên Inoichi mất gần bốn canh giờ bóc từng lớp nông mới kéo ra được mảnh hình ảnh còn nguyên trước khi mạch ấn tự đốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đoàn năm người ở khe đá Khô không thuộc về Orochimaru, cũng chẳng dính tới Thảo Quốc. Chúng là nhóm đánh thuê vũ trang chuyên dọn hiện trường, nhận thù lao bằng tiền thỏi đúc lại không đóng dấu thương hội — khớp với kiểu chi trả bằng tiền thỏi mà bà Iori từng nhắc tới ở bến đò phía đông nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và tờ mật lệnh cuộn trong ống tre dấu sáp đỏ cắt xéo không nhắc một chữ nào tới Naruto hay Sasuke."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đọc kỹ dòng cuối đi, — Inoichi gõ ngón tay vào ba chữ gạch chân bằng mực đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nheo mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là một lệnh dọn kho và thủ tiêu nhân chứng gửi từ đầu mối giấu tên, chốt hạn vào đêm ngày ba mươi mốt tại một điểm tập kết cũ nằm ở hẻm đá đông bắc Hỏa Quốc: Trạm Đá Gan."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong đó giữ cái gì? — Hồ hỏi, giọng trầm hẳn xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Theo mảnh ký ức của tên trinh sát cộng lời khai ép được từ thằng Thổ Độn sáng nay, — Ibiki đáp, vẻ bông đùa biến mất sạch, — Trạm Đá Gan vốn là một hầm đá cũ đào từ thời chiến tranh trước. Nửa năm nay chúng dùng nó làm điểm trung chuyển mẫu hóa chất và sổ xuất kho cho nhánh độc dược dính tới mã hồ sơ BH-09. Trong hầm hiện còn một lão thợ luyện độc già với ba phu khuân vác bị xiềng chân để dọn hàng, cùng hai hòm mẫu và sổ đối chiếu cuối cùng chưa kịp tẩu tán qua đường biên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngẩng mặt khỏi bản chép."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lý do chúng tung năm thằng ra chặn đoàn Thảo Quốc sát ranh tây hôm kia... không phải để cướp báo cáo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng, — Inoichi gật đầu. — Chúng biết đoàn Tenzō sắp về, cố tình gây nổ sát cổng tây để kéo mắt Ám Bộ dồn về phía đó, mua lấy hai ngày trống rỗng cho bọn bên đông bắc đóng hòm dọn sạch Trạm Đá Gan. Thằng chạy rãnh cạn mang lệnh báo ngày giờ chốt rút."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy thì nguy rồi, — Hồ đứng dậy, chân ghế gỗ quẹt một tiếng khô khốc trên nền đá. — Hôm kia tôi bắt sạch cả năm tên, ống tin không về tới đông bắc. Đến chiều nay quá hẹn hồi âm, kẻ giữ hầm sẽ mặc định tuyến phía tây đã vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt Ibiki lạnh sắc đồng điệu tuyệt đối:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và chúng sẽ không ngồi chờ Konoha mò tới gõ cửa. Kẻ cầm đầu nhóm giữ hầm là một tên công binh chiến trường đánh thuê chuyên dùng bùa nổ đánh sập địa đạo. Quá hẹn một canh giờ, hắn sẽ bấm kíp đánh sập sạch bốn cột chống đá, chôn sống cả bốn người bên trong cùng chứng cứ rồi rút qua khe núi phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tới đêm là muộn, — Hồ cầm lấy bản sao sơ đồ địa hình phác thô từ ký ức tên trinh sát. — Quá trưa nay chúng sẽ bấm kíp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hokage và Bộ trưởng đang đợi cậu trên Tháp, — Ibiki hất cằm về phía cửa sắt. — Lần này nhớ mang về cho tôi thằng cầm đầu còn đủ hàm mà nói, đừng tiện tay tiện chân đập nát thêm cái gì nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hứa giữ nguyên cái hàm, — Hồ kéo mở cửa sắt, ngoái đầu thả lại một câu lạnh băng. — Còn tay chân nó có giữ nổi để đi bộ không thì tôi không dám chắc đâu, trưởng ban."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Đường lên hẻm Đá Gan",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười giờ rưỡi sáng, lệnh đánh úp tốc chiến đã đóng dấu xong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trạm Đá Gan nằm cách ranh đông bắc Konoha hơn một canh giờ hành quân gấp, giáp tuyến hai trạm biên mà Phó Chỉ huy Hùng đang phụ trách từ cuối chiến dịch bờ sông. Bởi hầm sâu, dễ bị đánh sập và cần mũi đột kích phá vây cực mạnh ở mặt trước, Tsunade chuẩn y phương án hiệp đồng giữa Cục Ám Bộ và Ban Thượng nhẫn. Bộ trưởng duyệt lệnh liên khu, giao Phân bộ Tác chiến đặc biệt cầm trục đánh chặn chính diện lẫn chốt khóa mặt sau; Ưng phân công Hồ trực tiếp chỉ huy mũi thực địa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiểu đội Ảnh và Trùng vừa đánh khe đá hôm kia đang trong ca nghỉ, đội Vũ còn chờ đánh giá cho Miêu, đội Sẻ chưa hồi đủ quân. Sơn — Chỉ huy Cụm ba — bàn giao quyền chỉ huy tác chiến tiểu đội Kỳ lượt này sang cho Hồ; bốn người đội Kỳ đã được thay ca nghỉ đủ hai hôm sau chốt tây nam. Hạc giữ cơ động nội thành cùng sở trực phân bộ. Theo lệnh Ưng truyền qua Nha, Phó Chỉ huy Hùng ở tuyến bắc đông điều một tiểu đội Cụm hai đang ứng trực khu vực (giữ nguyên quân cố định tại hai trạm biên) áp sát khóa chặt khe thoát gió sau hẻm núi trước giờ ngọ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai gương mặt đợi Hồ và tiểu đội Kỳ ở trạm xuất phát cổng đông bắc đều không xa lạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người thứ nhất là Yamato, khoác lại áo vest xanh với chiếc băng trán ôm quai hàm, được Hokage chuẩn y tăng cường chuyên môn Thổ và Mộc Độn cho lượt phá hầm này. Người thứ hai cao lớn hơn, hàm râu quai nón lún phún, dải vải trắng thêu chữ Hỏa quấn quanh hông, môi ngậm một điếu thuốc chưa châm lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sarutobi Asuma."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng cạnh ông là bốn người tiểu đội Kỳ trong quân phục tối màu; đội trưởng Kỳ dáng chắc nịch, đã kiểm xong túi bùa và dây kéo cáng bên hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thấy bóng áo choàng trắng ngà viền đen mảnh bước tới, Asuma nhấc điếu thuốc khỏi miệng, nheo mắt nhìn chiếc mặt nạ hồ ly."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lâu lắm mới đánh chung một chuyến với Phó phân bộ Tác chiến đặc biệt, — Asuma cười trầm, cái giọng có độ từng trải rất đầm của một cựu Hộ Vệ Nhẫn Giả. — Shikaku bảo chuyến này Ám Bộ thiếu người phá cửa trước nên nhờ tôi sang cầm dao mở đường hộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ban Thượng nhẫn kể chuyện lúc nào cũng khiêm tốn thế à? — Hồ bước ngang hàng, giọng sau lớp sứ lạnh đều mà vẫn xen nét châm chọc vừa đủ giữa người đồng cấp. — Tôi lại nghe bảo dạo này Thượng nhẫn Asuma ngồi bàn giấy lâu quá, Hokage sợ anh quên mùi thuốc súng nên đẩy ra đông bắc cho giãn gân cốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma bật cười ha hả, quẹt diêm châm điếu thuốc rít một hơi rồi phả làn khói trắng lên nền trời xám nhạt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khá đấy, cái miệng sắc hơn cả hồi cậu còn đeo thẻ đội trưởng tiểu đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh cứ lo giữ điếu thuốc đừng để nó rơi vào thùng dầu là cả đội đội ơn rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma không cười nữa mà nhướng mày nhìn thẳng vào hai hốc tối của chiếc mặt nạ, khóe môi kéo lên một vệt rất già dơ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuốc của tôi cháy chậm lắm, khỏi lo. Tôi chỉ sợ lát vào hầm đá cậu lại hăng quá phá sập luôn lối ra như cái danh đánh đâu nát đó bên Khu phố Tây, bắt tôi vừa cõng con tin vừa phải kẹp thêm Phó Chỉ huy Ám Bộ dưới nách chạy về nộp cho Hokage thì mất mặt cả hai bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ hừ khẽ một tiếng qua mũi, xoay người ra hiệu xuất phát để khỏi đứng đôi co thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi đường sườn rừng phía đông, tránh lối xe gỗ. Chúng ta có chưa đầy một canh giờ rưỡi trước khi quá hạn hồi âm của bọn chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáu người chia đội hình chặt chẽ phóng vào rừng tùng già hướng đông bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên đoạn đường rừng thoai thoải, Yamato chạy song song bên trái Hồ, hạ giọng trao đổi nhanh về địa chất vùng đồi đông bắc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hầm khu này đào xuyên tầng đá phiến pha đất sét. Nếu địch cài bùa vào cột chống chính, trần không sập đều một lượt mà trượt từng mảng nặng dọc theo mạch nứt. Tôi có thể dùng Mộc Độn đỡ khoang giam nếu kịp chạm sàn, nhưng cần khoảng trống quanh chân cột để gỗ ăn rễ xuống nền."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Địch có một tên công binh Thổ Độn chuyên phá địa đạo, — Hồ đáp, bước chân trên cành không hề chậm lại. — Rất dễ hắn sẽ hạ nền để phá thế đứng của quân ta ngay khi ta tràn vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Địa Động Hạch, — Yamato nhận ra ngay. — Thuật đó cần mặt đất liền khối. Nếu hắn đẩy sàn sụt xuống, dầm gỗ của tôi sẽ mất trụ trừ khi có vật nặng khác gánh tạm lực trần trong lúc tôi dựng lối kéo người bị giam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ im lặng hai nhịp bước, trong đầu đã khóa phương án. Anh ngoái nhẹ sang đội trưởng Kỳ đang bám sát phía sau:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kỳ, vào khoang giữa hai người đội cậu bám sườn Yamato che lúc kết ấn và cắt xiềng cho bốn người bị giam. Hai người còn lại theo tôi chặn đường vào hộc kíp nổ. Cấm dùng bùa nổ ngược trong hầm kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, Phó Chỉ huy, — Kỳ đáp ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quá một giờ trưa một chút, hẻm Đá Gan hiện ra phía trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đó là một khe núi hẹp ăn sâu vào vách đá màu gan gà, miệng hầm khoét dưới tầng rễ si già chằng chịt, trước cửa xếp mấy đống gỗ mục ngụy trang như bãi đốn củi bỏ hoang. Nhìn qua không thấy bóng người, nhưng mùi lưu huỳnh lẫn hơi đất mới đào vẫn lẩn quất theo luồng gió quẩn thổi ra từ cửa tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mỏm thông cách cửa hầm hơn trăm bước, một con chim đưa tin nhỏ của trạm biên vừa sà xuống cành khô, đội viên trinh sát của Kỳ vươn tay đón lấy ống giấy mật mã ngắn buộc ở chân chim rồi chuyển nhanh cho Hồ. Nét chữ mã ngắn của Phó Chỉ huy Hùng báo rõ: khe thoát gió sau núi đã khóa kín; bên trong hẻm có bảy tên địch chia hai lớp và bốn người bị giam ở khoang sâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ bóp vụn mảnh giấy mã, chỉ tay về hai tảng đá xám nằm chéo hai bên miệng hầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai tên gác cửa giấu mình sau tảng đá, mang nỏ gắn bùa nổ. Bên trong khoang chính còn năm tên. — Hồ quay sang Asuma. — Thượng nhẫn Asuma, cửa ngoài nhờ anh dọn trong một lượt để chúng không kịp hô vào trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma gạt tàn thuốc vào lòng bàn tay dập tắt, rút cặp song đao đặc chế Phi Yến đeo vào hai nắm đấm. Khí thế nhàn tản thường ngày biến mất sạch, nhường chỗ cho thứ áp lực đầm nặng của người từng bước ra từ vô số trận chiến biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lùi hai bước, kẻo tro bay vào mặt nạ lại bắt đền, — Asuma hạ giọng, hít một hơi căng lồng ngực."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Phi Yến phá cửa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Asuma lao ra khỏi tán thông như mũi tên xé gió, không giấu bước chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên gác cửa nấp sau tảng đá bật dậy gần như cùng lúc, hai cây nỏ ngắn nạp sẵn tên quấn bùa nổ chĩa ra khoảng đất trống trước miệng hầm. Một tên há miệng định hú còi báo động vào trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng chúng chậm hơn Asuma một nhịp thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cựu Thập Nhị Hộ Vệ Nhẫn Giả khép nhanh chuỗi ấn trước ngực rồi phun mạnh một luồng tro đen dày đặc phủ kín trọn miệng hầm chỉ trong một giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỏa Độn: Hôi Tích Thiêu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đám mây tro thuốc súng tràn ngập cửa hang, chui vào tận cổ họng tên gác chưa kịp thổi còi làm hắn sặc sụa ngạt thở. Cả hai tên hoảng loạn bóp cò bắn mù ra trước — nhưng hai lưỡi Phi Yến bọc chakra Phong sắc lẹm trên nắm đấm Asuma đã kéo dài thêm gần một thước, gạt phăng cả hai mũi tên gắn bùa lệch sang vách núi xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay lúc đám tro đen bọc kín hai tên gác, Asuma nghiến mạnh răng đánh lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "BÙM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quầng cháy nổ dữ dội cuộn tròn ngay miệng hầm, hất tung đống gỗ ngụy trang và nuốt trọn hai kẻ gác cửa. Một tên chết cháy tại chỗ trước khi kịp kêu tiếng thứ hai; tên còn lại lăn lộn lao khỏi đám khói đen, tay cố rút dao găm ném ngược — nhưng Asuma đã lướt xuyên qua làn tro nóng áp sát tới nơi, cặp lưỡi gió vung chéo một đường ngọt lịm cắt đứt cả mũi dao lẫn cổ họng hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên gác cửa bị dọn sạch trong chưa đầy năm giây. Cửa hầm đá mở toang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vào! — Hồ quát ngắn, dẫn mũi nhọn lao xuyên qua màn khói tro còn cuộn đặc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato, Asuma và bốn người tiểu đội Kỳ bám sát phía sau tràn vào lòng hầm theo đội hình mũi tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoang đầu rộng chừng mười bước, dọc hai vách đá dựng bốn cột chống bằng đá đẽo to ngang thân người, trên cột gắn đèn dầu mờ ảo và những sợi dây thừng tẩm thuốc dẫn chạy ngoằn ngoèo lên tận trần hang. Giữa khoang, ba kẻ mặc giáp da sờn — hai gã cầm rìu chiến nặng và một tên đàn ông gầy mặc áo vải thô đứng cạnh hộc kíp gỗ — vừa quay phắt lại sau tiếng nổ ngoài cửa. Sâu hơn sau bức song sắt cũ là bốn bóng người gầy gò bị xiềng chân ngồi co rúm sát vách, cạnh chân vách còn một chiếc hòm gỗ bọc góc sắt chưa kịp chuyển đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Còn ở ngách hành lang hẹp dẫn sang khe thoát gió phía sau, hai bóng người khác đang cùng khiêng vội một chiếc hòm gỗ cắm đầu chạy thục mạng về cuối đường hầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cửa gió có Phó Hùng giữ rồi, mặc xác hai thằng chạy sau! Giữ sống thằng đứng cạnh hộc kíp! — Hồ ra lệnh, tay trái rút thanh kiếm dài lao tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đàn ông áo vải thô — gã công binh giữ hầm — không hề hoảng loạn. Nhìn thấy đội đột kích Konoha ập vào quá đông và quá nhanh, khóe miệng hắn nhếch lên một nụ cười điên dại, bàn tay giật mạnh sợi dây mồi lửa cắm trên hộc gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Muốn lấy sổ à? Xuống đất mà đọc cùng xác bọn này đi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Xèo!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tia lửa chạy dọc dây thuốc dẫn vọt lên hai cột chống đá đầu tiên nhanh như rắn. Hai gã cầm rìu gầm lên lao ra chặn ngang đường hầm hẹp, bổ hai nhát rìu sắt nặng hàng chục cân xuống đầu Asuma và đội trưởng Kỳ để khóa chân quân Konoha giữa vùng nổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma gầm nhẹ, giơ cặp Phi Yến bọc Phong chakra đón trực diện lưỡi rìu của gã bên trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia lửa bắn tung tóe. Lưỡi gió sắc của Asuma không chỉ chặn đứng lực bổ nặng ngàn cân mà còn cắt lẹm vào sống thép dày cộp của lưỡi rìu, ép gã địch trượt lùi ba bước. Nhưng hai lá bùa nổ trên hai cột chống đầu tiên đã chạm lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả lòng hầm rung bần bật như động đất. Cột chống đá bên phải vỡ nát thành hàng trăm mảnh văng rào rào, kéo theo từng tảng đá phiến khổng lồ trên trần khoang nứt toác, bắt đầu trút rầm rầm xuống ngay ranh giới giữa đội đột kích và khoang giam bốn người thợ. Bụi đá mù mịt tràn kín tầm nhìn, ánh đèn dầu tắt quá nửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tránh đá rơi! — Yamato vỗ mạnh hai tay xuống sàn hầm, dựng ba dầm gỗ nâu dày chằng chịt chống lên vết nứt trần đang sà xuống trên đầu khoang giam. Gỗ kêu răng rắc kinh hồn dưới sức nặng hàng tấn đá phiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng gã công binh địch còn ác độc hơn thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lợi dụng làn bụi đá mù mịt, hắn bỏ hộc kíp, lui sát vào vách trong rồi dập mạnh cả hai bàn tay xuống sàn sau chuỗi ấn nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổ Độn: Địa Động Hạch!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả mảng nền đất rộng chừng năm bước dưới chân khoang giam và chỗ Yamato đứng bỗng sụt sâu xuống hơn một trượng với tiếng đá nghiền ken két rợn người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất biến thành một cái hố sâu hoắm cắt đôi hoàn toàn khoang hầm. Dầm gỗ Mộc Độn của Yamato bị tụt chân móng đột ngột, nghiêng lệch sang một bên kêu rắc gãy mất nửa thân. Bốn người thợ bị xiềng lăn nhào xuống đáy hố, kêu thét hoảng loạn khi đá vỡ bắt đầu lăn xuống đầu họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên cầm rìu thứ hai nhân cơ hội Asuma bị mảng đá rơi chắn góc, lao vọt qua mép hố sụt nhằm vào lưng Yamato đang dốc toàn lực giữ dầm gỗ đừng đổ ụp xuống đầu con tin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mép hố bên kia, gã công binh cười sằng sặc, rút hai ống kíp lửa dự phòng ném tới gần sợi dây dẫn nối sang hai cột chống còn lại ở khoang sâu. Chỉ cần hai cột đó vỡ nốt, toàn bộ khoang hầm sẽ sập phẳng không còn kẽ thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hết đường rồi, lũ Konoha!"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Người đá gánh trần",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Một bức tường đất mỏng không cản nổi hàng tấn đá phiến đang trượt theo mạch nứt, còn nếu Yamato buông dầm gỗ để đỡ gã cầm rìu thì bốn người dưới hố sẽ thành thịt nát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không chờ lời nhắc. Tay trái anh cắm phập mũi thanh kiếm dài xuống khe nứt ngay sát mũi giày trên mảng đá chưa sụt để rảnh hai bàn tay, hai cánh tay lập tức khép lại trước ngực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không cần Hồ phải hô, đội trưởng Kỳ đã đọc ngay thế ấn của Phó Chỉ huy. Kỳ cùng hai đội viên bật lên chắn ngang mép hố sụt, tung ba loạt kunai buộc dây khóa chân gã cầm rìu vừa định đánh lén Yamato; đội viên còn lại dựng một vách Thổ Lưu Bích thấp gạt sạch đợt đá vụn bắn về phía Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười bốn ấn nối tiếp nhau khép chặt như một dải bóng mờ dưới bàn tay Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh hít sâu, cảm nhận lượng chakra dày đặc rút ào từ bụng dưới tràn xuống hai lòng bàn tay, rồi dập mạnh cả hai tay xuống nền đất thật bên mép hố sụt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổ Độn: Nê Cốt Giáp Nhân!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất bên dưới chân anh phồng lên dữ dội. Từ lớp đất sét pha đá phiến dưới nền hầm, một khối bùn đặc đen sẫm cuộn trào lên như cơ bắp sống; ngay trên lớp lõi bùn dẻo đó, từng mảng đá phiến vỡ xung quanh bị hút chặt lại, kết khối thành một bộ giáp đá xù xì dày cộp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong chưa đầy hai nhịp thở, một hình nhân đất đá cao gần ba mét sừng sững trồi lên giữa lòng hầm mù bụi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đứng sát mép hố sau lưng hình nhân, hai bàn tay giữ nguyên mạch chakra điều khiển từng khớp chuyển động của nó từ bên ngoài. Con Nê Cốt Giáp Nhân bước nặng nề một bước làm rung sàn đá, vung cánh tay trái đồ sộ gạt bật cú bổ rìu của gã cận chiến địch khiến cả người lẫn rìu bay ngược đập rầm vào vách hang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ép mạnh dòng chakra dồn lên vai hình nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con người đá khổng lồ giơ cả hai cánh tay giáp đá lên cao, gánh chặt lấy khối trần đá phiến nặng hàng tấn đang nghiêng sập trên đầu Yamato và hố giam."
+        },
+        {
+          "type": "paragraph",
+          "text": "KÉT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng đá cọ vào đá rít lên chói tai. Bụi trắng rơi lả tả xuống vai hình nhân, hai bắp chân đất đá lún sâu xuống nền hầm hơn nửa tấc, nhưng mảng trần chết người đã khựng đứng lại giữa không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Yamato! — Hồ gọi, giọng trầm khàn vì phải nuôi dòng chakra liên tục cho khối hình nhân ba mét. — Tôi gánh trần cho cậu! Dựng cầu kéo bốn người dưới hố ra cửa hầm ngay!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato ngước nhìn khối hình nhân đất đá đồ sộ đang đỡ thay sức nặng trần hang trên đầu mình, ánh mắt thoáng hiện vẻ kinh ngạc — rồi anh chớp lấy thời cơ ngay. Không còn phải gánh trần, Yamato dồn Mộc Độn xuống đáy hố, đẩy hai cầu thang gỗ rộng vươn lên tận miệng hầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội Kỳ, xuống cắt xiềng kéo dân ra! — Yamato hô, đồng thời xoay tay phóng hai nhánh gỗ cuốn chặt lấy gã cầm rìu vừa bị hình nhân hất văng đang lồm cồm bò dậy, khóa cứng cả tay lẫn chân hắn xuống nền đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở nửa trái khoang hầm, Asuma cũng vừa dứt điểm gã cầm rìu thứ nhất bằng một cú xoay người cắt ngang ngực bằng Phi Yến. Ông liếc sang con Nê Cốt Giáp Nhân đang sừng sững gánh trần giữa khói bụi, nheo mắt thốt ra một tiếng trầm trồ hiếm thấy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái thứ bí thuật Nham Ẩn đó mà cậu cũng lôi từ kho làng ra xài được giữa hầm hả, Hồ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong kho để mốc meo không ai tập thì phí lắm, Thượng nhẫn Asuma, — Hồ đáp, mồ hôi lấm tấm sau lớp mặt nạ sứ khi lượng chakra nuôi hình nhân gánh trần rút xuống rất nhanh. — Anh chặn hộ nửa trái khoang cho đội Kỳ đưa người ra, tôi đi bắt thằng công binh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên vách đá cao sát cột chống thứ ba, gã công binh địch trợn tròn mắt nhìn khối hình nhân đá đang chống sập kế hoạch của mình. Hắn rít qua kẽ răng, rút một xấp ba lá bùa nổ ném vào cánh tay phải con Nê Cốt Giáp Nhân, đồng thời bật que đánh lửa châm xuống sợi dây thuốc dẫn cuối cùng dưới chân mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thằng ranh Ám Bộ khốn kiếp! Xem cục bùn của mày chịu được mấy phát nổ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ĐOÀNG!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng nổ vang dội sát trần hầm. Cánh tay phải của Nê Cốt Giáp Nhân bị bùa nổ đánh vỡ toác từ khuỷu tay trở xuống, mảnh đá sắc bắn rào rào xuống vai Hồ làm rách toạc giáp vai phải, máu đỏ ứa ra nóng rát. Sức nặng trần hang dồn hết sang cánh tay đá còn lại khiến vai trái hình nhân rạn một đường nứt dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khối đá vỡ rơi xuống không vô ích — Hồ điều hướng cho nó đổ chèn đúng khoảng hở mép hố để chặn đá trần lăn xuống đầu đội Kỳ đang cõng lão thợ già leo lên cầu gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bản thể Hồ không đứng yên làm bia. Anh bắt chéo ngón tay tách một Ảnh Phân Thân ở lại sát mép hố giữ mạch chakra cầm cự cho hình nhân đá thêm vài nhịp cuối, còn bản thể kết hai ấn Phong Ảnh Bộ lướt xuyên qua màn bụi dày đặc lao về phía cột chống thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia lửa trên sợi dây thuốc dẫn đã cháy hơn nửa đoạn, chỉ còn cách ổ bùa nổ gắn ở chân cột thứ ba chưa đầy hai bước chân. Gã công binh đã nhún gối chuẩn bị nhảy vào ngách đá tránh sóng nổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ bật lên khỏi tảng đá vỡ giữa không trung. Hai bàn tay trống không khép nối năm ấn nhanh và dứt khoát trước ngực rồi quét mạnh xuống nền đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phong Độn: Chân Không Ba!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lưỡi sóng gió trong vắt sắc lẹm rạch ngang nền đá hầm, cắt đứt sợi dây thuốc dẫn làm đôi cách ổ bùa nổ đúng ba tấc, thổi tắt luôn tia lửa đang cháy xèo xèo trong làn bụi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã công binh chết sững nửa giây. Chưa kịp rút con dao găm dự phòng ở thắt lưng, bóng áo choàng trắng ngà đã đáp xuống ngay trước mặt hắn như chim ưng chụp mồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đốt hầm mà quên tính gió tạt thì lần sau ở nhà nhóm bếp cho vợ đi, — giọng Hồ lạnh ngắt vang lên sát mang tai đối thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã công binh gầm lên, dập tay định dùng Thổ Độn hất đá cản mắt — nhưng Hồ không cho hắn cơ hội kết nổi ấn thứ hai. Bàn tay trái Hồ vươn ngược ra sau thắt lưng rút nhanh thanh tantō, lướt sát sườn hất văng con dao găm vừa rút ra của đối thủ rồi xoay cổ tay đâm một nhát chuẩn xác xuyên qua bả vai trái hắn, ghim khóa chặt vào bức vách đá sau lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Á!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã công binh rú lên đau đớn, tay phải theo phản xạ đập về phía viên kíp nổ nhỏ giấu ở cổ áo. Hồ thúc mạnh sống gối vào chấn thủy làm hắn nghẹn sạch hơi thở, bàn tay trái lập tức thả chuôi đoản đao chụp lấy cổ tay phải hắn bẻ ngược lên đầu, cùi chỏ phải nén đau gõ mạnh vào gáy cho hắn choáng lảo đảo nhưng vẫn giữ nguyên tỉnh táo, quai hàm còn nguyên vẹn không sứt mẻ một cái răng nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ra khỏi hầm hết rồi! — Tiếng đội trưởng Kỳ vang lên từ cửa hang, nối sau tiếng Asuma quát báo bốn con tin cùng tên cầm rìu bị Yamato trói đã thoát khỏi vùng trần nứt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giải hình nhân! Rút! — Hồ quát lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh tay còn lại của con Nê Cốt Giáp Nhân nứt toác làm đôi vì quá tải. Ảnh Phân Thân của Hồ tan thành khói, dội ngược một đợt mỏi rã rời vào kinh mạch bản thể. Hồ rút thanh tantō khỏi vai gã công binh, tra vào vỏ sau lưng rồi túm cổ áo gã quàng lên vai trái. Bàn chân anh đạp mạnh vách đá phóng vọt về phía cửa hang; lướt ngang mép hố sụt, tay trái anh thuận đà nhổ bật thanh kiếm dài đã cắm sẵn trước đó rồi bật nốt hai bước lao ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía sau lưng anh chỉ ba bước chân, hai cột chống còn lại không chịu nổi sức nặng tầng đá phiến nứt toác nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM! ẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng nổ trầm long trời lở đất vang dội từ lòng núi. Toàn bộ khoang sâu cùng chiếc hòm gỗ thứ hai chưa kịp mang ra bị hàng trăm tấn đá phiến đổ ập xuống chôn vùi hoàn toàn. Cột bụi xám khổng lồ phụt ra khỏi miệng hầm như hơi thở của một con thú bị bóp nghẹt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ lao vọt qua màn bụi ngay khoảnh khắc mép cửa hang sập xuống nửa vòm, lăn một vòng trên bãi cỏ rìa hẻm rồi đứng dậy, quẳng phịch gã công binh đang rên rỉ xuống chân Yamato."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh chống một tay xuống đầu gối, thở dốc hai hơi nặng trĩu. Vai phải áo choàng rách một vệt dài thấm máu đỏ sẫm, chakra trong người đã cạn sâu sau màn gánh trần bằng Nê Cốt Giáp Nhân, nhưng lồng ngực vẫn êm ru không một cơn ho."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma đứng cách đó vài bước, nhìn đống đá sập chắn kín miệng hầm rồi nhìn xuống gã công binh mặt trắng bệch dưới chân Hồ. Ông rút một điếu thuốc mới ngậm lên môi, lắc đầu cười khẽ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Công nhận, cậu bảo giữ hàm cho Ibiki là giữ đúng cái hàm thật. Còn vai với bụng nó chắc nằm viện nửa tháng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ibiki chỉ đặt hàng cái miệng, không đặt hàng phần còn lại, — Hồ thở đều lại dần, tra thanh kiếm dài vào vỏ bên hông trái. — Cửa thoát gió phía sau thế nào rồi?"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Hòm sổ bên khe gió",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy hai phút sau, tiếng bước chân đều đặn vang lên từ lối mòn vòng qua sườn núi phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó Chỉ huy Hùng bước ra khỏi rặng cây trước tiên, dáng người cao lớn chắc nịch trong lớp áo choàng trắng ngà. Theo sát sau anh là bốn người thuộc tiểu đội Cụm hai đang ứng trực khu vực, kéo theo một tên đánh thuê mặt cắt không còn giọt máu bị đánh gãy cẳng chân phải, cùng một chiếc hòm gỗ bọc góc sắt còn nguyên vẹn đặt trên vai hai đội viên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Áo giáp cánh tay trái của Hùng có một vết cháy sém đen, nhưng dáng đứng sau chiếc mặt nạ gấu điềm tĩnh như đá tảng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cửa gió xong rồi, — Hùng báo ngắn với Hồ, giọng trầm đục không tốn hơi. — Hai thằng khiêng một hòm chui ra khe núi. Một thằng thấy hết đường liền kích bùa nổ buộc quanh thắt lưng định mở lối máu; tôi chém gục trước khi bùa kịp cháy. Thằng còn lại giữ sống, thu nguyên chiếc hòm. Bên tôi không có thương vong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ bảy tên, — Hồ liếc qua bãi đất trống ngoài hẻm núi. — Bốn xác, ba tù binh sống. Cứu trọn bốn người bị giam. Chỉ mất chiếc hòm thứ hai kẹt sâu trong khoang sập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hùng nhìn đống đá tảng đang bốc bụi chắn kín miệng hầm, rồi ánh mắt sau mặt nạ dừng lại trên vệt máu rách vai của Hồ một giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe tiếng đá sập tưởng bên mặt trước kẹt lại trong đó luôn rồi, — Hùng nói, giọng vẫn ngang phè nhưng không hề mang ý châm chọc. — Giữ được bốn mạng với thằng chỉ huy công binh sống mà không sứt mẻ người nào của đội Kỳ, tay nghề cầm quân của cậu khá hơn đợt Khu phố Tây nhiều đấy, Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Kỳ đứng cạnh bốn người dân thường đang được đội viên tháo nốt vòng sắt cổ chân, cũng bước tới gập người chào:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn Phó Chỉ huy đã gánh trần giữ lối rút cho cả đội. Nếu không có khối hình nhân đất đá đó, lúc sàn sụt bọn tôi chắc chắn đã mất ít nhất hai người dưới hố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ khẽ gật đầu. Anh không đứng lâu nghe lời cảm ơn mà bước tới trước bốn người vừa được kéo khỏi hầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba thanh niên mặc áo vải thô rách nát chỉ là phu khuân vác bị lừa thuê từ thị trấn biên giới rồi giam lỏng suốt hai tháng, hiện vẫn còn run rẩy chuyền nhau bi đông nước của Yamato. Người thứ tư là một ông lão gầy gò ngoài năm mươi tuổi, tóc bạc rối bời, hai bàn tay bám đầy vết ố vàng nâu đặc trưng của người chuyên bào chế thảo dược và độc chất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thấy Hồ tiến lại gần với chiếc mặt nạ hồ ly cùng vệt máu thấm vai, ông lão giật mình lùi sát lưng vào tảng đá, hai tay run rẩy giơ ngang ngực:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng... đừng giết tôi! Tôi chỉ làm thuê pha thuốc theo đơn chúng đưa, tôi không hề biết chúng dùng để hại shinobi Làng Lá! Tôi tên Mori, tôi chịu khai hết, xin các ngài cho tôi sống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi xổm trước mặt ông lão, giữ khoảng cách đủ để ông khỏi hoảng loạn thêm, giọng trầm xuống nhưng không dịu đi quá mức:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bình tĩnh đi, ông Mori. Nếu tôi muốn giết ông thì lúc nãy đã để ông nằm lại dưới đống đá kia cho nhẹ nợ rồi. Nói ngắn thôi: chiếc hòm chúng vừa khiêng chạy đựng cái gì, và ngoài đám đánh thuê giữ hầm này ra, ai là kẻ tới nhận hàng của ông?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma và Yamato bước lại gần, đứng lặng hai bên lắng nghe. Phó Chỉ huy Hùng ra hiệu cho đội của mình kiểm tra khóa bùa trên ba tù binh sống và giữ vòng cảnh giới quanh rìa hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lão thợ Mori nuốt khan một ngụm nước, đôi mắt mờ đục còn ánh lên nỗi kinh hoàng chưa tan:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hòm gỗ kia đựng sổ đối chiếu lượng bột tê mạch và hai chục lọ mẫu đánh mã BH-09. Trước kia hàng xuất về mấy trạm kín quanh khu tây Làng Lá... nhưng gần một tuần nay đầu mối trong làng bị đánh vỡ hết, chúng bắt đầu hoảng loạn thu gom đồ bỏ trốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ai ra lệnh thu gom và đốt hầm? — Hồ hỏi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chưa từng thấy mặt ông chủ thật, — Mori lắc đầu nguầy nguậy, mồ hôi lấm tấm trên vầng trán nhăn nheo. — Toàn kẻ trung gian đeo khăn che mặt tới đưa tiền thỏi đúc lại. Nhưng... nhưng có một chuyện rất lạ xảy ra cách đây hơn mười ngày!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma nhíu mày, tay kẹp điếu thuốc dừng giữa không trung:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuyện gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hôm đó có một tay môi giới từ chợ đen đổi xác vùng biên giới gần phía Hỏa Tự tìm tới tận khe đá này, — Mori hạ giọng run rẩy như sợ cây rừng nghe thấy. — Hắn không hỏi mua độc giết người, mà trả giá rất cao để hỏi mua danh sách chất làm tê liệt mạch chakra và địa chỉ mấy nơi chuyên cất giữ thi thể shinobi có tiền thưởng lớn quanh Hỏa Quốc. Tên công binh giữ hầm sợ đụng phải hạng điên nên không dám giao dịch, đuổi hắn đi ngay tối hôm đó... nhưng tôi nghe thoáng hắn chửi đổng ngoài cửa hang rằng \"khách áo mây đỏ\" của hắn sắp xuống tới vùng biên này rồi, không thèm mua chịu nữa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả bãi cỏ ngoài miệng hầm bỗng chìm vào một khoảng lặng lạnh buốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không nói một lời, nhưng ngón tay đặt trên đầu gối anh khẽ siết lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Áo mây đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hỏa Tự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đã từng đụng mặt lũ mặc áo choàng đen thêu mây đỏ ở Xuyên Quốc trong chiến dịch giải cứu Kazekage Gaara — và anh biết quá rõ cái giá mà Làng Cát lẫn Konoha phải trả chỉ để chạm tới một góc áo của tổ chức mang tên Akatsuki ấy. Nếu chúng thực sự đang dòm ngó vùng biên giới gần Hỏa Tự — nơi đặt trụ sở của các nhà sư bảo vệ ranh giới Hỏa Quốc và từng gắn bó sâu sắc với thời còn trong Thập Nhị Hộ Vệ Nhẫn Giả của Asuma — thì cơn bão sắp ập tới Hỏa Quốc sẽ lớn gấp nhiều lần một đường dây buôn độc ngầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma đứng bất động mất ba giây. Điếu thuốc trên môi ông rụng một mẩu tàn dài xuống lớp cỏ khô. Ánh mắt vị Thượng nhẫn chính quy trầm hẳn xuống, tối sẫm khi cái tên Hỏa Tự vừa lọt vào tai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chợ đen đổi xác... và bọn mây đỏ quanh Hỏa Tự à, — Asuma lẩm bẩm, giọng trầm đặc khác hẳn vẻ bông đùa ngoài cổng làng. — Xem ra chuyến này tôi không thể chỉ viết tờ báo cáo dọn hầm rồi đi về được rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đứng dậy, nhìn sang Hùng và Yamato."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ kín lời khai này trong phạm vi chỉ huy trực tiếp cho tới khi trình báo lên Hokage và Bộ trưởng, — Hồ ra lệnh dứt khoát. — Không cho bất kỳ ai ngoài tổ thẩm vấn tiếp xúc với lão Mori trên đường về. Phó Hùng, anh áp giải chiếc hòm gỗ cùng ba tù binh sống về trạm biên bắc đông bàn giao cho tổ tiếp nhận Phản gián và Cục Tình báo theo lệnh phối hợp của Bộ trưởng, rồi quay lại giữ chốt biên. Đội Kỳ hộ tống bốn nhân chứng về trạm rìa đông bắc giao cho tổ Phản gián đón về làng; tôi, Thượng nhẫn Asuma và Yamato chạy trước về Tháp trình báo trước sẩm tối. Bốn thi thể địch để tổ Thu hồi theo tín hiệu Bộ trưởng nhận tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — Hùng gật đầu, lập tức quay sang điều động đội mình kiểm dây khóa hòm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước khi xoay người rời bãi cỏ, Hồ dừng lại hai giây nhìn vết sụt sâu hoắm của Địa Động Hạch còn in hằn sát miệng hầm sập. Một hình nhân đất đá đốt chakra nhanh khủng khiếp đến mức vỡ tay mới giữ nổi mười giây cho một khoang hầm nhỏ — nếu đối thủ kế tiếp thực sự là đám áo mây đỏ giữa chiến trường mở, một bức tường đất đơn lẻ hay vài ngón đòn cầm cự cục bộ sẽ chẳng khác gì tờ giấy mỏng."
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "order": 6,
+      "heading": "VI. Ngọn lửa dưới hiên Tháp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chập tối ngày ba mươi mốt, ánh đèn khu trung tâm Konoha đã bật sáng từng vệt vàng ấm dưới chân Tháp Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Buổi trình báo khẩn trước Tsunade, Bộ trưởng Cục Ám Bộ và đại diện Cục Tình báo khép lại trong bầu không khí nặng trĩu. Ba tù binh sống cùng chiếc hòm sổ BH-09 đã được chuyển về tay Ibiki và Inoichi; lão thợ Mori cùng ba phu khuân vác nằm dưới lớp bảo vệ kín của Phản gián. Tuyến vũ trang ngoài làng gắn với Hắc Tùng và Ueda coi như bị đánh gãy hoàn toàn — nhưng cái giá để lại không hề nhẹ: chiếc hòm thứ hai bị chôn vùi dưới hàng trăm tấn đá phiến đồng nghĩa mắt xích chứng cứ chỉ tới kẻ đứng sau cấp trên của đường dây vẫn còn đứt một đoạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bàn làm việc của Hokage Đệ Ngũ, lệnh tăng cường cảnh giới toàn bộ ranh giới đông bắc hướng về Hỏa Tự đã được ký nóng ngay trong buổi họp. Asuma nhận mật lệnh rà soát lại tuyến tuần biên và đặt Đội 10 vào trạng thái sẵn sàng ứng chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gần tám giờ tối, Hồ rời phòng y liệu nội khu sau khi được rửa sạch bụi đá và khâu cầm máu vết rách khá sâu ở bả vai phải do mảnh đá phiến văng trúng. Anh vẫn giữ nguyên bộ giáp Ám Bộ và chiếc mặt nạ hồ ly, bước ra hành lang đá lộ thiên ở tầng trên của Tháp — khu vực công vụ kín chỉ dành cho cán bộ vừa xong buổi họp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato và Asuma đang đứng chờ ngay đầu hành lang vắng, bên cạnh chiếc bàn gỗ nhỏ đặt ấm trà nóng của tổ trực ban."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thấy Hồ bước ra, Yamato gật đầu chào ngắn rồi nói vào đúng chuyện còn dang dở từ buổi họp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vết vai ổn chứ? Nãy trong phòng họp tôi có nhắc Hokage về việc tên công binh dùng Địa Động Hạch phá trụ hầm. Nếu cậu muốn bổ sung mảng điều khiển địa hình, hôm nào rảnh lịch Đội 7 cứ báo qua sở trực, tôi chỉ cho cậu phần đọc mạch đất nền ở sân tập kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn, — Hồ đáp gọn. — Tôi sẽ sắp xếp lịch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn nếu cậu tính tới quy mô công sự bảo vệ nhiều tiểu đội cùng lúc khi đụng bọn áo mây đỏ, — Yamato hạ giọng nhỏ thêm một chút, — trong kho mật Thổ Độn quân dụng của Konoha có bản ghi chép hệ công sự tám hướng rất hợp với kiểu cầm quân của cậu. Với chức Phó phân bộ hiện tại, cậu trình đơn qua Ưng là đủ quyền xin bản sao. Tôi phải quay về xem Đội 7 thế nào rồi, hẹn gặp lại sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato chào ngắn cả hai người rồi rẽ xuống cầu thang nội bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên hành lang đá cao giờ chỉ còn lại Hồ và Asuma. Cựu Hộ Vệ Nhẫn Giả rót hai chén trà sứ nóng từ chiếc ấm đặt trên bàn trực, đẩy một chén trượt sang mép lan can trước mặt Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Uống đi cho đỡ lạnh vai, — Asuma nói, giọng không còn chút đùa cợt nào. — Hồi chiều cậu gánh cả mảng trần đá đó, chakra tụt nhiều nhất đội rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ khẽ đẩy mép dưới mặt nạ sứ lên vừa đủ một khoảng nhỏ để nhấp một ngụm trà nóng, hơi ấm lan dọc cổ họng làm dịu cơn mỏi âm ỉ sau vai phải, rồi anh hạ mặt nạ xuống như cũ, đặt chén sứ lên mặt lan can đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chiriku ở Hỏa Tự là bạn cũ của anh hồi trong Thập Nhị Hộ Vệ Nhẫn Giả phải không? — Hồ hỏi, mắt nhìn xuống dãy mái ngói Konoha sáng đèn phía dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma im lặng một thoáng, hai bàn tay chống lên lan can đá, ánh mắt trầm tối hẳn đi trong gió đêm cuối tháng ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ. Hồi trước từng đứng chung một chiến tuyến bảo vệ Đại Danh. Ông ấy là người hiền, nhưng thực lực không phải hạng tầm thường đâu. Chỉ có điều... nếu đối thủ thực sự là đám mặc áo mây đỏ như lời lão Mori khai, thì trên đời này chẳng có mấy nơi gọi là chắc chắn an toàn cả."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng tự mình gánh cả tuyến biên giới đó một mình, Thượng nhẫn Asuma, — Hồ nói thẳng, giọng lạnh và sắc như thép. — Hôm nay đứng chung một hầm đá với anh, tôi thấy rõ lưỡi Phi Yến của anh bén tới mức nào rồi. Nhưng đánh với bọn quái vật cỡ Akatsuki không phải chuyện một hai Thượng nhẫn đánh trực diện mà xong được. Nếu Ban Thượng nhẫn nhận được bất kỳ động tĩnh nào từ hướng Hỏa Tự, nhớ báo thẳng qua đường phối hợp để Phân bộ tôi kịp kéo quân cùng anh trước khi chúng đặt chân sâu vào Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma quay đầu nhìn vị Phó Chỉ huy đeo mặt nạ hồ ly đứng cạnh mình hồi lâu. Rồi ông nhấc chén trà sứ lên, chạm nhẹ một tiếng cạch khô khốc vào thành chén của Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói câu đó là tôi nhớ kỹ đấy, Phó Chỉ huy. Tới lúc có biến ở hướng đông bắc, đừng có để Ban Thượng nhẫn tôi đứng chờ ngoài ranh rừng một mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phân bộ Tác chiến đặc biệt chưa từng bỏ rơi đồng đội ngoài ranh làng, — Hồ đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma gật đầu một cái rất đầm, đặt chén trà rỗng lại lên khay gỗ rồi xoay người bước xuống bậc cầu thang đá. Bóng lưng rộng lớn của người Thượng nhẫn dần khuất sau góc tường sáng đèn, mang theo cả sức nặng của một tuyến biên giới đang âm ỉ lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không xuống cầu thang theo hướng đó, cũng chưa vội vào phòng thay thường phục về nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đứng thêm vài giây nhìn về phía chân trời đông bắc đen đặc ngoài ranh kết giới làng, nơi Hỏa Tự nằm khuất sau những rặng núi chập chùng, rồi quay lưng bước ngược vào hành lang tối dẫn sang phòng trực Phân bộ Tác chiến đặc biệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm nay anh sẽ viết xong tờ đơn trình Ưng xin quyền tiếp cận bản sao tài liệu công sự Thổ Độn tám hướng trong kho mật Konoha. Tiếng động ngoài ranh giới Hỏa Quốc đã không còn là tiếng gió nữa rồi — và lần này, anh không định đợi tới khi tường làng vỡ mới bắt đầu dựng phòng tuyến."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 52."
+}
