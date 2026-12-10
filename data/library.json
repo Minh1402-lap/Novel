@@ -777,11 +777,11 @@
       "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
       "subtitle": "Kirishima Shun (Lân) · Phó tổng chỉ huy ANBU phụ trách tác chiến",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 1 chương",
+      "statusLabel": "Đang cập nhật · Đã có 2 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 1,
-      "nextChapter": 2,
-      "verifiedFullTextRange": "1–1",
+      "latestVerifiedChapter": 2,
+      "nextChapter": 3,
+      "verifiedFullTextRange": "1–2",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -798,7 +798,8 @@
           "title": "Phần I · Bóng Kỳ Lân dưới tán rừng tây",
           "note": "Nguyên văn bản khởi tạo lại đã đối chiếu bản lưu cục bộ.",
           "chapterIds": [
-            "hoa-anh-chiec-mat-na-thu-hai-ch-001"
+            "hoa-anh-chiec-mat-na-thu-hai-ch-001",
+            "hoa-anh-chiec-mat-na-thu-hai-ch-002"
           ]
         }
       ],
@@ -812,6 +813,16 @@
           "sectionCount": 5,
           "wordCount": 7919,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-001.json"
+        },
+        {
+          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-002",
+          "number": 2,
+          "title": "Vùng trời chết gió và mười giây ký ức",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 9291,
+          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-002.json"
         }
       ]
     }
