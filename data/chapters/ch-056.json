@@ -1,0 +1,592 @@
+{
+  "id": "ch-056",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 56,
+  "title": "Bàn cờ cho hai cái xác sống",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6003,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-10"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Chén thuốc đắng và kẻ đi thăm không mời",
+      "blocks": [
+        {
+          "src": "assets/images/quocchi-ch001-forest.jpg",
+          "alt": "Con đường mòn giữa những thân tuyết tùng cổ thụ rậm rạp, ảnh phong cảnh minh họa cho dải rừng phía đông Hỏa Quốc.",
+          "caption": "Con đường mòn xuyên rừng cổ thụ phía đông. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "Daderot — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nikko_forest_walk.jpg",
+          "license": "Public domain — tác giả hiến tặng vào phạm vi công cộng; giữ nguyên ảnh gốc.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáu ngày sau trận trạm đổi xác, nắng giữa tháng tư rọi qua rèm cửa sổ trắng tầng ba Bệnh viện Konoha, chiếu thẳng lên bát thuốc sắc đen đặc đang bốc khói nghi ngút trên tủ đầu giường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sarutobi Asuma ngồi tựa lưng vào hai chiếc gối dày, áo bệnh nhân cài hờ để lộ lớp băng trắng quấn kín ngang mạn sườn phải. Ông nhìn chằm chằm bát thuốc đắng như nhìn một đối thủ cấp S, hàm râu lởm chởm không có điếu thuốc nào để ngậm khiến khuôn mặt càng thêm nhăn nhó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Uống hết khi còn nóng đi, Asuma, — Yūhi Kurenai đứng cạnh giường, hai tay khoanh trước ngực, đôi mắt đỏ sẫm chẳng có lấy một tia khoan nhượng. — Bác sĩ bảo vết rách sườn với vết đâm đùi trái của anh mà không giữ yên thêm ba tuần nữa là khỏi cầm lại Phi Yến luôn đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mùi cái thứ này còn khó chịu hơn cả khói bùa nổ nữa, Kurenai... — Asuma vừa kịp than một câu thì tiếng gõ cửa vang lên hai nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa gỗ trượt mở. Ren bước vào trong bộ áo dài tay màu xanh sẫm của một Thượng nhẫn thường trực, tay áo kéo kín cổ tay trái, trên tay cầm một túi quýt chín và một hộp trà lá khô buộc dây gai. Vết khâu lại ở bả vai phải từ rạng sáng bảy tháng tư đã khép miệng ổn định dần dưới lớp vải băng mỏng, nhưng anh vẫn giữ dáng đi tự nhiên như không có chuyện gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe đồn cựu Thập Nhị Hộ Vệ Nhẫn Giả đánh nhau với quái vật ngoài biên giới về không chết, mà suýt ngỏm vì một bát thuốc sắc nên tôi ghé xem thực hư thế nào, — Ren đặt túi quýt và hộp trà lên mép tủ, kéo ghế ngồi xuống cách giường hai bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma thoáng ngạc nhiên rồi bật ra một tiếng cười khàn, nhăn mặt khi vết thương sườn hơi nhói lên theo nhịp cười."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hóa ra là cậu, Kurose. Đang bị cấm tiệt khói thuốc mà cậu còn vác hộp trà đặc tới hành tôi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bác sĩ không cấm uống trà đắng, — Ren đáp nhẹ tênh, thản nhiên bóc một quả quýt bằng độc bàn tay trái. — Ngậm trà đắng đỡ thèm thuốc hơn là ngồi nhìn Thượng nhẫn Kurenai nhăn mặt từ sáng tới tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurenai liếc sang Ren, khóe môi kéo lên một nụ cười cực dịu mà sắc bén đúng kiểu một cao thủ ảo thuật:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn lòng tốt của cậu, Kurose. Lạ thật đấy, bình thường cứ hễ Ban Thượng nhẫn tụ họp ăn uống hay mời trà là cậu mất tăm không thấy bóng dáng, hôm nay lại chịu khó mua tận túi quýt tới thăm người bệnh — mà còn biểu diễn tài bóc vỏ quýt bằng độc một tay trái điêu luyện thế kia. Hay dạo này cậu cũng đang có lý do gì không tiện nhấc tay phải lên à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không hề khựng tay. Anh lột nốt sợi xơ trắng trên múi quýt, liếc sang Asuma rồi nhìn lại Kurenai bằng vẻ mặt vô tội:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tay phải tôi đang giữ hộp trà để khỏi bị Thượng nhẫn Asuma hất đổ lúc cãi nhau với cô thôi. Với lại mấy chầu nhậu Thượng nhẫn toàn bắt người đến sau trả tiền rượu của Guy với Kakashi, tôi có ngu đâu mà chui đầu vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma bật cười lớn, quên luôn cả bát thuốc đắng trên tủ, còn Kurenai chỉ khẽ lắc đầu đẩy chén thuốc lại sát tay ông ép uống cho cạn. Nụ cười trên môi Asuma dần lắng xuống khi ông nhìn ra khung cửa sổ có tán cây xanh lay động ngoài sân bệnh viện:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói đùa vậy chứ còn sống để nằm đây uống thuốc là may lắm rồi. Nếu hôm đó ngoài trạm đổi xác không có vị Phó Chỉ huy Ám Bộ đeo mặt nạ hồ ly cùng hai đội của anh ta đánh chặn vòng ngoài, chắc hôm nay Kurenai phải đi viếng tôi chung ngày với Chiriku rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông quay lại nhìn Ren, ánh mắt đột nhiên nheo lại đầy vẻ nghiền ngẫm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mà kỳ lắm nhé, Kurose. Ông Phó Chỉ huy đeo mặt nạ cáo đó đánh thì gắt thật, nhưng cái giọng móc mỉa lúc chửi thẳng vào cái thần gì của thằng tóc bạc kia... nghe cứ na ná kiểu ăn nói khó ưa của cậu mỗi khi lên cơn khó ở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa phòng bệnh vừa lúc đó trượt mở thêm lần nữa. Nara Shikamaru bước vào, dưới nách kẹp một cuộn bản đồ và hộp bàn cờ Shōgi gỗ, dừng chân ngay ngưỡng cửa khi nghe đúng câu nói cuối của thầy mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không chớp mắt. Anh bỏ múi quýt vào miệng, giọng đều đều như kể chuyện thời tiết:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh uống thuốc nhiều quá nên lú lẫn rồi đấy, Thượng nhẫn Asuma. Tôi mà mở được cái cổng sắt cao ba tầng nhà như lời đồn thì tôi đã xin Hokage tăng gấp đôi bổng lộc từ năm ngoái rồi, hơi đâu làm Thượng nhẫn quèn chạy giấy tờ với bị Kurenai soi cách bóc quýt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma bật cười lắc đầu, còn Kurenai chỉ khẽ mỉm cười rót thêm nước tráng miệng cho ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riêng Shikamaru đứng gần mép tủ không nói một lời. Đôi mắt đen sâu thẳm của cậu thiên tài nhà Nara lướt nhẹ qua bàn tay trái bóc quýt cực kỳ thuần thục của Ren, rồi dừng lại một thoáng ở độ cứng rất nhỏ nơi bả vai phải anh khi anh với tay đặt chén nước lại cho ngay ngắn. Shikamaru không hỏi một câu nào, chỉ khẽ gật đầu chào \"Chú Kurose\" rồi đặt bàn cờ Shōgi xuống đầu giường Asuma."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren biết rõ mình vừa lọt qua tầm mắt của một trong những cái đầu sắc nhất Konoha mà chỉ vừa đủ giữ lớp vỏ bọc không rách. Anh đứng dậy cáo từ ngay trước khi Shikamaru mở cuộn bản đồ, để lại không gian riêng cho hai thầy trò."
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Tám đoạn đất vỡ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười hai giờ trưa, bầu không khí yên tĩnh của bệnh viện bị bỏ lại phía sau bức tường đá kín mít của bãi tập nội khu Cục Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren mặc bộ áo tập đen cộc tay không giáp, đứng giữa khoảng sân đất nện rộng đã được kẻ vôi trắng thành tám đường trục tỏa ra từ tâm. Đứng dọc mép sân quan sát anh là Yamato — tranh thủ giờ nghỉ trưa lúc Naruto đang ngủ gục bên bãi thác sau buổi luyện Phong Độn kiệt sức — cùng Chỉ huy Cụm ba Sơn và đội trưởng Vũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Suốt năm ngày dưỡng vai, Ren đã đọc nát cuốn bản sao Bát Phương Trấn Thành mượn từ kho Konoha. Hôm nay là lần đầu tiên anh không còn đi ấn khô trên giấy nữa mà đổ chakra thật xuống nền đất, thử dựng phân đoạn đầu tiên: ba đoạn tường liên kết tạo góc chữ U che cánh thay vì tham lam dựng đủ cả tám phía ngay từ đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh hít một hơi sâu xuống bụng dưới, hai bàn tay bắt đầu nối chuỗi mười bốn ấn của thuật công sự cấp A."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười bốn ấn trôi qua mất gần hai giây rưỡi. Khi đổi áp lực ở ấn thứ mười một để tách dòng Thổ chakra chạy tỏa ra ba trục vôi trắng dưới chân, sức nặng của cả ba nhánh đất cùng dội ngược lên hai cổ tay khiến nhịp phân bổ khí lệch đi nửa phân. Ren dập mạnh hai bàn tay xuống tâm vòng vôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba bức tường đất ùn ùn trồi lên từ mặt sân — nhưng hai bức cánh trái và phải lại mọc xéo góc lệch hẳn khỏi đường vôi, còn bức tường chính giữa mới lên tới ngang ngực đã đứt mạch đất, vỡ rào rào đổ ập thành một đống bùn đá lổn nhổn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng thở dốc giữa đám bụi đất, hai cổ tay tê rần. Chỉ một lượt hỏng thôi mà lượng chakra rút khỏi cơ thể đã nặng gần ngang hai lượt Thổ Lưu Bích cộng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng lại đã, Phó Chỉ huy, — Vũ bước thẳng vào giữa đống đất vỡ, không hề nể nang khách sáo mà đá nhẹ mũi giày vào khe hở hẹp giữa hai bức tường mọc xéo. — Ngài nhìn góc khép của hai bức cánh kia đi. Nếu dựng khít sát nhau kiểu này giữa chiến trường, đội khiêng cáng không xoay vai lọt qua khe rút được. Gặp mấy con quái vật mặt nạ đánh vòng như ở trạm đổi xác, chính bức tường của ngài sẽ biến thành cái chuồng nhốt chết quân mình trước khi địch kịp ra tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sơn khoanh tay đứng sau mép vôi, gật đầu đồng tình với nhận xét thực chiến của Vũ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu đang cố dựng từng bức Thổ Lưu Bích rồi ghép cạnh vào nhau bằng sức ép chakra. Như vậy vừa tốn khí vừa cứng nhắc. Chưa kể nếu mất gần ba giây đứng yên kết ấn ngoài trận mà tường dựng lên vẫn vỡ giữa, đối thủ cấp S sẽ không đứng chờ cậu sửa lỗi đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato đi tới cạnh Ren, đặt mũi giày lên đúng mạch đất nứt dưới bức tường vừa sụp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhớ bài đọc đất ở sân tập số ba tuần trước không? Bát Phương Trấn Thành mạnh không phải ở chỗ từng bức tường cao hay dày bao nhiêu, mà ở chỗ phần móng đất dưới các đoạn tường nối liền với nhau thành một khung gánh lực. Cậu đang mắc đúng mâu thuẫn giữa tốc độ kết mười bốn ấn dưới áp lực và độ nén mạch móng: kết quá vội thì móng rỗng, mà nén quá cao thì không kịp dựng trước đòn địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nhìn kỹ hai khe rút chéo mà Vũ vừa dùng mũi chân vạch lại trên lớp bụi đất, rồi nhìn xuống vết nứt dọc tâm vòng vôi. Quả thật, nãy giờ anh vẫn bị thói quen phòng thủ đơn lẻ kiểu La Sinh Môn hay Thổ Lưu Bích chi phối — chỉ lo dựng thật cao để che kín trước mặt mình mà quên mất công sự chiến dịch là thứ để cả tiểu đội sống, dịch chuyển và phản công."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu hạ chiều cao xuống chỉ nhỉnh đầu người một chút, giữ ba phân đoạn nhưng làm nghiêng vát mặt ngoài để tạt sóng nổ thay vì đứng vuông góc đỡ trực diện, — Ren nói chậm, đầu óc xoay chuyển nhanh theo đúng thực tế chiến trường, — thì tôi cắt bớt được gần một phần ba lượng đất cần đẩy lên, dồn toàn bộ độ nén xuống phần chân móng và rút ngắn nhịp chờ kết ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hợp lý đấy, — Yamato gật đầu ngay. — Dùng đúng cảm giác chia lưỡi mỏng của Địa Động Hạch để rạch mạch đất dưới sâu ba thước trước, nối liền ba đoạn móng thành hình vòng cung rồi mới đẩy thân tường lên. Thử lại lượt hai đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren nghỉ hai phút cho nhịp thở lắng hẳn xuống, xoay nhẹ hai cổ tay cho dịu cơn tê, rồi bước sang khoảng đất liền bên cạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần thứ hai, anh thử ép tốc độ kết ấn xuống hai giây nhưng vẫn để độ nén hơi cao — hai bức tường cánh lên khá đẹp, bức giữa vẫn rạn một đường ngang chân móng do chưa kịp thả đủ mạch nối sâu. Vũ chỉ ngay chỗ đất rạn đó, còn Sơn bấm thời gian nhắc anh chậm lại đúng nửa nhịp thở ở hai ấn cuối để khóa mạch móng trước khi đẩy tường lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lần thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren không ép tốc độ tới cực hạn nữa mà giữ nhịp đều, dứt khoát. Mười bốn ấn nối tiếp nhau khép chặt. Ngay trước khi dập tay xuống đất, anh thả một luồng khí mảnh xuống sâu ba thước dưới nền sân để khóa liền ba đường móng hình vòng cung, chừa đúng hai lối thoát chéo rộng hơn hai bước chân ở hai góc sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổ Độn: Bát Phương Trấn Thành!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không còn tiếng vỡ vụn chói tai. Mặt đất sân tập rền lên một tiếng trầm nặng, rồi ba đoạn tường đất nén màu nâu sẫm đồng loạt trồi lên êm ru theo đúng ba đường vôi — cao hơn đầu người một chút, mặt ngoài nghiêng vát để tạt sóng xung kích, hai khe mở bên sườn rộng rãi sạch sẽ không một vết rạn chân móng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vũ không khen vội. Đội trưởng Cụm ba rút thẳng từ túi hông ra một thanh kunai buộc lá bùa nổ cỡ nhỏ, ném thẳng vào giữa mặt ngoài bức tường chính giữa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ĐOÀNG!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khói đen tạt xéo lên trời theo độ nghiêng vát của mặt tường. Khi khói tan, bức tường giữa chỉ hằn một vết cháy đen nông, chân móng nối liền với hai bức cánh vẫn đứng im phăng phắc không rung lấy một viên đá vụn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đứng vững đấy, — Vũ gật đầu, giọng trầm chắc. — Cửa rút chéo đủ cho hai người cõng thương binh lọt qua một lượt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren chống tay lên đầu gối thở ra một hơi dài, lưng áo tập đen ướt đẫm mồ hôi. Ba lượt thử liên tiếp — nhất là lượt thành công cuối cùng — đã rút cạn gần nửa bình chakra của anh. Mới dựng được ba trên tám phân đoạn ở quy mô che một tiểu đội; để dựng đủ cả tám hướng che cho nhiều tiểu đội trên chiến trường mở, anh còn phải rèn thêm nhiều tuần nữa. Nhưng ít nhất hôm nay, bức tường công sự đầu tiên đã thực sự đứng được trên mặt đất thật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Với tiến độ này thì thêm một tháng nữa cậu sẽ nâng được lên năm, sáu đoạn ổn định, — Yamato nhận xét, liếc bóng nắng đã qua đỉnh đầu. — Tôi phải quay về bãi thác xem Naruto thế nào rồi. Cậu nhóc đó sắp ghép xong Phong Độn vào Rasengan tới nơi, tôi bỏ đi lâu quá lại bùng khí mất kiểm soát."
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Bàn cờ của Shikamaru",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ chiều cùng ngày, tiếng chuông báo khẩn ở tầng trên Tháp Hokage cắt ngang buổi nghỉ ngắn ngủi của Ren."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Hồ bước vào phòng họp tác chiến kín trong bộ giáp Ám Bộ và chiếc mặt nạ hồ ly sứ trắng vân đỏ, trên bản đồ Hỏa Quốc đã cắm sẵn hai chiếc đinh đỏ mới toanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tin khẩn từ tuyến tuần biên đông bắc của Phó Chỉ huy Hùng và trinh sát của Nhị Thập Tiểu Đội đổ về cùng một lúc: Hidan và Kakuzu đã hoàn tất việc tập hợp ngoài biên giới và vừa vượt ranh quay ngược trở lại vào lãnh thổ Hỏa Quốc. Lần này chúng không rẽ về các ngôi chùa hay trạm đổi xác nữa — đường di chuyển cắt thẳng theo hướng tây nam, nhắm thẳng vào trục đường tiến về trung tâm Hỏa Quốc và Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quanh bàn lúc này có Tsunade, Bộ trưởng Cục Ám Bộ, Nara Shikaku, Ưng, Hatake Kakashi và Nara Shikamaru. Không khí đặc quánh sức ép — tất cả mọi người trong phòng đều hiểu mục tiêu thực sự khiến hai con quái vật Akatsuki quay lại đất Hỏa Quốc là gì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng đang tiến vào dải rừng thưa phía đông, cách làng chưa đầy nửa ngày đường, — Tsunade nói, giọng lạnh chắc. — Naruto vẫn cần thêm thời gian hoàn thiện thuật mới ở bãi tập, tuyệt đối không để chúng tiến gần tường làng. Kakashi sẽ tạm thay Asuma dẫn Đội 10 gồm Shikamaru, Ino và Choji xuất kích đánh chặn ngay sáng mai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru bước lên cạnh bàn bản đồ, trải thẳng tờ sơ đồ địa hình đã chi chít những nét mực đen vẽ suốt sáu ngày qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã tính xong cách kết liễu tên cầm lưỡi hái Hidan, — Shikamaru nói rõ ràng, ngón tay chỉ thẳng vào một mảng rừng rậm thuộc vùng đất cấm của gia tộc Nara nằm chếch phía tây khu rừng thưa. — Chỉ cần tách hẳn hắn khỏi Kakuzu, dẫn hắn vào khu rừng đó, tôi đủ sức giải quyết dứt điểm một kẻ bất tử. Nhưng phần khó nhất là bốn chiếc mặt nạ và năm mạch tim của Kakuzu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu ngẩng đầu nhìn thẳng sang Bộ trưởng Cục Ám Bộ, Ưng và chiếc mặt nạ hồ ly đứng cạnh cửa:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Như lần trước ngoài trạm đổi xác đã thấy, Thổ Mâu của hắn rất cứng; lần này có Lôi Độn của thầy Kakashi khắc chế, nhưng nếu cả bốn con quái vật mặt nạ tách ra quét đa hướng cùng lúc thì chỉ ba người thầy Kakashi, Ino và Choji không thể nào vừa giữ mặt này vừa ngăn Kakuzu chạy vào rừng cứu Hidan. Tôi muốn đề nghị Cục Ám Bộ phối hợp theo đúng lời hẹn đêm hôm đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku nheo mắt nhìn con trai rồi nhìn sang bản đồ, đặt một câu hỏi lạnh lùng cắt thẳng vào điểm yếu lớn nhất của kế hoạch:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rừng thưa phía đông địa hình mở, ít vách đá che chắn. Nếu Kakuzu tách mặt nạ phóng Hỏa–Phong như báo cáo trạm đổi xác, ánh lửa sẽ lại phá bóng của con ngay trước khi con kịp kéo Hidan khỏi khoảng trống. Lấy gì bảo đảm chúng không ép ngược cả hai mũi ngay từ đòn đầu tiên?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khoanh tay gật nhẹ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng là điểm nghẽn ở chỗ đó. Lôi Thiết của tôi phá được một trái tim lúc mở màn, nhưng ngay sau đó chắc chắn hắn sẽ bung mặt nạ quét diện rộng để ngăn chúng ta tách đôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả phòng họp im lặng trong hai giây. Từ bên cạnh Ưng, Hồ bước lên nửa bước, đặt đầu ngón tay xuống chính giữa khoảng rừng trống trên bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu rừng thưa không có vách đá chắn hướng lửa và chia đội hình, tôi sẽ dựng công sự đất ngay giữa khoảng trống đó, — Hồ nói, giọng sau lớp sứ trầm chắc không chút khoe khoang. — Một hệ tường nối ba đoạn đủ sức cắt đôi tầm nhìn và ép hai con mặt nạ vào hành lang hẹp, mở hai khe rút phía sau cho Shikamaru kéo Hidan biến vào rừng tộc Nara. Đổi lại, tôi cần hai đội cánh giữ nhịp cho tôi hai giây kết ấn và đánh lệch mũi Lôi Độn khỏi móng tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikaku nhìn chiếc mặt nạ hồ ly một thoáng rồi khẽ gật đầu đầy công nhận. Còn Tsunade quay sang Bộ trưởng; vị đứng đầu Cục Ám Bộ không nói thừa nửa chữ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phân bộ Tác chiến đặc biệt nhận mũi bọc sườn chia cắt đội hình Kakuzu. Ưng, triển khai lực lượng phù hợp hiệp đồng trực tiếp với mũi của Thượng nhẫn Kakashi. Mục tiêu: tiêu diệt cả hai tên Akatsuki."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng trao thẳng hai tấm thẻ gỗ cho Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ huy Cụm ba Sơn đã bàn giao quyền tác chiến hai tiểu đội Vũ và Kỳ lượt này cho cậu; cả hai đội đều đủ bốn người và nghỉ trọn ca. Rạng sáng mai xuất phát cùng mũi của Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — Hồ nhận thẻ lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười phút sau, khi buổi họp khép lại, Kakashi và Hồ bước song song dọc hành lang vắng tầng trên Tháp Hokage. Đợi bóng Shikamaru, Ino và Choji khuất hẳn dưới cầu thang, Kakashi mới đút tay vào túi quần áo vest xanh, con mắt phải liếc xéo sang chiếc mặt nạ bên cạnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đánh ở rừng thưa xong lần này cậu định phá nát bao nhiêu gốc thông nữa đây, Hồ? Đừng có dựng tường xong làm sập luôn đường rút của tôi nhé."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền bối cứ lo giữ con mắt trái đừng dùng quá độ tới mức đánh xong phải nằm chung phòng bệnh với Asuma là tôi mừng rồi, — Hồ đáp gọn, không giảm bước. — Hồi sáng tôi mới ghé thăm ông ấy, Kurenai đang canh thuốc kỹ lắm, tiền bối mà vào đó chắc khỏi đụng tới sách bìa cam cả tháng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khẽ bật cười qua lớp vải bịt mặt, rồi giọng ông lắng xuống một tầng, mang đúng sự sắc bén của hai cựu đồng đội Ám Bộ từng vào sinh ra tử:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kakuzu có năm quả tim, Thổ Mâu rất cứng. Tôi sẽ dùng Lôi Thiết phá quả tim đầu tiên ngay đòn mở màn để ép hắn lộ mặt nạ. Phần chia cắt đám mặt nạ cho Shikamaru kéo Hidan đi... giao cho cậu đấy, Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiền bối cứ phá cho thủng ngực hắn đi, — Hồ nói trầm. — Phần chia sân để tôi lo."
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Lôi Thiết mở màn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sáng sớm ngày mười bốn tháng tư, mây xám phủ thấp trên dải rừng thưa phía đông cách Konoha hơn hai canh giờ chạy rừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười ba shinobi chia làm hai tuyến đón đầu dọc con đường mòn đất nện cắt xuyên qua khoảng rừng trống rộng chừng bốn chục bước. Tuyến chính diện ém mình sau những gốc tùng cổ thụ là Kakashi, Shikamaru, Ino và Choji; vòng ngoài hai cánh đông và tây là Hồ cùng đủ tám người của hai tiểu đội Vũ và Kỳ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong làn sương ẩm lạnh đầu ngày, không một tiếng lá xào xạc. Hồ nép sát trên một mô đất khuất bụi rậm phía đông, mắt dán xuống nền đất rừng ẩm mềm — loại đất thịt pha ít sỏi cực kỳ thuận lợi cho mạch móng công sự. Cách anh mười bước, Vũ, Thạch, Miêu và Chốt giữ hơi thở gần như tắt lịm; bên kia con đường mòn, bốn bóng áo tối màu của đội Kỳ đã giăng sẵn dây thép mảnh ẩn giữa tầng lá mục, chờ đúng hiệu lệnh cắt góc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên một cành cây cao khuất tán lá, Ino khép hai bàn tay tạo khung hình chữ nhật nhắm thẳng về con diều hâu đang lượn vòng trên tầng mây thấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tâm Chuyển Thân Chi Thuật!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thân thể Ino tựa nhẹ vào cánh tay đỡ sẵn của Choji. Một phút sau, cô bật mở mắt, giọng khẩn trương nhưng mạch lạc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy rồi! Cách đây chưa tới năm trăm thước, chúng đang đi bộ thẳng vào khoảng rừng trống! Tên Hidan đi trước, Kakuzu đi sau ba bước!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru không nói thừa một câu. Cậu rút từ thắt lưng ra cặp đoản đao Phi Yến cũ mà Asuma đã gửi gắm lại từ giường bệnh để cậu dẫn chakra, gắn hai lá bùa nổ vào chuôi, ra hiệu tay khớp nhịp cuối cùng với Kakashi và ánh đèn chụp ống hẹp chớp một cái cực ngắn của Chốt từ phía tán cây cánh đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai phút sau, hai bóng áo choàng đen thêu mây đỏ bước ra khỏi rặng cây vào giữa khoảng rừng trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hidan vác cây lưỡi hái ba lưỡi trên vai, miệng lèm bèm chửi thời tiết u ám; Kakuzu lặng lẽ đi phía sau, đôi mắt xanh lục quét qua rặng thông tĩnh lặng. Áp lực từ hai kẻ vừa san phẳng Hỏa Tự khiến bầu không khí quanh con đường mòn nặng trịch như trước cơn giông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc đôi giày của Hidan bước qua vạch bóng đổ của hai thân tùng lớn, hai thanh Phi Yến gắn bùa nổ lao vút từ bụi rậm cắm phập xuống ngay mép bóng chân cả hai kẻ địch!"
+        },
+        {
+          "type": "paragraph",
+          "text": "BÙM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khói trắng bung ra che lòa tầm mắt — nhưng hai lá bùa nổ chỉ là mồi nghi binh. Ngay dưới làn khói, hai mũi dao Phi Yến truyền thẳng chakra bóng của Shikamaru ghim chặt xuống nền đất, nối dài thành lưới Ảnh Mô Phỏng khóa cứng bóng của cả Hidan lẫn Kakuzu trong cùng một giây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại cái trò bóng của thằng nhóc Làng Lá hôm trước à?! — Hidan gầm lên khi thấy cả người cứng đờ giữa sân. — Mày không biết đổi bài sao?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Choji lập tức bật khỏi tán cây như một tảng đá rơi từ trên trời xuống, thân thể phóng đại gấp ba lần bằng Bội Hóa Thuật, vung nắm đấm khổng lồ nặng ngàn cân giáng thẳng xuống đầu Kakuzu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng Kakuzu không hề hốt hoảng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh tay phải gã đã tách ngầm khỏi khớp từ dưới mặt đất ngay khoảnh khắc tiếng bùa nổ vang lên — những sợi chỉ đen luồn dưới lớp lá khô nhổ phăng thanh Phi Yến cắm cạnh chân gã, cắt đứt đường bóng giữ gã ngay trước khi nắm đấm khổng lồ của Choji đập xuống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất rung chuyển, đá vụn bắn tung tóe. Kakuzu nhảy bật lùi ra sau năm bước tránh sạch cú giáng của Choji, cánh tay hóa đen bóng bằng Thổ Mâu chuẩn bị tung cú đấm phản công vỡ ngực cậu thiếu niên tộc Akimichi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quá chậm, nhóc con, — Kakuzu lạnh lùng gằn giọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngay dưới hai bàn chân vừa tiếp đất của Kakuzu, nền đất bỗng nứt toác không một tiếng động!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bàn tay đeo găng tối màu bật vọt lên từ lòng đất bằng Thổ Độn: Thổ Trung Ánh Ngư, kéo theo hàng ngàn tiếng chim ríu rít chói tai và ánh sét xanh trắng rực lòa xé rách làn sương sớm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Thiết!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hatake Kakashi xuất hiện ngay sau lưng điểm mù của Kakuzu như một bóng ma tốc độ. Lôi Độn khắc chế hoàn toàn lớp giáp đá Thổ Mâu của đối thủ — bàn tay phải bọc đầy tia sét chói lòa của Kakashi đâm xuyên thẳng từ sau lưng qua giữa lồng ngực trái của Kakuzu, phá nát quả tim Thổ Độn đầu tiên của gã trong đúng một đòn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "PHẬP!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh sét xanh bắn tung ra trước ngực Kakuzu, khói khét lẹt bốc lên mù mịt. Kakuzu gục người xuống nửa tấc, một vệt máu sẫm rỉ ra sau lớp vải bịt mặt — nhưng thay vì đổ gục xuống cỏ, những sợi chỉ đen sau lưng gã lập tức cuộn siết, rút quả tim dự phòng từ chiếc mặt nạ vân xanh nước biển của Thủy Độn bơm thẳng vào ngực thay thế cho quả tim Thổ vừa bị hủy! Chiếc mặt nạ Thủy Độn sau lưng gã kêu rắc một tiếng giòn tan rồi vỡ vụn thành từng mảnh rơi lả tả xuống cỏ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi Kakashi chuẩn bị rút tay kết thúc đối thủ, đôi mắt xanh lục của gã quái vật bỗng lóe lên ánh sát khí lạnh buốt — chân trái gã quất ngược một cú đá sấm sét ép Kakashi phải rút tay lộn hai vòng lùi ra xa để tránh bị đá gãy sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thú vị đấy... — Kakuzu đứng thẳng dậy, lỗ thủng cháy đen xuyên ngực dần bị những sợi chỉ đen li ti bò ra khâu kín lại, chiếc áo choàng mây đỏ nát bét rơi phịch xuống đất. — Phá được quả tim Thổ Độn của ta trong một đòn. Lần này ta sẽ không giữ tay nữa đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ sau tấm lưng trần rách toạc của Kakuzu, ba bó chỉ đen khổng lồ đồng loạt bung ra, hóa thành ba con quái vật mặt nạ đen kịt đứng sừng sững vây quanh bản thể gã: mặt nạ Lôi khắc vân vàng xanh, mặt nạ Phong khắc vân xanh lục và mặt nạ Hỏa khắc vân đỏ rực. Bốn trái tim còn lại — ba con quái vật cùng quả tim mới bơm vào lồng ngực Kakuzu — đồng loạt bùng phát áp lực chakra khổng lồ làm cả khoảng rừng thưa rung lên ầm ầm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở phía bên kia khoảng sân, Hidan nhân lúc bóng Shikamaru rung lắc bởi sóng khí đã giật mạnh vai cố thoát khỏi Ảnh Mô Phỏng, lưỡi hái vung lên rít gió. Đồng thời, ba con quái vật mặt nạ của Kakuzu đồng loạt há rộng miệng chuẩn bị tung đòn quét Lôi–Phong–Hỏa nghiền nát toàn bộ khoảng rừng nơi Kakashi, Choji, Ino và Shikamaru đang đứng!"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Ba bức tường chia mặt quỷ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "— Tới lượt chúng ta! — Giọng Hồ vang lên lạnh và sắc từ đỉnh mô đất phía đông khoảng rừng trống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chín bóng áo Ám Bộ đồng loạt xuất trận đúng giây quyết định nhất của ván cờ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ cánh tây, đội trưởng Kỳ dẫn ba đội viên lao vọt ra như bốn mũi tên đen, kéo căng mạng lưới dây thép mảnh gắn bùa phát sáng cắt ngang tầm mắt con quái vật mặt nạ Lôi. Con quái vật đen gầm lên bắn một chùm tia Ngụy Ám xé nát nửa mạng lưới thép, ép hai đội viên đội Kỳ phải lăn người né tránh làn sét khét lẹt — nhưng cú cắt góc ấy vừa đủ lái chệch đường sét sang đúng vị trí Kakashi đã kết ấn chờ sẵn để đánh tan tia Lôi bằng phản đòn đồng hệ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía cánh đông, tiểu đội Vũ triển khai đội hình bốn người sắc như dao cạo: Chốt đập tay xuống đất dựng vách đất thấp chắn ngang đường quất xích lưỡi hái của Hidan; Miêu và Vũ đồng thời lao vòng hai bên sườn tung dây thép và kunai ép Hidan không thể lùi về phía Kakuzu, còn Thạch phóng hai mũi kim tẩm thuốc làm chậm phản xạ sượt qua cổ tay hắn, buộc Hidan phải trượt lùi vào đúng dải bóng râm phía tây bắc nơi Shikamaru đang nắm chặt đường Ảnh Mô Phỏng chờ sẵn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi đi, Shikamaru! — Hồ quát lớn. — Đưa hắn vào rừng bẫy của cậu! Ở đây tôi khóa chặt đường cứu viện của Kakuzu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru không ngoái đầu lại. Nhận thấy đường rút về hướng khu rừng tộc Nara đã được đội Vũ mở sạch và bóng mình vừa khóa lại chắc nịch lên chân Hidan, cậu quay lưng chạy vút vào tán rừng rậm, kéo tuột tên cuồng tín đang gào thét chửi rủa theo sau như một con rối bị cột dây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đứng lại đó thằng ranh bóng đen! Kakuzu, bắn nát rừng cản nó lại đi!! — Hidan gào lên tuyệt vọng khi bị lôi sâu vào rặng cây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng hòng tách bọn ta ra! — Kakuzu gầm trầm, hai con quái vật mặt nạ Hỏa và Phong xoay hướng lao thẳng tới cửa rừng nơi Shikamaru vừa biến mất, miệng mở to tụ hai luồng lửa và cuồng phong khổng lồ định thiêu rụi lối vào!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đứng sừng sững ngay giữa khoảng đất trống chắn ngang trước hướng lao tới của hai con quái vật mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hai bàn tay anh đều đang trống không — thanh kiếm dài nằm trong vỏ bên hông trái, đoản đao cài sau lưng. Đội trưởng Vũ lập tức đọc ý chỉ huy, dẫn Miêu và Thạch ném liền loạt bom khói trộn mảnh thép đánh vào sườn con mặt nạ Phong làm lệch nhịp hội tụ của nó nửa nhịp thở — vừa đủ mua cho Hồ khoảng trống sinh tử!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ hít một hơi sâu xuống tận đáy bụng, cảm nhận mạch đất thịt ẩm bên dưới lớp cỏ rừng thưa. Hai bàn tay anh nối liền chuỗi mười bốn ấn công sự. Sức nặng của ba nhánh đất đồng thời hút chakra dội ngược lên hai cổ tay tê buốt, lượng khí trong bình tụt đi một mảng lớn ngay khoảnh khắc ấn cuối khép chặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ dập mạnh cả hai lòng bàn tay xuống khoảng đất trống giữa chiến trường!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổ Độn: Bát Phương Trấn Thành!"
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM! RẦM! RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất rừng thưa rung chuyển dữ dội theo ba trục vòng cung tỏa ra từ dưới chân Hồ. Ba phân đoạn tường công sự đất nén cao hơn một trượng, dày chắc và nghiêng vát mặt ngoài đồng loạt trồi lên nối mạch móng với nhau — dựng thành một cụm công sự hình cung cắt ngang lối vào cửa rừng, chừa đúng hai khe rút chéo phía sau lưng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay giây sau đó, luồng bão lửa hợp kích chưa kịp tụ trọn sức của hai con mặt nạ Hỏa và Phong ập thẳng vào mặt ngoài nghiêng vát của bức tường chính giữa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ĐOÀNG!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả cụm công sự rung lên bần bật như sắp bật gốc. Mép ngọn bức tường chính giữa bị sức công phá cấp S đánh nứt toác, vỡ sụp mất một mảng lớn, mặt ngoài cháy sém đen kịt, hơi nóng bỏng rát táp thẳng qua hai khe rút phía sau làm áo choàng của Hồ bay ngược phấp phới. Hai cổ tay anh rung mạnh vì phải dồn thêm một đợt chakra giữ chặt phần chân móng khỏi đứt lìa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng bức tường giữa đã hoàn thành trọn vẹn sứ mệnh của nó: độ nghiêng vát hất ngược phần lớn luồng lửa vọt lên trời cao thiêu cháy ngọn thông, đồng thời hai bức tường cánh còn nguyên vẹn ép gọn hai con quái vật mặt nạ Hỏa và Phong vào hành lang đất hẹp trước mặt Hồ và tiểu đội Vũ — chắn kín tuyệt đối đường đuổi theo Shikamaru, để Kakashi, Choji, Ino và đội Kỳ phía bên kia khoảng rừng hoàn toàn rảnh tay áp sát bản thể Kakuzu và con mặt nạ Lôi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía bên kia bức tường nứt, Kakashi vừa dùng Lôi Độn cắt lệch tia sét thứ hai của con mặt nạ Lôi, liếc mắt nhìn ba đoạn tường công sự tuy cháy sém phần ngọn nhưng vẫn cắt đôi sạch sẽ đội hình quái vật của đối phương, ánh mắt sau băng trán lộ rõ vẻ tán thưởng thực sự."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dựng công sự chia trận giữa lúc đụng độ Akatsuki... khá lắm đấy, Hồ, — Kakashi lẩm bẩm, bàn tay phải lại sáng rực ánh sét xanh chuẩn bị áp sát bản thể Kakuzu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa làn bụi đất và tro cháy mịt mù, bản thể Kakuzu đứng sừng sững, đôi mắt xanh lục nhìn ba bức tường công sự chia nát hoàn toàn thế hợp kích của mình rồi ngước lên nhìn bóng áo choàng trắng ngà bám đầy bụi đất đứng trên phần đỉnh còn lành của bức tường cánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần trước là cổng sắt của Đệ Nhất, lần này lại là công sự đất chia trận... — Kakuzu gầm trầm, những bó chỉ đen trên cánh tay gã cuộn xoắn rít lên đầy sát khí. — Làng Lá còn giấu bao nhiêu thứ khó chịu trên người mày nữa, tên mặt cáo?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ thở ra một hơi nặng sau lớp mặt nạ sứ, hai cánh tay hơi mỏi nhừ vì chi phí duy trì công sự cấp A, nhưng sống lưng vẫn thẳng tắp. Tay phải anh kéo nhẹ vỏ kiếm bên hông trái về sau để bàn tay trái rút phắt thanh kiếm dài sáng loáng ra, mũi thép lạnh buốt chỉ thẳng xuống hai con quái vật mặt nạ Hỏa và Phong đang gầm rít điên cuồng dưới chân tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ để chôn nốt bốn quả tim còn lại của mày ở cánh rừng này đấy, lão già khâu vá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi câu nói vừa dứt, hai con quái vật mặt nạ Hỏa và Phong đồng loạt lao sầm vào hành lang đất giữa ba bức tường vỡ ngọn, còn phía bên kia bức tường nứt, tiếng ríu rít chói tai của Lôi Thiết lại một lần nữa xé rách bầu trời mây xám."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 56."
+}
