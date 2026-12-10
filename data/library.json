@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Những kẻ không có tên",
       "subtitle": "Hồ sơ tác chiến đội Hồ — Phân bộ Tác chiến đặc biệt ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–61",
+      "statusLabel": "Đang cập nhật • Đã xác minh nguyên văn Ch. 1–51",
       "sourceDocUrl": "https://docs.google.com/document/d/1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg/edit",
-      "latestVerifiedChapter": 61,
-      "nextChapter": 62,
-      "verifiedFullTextRange": "1–61",
+      "latestVerifiedChapter": 51,
+      "nextChapter": 52,
+      "verifiedFullTextRange": "1–51",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -56,7 +56,7 @@
           "id": "arc-03",
           "order": 3,
           "title": "Phần III — Hậu tang lễ & Bóng tối mây đỏ",
-          "note": "Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương 61).",
+          "note": "Nguyên văn đầy đủ đã đối chiếu với bản lưu trữ truyện (tới Chương 51).",
           "chapterIds": [
             "ch-015",
             "ch-016",
@@ -94,17 +94,7 @@
             "ch-048",
             "ch-049",
             "ch-050",
-            "ch-051",
-            "ch-052",
-            "ch-053",
-            "ch-054",
-            "ch-055",
-            "ch-056",
-            "ch-057",
-            "ch-058",
-            "ch-059",
-            "ch-060",
-            "ch-061"
+            "ch-051"
           ]
         }
       ],
@@ -612,112 +602,12 @@
         {
           "id": "ch-051",
           "number": 51,
-          "title": "Chỗ trống trong hàng người",
+          "title": "Lưỡi gió ngoài ranh làng",
           "arcId": "arc-03",
           "availability": "verified_prose",
           "sectionCount": 6,
-          "wordCount": 6923,
+          "wordCount": 9840,
           "dataPath": "data/chapters/ch-051.json"
-        },
-        {
-          "id": "ch-052",
-          "number": 52,
-          "title": "Chọn nơi mặt đất đứng lên",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6700,
-          "dataPath": "data/chapters/ch-052.json"
-        },
-        {
-          "id": "ch-053",
-          "number": 53,
-          "title": "Người đến nhận tiền",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 7731,
-          "dataPath": "data/chapters/ch-053.json"
-        },
-        {
-          "id": "ch-054",
-          "number": 54,
-          "title": "Những trang không có tên",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 7256,
-          "dataPath": "data/chapters/ch-054.json"
-        },
-        {
-          "id": "ch-055",
-          "number": 55,
-          "title": "Đường về của người chết",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6444,
-          "dataPath": "data/chapters/ch-055.json"
-        },
-        {
-          "id": "ch-056",
-          "number": 56,
-          "title": "Người còn nhận thuốc",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6832,
-          "dataPath": "data/chapters/ch-056.json"
-        },
-        {
-          "id": "ch-057",
-          "number": 57,
-          "title": "Bên kia hàng rào thuốc",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6187,
-          "dataPath": "data/chapters/ch-057.json"
-        },
-        {
-          "id": "ch-058",
-          "number": 58,
-          "title": "Chỗ đặt chân",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 7830,
-          "dataPath": "data/chapters/ch-058.json"
-        },
-        {
-          "id": "ch-059",
-          "number": 59,
-          "title": "Đừng nghe hắn nấu cơm",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 7070,
-          "dataPath": "data/chapters/ch-059.json"
-        },
-        {
-          "id": "ch-060",
-          "number": 60,
-          "title": "Chỗ không có người ký",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6597,
-          "dataPath": "data/chapters/ch-060.json"
-        },
-        {
-          "id": "ch-061",
-          "number": 61,
-          "title": "Người thứ ba",
-          "arcId": "arc-03",
-          "availability": "verified_prose",
-          "sectionCount": 1,
-          "wordCount": 6537,
-          "dataPath": "data/chapters/ch-061.json"
         }
       ]
     },

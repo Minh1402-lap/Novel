@@ -2,1143 +2,1179 @@
   "id": "ch-051",
   "storyId": "hoa-anh-nhung-ke-khong-co-ten",
   "number": 51,
-  "title": "Chỗ trống trong hàng người",
+  "title": "Lưỡi gió ngoài ranh làng",
   "arcId": "arc-03",
   "availability": "verified_prose",
-  "wordCount": 6923,
+  "wordCount": 9840,
   "source": {
     "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
     "tabId": "t.0",
-    "verifiedAt": "2026-12-04"
+    "verifiedAt": "2026-12-10"
   },
   "sections": [
     {
       "id": "sec-1",
       "order": 1,
-      "heading": "I. Một đồng mua tin",
+      "heading": "I. Một vết cắt ở ranh tây",
       "blocks": [
         {
-          "type": "image",
-          "src": "assets/images/ch51-theatre-street.png",
-          "alt": "Tranh mộc bản phố nhà hát Nhật Bản, mái ngói và người đi chợ trước các cửa rạp.",
-          "caption": "Phố nhà hát trong tranh Utagawa Hiroshige (1854) — tư liệu minh họa không gian. Wikimedia Commons, phạm vi công cộng; không chỉnh nội dung tranh.",
-          "source": "https://commons.wikimedia.org/wiki/File:Ichimura-za-Kabuki-Theatre-by-Hiroshige-1854.png",
-          "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+          "src": "assets/images/ch51-western-forest.jpg",
+          "alt": "Rừng thông phủ rêu dày trong tầng sương mờ, ảnh phong cảnh minh họa không gian rừng tây ngoài ranh làng.",
+          "caption": "Rừng thông phủ rêu giữa sương mờ ngoài ranh làng. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "Tiia Monto — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Fallen_tree2.jpg",
+          "license": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
         },
         {
           "type": "paragraph",
-          "text": "Người bán dép hỏi Ren có định đứng thử tới mùa mưa năm sau không."
+          "text": "Mười giờ sáng ngày hai mươi chín, sợi dây chuông ở trạm gác tây số ba đứt mà không có tiếng gió."
         },
         {
           "type": "paragraph",
-          "text": "Anh nhấc chân khỏi chiếc dép gỗ, trả nó lên kệ."
+          "text": "Khi tin mật được đưa về sở trực Cục Ám Bộ, Ren đang cúi bên bàn bản đồ gạch bỏ ba điểm hẹn quá sát đường cái trên bản phác thảo của Jiraiya. Đệm ngón cái tay phải giật nhói lúc ấn cán bút; anh đổi bút sang tay trái, nét mực hơi nghiêng nhưng đủ rõ để người đọc không phải đoán."
         },
         {
           "type": "paragraph",
-          "text": "— Bác đóng đinh xuyên qua mặt này. Cháu đang cân nhắc mua dép hay mua thêm một lỗ ở chân."
+          "text": "Nha đẩy cửa bước vào, trên tay là ống tre còn vương bụi đất đỏ. Ông đặt tờ mật tín lên mép bản đồ, vào thẳng việc:"
         },
         {
           "type": "paragraph",
-          "text": "Ông lão lật chiếc dép, nhìn đầu đinh nhú lên rồi lấy búa gõ lại, miệng vẫn lẩm bẩm về những khách mua khó tính. Ren đổi sang đôi bên cạnh. Từ chỗ cúi đầu ấy, anh thấy được đầu phố trong chiếc gương bán cùng những chiếc lược tre."
+          "text": "— Trạm tây ba mất nhịp kéo dây lúc chín giờ bốn mươi. Tuần biên kiểm tra thấy dây bị cắt bằng lưỡi mảnh, không phải thú rừng. Sáu trăm mét chếch hướng Thảo Quốc có dấu chân năm người lướt qua đất ẩm, xóa dấu chưa tới nửa canh giờ trước. Hướng cắt thẳng vào trục về của đoàn Tenzō."
         },
         {
           "type": "paragraph",
-          "text": "Trưa ngày hai mươi chín, cổng tây vừa nhận một đoàn shinobi trở về."
+          "text": "Ren đặt bút xuống."
         },
         {
           "type": "paragraph",
-          "text": "Người đi đầu có mái tóc nâu và chiếc băng trán Konoha, cánh tay đã được băng bên dưới tay áo. Ren nhận ra Tenzō, nhưng mắt chỉ dừng ở đó đủ lâu như một người quen gặp ngoài đường. Phía sau anh là Sakura, một thiếu niên da trắng mặc áo ngắn, rồi Naruto."
+          "text": "— Đoàn Thảo Quốc dự kiến chạm vòng cảm tri khi nào?"
         },
         {
           "type": "paragraph",
-          "text": "Cậu đi cuối. Túi trên lưng lệch hẳn sang một bên, dây buộc bung mà chẳng buồn kéo lại. Một vệt đất khô còn dính trên má. Tới chỗ phố chia đôi, cậu nhìn về hướng khu Uchiha cũ, rồi mới theo tiếng gọi của Sakura rẽ lên Tháp."
+          "text": "— Giữa trưa hoặc đầu giờ chiều, — Nha đáp. — Chim báo từ trạm trung chuyển hôm qua ghi họ có người kiệt sức, không đi đường ngọn cây liên tục được."
         },
         {
           "type": "paragraph",
-          "text": "Ren thôi thử dép."
+          "text": "Tiếng bước chân đều vang ngoài hành lang, rồi Ưng bước vào, tay cầm sẵn thẻ lệnh dấu mực đen của Bộ trưởng."
         },
         {
           "type": "paragraph",
-          "text": "Đầu buổi sáng anh đã nhận tin đoàn sẽ về trong ngày, phần nhiệm vụ Thảo Quốc chờ Hokage tiếp nhận. Anh chưa được đọc báo cáo. Chỉ nhìn ba người đi sau Tenzō, anh cũng biết đoàn không mang Sasuke trở lại."
+          "text": "— Bộ trưởng duyệt lệnh đánh chặn và tiếp ứng vòng ngoài, — Ưng nói gọn. — Giữ đoàn Thảo Quốc về tới ranh kết giới an toàn, đánh gãy toán phục kích và giữ sống ít nhất một tên giao Cục Tình báo khai thác. Không truy sâu quá biên giới Hỏa Quốc nếu chúng rút về đất Thảo."
         },
         {
           "type": "paragraph",
-          "text": "— Mua hay thôi? — Ông bán dép hỏi."
+          "text": "Ren liếc nhanh bảng ca trực treo tường. Cụm một đang có hai tiểu đội biệt phái cận vệ trực tiếp Hokage, một trực một nghỉ thay ca theo lệnh mới của Bộ trưởng, còn đội Sẻ chưa hồi đủ quân sau vụ bờ sông; Cụm ba giữ tuyến tây nam."
         },
         {
           "type": "paragraph",
-          "text": "Ren trả tiền đôi đã được sửa đinh."
+          "text": "— Tôi lấy Cụm hai, — Ren chốt."
         },
         {
           "type": "paragraph",
-          "text": "— Bác thử giúp cháu rồi hãy gói."
+          "text": "Ưng rút hai thẻ gỗ trên giá đặt xuống bàn:"
         },
         {
           "type": "paragraph",
-          "text": "Ông lão xỏ chân vào, giẫm hai cái thật mạnh như để trừng phạt sự nghi ngờ. Ren nhận gói, thong thả đi sang quán đối diện. Người phụ nữ bán hạt rang đang đong đậu vào túi giấy. Nàng gạt ba hạt rơi ở mép cân xuống khay, đặt một túi buộc dây xanh riêng ra ngoài."
+          "text": "— Chỉ huy Cụm hai đã bàn giao quyền chỉ huy tác chiến hai tiểu đội Ảnh và Trùng lượt này cho cậu. Hai đội đều đủ bốn người, trả quân xong và nghỉ đủ ca đêm qua. Hạc giữ cơ động nội thành cùng bàn trực phân bộ trong lúc cậu ra ngoài."
         },
         {
           "type": "paragraph",
-          "text": "Ảnh đã nhìn thấy người cần theo dõi."
+          "text": "— Rõ. — Ren nhấc hai tấm thẻ. — Ảnh đi cánh trên khóa góc mù; Trùng giữ mặt đất, cắt bẫy ngầm và truy dấu. Năm kẻ dám phục kích sát vòng cảm tri của Konoha không phải hạng cướp đường. Tôi trực tiếp ra hiện trường."
         },
         {
           "type": "paragraph",
-          "text": "Ren không quay lại kiểm. Anh mua một túi nhỏ, đứng chờ thối tiền trong tiếng khách hỏi nhau về những tờ niêm còn dán ở khu tây. Một đứa trẻ chạy ngang, va phải lưng anh. Nó xin lỗi rất nhanh, ôm chồng tranh cũ vào ngực rồi lách đi trước khi người bán đậu kịp mắng."
+          "text": "Ưng nhìn lướt qua miếng băng quấn ở tay phải anh."
         },
         {
           "type": "paragraph",
-          "text": "Thứ đứa trẻ để lại nằm trong bàn tay trái Ren: một miếng gỗ mỏng, có khắc hình ba nét sóng."
+          "text": "— Hai mũi chỉ đó mà đứt giữa trận thì cậu tự sang khu y liệu giải thích."
         },
         {
           "type": "paragraph",
-          "text": "Đúng vật hẹn, sai người mang."
+          "text": "— Tôi còn tay trái, thưa chỉ huy, — Ren đáp, khóe miệng nhếch nhẹ. — Chỉ huy lo quá thì đi cùng cầm cuộn băng hộ tôi luôn cho tiện."
         },
         {
           "type": "paragraph",
-          "text": "Ảnh đã báo người giao hàng sẽ là một thợ sửa ô tóc muối tiêu. Trong hai buổi quan sát, người ấy chỉ đưa miếng gỗ cho khách ở sát cửa quán, không để người khác chạm vào. Đứa trẻ vừa đi qua cao chưa tới vai Ren, áo rộng quá cỡ, một chân đi giày, một chân quấn vải."
+          "text": "— Hạc đang rảnh, lát về cậu sang mà đấu khẩu với cậu ta, — Ưng cắt ngang, xoay người ra cửa. — Nửa khắc nữa phải qua cổng tây. Trả đủ tám người Cụm hai về nguyên vẹn."
         },
         {
           "type": "paragraph",
-          "text": "Anh giữ miếng gỗ trong nếp tay, đợi trả xong tiền mới bước khỏi quầy."
+          "text": "Ren khoác áo choàng trắng ngà có viền đen mảnh lên bộ giáp tối màu, gài mặt nạ hồ ly vào thắt lưng rồi bước ra hành lang nội khu. Tám người thuộc hai tiểu đội Ảnh và Trùng trong quân phục tối màu đã đứng gọn thành hai hàng. Đội trưởng Ảnh nghiêng đầu chào; cạnh hắn là đội phó Kén, người phụ nữ dáng mảnh có dải băng da quấn cổ tay bảo vệ khỏi móng chim. Bên phải họ là đội trưởng Trùng trầm lặng, quanh cổ áo có tiếng rì rào rất khẽ như gió cọ lá khô."
         },
         {
           "type": "paragraph",
-          "text": "Nhiệm vụ hôm nay bắt đầu từ một sai lệch nhỏ trong bản đối chiếu của Phản gián. Một người từng thu tiền thuê phòng ở khu tây đã đem bán tin về khách trọ cho nhiều bên. Khi nơi làm việc bị niêm, hắn chuyển sang nhận khách ở phố chợ. Một cuộc mua bán được giữ lại để lần đúng người nhận tiền; đội Ảnh đã xong phần tăng cường cho Phản gián từ chiều hôm trước, được chỉ huy Cụm hai giao theo dõi đầu mối này, Hồ phụ trách phối hợp và giới hạn can thiệp."
+          "text": "Hồ phát lệnh bằng ba câu ngắn về hướng tiến, ám hiệu đổi mũi và giới hạn khai hỏa khi chưa thấy đoàn Thảo Quốc. Hai đội nhận thẻ hiệu, chia mũi rời trước bằng cửa phụ tây bắc để bám bìa rừng. Ren đi sau vài nhịp qua lối cổng tây để khớp tín hiệu với chốt gác."
         },
         {
           "type": "paragraph",
-          "text": "Ren đóng vai khách mua một địa chỉ ngủ kín cho người đi đường. Người bán chỉ biết có một jōnin hỏi chỗ trọ, không được nghe tên nguồn hoặc địa điểm Jiraiya đang dùng. Trước khi đi, Ưng đã gạch khỏi đề nghị của anh một cái tên thừa trên bản dùng làm mồi. Dòng còn lại đủ để giao dịch, không đủ để bán một người thật."
+          "text": "Ngay dưới mái cổng gỗ, một bóng người mặc áo vest xanh đang dựa lưng vào trụ đá, cuốn sách bìa cam mở hờ trên tay trái. Mái tóc bạc rối trong gió trưa, con mắt phải lười biếng liếc lên khi nghe tiếng bước chân quen thuộc."
         },
         {
           "type": "paragraph",
-          "text": "Trong ngõ, đứa trẻ dừng bên thùng nước rửa chổi. Nó cúi xuống buộc mảnh vải ở chân, nhìn vào bóng nước trước mặt. Ren thấy đôi mắt nó theo gót mình trong đó."
+          "text": "Hatake Kakashi."
         },
         {
           "type": "paragraph",
-          "text": "Anh đi ngang, để gói dép chạm nhẹ vào thành thùng."
+          "text": "Ren vẫn giữ nguyên mặt thật khi còn trong hành lang công vụ bên trong cổng, tay trái đặt hờ lên chuôi kiếm dài bên hông."
         },
         {
           "type": "paragraph",
-          "text": "— Chú sửa ô đâu?"
+          "text": "— Lại trốn họp hay bị Hokage đuổi ra đây đếm mây thế, tiền bối? — Ren hỏi trước."
         },
         {
           "type": "paragraph",
-          "text": "Đứa trẻ vẫn nhìn nút buộc."
+          "text": "Kakashi thong thả gấp sách nhét vào túi áo vest."
         },
         {
           "type": "paragraph",
-          "text": "— Ông ấy bảo con đi. Chú có tiền thì tới nhà xem hát cũ, cửa sau. Không có tiền thì đưa gỗ lại."
+          "text": "— Tôi đợi học trò về. Tiện xem hôm nay Phân bộ Tác chiến đặc biệt có định lôi người đi xới thêm vạt rừng nào ngoài cổng tây không."
         },
         {
           "type": "paragraph",
-          "text": "— Ông ấy có dặn cháu nói tên không?"
+          "text": "— Tiền bối lo xa quá, — Ren dừng lại nửa bước để chốt gác kiểm thẻ xuất cổng. — Học trò đi mấy ngày trời, thầy ở nhà đọc sách mòn cả bìa, giờ ra dựa cột làm dáng. Tôi mà là Naruto, về tới nơi việc đầu tiên là hỏi xem tiền bối có định chia nửa tiền công cho đội trưởng thay thế không."
         },
         {
           "type": "paragraph",
-          "text": "— Không."
+          "text": "Con mắt lộ ra của Kakashi cong lại thành vệt trăng khuyết."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy đừng tự nói."
+          "text": "— Nói mới nhớ. Hôm kia đi bờ sông về có ai đó lại phải xin thêm cuộn băng mới vì để người ta níu rịn chỉ phải không? Sáng nay người trực trạm ngoài làng gửi phiếu đổi ca ngang văn phòng Hokage, tiện miệng hỏi tôi xem cái cậu ăn nói khó nghe bên chỗ Ưng có định tự tháo chỉ bằng cách đấm thẳng vào mặt kẻ địch không. Tsunade nghe xong liếc tôi một cái muốn đóng lên tường thay cậu luôn đấy."
         },
         {
           "type": "paragraph",
-          "text": "Ren đi tiếp. Đứa trẻ chưa chạy theo, nhưng đôi tay nắm mảnh vải chặt hơn. Anh nhìn bóng nó trên vách, nhận ra mình vừa trả lời bằng giọng thường dùng khi đeo mặt nạ. Đến cuối ngõ, anh dừng lại mua một cuộn dây buộc dép, cho người đang nhìn từ bên kia có một lý do để thấy anh đứng lâu."
+          "text": "Ren tặc lưỡi."
         },
         {
           "type": "paragraph",
-          "text": "Từ tầng hai một hiệu may, một người giũ tấm áo lên cửa sổ. Vệt vá ở mặt trong xoay ra phía đường."
+          "text": "— Bà ấy liếc tiền bối là vì tiền bối tới muộn hai mươi phút chứ liên quan gì tới tay tôi. Đừng có tiện mồm đổ vấy."
         },
         {
           "type": "paragraph",
-          "text": "Đội phó Kén đã nhận thay đổi."
+          "text": "— Mười lăm phút thôi, — Kakashi sửa lại rất nghiêm túc, rồi ánh mắt chợt trầm xuống một tầng, mất sạch vẻ bông đùa. — Nói thật đi, Hồ. Trạm tây ba vừa báo về à?"
         },
         {
           "type": "paragraph",
-          "text": "Nàng thuộc tiểu đội Ảnh, phụ trách liên lạc và quan sát những chỗ người đi bộ khó tới. Sáng nay trong phòng chuẩn bị, Ren đã thấy nàng rạch một vệt rất nhỏ trên đầu ngón tay, ép lên dấu khế ước bên cổ tay rồi kết năm ấn. Con chim cắt vằn hiện trên giá gỗ, nghiêng đầu mổ chiếc găng nàng đưa tới."
+          "text": "Cái mật danh hạ thấp chỉ vừa đủ hai người nghe. Nụ cười trên môi Ren tắt hẳn."
         },
         {
           "type": "paragraph",
-          "text": "Kén ký khế ước qua người giữ đàn thông linh của Cục, mất nửa năm luyện cho nó quen điểm nhận và những dấu ngắn. Sáng nay nàng cho nó nhận một mẩu dây, tới chỗ đậu đã tập rồi đợi. Ren hỏi bao nhiêu tin có thể gửi trong một lượt."
+          "text": "— Năm dấu chân mới cắt ngang đường về của đoàn Tenzō, cách vòng cảm tri ngoài chưa tới nửa canh giờ chạy rừng, — anh nói ngắn. — Dây báo hiệu bị cắt sạch không tiếng động. Nếu đoàn họ đang kiệt sức như chim báo hôm qua, họ không đủ lực gánh thêm một ổ phục kích sát cửa nhà."
         },
         {
           "type": "paragraph",
-          "text": "— Khi ngài định cho nó mang một câu dài hơn cuộn băng chân nó, — nàng đáp lúc ấy. — Nó cắn tay tôi thay cho trả lời."
+          "text": "Đôi vai Kakashi hơi thẳng lại."
         },
         {
           "type": "paragraph",
-          "text": "Tấm áo được kéo vào. Ren biết Kén sẽ đổi điểm nhìn; anh không cần ngoái lên tìm con chim giữa các mái."
+          "text": "— Tenzō dẫn đoàn cùng Naruto, Sakura và một người mới do phía trên sắp xếp. Họ vừa rời vùng ảnh hưởng của Orochimaru. Kẻ dám chặn ở ranh rừng tây không phải bọn trộm vặt. Cần tôi đi theo một đoạn không?"
         },
         {
           "type": "paragraph",
-          "text": "Ở cửa ngõ kế tiếp, đứa trẻ bỗng xuất hiện trước mặt Naruto."
+          "text": "— Tiền bối cứ giữ chỗ ở cổng tây đi, — Ren áp chiếc mặt nạ lên mặt, siết gọn dây buộc sau gáy. — Một Thượng nhẫn chính quy bỏ chốt đón lúc này lại dễ sinh thêm biến. Tôi mang hai đội Cụm hai đi đủ rồi. Tiền bối ở lại mà soạn câu xin lỗi cho hay vào, lát học trò về thấy thầy đứng đọc sách giữa giờ đón là ăn chửi đấy."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn thấy mái tóc vàng trước khi nghe tiếng cậu."
+          "text": "Kakashi bật cười qua mũi, lùi lại dựa vào trụ cổng như cũ."
         },
         {
           "type": "paragraph",
-          "text": "— Em nói lại xem."
+          "text": "— Đừng làm hỏng hết tù binh. Ibiki dạo này cáu lắm."
         },
         {
           "type": "paragraph",
-          "text": "Naruto đã tách khỏi đoàn. Hai tay cậu giữ chồng tranh cho đứa trẻ, cúi nhìn một tờ ở giữa. Ren còn cách họ mấy sạp hàng, không nghe được câu trả lời đầu tiên. Anh chỉ thấy ngón tay Naruto đặt trên mặt giấy, không rời đi."
+          "text": "— Tôi chỉ cắt phần nào chúng không dùng để nói thôi."
         },
         {
           "type": "paragraph",
-          "text": "Đó là một khuôn mặt được vẽ bằng mực: tóc đen, mắt hẹp, cổ áo cao."
-        },
-        {
-          "type": "paragraph",
-          "text": "Sasuke."
+          "text": "Hồ phóng qua mái cổng gỗ, thả mình xuống tán thông xanh thẫm ngoài tường làng. Phía trước, hai bóng chim nhỏ vút lên khỏi ngọn tùng rồi lượn vòng sang trái — dấu hiệu đội Ảnh đã mở lưới quan sát. Anh ép thấp thân hình dọc theo thân cây, lao thẳng vào tầng sương mỏng đang tràn xuống từ sườn đồi tây bắc."
         }
       ]
     },
     {
       "id": "sec-2",
       "order": 2,
-      "heading": "II. Người vừa trở về",
+      "heading": "II. Lưới thép trong khe đá",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ren bước chậm tới, đứng ở đầu kia sạp tranh thay vì chen ngay vào giữa."
+          "text": "Đoàn Thảo Quốc đi vào khe đá Khô lúc mặt trời đứng bóng."
         },
         {
           "type": "paragraph",
-          "text": "Đứa trẻ nói có người thấy một thiếu niên như trong tranh ở trạm nghỉ ngoài quốc lộ. Người ấy nhờ nó tìm cậu tóc vàng, sẽ trả công nếu chuyển được lời. Naruto hỏi tên trạm, nó lắc đầu. Cậu hỏi ai vẽ, nó lại lắc."
+          "text": "Đáy khe còn đọng từng vũng nước đục từ trận mưa hai hôm trước, hai bên vách đá cao chừng bốn trượng mọc dày rêu xám và rễ cây già buông thõng như rèm. Hết đoạn hẻm dài hơn trăm bước này, rẽ qua mỏm thông phía đông là tới ranh kết giới cảm tri của Konoha."
         },
         {
           "type": "paragraph",
-          "text": "— Có người đang chờ anh ở nhà hát cũ. Họ bảo anh sẽ muốn biết."
+          "text": "Yamato đi đầu, tay phải giữ sát chuôi kunai, mắt quét dọc hai mép vách đá. Áo giáp mỏng dưới lớp đồng phục rách một đường dài ở cánh tay trái, lớp băng bên trong thấm vệt nâu khô. Hai ngày hành quân gấp từ biên giới Thảo Quốc về, anh hầu như chưa chợp mắt nổi một canh giờ."
         },
         {
           "type": "paragraph",
-          "text": "Naruto nhìn tờ giấy. Cằm cậu bạnh ra, một tay siết tới mức mép tranh cong lại. Rồi cậu thả lỏng, đặt nó lên chồng cũ."
+          "text": "Sau anh ba bước là Sakura, tóc hồng buộc gọn dính bụi đất, ống tay áo sờn mép. Đi cạnh cô là Sai — thiếu niên da trắng mặc áo ngắn tay để lộ khoảng bụng, đôi mắt đen phẳng lặng đo đạc từng tảng đá hơn là nhìn cảnh vật."
         },
         {
           "type": "paragraph",
-          "text": "— Từ sáng tới giờ em đã đưa cái này cho mấy người?"
+          "text": "Naruto đi cuối cùng."
         },
         {
           "type": "paragraph",
-          "text": "Đứa trẻ nhìn cậu, bất ngờ vì câu hỏi."
+          "text": "Áo khoác cam đen rách tơi ở vai, cổ tay phải quấn vội một dải băng. Bước chân cậu nặng hẳn, dư âm kiệt lực sau lần chạm trán ở sào huyệt của Orochimaru vẫn kéo rã rời cả hai bả vai. Cứ qua đoạn đường đá trơn, mắt cậu lại vô thức liếc xuống đôi bàn tay từng chạm sát vạt áo trắng của Sasuke rồi chỉ nắm phải khoảng không."
         },
         {
           "type": "paragraph",
-          "text": "— Chỉ anh thôi."
+          "text": "— Cố thêm một đoạn nữa thôi, Naruto, — Sakura ngoái lại, giọng khàn đi nhưng cố giữ nhẹ. — Qua khỏi khe này là thấy cổng làng rồi."
         },
         {
           "type": "paragraph",
-          "text": "— Họ chỉ anh từ lúc nào?"
+          "text": "— Tớ biết rồi, — Naruto đáp ngắn, kéo lại quai túi sau lưng. — Tớ có làm vướng chân ai đâu."
         },
         {
           "type": "paragraph",
-          "text": "— Hồi các anh qua cổng."
+          "text": "Sai quay nửa mặt, khóe môi kéo lên một nụ cười đều đặn như kẻ bằng thước:"
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn sang đường dẫn tới Tháp. Tenzō cùng Sakura và thiếu niên áo ngắn đã khuất sau một xe hàng. Trên bức tường cạnh quán trà còn niêm tờ tìm kiếm cũ có chân dung Sasuke, nhiều góc giấy bị mưa làm bong. Một người muốn vẽ cậu ta không nhất thiết đã gặp trực tiếp."
+          "text": "— Tốc độ của cậu đã giảm ba mươi phần trăm so với sáng nay. Theo sách hướng dẫn giao tiếp đồng đội, lúc này tôi nên khen cậu kiên cường, nhưng nói thật thì cậu trông giống một con thú vừa thua trận đang cố lê về hang hơn."
         },
         {
           "type": "paragraph",
-          "text": "Naruto cũng nhìn thấy tờ ấy. Cậu ngẩng lên khi Ren kéo một bức tranh phong cảnh khỏi chồng."
+          "text": "Nắm tay phải Sakura siết lại kêu răng rắc."
         },
         {
           "type": "paragraph",
-          "text": "— Chú Kurose."
+          "text": "— Sai! Cậu im miệng lại trước khi tớ cho cậu lăn về tới cổng làng!"
         },
         {
           "type": "paragraph",
-          "text": "— Cậu đi nghe báo cáo hay mở cửa hàng tranh dọc đường?"
+          "text": "— Không sao đâu, Sakura, — Naruto hít một hơi dài, mặt lạnh hơn thường ngày. — Cậu ta nói có sai đâu. Tớ thua thật mà."
         },
         {
           "type": "paragraph",
-          "text": "— Em biết đây có thể là bẫy."
+          "text": "Sakura sững người, bàn tay hạ xuống. Sai cũng chớp mắt một cái, có vẻ không tìm thấy câu đáp phù hợp trong đống sách cậu vẫn mang theo."
         },
         {
           "type": "paragraph",
-          "text": "Ren đặt bức phong cảnh xuống."
+          "text": "Đúng lúc đó, Yamato giơ tay trái ra sau, năm ngón khép chặt."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi chưa hỏi."
+          "text": "— Dừng!"
         },
         {
           "type": "paragraph",
-          "text": "— Nhưng chú đang nhìn như sắp hỏi."
+          "text": "Cả ba dừng phắt lại, lưng áp sát vào nhau. Trên vách đá bên trái, tiếng chim rừng vừa bặt hẳn. Mùi dầu khét nhàn nhạt bỗng trộn lẫn vào hơi rêu ẩm dưới khe."
         },
         {
           "type": "paragraph",
-          "text": "Naruto quay lại với đứa trẻ."
+          "text": "Hai sợi dây thép mảnh bật căng ngang lối ra phía trước, lóe sắc xanh gắt của Lôi độn. Cùng lúc, phía sau lưng Naruto, ba tấm bùa dán lẫn dưới mặt rêu bùng cháy bằng thứ lửa trắng chói mắt, không nổ đá mà phun ra màn khói xám đặc quánh mùi lưu huỳnh, nuốt chửng nửa khe đá chỉ trong hai hơi thở."
         },
         {
           "type": "paragraph",
-          "text": "— Ai trả tiền cho em? Người ở nhà hát hay ông sửa ô?"
+          "text": "— Lùi sau lưng tôi! — Yamato quát, vỗ mạnh hai tay xuống đất."
         },
         {
           "type": "paragraph",
-          "text": "Ren giữ mắt trên tranh. Đứa trẻ vừa kể cho Naruto nhiều hơn kể cho anh, hoặc đã có người dạy nó đủ hai lời hẹn khác nhau. Cậu tóc vàng hỏi đúng chỗ."
+          "text": "Mộc Độn: Mộc Đĩnh Bích. Những thanh gỗ nâu dày cuộn trồi lên, đan thành vòm cong ôm lấy cả đội vừa kịp lúc một loạt ám khí buộc dây thép trút xuống như mưa đá từ hai mép vách."
         },
         {
           "type": "paragraph",
-          "text": "Nó cúi mặt, ôm chồng giấy về mình."
+          "text": "Keng! Keng! Phập!"
         },
         {
           "type": "paragraph",
-          "text": "— Ông sửa ô đưa tranh. Người ở nhà hát trả tiền sau. Con không biết gì khác."
+          "text": "Lưỡi thép cắm vào thớ gỗ, kéo theo những tia điện xanh chạy rần rật dọc thân vòm. Từng mũi đều có rãnh dẫn Lôi, biến thẳng màn chắn gỗ thành cái lồng thu sét."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhấc gói dép lên, nói với Naruto:"
+          "text": "— Dây thép dẫn điện! Đừng chạm vách gỗ! — Yamato nghiến răng, ép thêm chakra Mộc Độn giữ gỗ tươi khỏi nứt toác. Sau chuyến đi Thảo Quốc, khí lực anh vốn đã hao quá nửa, giờ vừa gánh đòn vừa phải canh cho ba người phía sau."
         },
         {
           "type": "paragraph",
-          "text": "— Đi cùng tôi tới đầu phố. Đừng hứa chuyện gì với người ở trong ấy."
+          "text": "Từ trong làn khói xám phía cửa hẻm, tiếng xích sắt kéo lê trên đá rít lên gai người."
         },
         {
           "type": "paragraph",
-          "text": "Naruto chưa bước ngay."
+          "text": "Một gã đàn ông cao lớn bước ra, áo choàng xám không băng trán, nửa mặt trái chằng chịt vết sẹo bỏng kéo từ thái dương xuống quai hàm. Hai cánh tay gã quấn hai đoạn xích ngắn nối lưỡi móc cong, điện xanh nhảy tanh tách giữa các mắt xích. Theo sát sau gã là hai tên sát thủ mặc giáp nhẹ màu bùn, một cầm ống tiêu độc, một mang đoản kiếm; trên hai mép vách đá đông và tây, hai bóng người nữa đang giữ tầm cao."
         },
         {
           "type": "paragraph",
-          "text": "— Chú cũng có hẹn ở đó?"
+          "text": "— Trúng thưởng rồi, — gã mặt sẹo cười khẩy, giọng khàn như đá mài. — Một đội trưởng Mộc Độn sắp cạn hơi, hai đứa nhóc bầm dập, thêm thằng vẽ tranh mặt như xác chết. Chủ thuê bảo đoàn từ Thảo Quốc về thế nào cũng mang thứ đáng giá trong túi. Nộp cuộn báo cáo ra đây, ta cho ba đứa nhỏ chết gọn khỏi nếm lửa."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi đang kiểm một giao dịch. Cậu có thể giúp bằng cách quay lại báo người chỉ huy của mình rồi chờ hướng dẫn."
+          "text": "Naruto gầm lên, hai tay bắt chéo một ấn. Bốn Ảnh Phân Thân bung ra trong khói, lao vọt qua khe hở bên sườn vòm gỗ đánh thẳng vào hai tên sát thủ cạnh gã mặt sẹo."
         },
         {
           "type": "paragraph",
-          "text": "— Nếu em quay đi, họ bắt đứa nhỏ đưa tranh cho người khác thì sao?"
+          "text": "— Đừng tự tách khỏi đội hình, Naruto! — Yamato gọi với, nhưng thấy phân thân cậu đánh rộng để mở góc cho đồng đội nên chuyển sang giữ cánh."
         },
         {
           "type": "paragraph",
-          "text": "Ren định nói đội quan sát sẽ theo. Câu ấy dừng ở đầu lưỡi. Naruto không biết ai đang theo dõi, còn đứa trẻ trước mặt vẫn chưa chắc đã có đường về nhà sau khi giao xong hàng."
+          "text": "Sai lướt bút trên cuộn giấy mở sẵn bên hông. Hai con sư tử mực đen nhảy vọt khỏi mặt giấy, gầm gừ lao thẳng lên mép vách đá phía đông nhằm đánh bật tay xạ thủ xuống. Sakura cùng lúc lao ra cánh đối diện, chakra dồn chặt vào nắm tay phải, nện vỡ toác tảng đá chắn chân khe."
         },
         {
           "type": "paragraph",
-          "text": "Anh hỏi nó ngủ ở đâu. Câu trả lời là căn gác sau quán bán ô, làm việc đổi chỗ nằm. Nó không có ai đợi ở nhà hát. Tiền công đủ mua một đôi giày cũ, chỉ được nhận khi khách vào cửa sau."
+          "text": "Ầm!"
         },
         {
           "type": "paragraph",
-          "text": "Naruto nhìn chân quấn vải của nó rồi trả chồng tranh."
+          "text": "Hàng chục mảnh đá sắc bắn ngược lên như mưa mảnh đạn, ép tên sát thủ cầm ống tiêu phải lộn người tránh, cắt đứt đợt tiêu độc hắn định thổi vào góc mù của Yamato."
         },
         {
           "type": "paragraph",
-          "text": "— Em đừng vào nữa. Đứng ở quán nước đầu phố, anh mua cho em cái gì đó uống."
+          "text": "— Chơi bẩn bằng khói với dây thép mà cũng dám đứng giữa đường sủa to thế à? — Naruto thật từ sau tấm chắn gỗ phóng theo hai phân thân, tay phải xoay tròn luồng khí xanh nhạt của Rasengan cỡ gọn, ép thẳng vào sườn tên sát thủ dùng đoản kiếm."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu chưa có quyền thay phần việc của tôi, — Ren nói nhỏ."
+          "text": "Gã mặt sẹo không lùi nửa bước. Trên mép vách phía đông, tên xạ thủ kết nhanh bốn ấn, phun một luồng Hỏa Độn mỏng quét ngang giữa không trung, đốt rụi hai con sư tử mực của Sai trước khi chúng kịp chạm mép đá. Dưới khe, tên sát thủ bị Naruto áp sát không đỡ trực diện mà tung nắm bột đá trộn mảnh sắt vào mặt cậu rồi tụt thẳng xuống lớp đất mềm bằng Thổ Độn: Thổ Trung Tiềm Hàng, tránh sạch cú Rasengan."
         },
         {
           "type": "paragraph",
-          "text": "Naruto nhìn anh thẳng mặt."
+          "text": "Phân thân Naruto đập mạnh vào vách làm đá vụn rơi rào rào, bản thể cậu hẫng một bước trên nền đá trơn — và gã mặt sẹo vung tay phải."
         },
         {
           "type": "paragraph",
-          "text": "— Em chưa bảo chú bỏ bắt người. Em bảo nó đứng ở quán nước. Chú vẫn có thể tới nhà hát."
+          "text": "Đoạn xích sắt dài hơn hai trượng phóng ra như rắn độc, đầu móc lóe ánh Lôi xanh biếc, quấn phăng thanh gỗ chắn bên sườn Yamato rồi giật ngược một lực kinh khủng."
         },
         {
           "type": "paragraph",
-          "text": "Ngoài ngõ có tiếng người gọi đứa nhỏ bằng một cái tên cộc lốc. Nó giật vai, muốn đi. Ren đặt gói dép vào tay nó."
+          "text": "Rắc!"
         },
         {
           "type": "paragraph",
-          "text": "— Mang cái này tới quán nước. Nói người chủ giữ cho Kurose. Tự mình đứng đợi, đừng giao cho người gọi ngoài ngõ."
+          "text": "Mảng vòm Mộc Độn bị dòng điện đánh toác ra một khe rộng bằng thân người. Gã mặt sẹo kéo sẵn sợi xích tay trái, phóng thẳng mũi móc về phía cổ họng Naruto đang mất trụ."
         },
         {
           "type": "paragraph",
-          "text": "Đứa trẻ ngẩng lên, nhìn cái gói như không tin một khách mua tin lại đưa mình giữ đồ. Ren chỉ về hướng quán, nơi một người đội nón đang ngồi sửa quai giỏ. Người ấy là đội viên Ảnh nhận phần chốt đường. Anh sẽ nhìn được đứa nhỏ từ chỗ ngồi."
+          "text": "— Thầy Yamato! Naruto! — Sakura hét lên, chân bật tới nhưng khoảng cách còn thiếu hơn ba bước."
         },
         {
           "type": "paragraph",
-          "text": "— Tiền giữ hộ tính riêng, — Ren nói thêm."
+          "text": "Yamato dốc lực đẩy nhánh gỗ thứ hai chắn ngang, nhưng tên cầm ống tiêu từ trong màn khói đã ném ba lá bùa nổ bám thẳng vào gốc nhánh gỗ, buộc anh phải thu tay dựng khiên che mảnh vỡ. Sợi dây thép trên vách phía sau đồng thời siết lại, cắt đường lùi của Sai."
         },
         {
           "type": "paragraph",
-          "text": "Nó đi. Naruto vẫn đứng đó, chờ anh."
+          "text": "Cả bốn người Đội 7 bị ép gọn vào gọng kìm trong khe đá hẹp chưa đầy một phút sau phát đánh đầu."
         },
         {
           "type": "paragraph",
-          "text": "Ren bước vào mái hiên, xoay miếng gỗ trong tay để hình sóng hướng về điểm quan sát. Kén kéo tấm áo khỏi cửa. Một lát sau, người sửa quai giỏ đổi chân ngồi; đứa trẻ đã vào chỗ an toàn."
+          "text": "Đầu móc thép tích đầy điện chỉ còn cách cổ Naruto chưa tới một sải tay. Naruto nghiến răng, giơ hai cánh tay chắn ngang theo bản năng."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu gặp được Sasuke? — Ren hỏi khi hai người khuất sau tấm rèm cửa hiệu."
+          "text": "Một tiếng rít cực mảnh xé ngang bầu không khí ngay trên đầu gã mặt sẹo."
         },
         {
           "type": "paragraph",
-          "text": "Naruto gật. Rất lâu mới có thêm lời."
+          "text": "Một lưỡi gió trắng sắc như dao cạo chém xéo từ đỉnh khe xuống, cắt phăng sợi dây thép giăng ngang phía sau Sai rồi đổi hướng đánh thẳng vào điểm giữa sợi xích."
         },
         {
           "type": "paragraph",
-          "text": "— Ở chỗ Orochimaru. Cậu ấy mạnh hơn trước nhiều. Cậu ấy nhìn bọn em cứ như... như người không quen."
+          "text": "Keng!"
         },
         {
           "type": "paragraph",
-          "text": "Ren không hỏi cậu đã nói gì để Sasuke về. Những ngày trước nhiệm vụ ấy, anh nghe Hokage dặn tin cầu Thiên Địa phải giữ trong phòng kín; bây giờ chỉ phần Naruto tự nói mới nằm trong những gì anh được biết ở đây."
+          "text": "Tia lửa xanh trắng tóe tung giữa màn khói. Đường móc chết người bị bẻ lệch nửa thước, cắm phập vào vách đá sát mang tai Naruto làm mấy sợi tóc vàng đứt lìa bay xuống."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy bức tranh này chưa cho cậu thêm điều gì."
+          "text": "Một bóng người mặc áo choàng trắng ngà đã đáp xuống khoảng đất trống trước mặt Naruto từ lúc nào, bước chân không gây tiếng động trên nền đá ướt. Trên mặt anh là chiếc mặt nạ hồ ly sứ trắng có những đường vân đỏ chạy dọc khóe mắt."
         },
         {
           "type": "paragraph",
-          "text": "— Em biết."
+          "text": "Tay trái gã đeo mặt nạ nắm chắc chuôi kiếm dài, mũi kiếm hạ thấp, luồng chakra Phong độn mỏng rung khẽ dọc sống thép."
         },
         {
           "type": "paragraph",
-          "text": "Naruto nói câu ấy bằng giọng mệt hơn vẻ mặt. Cậu kéo lại dây túi, lần này buộc nút thật chặt."
+          "text": "Naruto thở dốc, nhìn tấm lưng đứng chắn trước mặt mình."
         },
         {
           "type": "paragraph",
-          "text": "— Nhưng kẻ biết em sẽ dừng lại vì cái tên ấy vẫn đang ở trong nhà hát. Nếu em cứ giả vờ không nhìn thấy thì hắn tìm cách khác. Chú cho em giúp được không?"
+          "text": "— Ám Bộ?"
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn cậu thiếu niên từng nổi giận với mình ở cổng làng về chuyện khóa một tuyến mất liên lạc. Cậu vẫn sốt ruột, vẫn dễ lộ điều mình muốn. Nhưng cậu vừa hỏi những câu đúng, rồi dừng trước một cánh cửa người khác muốn mình lao vào."
+          "text": "Gã mặt sẹo giật mạnh sợi xích về tay, liếc nhanh lên vách đá phía đông. Ngay trên đó, tiếng kêu ngắn của tên xạ thủ Hỏa Độn vừa vang lên rồi tắt ngấm sau một tiếng rơi nặng nề vào bụi rậm."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi cần người chỉ huy của cậu đồng ý. Và cậu phải nghe hiệu dừng."
+          "text": "Gã cười lạnh, xoay vòng sợi xích kêu lách cách:"
         },
         {
           "type": "paragraph",
-          "text": "— Được."
+          "text": "— Hóa ra chó giữ cửa của Konoha chạy tới kịp lúc. Đeo mặt nạ cáo thì cũng chỉ là một thằng tới muộn. Hôm nay tao lột cái mặt sứ đó treo lên cây cùng đầu thằng nhóc tóc vàng sau lưng mày cho đủ bộ!"
         },
         {
           "type": "paragraph",
-          "text": "— Cậu chưa biết tôi định giao việc gì."
+          "text": "Đầu Hồ hơi nghiêng sang một bên. Giọng anh vang lên sau lớp sứ trắng, lạnh băng và đều đều:"
         },
         {
           "type": "paragraph",
-          "text": "Naruto kéo khóe miệng lên, nụ cười rất ngắn."
+          "text": "— Mặt mày bị bỏng mất nửa bên mà cái miệng vẫn chưa chịu cháy theo à? Năm thằng chui rúc khe đá đi đánh lén người mệt đường xa mà dám mở mồm đòi treo mặt nạ của tao lên cây. Mẹ mày lúc đẻ quên không dạy mày soi vũng nước xem mình là hạng gì sao?"
         },
         {
           "type": "paragraph",
-          "text": "— Vậy chú nói đi."
+          "text": "Gân xanh trên nửa mặt không sẹo của gã địch giật nảy lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Con mẹ mày, thằng ranh đeo mặt nạ..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không kịp chửi hết câu. Vì Hồ chưa bao giờ nói móc để đứng chờ đối phương trả lời."
         }
       ]
     },
     {
       "id": "sec-3",
       "order": 3,
-      "heading": "III. Cửa dành cho khách",
+      "heading": "III. Bóng cáo và bầy bọ",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Tenzō quay lại cùng Sakura chỉ ít phút sau. Người thiếu niên áo ngắn đi với họ, tay cầm quyển sách chưa mở. Ren đứng ngoài tầm nghe của người bán tranh, để Naruto tự báo việc đã thấy."
+          "text": "Từ mỏm thông phía đông nhìn xuống năm giây trước, Hồ đã thấy mùi dầu bám thấp sát đáy khe và hai vệt đất mới xới gần gốc đá. Trong lúc anh dùng hai ấn Phong Ảnh Bộ lao xuống hút mắt tên cầm đầu, hai tiểu đội Cụm hai đã khóa chặt hai mép vách."
         },
         {
           "type": "paragraph",
-          "text": "— Đội trưởng Yamato, em chưa vào, — cậu kết thúc."
+          "text": "Trên vách đông, một bầy bọ cánh cứng đen bóng dưới sự điều khiển của đội trưởng Trùng men theo kẽ rễ cây xuống tận mấy lá bùa nổ chôn ngầm dưới rêu, gặm nát đường mực dẫn chakra trước khi kẻ trên vách tây kịp kích nổ."
         },
         {
           "type": "paragraph",
-          "text": "Tên gọi mới được Ren ghi nhận mà không hỏi thêm giữa phố. Tenzō nhận ánh nhìn của anh, khẽ gật theo cách hai người có thể chào nhau ngoài công vụ."
+          "text": "Thấy bùa ngầm câm lặng và tên xạ thủ bên vách đông vừa bị mũi đội Ảnh kết liễu, tên gài bùa ở vách tây giật mình tụt nhanh khỏi mép đá. Một lưỡi kunai của đội viên Ảnh phóng với sượt rách bả vai trái hắn, nhưng hắn vẫn kịp lăn vào màn sương mù rãnh cạn phía tây, ôm theo ống tin cắm đầu chạy."
         },
         {
           "type": "paragraph",
-          "text": "— Kurose-san, anh phụ trách kiểm tra chỗ này?"
+          "text": "Trên cành thông cao nhất nhìn trọn khe đá, Kén khẽ thu hai ngón tay còn vệt máu khô trên dấu khế ước cổ tay. Con chim cắt vằn cô triệu hồi bằng năm ấn trước khi vào rừng vừa lượn một vòng hẹp đáp xuống vai, mỏ nhả ra mẩu vải buộc dây xanh — tín hiệu đã tập từ mũi đội Trùng báo cánh đông sạch và một kẻ đã trượt xuống rãnh tây. Kén búng viên sỏi bọc vải trắng rơi xuống mỏm đá cạnh chân Hồ để báo hiệu."
         },
         {
           "type": "paragraph",
-          "text": "— Một đầu mối mua bán tin. Tôi đã báo phía nhận nhiệm vụ để mở rộng phần bảo vệ người bị nhắm tới. Nếu anh chưa cho Naruto tham gia thì tôi tiếp tục phương án cũ."
+          "text": "Viên sỏi vừa chạm đá, gã mặt sẹo đã gầm lên lao tới."
         },
         {
           "type": "paragraph",
-          "text": "Sakura nhìn nét vẽ Sasuke trong tay cậu, môi mím lại. Cô không giằng tờ giấy, chỉ hỏi:"
+          "text": "Hai sợi xích Lôi vung thành hai vòng sáng xanh ép kín mặt khe. Gã không hề ngu ngốc như vẻ ngoài cục súc: chỉ qua một cú đỡ ban nãy, gã đã nhận ra cánh tay phải Hồ không cầm vũ khí, lực chính dồn trọn sang tay trái."
         },
         {
           "type": "paragraph",
-          "text": "— Naruto, cậu muốn đi vì tin nó hay vì biết nó đang được dùng để dụ cậu?"
+          "text": "Gã lập tức tung đòn lừa. Sợi xích phải quét tầm cao ép kiếm dài của Hồ nâng lên gạt, còn sợi xích trái thả chìm sát vũng nước đục dưới đáy khe, truyền thẳng dòng điện mạnh về phía chân Hồ cùng ba người Đội 7 phía sau."
         },
         {
           "type": "paragraph",
-          "text": "— Tớ muốn biết ai nghĩ có thể dùng nó để kéo người khác vào cửa sau. Tớ biết đây không phải tin mới về Sasuke."
+          "text": "— Nước dẫn điện! Nhảy lên! — Yamato quát, đẩy ba trụ gỗ ngắn dưới chân Sakura, Sai và Naruto bật khỏi mặt nước."
         },
         {
           "type": "paragraph",
-          "text": "Người thiếu niên áo ngắn nhìn tờ tranh, rồi nhìn quyển sách của mình."
+          "text": "Hồ không nhảy. Nhảy lên không trước hai sợi xích dài hai trượng là tự biến mình thành bia sống."
         },
         {
           "type": "paragraph",
-          "text": "— Tỉ lệ khuôn mặt sai, — cậu nói. — Người vẽ chép lại một hình có sẵn, không nhìn mẫu thật. Phần cổ áo được thêm sau."
+          "text": "Tay trái anh xoay kiếm chém xéo từ trên xuống, dùng luồng gió cắt đánh bật sợi xích tầm cao sang bên, đồng thời chân trái giẫm chắc lên mép tảng đá khô. Hồ cắm phập mũi kiếm dài xuống kẽ đá ngay sát mũi giày để rảnh hai tay, khép nhanh sáu ấn trong chưa đầy một giây rồi dập lòng bàn tay trái xuống đá khô."
         },
         {
           "type": "paragraph",
-          "text": "Naruto quay sang."
+          "text": "— Thổ Độn: Thổ Lưu Bích!"
         },
         {
           "type": "paragraph",
-          "text": "— Cậu chỉ cần nói “tranh chép” thôi, Sai."
+          "text": "Bức tường đất nén cao ngang ngực, hẹp nhưng dày chắc, trồi vụt lên ngay mép vũng nước, cắt đôi hoàn toàn dòng điện trước khi nó lan tới. Tia Lôi đập vào vách đất kêu lách tách rồi tán rụi, để lại vệt cháy xám trên mép tường. Hồ rút phắt thanh kiếm dài khỏi kẽ đá lên tay trái."
         },
         {
           "type": "paragraph",
-          "text": "Sai gật, như vừa học được một cách rút ngắn câu. Ren nghe tên lần đầu, không tìm thêm chuyện từ khuôn mặt không biểu cảm ấy. Một người biết vẽ nhìn ra lỗi ở nét vẽ; chừng đó đủ dùng cho tình huống này."
+          "text": "— Đội trưởng Yamato! — Hồ gọi thẳng đúng mật danh vừa nghe Sakura hô trước đó, giọng gọn không thừa chữ. — Giữ cánh trái cho ba người kia, đừng để tên Thổ Độn chui lên sau lưng các cậu. Gã cầm xích để tôi."
         },
         {
           "type": "paragraph",
-          "text": "Tenzō hỏi đội phối hợp có bao nhiêu người ở trong tầm. Ren trả lời bằng vị trí cần biết: một người giữ đứa trẻ, hai hướng quan sát ngoài nhà hát, người chỉ huy mũi đang kiểm cửa sau. Anh không đọc mật danh hay danh sách đơn vị trước ba người chưa có quyền nhận phần ấy."
+          "text": "Yamato thoáng nheo mắt khi nghe chất giọng và nhịp chỉ huy quen thuộc của vị Phó Chỉ huy Phân bộ Tác chiến đặc biệt. Anh gật dứt khoát, vỗ hai tay đẩy hai nhánh gỗ dài quét dọc nền đất ép tên sát thủ đang ẩn mình dưới lòng đất bật ngược ra giữa khe."
         },
         {
           "type": "paragraph",
-          "text": "Thông điệp xin phối hợp được gửi qua điểm liên lạc của tiểu đội Ảnh. Khi tin chấp thuận từ Ưng và đầu mối chỉ huy chung tới, Tenzō mới đồng ý cho một phân thân của Naruto hỗ trợ. Bản thể ở với đội, cuộc về làng vẫn phải hoàn thành phần trình Hokage. Sakura sẽ đứng ở điểm dân thường có thể cần sơ cứu, không tự đi vào vùng chưa kiểm."
+          "text": "— Naruto! Sakura! Khóa tên đó! — Yamato ra lệnh. — Sai, giữ sau khe, chặn đường vòng về cổng làng!"
         },
         {
           "type": "paragraph",
-          "text": "Ren hỏi Naruto có giữ được phân thân bình tĩnh khi người trong nhà hát nhắc Sasuke không."
+          "text": "— Rõ! — Naruto bật xuống từ trụ gỗ, tạo hai Ảnh Phân Thân kẹp đầu và sườn tên sát thủ Thổ Độn vừa trồi lên. Sakura phi thân nện cú đấm rung mặt khe, ép đối thủ phải tung nắm mù khói lùi lại."
         },
         {
           "type": "paragraph",
-          "text": "Cậu không trả lời ngay."
+          "text": "Nhưng tên sát thủ cầm ống tiêu độc đã lẻn vào điểm mù bên sườn bức tường đất của Hồ, nhắm thẳng vào lưng Sakura khi cô vừa tiếp đất."
         },
         {
           "type": "paragraph",
-          "text": "— Nếu em thấy mình sắp mất kiểm soát, em cho nó giải. Không đánh trong chỗ đông người chỉ vì họ nói điều em không thích."
+          "text": "Hồ chưa cần quay đầu."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhận câu trả lời ấy. Anh để Naruto nghe rõ mục tiêu: xác định người nhận tiền và cách hắn chọn khách, giữ an toàn cho người đi giao, bắt khi đủ điều kiện. Cuộc giao dịch được chấm dứt nếu đối phương tìm cách kéo dân thường vào vùng nguy hiểm. Không dùng một lời hứa về Sasuke đổi lấy việc tự tách khỏi đội."
+          "text": "Từ mép vách đá bên phải, hai bóng quân phục tối màu của đội Trùng lao xuống như cắt. Một người tung chuỗi kunai buộc dây khóa cứng ống tiêu, người kia áp sát bẻ ngược khuỷu tay địch. Biết không thoát nổi, mắt tên sát thủ vằn đỏ, tay trái hắn giật mạnh vào vạt áo ngực nơi giấu xấp bùa nổ định ôm chết chung cả đám."
         },
         {
           "type": "paragraph",
-          "text": "Sau tấm rèm dày của một cửa hiệu đóng buổi trưa, Naruto bắt chéo ngón tay. Một phân thân hiện cạnh cậu, giữ nguyên gương mặt và mái tóc vàng; nó mặc thêm chiếc áo vải bạc màu đội quan sát chuẩn bị cho người mang hàng. Tenzō chỉ túi vũ khí bị vạt áo cuốn lên làm lộ, Naruto kéo lại rồi nhận một gói dụng cụ buộc kín làm hàng mồi."
+          "text": "Đội viên Trùng không chần chừ một hơi thở. Đoản đao trên tay hắn đâm thẳng, gọn và dứt khoát xuyên qua huyệt tim đối thủ trước khi ngón tay kẻ địch kịp chạm tới lá bùa."
         },
         {
           "type": "paragraph",
-          "text": "Phân thân sẽ theo Ren với vai người mang gói hàng; người thật vẫn được đội viên Ảnh giữ tại quán nước. Nếu bị đe dọa, phân thân có thể giải ngay, tin trở về bản thể. Ren không định dùng nó như tấm chắn trước một đòn chưa biết."
+          "text": "Máu đỏ sẫm loang nhanh xuống vũng nước đục."
         },
         {
           "type": "paragraph",
-          "text": "Ảnh gửi dấu cửa sau đã có người chờ. Tenzō chuyển bản báo lên Tháp qua đầu mối đang trực, giữ phần lịch trình của đội mình trong tầm kiểm soát."
+          "text": "Sakura vừa xoay người lại thì hơi thở ngắt ngang cổ họng. Cách Ám Bộ ra tay — không hô hào, không cho đối thủ cơ hội thứ hai, thấy nguy cơ tự nổ là hạ sát ngay tại chỗ — mang thứ sức nặng lạnh ngắt khác hẳn mọi trận giao tranh cô từng biết."
         },
         {
           "type": "paragraph",
-          "text": "Ren chỉ nghe kết quả cần thiết qua người chuyển lời: cấp trên đã biết Naruto đang ở đâu và ai chịu trách nhiệm phần phối hợp. Anh cất đồng xu vào túi, đi về nhà hát."
+          "text": "Giữa khe đá, thấy thuộc hạ gục nhanh tới vậy, nụ cười khinh khỉnh của gã mặt sẹo biến mất sạch."
         },
         {
           "type": "paragraph",
-          "text": "Công trình đã bỏ diễn từ mùa đông trước. Một tấm bảng gỗ nằm nghiêng trước cửa chính, chữ bị nước làm nhòe. Ban ngày người ta thuê hiên trước làm chỗ sửa ô, bán đồ cũ; phía sau còn dãy phòng nhỏ chưa tháo giường. Một mùi hồ dán ẩm quện với vải mốc bám ngay từ ngưỡng."
+          "text": "— Khốn kiếp! Bọn mày kéo bao nhiêu người tới đây?!"
         },
         {
           "type": "paragraph",
-          "text": "Người thợ sửa ô tóc muối tiêu ngồi trước một chiếc khung còn trơ nan. Ông ta nhìn miếng gỗ Ren đưa rồi nhìn phân thân theo sau."
+          "text": "— Đủ để chôn gọn ổ của mày mà không cần đào hố rộng, — Hồ đáp, mũi kiếm dài hơi hạ thấp. — Đừng lo, cấp trên dặn giữ lại một cái miệng còn thở về Cục Tình báo. Tôi đang cân nhắc xem giữ mày hay giữ thằng đang kẹt dưới chân nhóc tóc vàng kia thì đỡ tốn cơm hơn."
         },
         {
           "type": "paragraph",
-          "text": "— Nó đổi người?"
+          "text": "— Đừng lên mặt, thằng chó Ám Bộ! — Gã mặt sẹo đập mạnh hai đầu móc xích vào nhau."
         },
         {
           "type": "paragraph",
-          "text": "— Thằng nhỏ còn nhận việc khác. Tôi thuê người mang hàng."
+          "text": "Một tiếng nổ điện chói tai vang dội khắp hẻm đá. Tên sát thủ Thổ Độn vừa bị Naruto và Sakura ép góc nhân lúc ấy rút từ thắt lưng ra hai ống trúc sơn đen, ném vỡ tan xuống giữa khe rồi lăn người lùi về phía gã mặt sẹo."
         },
         {
           "type": "paragraph",
-          "text": "— Ai cho thuê?"
+          "text": "Thứ chất lỏng sánh đặc mùi nhựa tùng và dầu đèn loang tràn trên mặt nước đục, phủ kín gần nửa đáy khe."
         },
         {
           "type": "paragraph",
-          "text": "Ren đặt một đồng tiền lên mặt ghế."
+          "text": "Gã mặt sẹo khép ba ấn kích hoạt bùa mồi lửa buộc cổ tay, tung thẳng một chùm Hỏa Độn: Phượng Tiên Hỏa mảnh xuống mặt dầu đang bốc hơi nồng nặc."
         },
         {
           "type": "paragraph",
-          "text": "— Ông bán phòng hay quản cả phố này?"
+          "text": "Rầm!"
         },
         {
           "type": "paragraph",
-          "text": "Người thợ sửa ô không lấy tiền. Ông ta gõ ba lần xuống chân ghế, cách nhau không đều. Bên trong có tiếng then rút. Ren để ý ngón tay ông ta vẫn luồn dưới vòng khung ô như người quen giữ một thứ rất mảnh ở đấy."
+          "text": "Cả mảng khe đá rộng gần chục bước hóa thành biển lửa đỏ rực. Khói đen cuộn lên bị hai vách đá dựng đứng ép lại, biến đoạn hẻm thành cái lò nung sống. Nhiệt lượng phả rát mặt khiến mặt gỗ trên vòm chắn của Yamato bốc khói khét lẹt."
         },
         {
           "type": "paragraph",
-          "text": "Phân thân Naruto cúi đầu, đứng đúng phía Ren đã dặn. Hắn trông rất giống người làm thuê chờ khách hết nói mới dám bước."
+          "text": "— Lửa dầu khóa đường thở rồi! — Yamato hô lớn, ép thêm một vách gỗ dày chắn trước ba học trò nhưng mép gỗ đã bắt lửa vì hơi dầu đặc quánh trong không khí. — Không trụ lâu trong khe được!"
         },
         {
           "type": "paragraph",
-          "text": "Cửa mở vào một hành lang có ba tấm rèm. Người đón khách mặc áo màu đất, tóc ép sát đầu, tay trái cầm chiếc lược gãy. Hắn dùng lược vén tấm rèm giữa, cho Ren nhìn một căn phòng đủ kê hai giường."
+          "text": "Gã mặt sẹo lùi sát góc đá nơi có luồng gió lùa, nửa mặt sẹo ánh đỏ rợn người sau tường lửa. Hắn nâng hai sợi xích lên cao, điện xanh cuộn lấy luồng khí nóng rít lên chói tai:"
         },
         {
           "type": "paragraph",
-          "text": "— Ba đêm, sáu đồng. Không ghi tên, không hỏi đường tới."
+          "text": "— Dầu nhựa tùng nặng, Thủy Độn thường dội vào chỉ làm lửa loang thêm thôi! Chết cháy trong cái hố này đi, lũ Konoha!"
         },
         {
           "type": "paragraph",
-          "text": "Ren chưa bước vào."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi trả tiền để ngủ được. Người cầm dao đi ngang có nghe thấy bên trong không?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Người ấy cười, một vết sẹo nhỏ ở cằm nhăn lại."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Nếu ông làm nó nghe được thì không nơi nào kín cả."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hắn đưa chiếc lược qua tay phải, chỉ vào gói hàng người phụ việc mang theo. Đó là lúc anh thấy một vệt mực đỏ khô dưới móng tay trái. Không đủ để nói hắn thuộc đường dây nào. Chỉ đủ để anh nhớ đúng bàn tay khi hắn đổi đồ cho người khác."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ở cuối hành lang có một chiếc gương tròn. Trong gương, cậu phụ việc hơi cúi vai vì gói hàng; cửa sau nằm bên cạnh tai trái cậu. Ren dịch nửa bước, hình cửa lập tức biến mất khỏi gương."
-        },
-        {
-          "type": "paragraph",
-          "text": "Một chỗ đứng được chọn rất kỹ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người tóc ép không hỏi anh tới từ đâu. Hắn hỏi người sẽ ngủ ở phòng ấy có cần chữa bệnh không."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren nghe tiếng nước ngoài mái hiên, vẫn giữ giọng người mua khó tính."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Ở đây còn khám bệnh?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tôi biết người. Vết thương để lâu có mùi, hàng xóm hỏi thì phiền."
-        },
-        {
-          "type": "paragraph",
-          "text": "Một câu để khách tự khai điều mình đang giấu. Ren nghĩ tới chân Lau trong buồng y liệu, rồi thôi. Anh không mang người ấy vào giao dịch này."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Chỉ cần chỗ ngủ. Tôi xem cửa sổ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Người tóc ép dịch chiếc lược, chặn đúng hướng anh định đi."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Sáu đồng trước."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ren lấy túi tiền, ngón tay trái dừng ở nút. Ở phía sau, cậu phụ việc ngẩng mặt lên như nghe thấy một tiếng gọi không ai khác nghe được."
-        },
-        {
-          "type": "paragraph",
-          "text": "Qua lớp rèm cuối, có giọng một người thiếu niên:"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Naruto."
+          "text": "Phía sau biển lửa, hắn bắt đầu kéo chuỗi ấn Lôi lớn hơn để giáng thẳng xuống đánh sập bức vách đang cháy của Yamato."
         }
       ]
     },
     {
       "id": "sec-4",
       "order": 4,
-      "heading": "IV. Sáu đồng và một khuôn mặt",
+      "heading": "IV. Ba giây câm lặng",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Người phụ việc phía sau Ren đứng im. Bàn tay giữ gói hàng hạ thấp xuống, đúng dấu dừng hai người đã thống nhất."
+          "text": "Hồ đứng sát mép lửa, vạt áo choàng bị hơi nóng thổi hất ngược ra sau."
         },
         {
           "type": "paragraph",
-          "text": "Người tóc ép nới một bên rèm. Bên trong sáng hơn hành lang, ánh nắng đi qua ô giấy ở cao chiếu thẳng lên chiếc giường. Một thiếu niên tóc đen ngồi bên mép, cổ áo cao che nửa gáy. Hắn nghiêng mặt về phía cửa như đã chờ từ lâu."
+          "text": "Lui lên vách đá lúc này đồng nghĩa bỏ bốn người Đội 7 ăn trọn đợt Lôi–Hỏa ép xuống, còn gã mặt sẹo sẽ nhân làn khói mà cắt đuôi. Dội nước hay đẩy bùn sẽ chỉ hất mảng dầu cháy thẳng vào người nhà. Muốn dập thứ lửa ăn dầu này ngay tại chỗ, chỉ có đúng một cách: cắt sạch không khí của nó."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn vết bụi trên bậu cửa sổ, rồi nhìn đôi dép đặt ngay dưới chân giường. Căn phòng kia có người vừa quét một lối từ cửa ngách tới chỗ ngồi, để lại hai dải bụi không đều bên cạnh."
+          "text": "Hồ hít một hơi sâu xuống tận đáy bụng. Lồng ngực giãn nở sạch sẽ, vững vàng, không một vết rát nào từ ca mổ cũ."
         },
         {
           "type": "paragraph",
-          "text": "— Khách quen của cậu? — Anh hỏi người phụ việc."
+          "text": "Anh liếc sang phải. Yamato đang giữ vách gỗ cách anh chưa đầy bốn bước. Hồ gật nhẹ đầu, hai ngón tay trái dựng thẳng bên hông phát ám hiệu cũ của Phân bộ Tác chiến đặc biệt: hai giây, che góc trực diện."
         },
         {
           "type": "paragraph",
-          "text": "Phân thân Naruto buông gói đồ xuống đất."
+          "text": "Yamato hiểu ngay không cần hỏi lại. Anh vỗ mạnh tay xuống đất, chấp nhận đốt thêm một mảng lớn chakra đang cạn để đẩy hai tấm khiên gỗ dày uốn cong vòng ra trước mặt Hồ, chặn đợt tia lửa và cú quất xích thăm dò đầu tiên của gã mặt sẹo."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi muốn nhìn gần hơn."
+          "text": "— Đội Ảnh! Khóa tên phụ bên trái! — Hồ ra lệnh, rồi tra gọn thanh kiếm dài vào vỏ bên hông trái để rảnh cả hai bàn tay."
         },
         {
           "type": "paragraph",
-          "text": "Người tóc ép nghiêng vai nhường. Ren đặt túi tiền lên gờ cửa, bàn tay vẫn phủ bên trên. Sáu đồng chưa được đếm ra, giao dịch chưa có một cái gật."
+          "text": "Đệm ngón cái tay phải nhói buốt khi các đốt tay gập nhanh, nhưng Hồ dồn lực giữ chắc ở cổ tay và bốn ngón còn lại, không để nhịp ấn lệch dù chỉ nửa phân."
         },
         {
           "type": "paragraph",
-          "text": "— Phòng tôi mua ở bên này. Anh gọi người của tôi sang chỗ khác thì ai mang đồ?"
+          "text": "Mười hai ấn nối nhau trôi qua đầu ngón tay anh như vệt bóng mờ trong đúng hai giây."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu ấy có việc riêng, ông có thể chờ."
+          "text": "Trên vách đá, đội trưởng Ảnh đã khóa cứng chân tên sát thủ Thổ Độn bằng dải bóng đen kéo từ mép lửa; vừa khi hắn định vớ thêm ống dầu, một lưỡi dao từ đội viên Trùng phóng xuống cắm xuyên qua mu bàn tay, ghim chặt hắn vào kẽ đá."
         },
         {
           "type": "paragraph",
-          "text": "Người ấy nói với anh nhưng nhìn mái tóc vàng của phân thân. Gói hàng nằm cách chân Naruto một gang; chiếc bóng của nó không chạm chân giường bên kia. Ren để giọng mình khó chịu thêm một ít."
+          "text": "Hai giây vừa đủ."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi trả tiền thuê người, anh bảo tôi chờ? Chỗ này làm ăn rất lạ."
+          "text": "Tấm khiên gỗ trước mặt Hồ bị đòn xích Lôi thứ hai của gã mặt sẹo đánh nứt toác làm đôi, mảnh gỗ cháy bay tung tóe — để lộ gã Ám Bộ đeo mặt nạ hồ ly đã mở rộng hai cánh tay, hạ thấp trọng tâm thả khóa ấn cuối cùng."
         },
         {
           "type": "paragraph",
-          "text": "Thiếu niên tóc đen đứng lên."
+          "text": "— Tránh ra!"
         },
         {
           "type": "paragraph",
-          "text": "Naruto hỏi:"
+          "text": "Phong Độn: Vô Thanh Đoạn Không."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu đi qua cửa nào?"
+          "text": "Không có tiếng nổ. Không có tiếng gió rít."
         },
         {
           "type": "paragraph",
-          "text": "Người kia dừng."
+          "text": "Tất cả âm thanh trong bán kính gần năm mét trước mặt Hồ đột ngột chết bặt."
         },
         {
           "type": "paragraph",
-          "text": "— Cậu không cần biết."
+          "text": "Tiếng lửa cháy rừng rực tắt ngấm. Tiếng điện rít trên sợi xích biến mất. Tiếng gọi của Naruto và tiếng gỗ nứt của Yamato ở phía sau như bị ai cắt phăng bằng nhát dao vô hình."
         },
         {
           "type": "paragraph",
-          "text": "— Không. Tôi hỏi cửa vào cái phòng này. Tớ không nhìn thấy cậu bước qua cửa chính."
+          "text": "Trước ánh mắt mở to của cả Đội 7 lẫn gã mặt sẹo, bức tường lửa đỏ rực chắn giữa khe đá sụp xuống rồi tắt lịm ngay giữa không trung khi toàn bộ dưỡng khí trước mặt bị rút sạch sẽ. Làn khói đen bị kéo dẹt thành một vòng xoáy xám rỗng tuếch."
         },
         {
           "type": "paragraph",
-          "text": "Hắn đáp bằng một câu gay gắt, gần giống kiểu một người đã chán những lời hỏi han của bạn cũ. Naruto nghe xong, vai bỗng hạ xuống. Cậu đã từng hình dung rất nhiều câu Sasuke sẽ nói khi gặp lại. Người kia không biết chúng, chỉ biết một cái tên trên tờ truy tìm và vài lời kể mua ngoài phố."
+          "text": "Gã mặt sẹo há miệng định gầm nhưng họng tắc cứng. Không có khí lọt vào phổi. Mắt gã trợn ngược, đầu óc choáng váng một thoáng, dòng Lôi quanh sợi xích lập tức chao đảo mất nhịp."
         },
         {
           "type": "paragraph",
-          "text": "— Anh thôi biến hình đi, — Naruto nói. — Cổ áo cao thêm nữa cũng không thành cậu ấy được đâu."
+          "text": "Hồ cũng phải nín thở trong chính vùng chân không mình dựng lên. Tim anh đập thình thịch sau lồng ngực, chakra rút xuống rõ rệt — nhưng anh đã thử giữ thuật này tới bốn giây ở sân tập, còn hôm nay anh chỉ cần đúng ba giây."
         },
         {
           "type": "paragraph",
-          "text": "Ren thấy bàn tay người tóc ép động dưới chiếc lược."
+          "text": "Giây thứ nhất."
         },
         {
           "type": "paragraph",
-          "text": "Anh dùng gót chân gạt chiếc đôn thấp khỏi lối, nghiêng người như định nhấc gói hàng lên. Hạt bột đầu tiên từ răng lược bắn qua chỗ mặt anh vừa ở. Nó rơi lên túi tiền, loang thành vệt vàng nhạt."
+          "text": "Hồ đạp mạnh chân trái, tay trái rút phăng thanh kiếm dài khỏi vỏ, lướt thẳng qua khoảng không im lặng chết chóc. Lưỡi thép không chém bừa vào xích mà lách đúng khe hở giữa hai cổ tay gã mặt sẹo khi gã đang hoảng loạn tìm hơi thở."
         },
         {
           "type": "paragraph",
-          "text": "Naruto đá gói hàng về phía Ren, dùng chính khoảng trống ấy lùi khỏi rèm. Thiếu niên tóc đen kết lại một ấn, lớp khói mỏng bốc lên, để lộ người đàn ông có râu cạo dở, vai áo may chật. Hắn không còn cười. Một lưỡi dao nhỏ xuất hiện trong tay áo."
+          "text": "Gân cổ tay phải gã đứt phựt. Sợi xích nặng rơi xuống vũng nước không một tiếng động."
         },
         {
           "type": "paragraph",
-          "text": "Ren bắt cổ tay người tóc ép bằng tay trái, xoay vào phía chiếc lược. Đối phương sớm đoán anh sẽ giữ tay có bột, lập tức đâm tay phải lên dưới cằm. Ren bỏ hẳn cổ tay trái, cho mũi đâm đi qua cạnh má rồi bước chéo vào khoảng giữa hai chân hắn. Cẳng tay anh chặn từ bên trong khuỷu, vai dồn vào ngực, bàn chân sau móc gót."
+          "text": "Giây thứ hai."
         },
         {
           "type": "paragraph",
-          "text": "Người ấy mất trụ, ngã lên mép giường của phòng giữa. Ren đè cánh tay cầm dao bằng đầu gối, xoắn cổ tay tới khi vũ khí rơi. Phần da dưới ngón cái phải đau lên khi anh tì nhầm vào khung gỗ; anh đổi sức sang cẳng tay, giữ tay trái trên cổ đối phương."
+          "text": "Bản năng của một tên phản nhẫn tinh nhuệ vẫn khiến gã phản kích dữ dội. Gã bỏ mặc cổ tay phải đang phun máu, vung tay trái kéo đoạn móc còn lại đập ngang mạng sườn Hồ, đồng thời thúc đầu gối lên hạ bộ anh."
         },
         {
           "type": "paragraph",
-          "text": "Phía sau, con dao của kẻ biến hình đâm xuyên vào vai người phụ việc."
+          "text": "Hồ buông thẳng thanh kiếm dài cho nó rơi cắm xuống khe đá bên cạnh. Tay trái anh gạt mạnh cẳng tay cầm xích của gã sang bên, cẳng tay phải nén đau chặn ngang đầu gối địch, rồi vai trái anh húc thẳng vào ngực đối phương bằng trọn sức nặng toàn thân."
         },
         {
           "type": "paragraph",
-          "text": "Phân thân Naruto tan thành khói."
+          "text": "Thân hình to lớn của gã mặt sẹo bị hất đập lưng vào vách đá rêu trong câm lặng, xương sườn rạn khô khốc."
         },
         {
           "type": "paragraph",
-          "text": "Trong căn phòng nhỏ có quá nhiều thứ bất ngờ cùng lúc. Kẻ cầm dao nhìn khoảng trống trước mặt, miệng hé ra; hắn chưa kịp xoay sang Ren thì chiếc bóng dưới chân đã bám vào vệt tối của ngưỡng cửa."
+          "text": "Giây thứ ba."
         },
         {
           "type": "paragraph",
-          "text": "Ảnh đứng ngoài cửa sau, hai tay giữ ấn. Ánh sáng từ ô giấy tạo đủ đường nối qua chân chiếc giường tới chỗ hắn vừa bước. Đội trưởng đã quan sát căn phòng từ khe vách bên ngoài, chờ đúng lúc người ấy rời chỗ có nắng."
+          "text": "Hồ thu tay, khép chớp nhoáng tám ấn phong ấn ngay sát ngực địch — hơi lệch nhịp vì ngón cái phải sưng buốt, buộc anh nén thêm một đợt chakra tinh khống để giữ mạch ấn liền mạch."
         },
         {
           "type": "paragraph",
-          "text": "Bóng đã bắt chắc, Ảnh mở hai tay sang bên; người trước mặt làm theo. Con dao rơi lên nền. Đội viên vào theo sau Ảnh nhận nó trước, rồi mới buộc hai cổ tay."
+          "text": "Phong Ấn Thuật: Tỏa Khí Chú Ấn."
         },
         {
           "type": "paragraph",
-          "text": "Tiếng chân chạy ở phía trước bỗng mất."
+          "text": "Lòng bàn tay trái anh đóng thẳng vào huyệt trung phủ giữa ngực gã mặt sẹo. Những đường mực đen li ti tỏa nhanh như rễ cây ôm lấy vai và hai cánh tay gã, bít chặt đường dẫn chakra xuống cổ tay."
         },
         {
           "type": "paragraph",
-          "text": "Ren không nhìn thấy ông thợ sửa ô từ chỗ mình đang ghìm người. Anh gọi một tiếng báo cửa chính, nhận lại dấu gõ từ trần: Kén đã theo được hướng ra. Ảnh giao kẻ biến hình cho đội viên, bước tới kiểm tay người tóc ép. Ren nhường chỗ, nhặt chiếc lược bằng vải bọc, để đầu có bột nằm cách xa người bị giữ."
+          "text": "Áp suất không khí bên ngoài ập ngược vào vùng chân không."
         },
         {
           "type": "paragraph",
-          "text": "— Dừng giao dịch, — anh nói. — Kiểm cả nhà. Có thể có người đang bị giấu ở phòng sau."
+          "text": "Ùm!"
         },
         {
           "type": "paragraph",
-          "text": "Kẻ tóc ép giãy vai."
+          "text": "Tiếng gió dội lại như cú vả trời giáng, hất tung tro đen và mảnh gỗ cháy. Hồ bật lùi nửa bước hít sâu một hơi lạnh buốt, rồi không để gã mặt sẹo kịp hít trọn hơi đầu tiên, tay trái anh đã rút phăng thanh đoản đao cài ngang sau thắt lưng phải."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi cho thuê phòng! Khách đâm nhau ở đây thì tôi cũng là người bị hại!"
+          "text": "Gã mặt sẹo nghiến răng định cắn vỡ viên độc giấu trong hàm."
         },
         {
           "type": "paragraph",
-          "text": "Ảnh nhấc chiếc túi tiền còn dính bột ở mép."
+          "text": "Sống lưỡi tantō lạnh buốt cắm ngang kẽ răng gã nhanh hơn nửa nhịp. Hồ vặn cổ tay một cái gọn lỏn làm khớp hàm gã trật lệch kêu rắc, hai ngón tay trái móc phăng viên thuốc bọc sáp đen vứt xuống vũng bùn, rồi đầu gối anh đè nghiến cổ tay trái còn lành của gã xuống đá, xoay ngược khiến khớp vai trật nốt."
         },
         {
           "type": "paragraph",
-          "text": "— Vậy anh biết thứ này rơi vào lúc nào."
+          "text": "Gã rống lên một tiếng nghẹn đặc rồi mềm nhũn dưới chân vách đá, không thể kết ấn, không thể cắn lưỡi, cũng không thể cầm vũ khí."
         },
         {
           "type": "paragraph",
-          "text": "Người ấy ngậm miệng. Dưới ánh sáng ngoài rèm, Ren nhìn thấy những đường sơn nhỏ trên tay hắn: ba nét sóng, cùng hình với miếng gỗ làm dấu. Ảnh cho giữ nguyên bàn tay ấy để đối chiếu, không lau bằng nước có sẵn trong phòng."
+          "text": "Khe đá trở lại im ắng, chỉ còn tiếng nước nhỏ giọt từ vách rêu. Yamato hạ tay để bức vách gỗ rã xuống; trước mặt Đội 7 giờ là một vệt tro ướt đen kịt nơi biển lửa vừa bùng cháy, đội Ảnh và đội Trùng đã trói gô tên Thổ Độn dán bùa khóa tay ở góc khe, còn gã cầm đầu hung hãn nhất nằm bẹp dưới mũi đoản đao của Hồ."
         },
         {
           "type": "paragraph",
-          "text": "Ở ngoài phố, một tiếng chậu rơi làm khách quanh cửa chính quay đầu."
+          "text": "Naruto đứng ngây ra hai giây, ngực phập phồng."
         },
         {
           "type": "paragraph",
-          "text": "Ông thợ sửa ô đã bỏ khung, chạy qua hai sạp hàng, chộp chiếc áo treo của người giặt đồ khoác lên vai. Kén nhìn từ trên mái, con chim cắt vằn đậu ở thanh phơi phía sau nàng. Phía cửa ngõ có quá nhiều người đi, một người mặc áo rộng có thể lẫn khỏi mắt ngay khi rẽ."
+          "text": "— Anh ấy... vừa tắt phụt cả biển lửa mà không có lấy một tiếng động luôn à?"
         },
         {
           "type": "paragraph",
-          "text": "Nàng buộc mẩu dây đỏ vào chân chim, cho nó tới điểm đậu bên giếng. Cánh chim vượt được dãy mái, mang dấu hướng tới đội viên đang trấn đầu đường. Đó là lối liên lạc đã tập; nàng vẫn phải bám bằng mắt, không nhận được hình ảnh từ nó."
+          "text": "Sakura nuốt khan, nhìn vệt tro đen rồi nhìn lưng vị Ám Bộ đứng giữa khe. Còn Sai thì hoàn toàn tắt nụ cười trên môi. Cậu nhìn kỹ cách Hồ vặn trật hàm tên tù binh, móc viên độc, khóa khớp rồi mới thong thả nhổ thanh kiếm dài trên đất lên, vẩy sạch máu và tra gọn vào vỏ."
         },
         {
           "type": "paragraph",
-          "text": "Đội viên thấy dây, dịch chỗ ngồi. Ông thợ sửa ô vòng khỏi sạp cuối, định hòa vào hàng người xách nước, rồi nhận ra ngay phía trước mình là đứa trẻ mang tranh."
+          "text": "— Đẹp mắt đấy, — Sai nói đều đều, giọng lần đầu mang chút công nhận thật thay vì câu thoại thuộc lòng. — Không thừa một động tác nào để tỏ ra nhân đạo."
         },
         {
           "type": "paragraph",
-          "text": "Nó đứng cầm gói dép, cạnh người chủ quán đang đun ấm."
+          "text": "Hồ quay nửa mặt sứ trắng sang thiếu niên áo ngắn."
         },
         {
           "type": "paragraph",
-          "text": "Ông ta giơ tay gọi."
+          "text": "— Cảm ơn lời khen, cậu nhóc mặc áo thiếu vải. Lần sau đi rừng sương nhớ mặc thêm cái áo ấm vào, kẻo địch chưa kịp chém thì cậu đã chết cóng thành tượng sáp rồi."
         },
         {
           "type": "paragraph",
-          "text": "Naruto đã đứng ở giữa."
+          "text": "Nụ cười chuẩn mực vừa định kéo lại trên mặt Sai cứng đờ giữa chừng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Ảnh và đội trưởng Trùng đáp xuống mép đá ngay lúc đó, quỳ một gối báo cáo gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xạ thủ vách đông đã hạ chết. Tên Thổ Độn bắt sống, đã khóa tay và kiểm miệng. — Ảnh báo, ánh mắt sau mặt nạ liếc qua vệt tro chân không giữa khe đầy nể trọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn một tên từ vách tây mang ống tin chạy qua rãnh cạn, — đội trưởng Trùng nối lời, hai ngón tay giữ con bọ cánh cứng vừa bay về đậu trên găng. — Dính kunai vào vai trái, đang cắt rừng hướng tây cách đây chừng bốn trăm mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ gật đầu, vừa quay sang định ra lệnh đội Trùng truy chặn thì gã mặt sẹo nằm dưới đất — dù hàm đã trật lệch — vẫn gượng ngước con mắt đầy máu nhìn thẳng về phía Naruto, khò khè bật ra mấy tiếng vỡ vụn ghê rợn qua cổ họng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thằng... tóc vàng... ống tin... đó... có đường... thằng Uchiha..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ thúc mạnh sống chân vào mạng sườn gã làm hắn nấc nghẹn im bặt, quẳng dây cho đội viên Ảnh bịt chặt miệng hắn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng câu nói kia đã lọt trọn vào tai Naruto."
         }
       ]
     },
     {
       "id": "sec-5",
       "order": 5,
-      "heading": "V. Người được gọi tên",
+      "heading": "V. Vệt bùn đỏ",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Khoảnh khắc phân thân tan trở về, Naruto nhắm mắt. Cảm giác mũi dao đâm qua vai còn lưu trong trí nhớ dù vai bản thể không có vết nào. Sakura giữ cổ tay cậu, đợi cậu mở mắt mới buông."
+          "text": "Naruto phóng vọt qua mép vách gỗ trước khi Sakura kịp túm tay áo cậu lại."
         },
         {
           "type": "paragraph",
-          "text": "— Không sao. Hai người bị giữ, còn ông ngoài cửa chạy về phía này, — cậu nói."
+          "text": "— Hắn nói ống tin có liên quan tới Sasuke! Để tên kia chạy thoát là mất sạch dấu vết! — Naruto quát lại, chân bật mạnh về cửa hẻm hướng tây."
         },
         {
           "type": "paragraph",
-          "text": "Yamato nghe xong, cho Sai kiểm góc mái đối diện; anh giữ đường dẫn về Tháp và báo điểm phối hợp. Naruto thấy người thợ sửa ô trước khi nghe hiệu từ đội viên ở giếng. Ông ta không chạy quá nhanh, cứ gặp người nhìn lại cúi đầu, rất giống một chủ quán nóng ruột đi tìm thằng nhỏ làm mất hàng."
+          "text": "Áo choàng trắng ngà lướt ngang cắt phăng lối đi trước mặt cậu chỉ trong một bước. Cánh tay trái Hồ giơ ngang cứng như thanh sắt, chặn thẳng ngực Naruto khiến cậu ghìm chân trượt một vệt dài trên đá ẩm."
         },
         {
           "type": "paragraph",
-          "text": "Cậu bước tới quán nước. Đứa trẻ còn nhìn gói dép trong tay, chẳng biết khi nào mình được trả công. Naruto đứng trước nó, hai tay thả lỏng."
+          "text": "— Đứng lại."
         },
         {
           "type": "paragraph",
-          "text": "Người thợ sửa ô đi thêm một bước, dừng ở mép mái che."
+          "text": "Naruto ngẩng phắt lên, đôi mắt xanh rực lửa nhìn thẳng vào hai hốc tối sau mặt nạ hồ ly."
         },
         {
           "type": "paragraph",
-          "text": "— Cháu nó làm mất đồ. Tôi đưa nó về hỏi, không phiền các ngài."
+          "text": "— Tránh ra! Tôi nghe rõ hắn nói gì rồi! Tôi đuổi kịp hắn trong hai phút!"
         },
         {
           "type": "paragraph",
-          "text": "Naruto nhìn vai áo khoác nhầm, hỏi:"
+          "text": "— Mày nghe rõ thứ hắn cố tình phun ra lúc hàm đã bị bẻ trật, — giọng Hồ lạnh tới mức không còn hơi ấm. — Một thằng vừa định cắn độc tự sát khi bị bắt, sao tự dưng lại tốt bụng chỉ đường cho kẻ thù đuổi theo đồng bọn giữ tin mật?"
         },
         {
           "type": "paragraph",
-          "text": "— Ông bảo người trong nhà ấy gọi tôi à?"
+          "text": "Naruto khựng lại một thoáng, răng cắn chặt môi dưới."
         },
         {
           "type": "paragraph",
-          "text": "— Khách nhờ thì tôi chuyển. Nó nhận tiền của người ta, tôi chỉ..."
+          "text": "— Dù là bẫy thì sao?! Biết đâu trên người tên kia thật sự có tin từ chỗ Orochimaru! Tôi vừa thấy Sasuke ngay trước mắt mà không kéo cậu ấy về được... tôi không thể đứng nhìn một đầu mối chạy mất trước mũi mình!"
         },
         {
           "type": "paragraph",
-          "text": "— Ông nhìn tôi mà trả lời. Đừng nhìn nó."
+          "text": "— Đầu mối cái con khỉ, — Hồ hạ giọng, từng chữ sắc như dao gọt vào mặt cậu thiếu niên. — Nhìn lại bản thân mày đi. Bình chakra cạn quá nửa, cổ tay quấn băng, vừa suýt mất đầu nếu tôi tới chậm một giây. Mày lao một mình vào rừng sương đuổi theo một thằng trinh sát bị thương đang chờ sẵn ở khúc cua, mày không đem được thằng bạn Uchiha nào về đâu. Mày chỉ đem thêm một cái xác rách bươm cho người của tôi cõng về giao cho Hokage thôi."
         },
         {
           "type": "paragraph",
-          "text": "Giọng Naruto làm người đàn ông ngẩng lên. Những người quanh quán chưa hiểu chuyện, vẫn giữ khoảng cách của một cuộc cãi nhau về tiền công. Đứa trẻ lùi một chân, mảnh vải tuột khỏi gót."
+          "text": "— Anh im đi! — Naruto gào lên, hai bàn tay nắm chặt run rẩy nhưng không hề động thủ. — Mấy người Ám Bộ các anh lúc nào cũng chỉ tính sổ bằng xác người với tỉ lệ sống chết thôi à?! Cứ thấy nguy hiểm là gạch bỏ, cứ thấy không chắc chắn là quay lưng bỏ về! Nếu cái gì cũng chờ chắc ăn hết thì cả đời này tôi không bao giờ tìm được cậu ấy!"
         },
         {
           "type": "paragraph",
-          "text": "Ông thợ sửa ô thả chiếc áo khỏi vai, hất nó về mặt Naruto."
+          "text": "Yamato bước tới cạnh Naruto, đặt tay lên vai cậu nhưng chưa kéo lui — anh đang nhìn cả hai người. Đội trưởng Ảnh và Trùng đứng sau lưng Hồ chờ lệnh, không ai chen ngang."
         },
         {
           "type": "paragraph",
-          "text": "Cậu gạt sang bên, thân người nghiêng đúng hướng để che đứa nhỏ. Bàn tay từ dưới lớp áo chộp tới cổ cậu, giữa hai ngón giữ một gai thép. Naruto chặn bằng cánh tay, nhận một vết xước nông qua tay áo rồi xoay cả người kéo cánh tay ấy khỏi đường vào quán."
+          "text": "Hồ nhìn thẳng vào đôi mắt bướng bỉnh rực cháy trước mặt. Cậu thiếu niên này vẫn cố chấp y như hồi ở cổng làng, nhưng có thứ đã khác: Naruto không mất trí húc qua cánh tay anh. Ngực cậu phập phồng dữ dội nhưng hai bàn tay vẫn giữ được kìm nén."
         },
         {
           "type": "paragraph",
-          "text": "Naruto dùng vai ghìm người ấy vào cột, hai tay khép nhanh ấn chéo trước ngực. Một phân thân xuất hiện ở bên trái, không chen vào trước dân. Nó kéo ghế ra khỏi lối để những người đang ngồi có thể lùi vào trong. Bản thể Naruto ghìm cổ tay đối phương lên cột, đầu gối chặn chân định đá vào đứa nhỏ."
+          "text": "— Tôi không bảo bỏ mặc tên trinh sát, — Hồ nói chậm lại. — Đội Trùng sẽ truy bắt hắn theo quy trình. Việc của cậu là theo đội trưởng Yamato về Tháp Hokage báo cáo cho xong nhiệm vụ."
         },
         {
           "type": "paragraph",
-          "text": "Người đội nón sửa giỏ đã tới sau lưng gã, khóa khuỷu còn lại. Naruto nhường người theo đúng hiệu tiếp nhận, giữ mắt trên bàn tay cầm gai cho đến khi nó được bọc riêng. Cậu không đấm thêm, dù nhớ rất rõ khuôn mặt giả đã ngồi chờ trong căn phòng."
+          "text": "Naruto hít mạnh một hơi. Đôi mắt cậu chợt liếc xuống vệt bùn bám trên đế giày tên sát thủ Thổ Độn bị trói cạnh chân mình, rồi nhìn thẳng sang rãnh nước phía tây."
         },
         {
           "type": "paragraph",
-          "text": "Kén đáp xuống đầu ngõ, chỉnh lại vạt áo người làm hiệu may trước khi bước ra. Nàng mặc đồ người làm hiệu may, nhận người từ đội viên bằng một câu về việc chuyển hàng cần hai người khiêng. Người chủ quán nghe không hiểu, nhưng thấy đội viên trấn đường trình thẻ lệnh kín thì thôi hỏi."
+          "text": "— Không kịp đâu, — giọng Naruto hạ xuống, chắc nịch lạ thường. — Nếu bọn này từ chỗ Orochimaru hay Thảo Quốc bám theo, bùn dưới đế giày chúng phải là đất sét xám giống bọn tôi vừa lội qua. Đằng này cả năm tên đều dính đất đỏ sỏi mịn của rừng Hỏa Quốc. Hắn không chạy về Thảo Quốc — hắn vòng xuống rãnh cạn để kích nốt chỗ bẫy hoặc đốt sạch giấy trước khi người của anh đi dò đường cẩn thận kịp đuổi tới!"
         },
         {
           "type": "paragraph",
-          "text": "Ren tới sau khi nhà hát đã có người giữ. Yamato đứng chờ ở góc khuất, nghe anh xác nhận ba người bị khống chế, cửa sau còn đang kiểm. Anh giao Naruto trở lại đội. Sakura rửa vết xước, kiểm đầu gai và dấu dị vật rồi giữ cậu ngồi yên để xem có tê hoặc chóng mặt không. Có thẻ lệnh tiếp nhận của Phản gián, những người xung quanh mới biết chuyện vừa rồi đã vượt khỏi một vụ giành tiền công."
+          "text": "Hồ nheo mắt sau lớp mặt nạ."
         },
         {
           "type": "paragraph",
-          "text": "Đứa trẻ ôm gói dép đứng sát vách, mắt nhìn Ren."
+          "text": "Cậu nhóc bắt trúng một chi tiết anh chưa kịp cúi xuống kiểm trên đế giày tù binh. Đội Trùng bám dấu an toàn hai cánh sẽ mất ít nhất bốn phút để khép vòng qua rãnh có bẫy — đủ cho tên trinh sát đốt sạch ống tin thành tro rồi tự sát nếu biết phía sau đã thua."
         },
         {
           "type": "paragraph",
-          "text": "— Con không lấy tiền. Con chưa được trả."
+          "text": "Naruto giơ hai ngón tay lên ngang ngực:"
         },
         {
           "type": "paragraph",
-          "text": "Ren ngồi xuống, đặt miếng gỗ lên chiếc ghế còn trống."
+          "text": "— Tôi không tự lao bản thể đi. Tôi ở lại đây với thầy Yamato. Anh cho tôi tung hai Ảnh Phân Thân chạy cắt mặt theo mũi người bên anh. Có bẫy thì phân thân tôi ăn thay, nổ tan thành khói cũng chẳng phiền ai cõng xác tôi về! Đổi lại, nếu phân thân tôi ép được hắn lộ góc sớm hơn một phút để người của anh tóm sống giữ nguyên ống tin, anh nợ tôi một câu xin lỗi vì gọi tôi là \"đứa nhỏ\"!"
         },
         {
           "type": "paragraph",
-          "text": "— Tôi cần cháu kể ai đưa cái này, vào lúc nào. Chuyện tiền để sau."
+          "text": "Khe đá im ắng suốt ba nhịp thở. Sakura nhìn Naruto vừa ngạc nhiên vừa nhẹ nhõm hẳn đi; vai Yamato cũng khẽ thả lỏng. Cú vấp ở Thảo Quốc vẫn đau rát đó, nhưng cậu học trò này đã biết dùng cái đầu và vũ khí mạnh nhất của mình thay vì lấy mạng thật ra đánh cược."
         },
         {
           "type": "paragraph",
-          "text": "— Con phải về quán."
+          "text": "Hồ liếc sang đội trưởng Trùng. Đội trưởng Trùng gật gọn một cái, xác nhận phân thân mở góc ép mồi hợp với tốc độ khép vòng của đội."
         },
         {
           "type": "paragraph",
-          "text": "Nó nhìn người thợ sửa ô đang bị đưa qua đường. Người ấy ngoái đầu, mắt ghim vào nó. Kén bước sang che đúng đường nhìn, hỏi Ren có cần đưa đứa trẻ vào chỗ yên trước không."
+          "text": "Khóe miệng Ren dưới lớp mặt nạ nhếch lên rất khẽ."
         },
         {
           "type": "paragraph",
-          "text": "Anh nhận ra mình đang hỏi giữa nơi kẻ thuê nó vẫn có thể ra hiệu. Ren cầm miếng gỗ lên, bảo người của Phản gián nhận em nhỏ riêng, có người hỗ trợ dân sự, đợi tâm trạng ổn mới lấy lời kể. Anh không giữ nó ở ngoài làm một nhân chứng thuận tiện."
+          "text": "— Một phân thân thôi, — Hồ thu cánh tay chặn lại. — Cậu không còn đủ khí ném bừa đi chơi đâu. Và nghe rõ: phân thân của cậu chịu quyền điều phối của đội trưởng Trùng. Họ bảo dừng là dừng, bảo rẽ là rẽ. Quá ba phút không bắt được thì tự giải. Đồng ý thì làm, không thì đứng im nhìn tôi đi bắt."
         },
         {
           "type": "paragraph",
-          "text": "Naruto nhìn theo đứa nhỏ đi, rồi cúi nhặt mảnh vải quấn chân bị tuột. Cậu rũ bụi, cuộn lại trong tay."
+          "text": "— Được! — Naruto bắt chéo ngón tay."
         },
         {
           "type": "paragraph",
-          "text": "— Em tưởng ông ấy chỉ giữ tiền công của nó, — cậu nói với Ren. — Lúc ông ấy nhìn nó, em mới thấy nó sợ hơn lúc nhìn dao."
+          "text": "Bùm!"
         },
         {
           "type": "paragraph",
-          "text": "Ren đứng lên."
+          "text": "Làn khói trắng tan ra, một Naruto nữa xuất hiện bên cạnh, ánh mắt sắc lẻm không chút mệt mỏi. Đội trưởng Trùng vẫy tay ra hiệu, dẫn hai đội viên cùng phân thân Naruto lao vọt vào rãnh nước sương mù phía tây."
         },
         {
           "type": "paragraph",
-          "text": "— Có những chỗ người ta không cần cầm dao để giữ người khác lại."
+          "text": "Bản thể Naruto hơi chao người khi chia chakra nhưng đứng vững lại ngay, dựa lưng vào tảng đá cạnh Yamato."
         },
         {
           "type": "paragraph",
-          "text": "Naruto vẫn nhìn theo người hộ tống. Ren đứng cạnh cậu tới khi đứa nhỏ qua khỏi cửa ngõ."
+          "text": "— Thấy chưa? Tôi đâu có ngu tới mức tự đâm đầu vào bẫy, — cậu lẩm bẩm, vẫn còn ấm ức."
         },
         {
           "type": "paragraph",
-          "text": "Tiểu đội Ảnh tìm thấy phía sau hai giường một khe nhìn qua vách. Chiếc gương được đặt để người trong phòng kín thấy khách đi qua hành lang, còn người tóc ép hỏi bệnh tật, số người, giờ tới rồi báo vào bằng những nhịp chạm lược."
+          "text": "— Khôn hơn ba năm trước được nửa gang tay rồi đấy, — Hồ đáp, xoay người kiểm tra dây trói trên hai tù binh. — Nhưng đừng vội mừng. Nếu ống tin chẳng có chữ nào về thằng bạn nhà cậu, cậu vẫn nợ tôi một trận chửi vì tội suýt làm vỡ đội hình đầu trận."
         },
         {
           "type": "paragraph",
-          "text": "Trong hốc tường có nhiều miếng gỗ khác nhau, tương ứng các hẹn phòng. Một cuốn sổ chỉ ghi đặc điểm và giờ, không ghi họ tên đầy đủ. Bên cạnh một hàng chữ về người chột mắt là giá tiền bị sửa hai lần. Ảnh tách dòng ấy cho bộ phận đối chiếu, không tự kết luận đang nói tới Kakashi hay bất kỳ người quen nào."
+          "text": "— Này! Ai cho anh quyền chửi tôi?! Anh rốt cuộc là ai trong Ám Bộ mà nói chuyện nghe y hệt một ông chú khó tính tôi quen trong làng thế hả?!"
         },
         {
           "type": "paragraph",
-          "text": "Khách ngủ ở đây được bán cùng chỗ ngủ của mình cho những người khác."
+          "text": "Chưa kịp để Sakura kéo áo can Naruto, sâu trong màn sương phía tây đã vang lên một tiếng nổ trầm đục."
         },
         {
           "type": "paragraph",
-          "text": "Ren đọc mô tả ngắn về miếng gỗ ba sóng. Hàng chữ chờ điền còn trống. Nếu anh mang tên một nguồn thật, hoặc nói người ấy đang bị thương ở đâu, điều đó có thể đã nằm ở đây trước khi cả hai tìm được chiếc giường."
+          "text": "Ầm!"
         },
         {
           "type": "paragraph",
-          "text": "Sasuke là một cách thử khác. Kẻ biến hình khai ban đầu rằng chủ nhà muốn giữ cậu tóc vàng đủ lâu để hỏi đường vừa đi, ai đi cùng và khi nào cậu thường ra khỏi làng. Những câu ấy còn phải được đối chiếu với lời hai kẻ kia. Hắn chép hình từ tờ truy tìm, tập vài câu do người sửa ô dạy, không hề tới nơi Naruto vừa trở về."
+          "text": "Quầng khói trắng bốc qua tán thông thấp, cành cây gãy răng rắc. Bản thể Naruto rùng mình một cái, nhắm chặt mắt rồi mở bừng ra ngay giây sau đó."
         },
         {
           "type": "paragraph",
-          "text": "Ren cho niêm căn nhà theo lệnh đã có trong nhiệm vụ, giao Phản gián giữ người và vật. Anh chỉ lấy bản ghi những điều mình trực tiếp nhìn thấy, cùng mẫu bột được bọc riêng. Ảnh ở lại giữ cửa tới khi người nhận kiểm xong phòng cuối."
+          "text": "— Phân thân tan rồi! — cậu reo lên, mắt sáng rực xen chút bàng hoàng. — Hắn cài hai lá bùa nổ dọc rãnh cạn thật! Phân thân của tôi đạp trúng dây căng sát nước làm nổ bẫy, lộ đúng chỗ hắn nấp sau hốc cây... người bên anh ập vào khóa tay trước khi hắn kịp đốt ống tre!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy hai phút sau, đội trưởng Trùng và hai đội viên bước ra khỏi màn sương, áp giải tên trinh sát mặt cắt không còn giọt máu, hai cổ tay bị khóa thép, miệng nhét vải chống cắn độc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Trùng trình thẳng chiếc ống tre sơn đen còn nguyên nắp sáp lên tay Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có thương vong bên ta. Nếu đi bám dấu thường, hắn đã kịp tiêu hủy vật chứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ đón ống tre, xoay nhẹ dưới ánh nắng loang qua tán thông. Ánh mắt anh dừng ngay trên dấu sáp đỏ bị cắt xéo một góc sắc lẹm ở nắp đậy — một kiểu đánh dấu lạ mắt không thuộc ký hiệu của bất kỳ làng lớn nào, càng không phải dấu của Âm Ẩn hay Orochimaru."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh nhét gọn ống tre vào túi niêm phong kín, kẹp chì phân bộ giữ nguyên trạng để chuyển Phản gián và Cục Tình báo đối chiếu cùng hồ sơ bến đò tiền thỏi hai hôm trước và tuyến Ueda, không tự ý bóc đọc tại chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi anh quay sang Naruto. Cậu thiếu niên đứng thẳng lưng, ánh mắt mong chờ dõi theo tay anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này, — Hồ nói, giọng trầm hẳn và thẳng thắn, không mỉa mai nữa. — Không có dấu của Thảo Quốc hay Orochimaru trên vỏ ống này. Tám chín phần là gã mặt sẹo kia chỉ nghe phong thanh đoàn cậu về từ hướng đó nên mượn tên bạn cậu làm mồi câu cậu lao vào bẫy nổ thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh sáng trong mắt Naruto chậm rãi dịu xuống. Cậu cúi nhìn mũi giày dính bùn một giây, bàn tay nắm chặt rồi từ từ buông lỏng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ra vậy... — cậu nói khẽ, giọng mang nỗi mệt mỏi sâu hoắm của người vừa đặt cược lần cuối rồi lại trắng tay. — Xin lỗi vì làm phiền mấy anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần xin lỗi, — Hồ đáp. — Vụ bẫy nổ thì tôi đúng, cậu lao bản thể vào đó là chết dở. Nhưng vụ bùn đất đỏ với góc cắt bằng phân thân thì cậu đúng. Không có cú đánh liều có tính toán đó, đội tôi mất trắng ống tin này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto ngẩng phắt đầu lên, ngạc nhiên chớp mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Coi như hòa. Tôi nợ cậu một câu thừa nhận: hôm nay cậu không phải \"đứa nhỏ\". — Hồ quay người bước ngang qua Yamato. — Nhưng lần sau gặp ngoài rừng mà còn dám lao ra trước khi đồng đội khóa góc, tôi vẫn đập cho nằm im đấy. Đừng tưởng được khen một câu là lên mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato nén cười, nghiêm mặt gật đầu với Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn Phó Chỉ huy tới kịp lúc. Nếu không có hai tiểu đội và cú cắt khí vừa rồi, chúng tôi đã mất người hoặc lộ báo cáo. Phần tường trình về trận phục kích, tôi sẽ nộp bản đối chiếu riêng lên Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sở trực đã nhận tín hiệu và điều tổ Phản gián ra trạm tây ba tiếp nhận hiện trường cùng ba tù binh áp giải về Cục Tình báo theo lệnh Bộ trưởng; hai thi thể chuyển về Phân bộ Truy bắt–Thu hồi đối chiếu danh tính, — Hồ trao đổi gọn với Yamato bằng giọng đồng nghiệp đủ nhỏ để ngoài hai người không ai nghe rõ. — Cậu đưa đội về Tháp đi. Mấy người sau lưng cậu sắp gục hết rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato gật nhẹ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sai là thành viên tăng cường chính thức đợt này. Còn tôi, trước mặt Đội 7 cứ gọi là Yamato giúp tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã rõ, đội trưởng Yamato."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ra hiệu thu quân. Hai đội Ảnh và Trùng chia nhóm gọn gàng: một cánh áp giải ba tù binh đã khóa chặt khớp và bùa ấn ra trạm tây ba, một cánh bọc thi thể cùng mẫu dầu cháy, xong bàn giao sẽ trả thẳng về chỉ huy Cụm hai nghỉ ca. Hồ đứng chốt sau cùng cho tới khi đoàn Đội 7 đi khuất qua mỏm rừng thông hướng về cổng làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đợi bóng họ khuất hẳn, anh mới ấn nhẹ tay trái lên vết băng ở ngón cái tay phải đã rịn một chấm đỏ mờ. Năm tên sát thủ chuyên nghiệp dám chặn đánh thẳng đoàn công vụ cấp S của Konoha ngay sát cửa nhà — bàn tay vô hình ngoài ranh làng rõ ràng không còn định chỉ ẩn mình ở những bến đò lẻ nữa."
         }
       ]
     },
     {
       "id": "sec-6",
       "order": 6,
-      "heading": "VI. Chỗ trống thứ tư",
+      "heading": "VI. Người quen trong nắng chiều",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Trên đường lên Tháp, Naruto bước cạnh Ren, không còn đi lùi như những lần muốn hỏi cho bằng được một câu trả lời."
+          "text": "Bốn giờ chiều, nắng cuối tháng ba ngả màu mật ong rải dài xuống bậc đá trước Tháp Hokage."
         },
         {
           "type": "paragraph",
-          "text": "— Chú biết chỗ đó nguy hiểm từ trước à?"
+          "text": "Bàn giao xong hồ sơ cho Ưng, gửi ống tre niêm phong theo tuyến Phản gián sang Cục Tình báo, nhận thông báo giới hạn từ văn phòng Hokage xác nhận đoàn Thảo Quốc đã gặp Sasuke tại nơi của Orochimaru nhưng không đưa về được cùng tư cách chính thức của Yamato và Sai, Ren thay lại miếng gạc mới cho hai mũi chỉ trên ngón cái rồi đổi sang bộ áo dài tay xanh sẫm của một Thượng nhẫn bình thường, kéo kín tay áo che hình xăm bắp tay trái."
         },
         {
           "type": "paragraph",
-          "text": "— Biết người giao dịch có thể bán tin. Chưa biết họ dùng trẻ con, chưa biết có người giả Sasuke."
+          "text": "Anh ghé quán góc phố mua hai xiên bánh gạo nướng ăn lót dạ từ sáng, thong thả rẽ ngang khoảng sân trước Tháp để tiện đường về nhà."
         },
         {
           "type": "paragraph",
-          "text": "— Nếu em không tới thì chú vẫn để nó đi vào?"
+          "text": "Và người đầu tiên anh đụng mặt dưới chân cầu thang đá lại là Hatake Kakashi."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhìn nếp vải đen trong tay Naruto. Anh nghĩ tới phương án sáng nay, có một người thợ sửa ô trưởng thành ở vị trí người giao, có hai hướng quan sát, có người giữ cửa. Khi đứa trẻ thay chỗ, anh đã muốn dùng nguyên mọi phần còn lại."
+          "text": "Gã Thượng nhẫn tóc bạc đứng tựa lan can, tay cầm một cuốn sổ nhỏ, dáng vẻ nhàn nhã hết mức. Cách đó vài bước, Naruto, Sakura, Sai và Yamato vừa bước ra khỏi cửa Tháp sau buổi báo cáo; cả bốn đã rửa mặt và thay băng mới nhưng nét nặng nề vẫn chưa tan hết."
         },
         {
           "type": "paragraph",
-          "text": "— Có lẽ tôi sẽ giữ nó đi trước thêm một đoạn. Cậu đã khiến tôi xem lại điều đó."
+          "text": "Ren định lách mép sân đi thẳng thì Kakashi đã vẫy tay gọi rõ to:"
         },
         {
           "type": "paragraph",
-          "text": "Naruto ngẩng lên, như không ngờ anh trả lời vậy. Cậu không reo mừng, chỉ cất mảnh vải vào túi."
+          "text": "— Ồ, Kurose! Đi đâu về mà tay cầm bánh gạo thong dong thế? Tưởng cậu bận trực cả chiều?"
         },
         {
           "type": "paragraph",
-          "text": "— Em không muốn bị bảo đừng tin gì nữa. Có lúc tin là giả, nhưng người đưa nó vẫn là người thật."
+          "text": "Ren thở dài trong bụng, đành rẽ tới, nhai nốt miếng bánh rồi nhìn Kakashi bằng ánh mắt hết sức thiếu thiện cảm."
         },
         {
           "type": "paragraph",
-          "text": "— Tôi biết."
+          "text": "— Tiền bối gọi tôi lại để xin ăn hay định kể tiếp chuyện hồi sáng tiền bối đứng cổng tây đọc sách mòn nửa cuốn?"
         },
         {
           "type": "paragraph",
-          "text": "Lần này Ren nói chậm. Cậu thiếu niên cạnh anh đang ôm một thất bại lớn hơn cuộc giao dịch ở phố chợ. Anh không định lấy việc vừa làm được để cân cho nó nhẹ đi."
+          "text": "Naruto nghe thấy giọng quen thuộc liền quay phắt lại."
         },
         {
           "type": "paragraph",
-          "text": "Ở chân Tháp, họ gặp một Ám Bộ đứng cách cửa vài bước, mặt nạ có vệt sơn ngang thái dương. Người ấy kiểm thẻ vào của Ren, trao đổi hiệu với chốt cửa rồi trả lại, không hỏi anh vừa đi đâu giữa những người ngoài. Bên trên cửa phụ có một bóng áo khác dịch chỗ khi đoàn Tenzō tới gần. Cận vệ trực tiếp và chốt giữ địa điểm đang dùng hai khoảng quan sát khác nhau."
+          "text": "— Chú Kurose!"
         },
         {
           "type": "paragraph",
-          "text": "Trên thẻ nhận ca có dấu điều động của Bộ trưởng: hai tiểu đội hiện hữu Cụm một từ hôm nay biệt phái bảo vệ trực tiếp Hokage, một trực, một nghỉ để thay. Ren cất thẻ về; hai đội ấy đã ra khỏi phần lực lượng anh có thể gọi theo một lệnh điều phối thông thường. Anh đi đúng lối dành cho khách công vụ, để đội Naruto vào cửa trình nhiệm vụ trước."
+          "text": "— Về rồi đấy à, — Ren gật đầu với cậu thiếu niên, liếc chào Sakura và Yamato đúng phép lịch sự đồng nghiệp trong làng, không để lộ chút quen biết ngầm nào với người đội trưởng mặt trầm kia. — Đi công tác xa về mà trông cái mặt cứ như vừa bị ai giật mất bát mì thế?"
         },
         {
           "type": "paragraph",
-          "text": "Kakashi đang chờ họ ở đầu cầu thang."
+          "text": "— Chú đừng chọc em nữa, — Naruto nhăn mặt, rồi mắt cậu chợt sáng bừng, chỉ thẳng vào Ren mà nói với Kakashi. — À đúng rồi, thầy Kakashi! Nãy trên báo cáo tụi em có kể vụ bị phục kích ngoài rừng tây đấy! Cái ông Ám Bộ đeo mặt nạ hồ ly tới cứu tụi em đánh gắt kinh khủng, dùng chiêu gì mà tắt phụt cả biển lửa trong im lặng luôn..."
         },
         {
           "type": "paragraph",
-          "text": "Ông nhìn Naruto, Sakura, Sai rồi Yamato. Chỉ một lượt thôi, ánh mắt dừng lâu hơn ở vai áo Naruto bị xước. Sakura báo vết xước nông, qua kiểm tra ban đầu chưa thấy dấu độc, vẫn cần theo dõi. Ông mới bước xuống thêm một bậc."
+          "text": "Ren cầm xiên bánh đưa lên miệng, mặt phẳng lặng như mặt nước."
         },
         {
           "type": "paragraph",
-          "text": "— Về rồi à."
+          "text": "— Nghe oai thế cơ à? — Kakashi nhướng một bên lông mày, con mắt phải liếc xéo sang Ren đầy hứng thú. — Rồi sao nữa, Naruto?"
         },
         {
           "type": "paragraph",
-          "text": "Naruto đứng thẳng, môi động đậy, cuối cùng chỉ gật."
+          "text": "— Nhưng cái miệng của ông ấy thì độc địa kinh khủng luôn! — Naruto vung tay tả hăng hái, không hề thấy khóe miệng Yamato bên cạnh đang hơi giật lên. — Chửi thằng địch mặt sẹo không ngóc đầu lên nổi, quay sang chọc cả Sai mặc áo thiếu vải, xong còn mắng em té tát trước mặt cả đội! Cái giọng đâm thẳng vào tim đen người ta đó, em thề luôn... nghe y đúc chú Kurose nhà mình lúc lên cơn khó ở!"
         },
         {
           "type": "paragraph",
-          "text": "Kakashi đưa tay nhận chiếc túi bị lệch trên lưng học trò. Cậu giữ quai một lúc như chưa biết có được buông hay không, rồi giao nó sang. Sai nhìn khoảng giữa hai người, khép quyển sách vẫn cầm từ ngoài phố."
+          "text": "Khoảng sân trước Tháp rơi vào một giây im lặng."
         },
         {
           "type": "paragraph",
-          "text": "Ren đứng lùi ở đầu hành lang. Anh đã thấy nhiều đoàn trở về đi qua bậc thang ấy. Có đoàn mất người, có đoàn đủ người mà cái tên quan trọng nhất vẫn ở lại ngoài ranh làng. Không ai dưới sảnh hỏi tại sao lần này bốn người tới mà trên mặt chỉ có vẻ của ba người đang cố đứng cạnh một chỗ trống."
+          "text": "Sakura chớp mắt nhìn gương mặt bình thản của Ren rồi tự lắc đầu — giọng sau mặt nạ sứ vang nén khác hẳn, vả lại chú Kurose là Thượng nhẫn làm việc quen mặt trong làng, làm sao trùng với vị Phó Chỉ huy Ám Bộ cầm hai tiểu đội sắc lạnh ngoài khe đá được."
         },
         {
           "type": "paragraph",
-          "text": "Naruto quay lại trước khi theo thầy lên phòng."
+          "text": "Riêng Sai nghiêng đầu, đôi mắt đen dán thẳng vào miếng gạc trắng mới tinh trên tay phải đang cầm xiên bánh của Ren, rồi liếc lên bờ vai anh."
         },
         {
           "type": "paragraph",
-          "text": "— Chú Kurose. Lúc ở trong đó, chú bỏ tay kia ra rồi mới bước vào, đúng không?"
+          "text": "— Thú vị thật, — Sai nói đều đều. — Không chỉ cách nói chuyện, tư thế vai trái hơi đẩy lên trước khi đứng của chú cũng khá giống người đó."
         },
         {
           "type": "paragraph",
-          "text": "Ren nhận ra cậu đang nói tới cú phản đòn, những gì phân thân kịp thấy trước lúc tan."
+          "text": "Ren nuốt miếng bánh xuống cổ họng, sắc mặt không đổi lấy một phân. Anh nhìn thẳng sang Sai bằng ánh mắt vô tội:"
         },
         {
           "type": "paragraph",
-          "text": "— Giữ cả hai tay hắn thì tôi không còn tay chặn dao. Hắn đã chuẩn bị cho việc tôi tham giữ chiếc lược."
+          "text": "— Này cậu nhóc, lần đầu gặp mặt đã soi từ vai tới tay đàn anh rồi à? Thầy cậu dạy cậu vẽ người bằng cách nhìn trộm người lạ ngoài sân thế hả? Còn Naruto, về tới làng mà đầu óc vẫn lơ mơ trên ngọn cây đấy. Ám Bộ người ta tinh nhuệ lạnh lùng ít nói, rảnh đâu mà đứng giữa rừng đấu khẩu với mấy đứa như cậu. Chắc bị khói hun nhiều quá nên nghe nhầm giọng người ta thành giọng tôi thôi."
         },
         {
           "type": "paragraph",
-          "text": "Naruto thử xoay cổ tay mình, dừng khi Sakura nhìn xuống băng mới."
+          "text": "Kakashi khẽ ho một tiếng sau lớp vải bịt mặt, khóe mắt cong lại đầy vẻ khoái trá của một con cáo già vừa nắm gọn chuôi dao."
         },
         {
           "type": "paragraph",
-          "text": "— Khi nào rảnh chú chỉ em cách bước ấy nhé. Em cứ hay lao thẳng."
+          "text": "— Naruto nói thế oan cho chú Kurose quá rồi, — Kakashi lên tiếng, giọng ngọt như mía lùi. — Chú Kurose nhà mình hiền lắm. Chỉ lạ là cứ hôm nào làng có việc bận cần tăng cường tuần tra ngoài cửa tây, y như rằng cuối chiều mình lại thấy chú ấy thảnh thơi mua bánh gạo với miếng băng mới toanh trên tay phải. Chắc trùng hợp cả thôi nhỉ, Kurose?"
         },
         {
           "type": "paragraph",
-          "text": "Ren liếc lên Kakashi."
+          "text": "Ren quay phắt sang trừng mắt nhìn Kakashi."
         },
         {
           "type": "paragraph",
-          "text": "— Hỏi thầy cậu trước. Ông ấy rất giỏi giao học trò cho người khác rồi đứng ngoài xem."
+          "text": "— Tiền bối rảnh quá thì lên phòng Hokage mà nhận giấy phạt đi muộn đi. Đừng đứng đây bịa chuyện làm hư trẻ con. Ngón tay này tôi kẹp cửa tủ hồ sơ từ mấy hôm trước, tiền bối biết thừa còn hỏi!"
         },
         {
           "type": "paragraph",
-          "text": "Kakashi đón câu ấy bằng một cái gật hết sức nghiêm túc."
+          "text": "— Ồ, kẹp cửa tủ hồ sơ à? — Kakashi gật gù cực kỳ nghiêm túc, rút từ túi áo vest ra một tờ giấy mỏng gấp tư giơ nhẹ trước mặt Ren. — Thế mà lúc nãy trên văn phòng, Tsunade vừa dặn tôi nếu gặp cậu ngoài sân thì đưa hộ cái giấy trích lương bồi thường mảng gạch sân tập số bảy bị đạp nứt sáng hôm kia. Nghe đâu lúc cậu với Guy tập chạy tải, Guy hăng quá đá nứt hai phiến đá lát, xong ghi luôn tên cậu vào mục người đồng ký chịu trách nhiệm rồi chạy mất."
         },
         {
           "type": "paragraph",
-          "text": "— Thế mai anh cũng mang một túi cát tới nhé. Guy đang cần thêm người làm mẫu."
+          "text": "Ren đứng chết trân tay cầm que tre, mắt dán xuống con dấu đỏ chót của Tsunade rồi ngước lên nhìn nụ cười ẩn sau lớp vải bịt mặt của Kakashi. Đúng lúc ấy, bóng áo xanh lá đậm đầy nhiệt huyết của Might Guy đã lấp ló ở đầu phố, đang vung tay chạy rầm rập về phía sân Tháp như thể định lôi ai đó ra sân tập bổ sung buổi chiều."
         },
         {
           "type": "paragraph",
-          "text": "Naruto nhìn qua hai người, rồi nhìn Sakura như muốn biết mình vừa vô tình xin vào một chuyện gì. Ren chỉ vào cửa phòng phía trên."
+          "text": "— Tiền bối... — Ren nghiến răng hạ giọng. — Tiền bối giấu tờ giấy đó từ sáng rồi đợi tới giờ này mới rút ra đúng không?"
         },
         {
           "type": "paragraph",
-          "text": "— Đi báo cáo đi. Cái bước ấy vẫn còn ở đây sau khi cậu báo xong."
+          "text": "— Tôi chờ xem chiều nay cậu có tự tìm tới nộp đơn xin sửa gì nữa không để gộp một lượt cho đỡ tốn giấy của làng, — Kakashi đáp nhẹ tênh, vỗ tờ giấy lên ngực Ren. — Cầm lấy mà ký đi. Mà Guy sắp tới nơi rồi đấy. Đứng đây thêm mười giây nữa là chiều nay cậu khỏi về ngủ, ra sân trồng cây chuối với cậu ấy luôn cho khỏe ngón cái."
         },
         {
           "type": "paragraph",
-          "text": "Kakashi dẫn họ lên. Ren đứng chờ tiếng chân qua góc cầu thang, mới rẽ vào đường nội khu để thay đồ."
+          "text": "Naruto đứng cạnh nghe hai người lớn đấu khẩu thì ngẩn tò te, quay sang hỏi Sakura:"
         },
         {
           "type": "paragraph",
-          "text": "Ở nội khu, Ảnh đang đợi bên người trực tiếp nhận. Cả bốn người của tiểu đội đã trở lại; Kén tháo mẩu dây đỏ khỏi chân chim, người trấn quán nước đem về tên đứa trẻ: Nao. Em đã chịu kể chỗ ngủ cũng là kho đồ của người thợ sửa ô. Bên dân sự đang tìm người thân và chỗ ở tạm cho em."
+          "text": "— Chú ấy kẹp cửa tủ hồ sơ thật à?"
         },
         {
           "type": "paragraph",
-          "text": "Ren ghi tên ấy vào phần lời chứng cần tiếp nhận, gửi hai đồng tiền công giữ hộ đã hẹn nhờ người tiếp nhận trao cho Nao. Anh trả người về chỉ huy Cụm hai theo giờ đã giao, gửi Ảnh giữ bản vẽ góc nắng ở hành lang để Phản gián kiểm đường nhìn qua gương. Dải tin y liệu Nha chuyển tới có hai dòng: Lau còn tê chân, đang theo dõi; Sẻ được nghỉ tải nặng. Ren để nó cạnh hồ sơ nhiệm vụ sông, tách khỏi việc ở nhà hát."
+          "text": "— Chú ấy mà chịu ký tờ giấy trích lương kia thì tớ mới tin, — Sakura lắc đầu cười bất lực."
         },
         {
           "type": "paragraph",
-          "text": "Chiều ấy, Tsunade cho chuyển tới Hồ phần thông báo được phép biết của nhiệm vụ Thảo Quốc: đội đã gặp Sasuke tại nơi Orochimaru sử dụng, chưa đưa được cậu về; Tenzō dùng mật danh Yamato khi chỉ huy đội theo lệnh bà, Sai là thành viên tăng cường đã được duyệt. Kèm theo là yêu cầu đối chiếu địa điểm tiếp nhận nguồn với Cú và Báo trước khi trình phương án của Jiraiya. Ren đánh dấu nhà hát vào phần nguy cơ cần loại trừ: khách có thể khóa cửa mà vẫn bị người khác nhìn thấy."
+          "text": "Ren nhét vội tờ giấy vào túi áo, lườm Kakashi một cái sắc lẻm mà biết thừa mình vừa thua trắng ván này. Anh ném que tre vào thùng rác vệ đường, buông câu cuối trước khi lách nhanh sang lối rẽ phía nam tránh đường chạy của Guy:"
         },
         {
           "type": "paragraph",
-          "text": "Khi ra khỏi Tháp, anh quay qua quán nước lấy đôi dép. Chủ quán đã treo gói lên một chiếc đinh sau quầy, bên cạnh tấm áo mưa có nhiều mảnh vá. Người ấy đòi hai đồng tiền nước, một đồng giữ đồ, cộng thêm tiền chiếc chậu bị vỡ lúc chặn đường."
+          "text": "— Lần sau tôi mà thấy tiền bối nằm đọc sách ngoài cổng làng lúc đang trực nữa, tôi viết hẳn sớ kèm nhân chứng nộp thẳng lên bàn Hokage cho tiền bối đi chép kiểm điểm cùng Naruto!"
         },
         {
           "type": "paragraph",
-          "text": "Ren đếm tiền."
+          "text": "— Cứ tự nhiên, — Kakashi vẫy tay tiễn theo, mắt vẫn cong cười. — Giữ cái tay trái cho lành kẻo mai lại không ký nổi tên đấy!"
         },
         {
           "type": "paragraph",
-          "text": "— Cháu gửi một đôi dép, bác tính như gửi ngựa."
+          "text": "Khuất khỏi tầm mắt của Guy và khoảng sân ồn ào, Ren thả chậm bước ở đầu con dốc dẫn về khu nhà cũ."
         },
         {
           "type": "paragraph",
-          "text": "— Ngựa buộc ở cột không gọi người đánh nhau ngoài cửa, — chủ quán đáp, đưa chiếc quai chậu còn lành cho anh xem."
+          "text": "Anh ngoái đầu nhìn ngược về phía Tháp Hokage một lần cuối. Dưới nắng chiều kéo dài trên mặt đá xám, Kakashi vừa đặt tay lên vai Naruto nói nhỏ điều gì đó. Cậu thiếu niên áo cam gật đầu, vai vẫn còn trĩu xuống nhưng bước chân đi cạnh Sakura, Sai và Yamato không còn xiêu vẹo như lúc mới rời rừng sương. Bốn người bước song song nhau về phía con phố chính — một đội hình vừa ghép lại, nhưng bất cứ ai từng nhìn đội bảy ngày xưa đều thấy ngay cạnh vai Naruto vẫn còn khuyết một cái tên chưa chịu quay về."
         },
         {
           "type": "paragraph",
-          "text": "Anh trả đủ. Trên miếng giấy gói dép có thêm một nét bút nguệch ngoạc, một chữ vừa học viết: Nao. Chủ quán bảo thằng bé ký để khỏi ai lấy nhầm, còn nhờ nói là nó không mở gói."
+          "text": "Ren chạm nhẹ vào túi áo, nơi tờ giấy trích lương của Tsunade nằm cạnh nét ghi chú anh chép vội trong phòng trực về dấu sáp đỏ cắt xéo trên ống tin."
         },
         {
           "type": "paragraph",
-          "text": "Ren mang đôi dép về, đi hết con phố mới dừng trước bảng truy tìm đã thấy lúc trưa."
-        },
-        {
-          "type": "paragraph",
-          "text": "Tờ vẽ Sasuke vẫn ở đó. Bên dưới, một người thợ đang dán thông báo tìm thân nhân cho một đứa trẻ thất lạc, chừa khoảng cách để hai tờ khỏi đè lên nhau. Ren giữ góc giấy cho ông phết nốt hồ. Gió làm mép chân dung cũ phập phồng cạnh ngón tay."
-        },
-        {
-          "type": "paragraph",
-          "text": "Anh buông khi hồ đã bám, để cả hai tờ nằm yên trên cùng một bức tường."
+          "text": "Anh quay người, rẽ vào con ngõ nhỏ đầy bóng nắng dài cuối ngày. Mùi khói bếp từ các dãy nhà dân bay lên ấm áp — thứ bình yên mong manh mà mới buổi trưa hôm nay, ngay ngoài ranh rừng tây, anh và tám người của Cụm hai vừa phải dùng máu và ba giây câm lặng để giữ nó khỏi vỡ toang."
         }
       ]
     }
