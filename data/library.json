@@ -843,11 +843,11 @@
       "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
       "subtitle": "Kirishima Shun (Lân) · Phó tổng chỉ huy ANBU phụ trách tác chiến",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 6 chương",
+      "statusLabel": "Đang cập nhật · Đã có 7 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 6,
-      "nextChapter": 7,
-      "verifiedFullTextRange": "1–6",
+      "latestVerifiedChapter": 7,
+      "nextChapter": 8,
+      "verifiedFullTextRange": "1–7",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -869,7 +869,8 @@
             "hoa-anh-chiec-mat-na-thu-hai-ch-003",
             "hoa-anh-chiec-mat-na-thu-hai-ch-004",
             "hoa-anh-chiec-mat-na-thu-hai-ch-005",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-006"
+            "hoa-anh-chiec-mat-na-thu-hai-ch-006",
+            "hoa-anh-chiec-mat-na-thu-hai-ch-007"
           ]
         }
       ],
@@ -933,6 +934,16 @@
           "sectionCount": 4,
           "wordCount": 7519,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-006.json"
+        },
+        {
+          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-007",
+          "number": 7,
+          "title": "Tuyết rơi trên cầu lớn và mắt lưới biển đông",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6797,
+          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-007.json"
         }
       ]
     }
