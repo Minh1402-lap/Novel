@@ -1,0 +1,641 @@
+{
+  "id": "hoa-anh-chiec-mat-na-thu-hai-ch-006",
+  "storyId": "hoa-anh-chiec-mat-na-thu-hai",
+  "number": 6,
+  "title": "Bóng quỷ bên sườn cầu lớn và dấu mực dưới tháp",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 7519,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-10"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Trạm giam ngầm và hóa đơn của rùa già",
+      "blocks": [
+        {
+          "src": "assets/images/mn2-ch06-frost-stream.jpg",
+          "alt": "Dòng suối núi nước chảy xiết qua những tảng đá phủ rêu xanh thẫm giữa rừng cây rậm rạp, minh họa khe suối phía bắc đảo Sóng Quốc.",
+          "caption": "Khe suối đá lạnh lẽo ẩn sâu trong rừng phía bắc Sóng Quốc — nơi Lân xác nhận Momochi Zabuza vẫn còn sống và chạm trán thiếu niên kết ấn một tay mang luồng hàn khí băng giá. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "Daderot — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Oirase_Mountain_Stream_-_Towada,_Aomori_-_DSC01162.jpg",
+          "license": "Public domain (CC0 1.0) — https://creativecommons.org/publicdomain/zero/1.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba giờ chiều, ánh nắng nhạt xuyên qua khe thông gió bằng sắt rỉ xuống hành lang đá khu giam giữ tầng hai dưới lòng đất Konoha, lạnh tanh và nồng mùi thuốc sát trùng pha mực phong ấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân vừa bước qua cánh cửa thép dày cộp cùng hai người Tiểu đội Chồn, đặt Yanagi đang bất tỉnh xuống chiếc cáng gỗ kê giữa phòng tiếp nhận tù binh. Vết mực đen hình vòng tròn của Trấn Chú Tỏa Ấn dưới hõm cổ gã môi giới vẫn nằm im lìm như một chiếc vòng cổ tử thần khóa chết toàn bộ hệ kinh mạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chờ sẵn bên cạnh chiếc cáng gỗ là hai bóng người đứng trước bàn dụng cụ y tế và phong ấn: một y nhẫn mặc áo choàng trắng ngắn của Phân bộ Kỹ thuật, Y tế & Huấn luyện, và Phó hậu cần Quy trong chiếc mặt nạ mai rùa vẽ vân đồng sẫm quen thuộc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy không vội hỏi tới chuyện chiến công hay biên bản. Ông bước thẳng tới bên cáng gỗ, bàn tay đeo găng lụa mỏng đặt nhẹ lên hai huyệt cổ tay của Yanagi để kiểm tra nhịp mạch, rồi cúi sát xuống xem mạng lưới ký tự đen siết quanh hõm cổ tù binh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhịp tim bảy mươi hai, mạch khí đóng băng hoàn toàn, không có phản ứng dội ngược lên thùy não — Quy gật đầu ngắn gọn, giọng khô khốc nhưng mang rõ vẻ thẩm định của người nắm giữ toàn bộ mảng y tế và phong ấn ANBU. — Ra tay gọn đấy, Lân. Khóa được chú ấn xương ức trước khi nó đốt lên cuống não ở cự ly cận chiến thế này, coi như bốn dải bùa tôi xuất cho anh trước khi xuất kích không uổng công tổ kỹ thuật thức trắng pha mực."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhờ bùa chuẩn nên mới đỡ phải nhặt xác về — Lân tháo chiếc găng tay phải sờn mép vì giao chiến đưa cho y nhẫn kiểm tra qua một lượt, rồi tựa vai vào vách đá. — Nhưng kinh mạch cổ họng hắn bị ép sốc hơi gắt. Bảo người của ông giữ cho cái đầu hắn tỉnh táo trước tối nay, bên Phản gián đang chờ moi tên đầu mối trong tháp đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy ra hiệu cho chuyên viên y tế và phong ấn đặt một lớp bùa ổn định nhịp tim lên ngực Yanagi rồi đẩy cáng tù binh vào khu thẩm vấn bên trong, nơi tổ của Điệp đã trực sẵn. Đợi cánh cửa sắt khép kín lại, vị Phó hậu cần mới quay hẳn sang nhìn Lân, đôi mắt sau khe mặt nạ mai rùa nheo lại đầy ẩn ý:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phần cứu người tôi lo xong rồi. Còn phần của anh thì sao? Một khoảnh đất cháy đen rộng gần ba mươi mét ở bìa rừng Sóng Quốc, một chiếc xuồng gỗ của dân đánh cá bị anh ném Áp Không Ba nát vụn, cộng thêm khoản tiền cước thuê thuyền đêm gấp ba lần giá chợ mà Tiểu đội trưởng Chồn vừa khai vào sổ chi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ cuối hành lang, một bóng người cao lớn mặc áo choàng xám tro bước tới đứng cạnh cửa phòng trực — Phân bộ trưởng Phân bộ Tác chiến & Truy thu mang mật danh Đại Bàng, mặt nạ chim ưng xám sẫm. Nghe thấy giọng bàn tính quen thuộc của Quy, vị Phân bộ trưởng chỉ khẽ hừ một tiếng cực nhỏ trong cổ họng rồi lẳng lặng đứng chờ bàn giao quân số."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân liếc qua Quy một cái không hề nao núng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuyện đất cháy là ở Sóng Quốc, ngoài địa bàn trồng rừng của Konoha nên ông đừng hòng tính tiền cây với tôi. Chiếc xuồng gỗ kia là phương tiện tẩu thoát của Yanagi, coi như chiến lợi phẩm bị tiêu hủy tại trận. Còn tiền thuyền cá... nếu tôi không bắt sống được tên môi giới này mang về, chắc tháng sau Phòng Hậu cần của ông phải chi tiền lập bia mới cho mấy đứa nhỏ Đội 7 đấy. Chọn đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái miệng anh đúng là cứng hơn cả thép rèn của làng Sương Mù — Quy bật cười khẽ một tiếng khô khan, rút từ tay áo rộng ra một cuốn sổ bìa da dày đặt thẳng lên bàn gỗ. — Tiền xuồng với cước thuyền tôi duyệt chi vào mục nghiệp vụ khẩn. Nhưng đừng tưởng thoát được hết: tôi vừa đọc bản kiểm kê lưu trữ sáng nay, thấy anh gửi đơn xin mượn hai cuộn ghi chép sơ thảo về trận đồ dịch chuyển điểm neo của ngài Đệ Nhị trong kho mật. Ngài Đệ Tam chưa ký duyệt đâu, và nếu anh định ôm thêm cấm thuật mới về nghịch mà chưa thanh toán xong báo cáo hao mòn trang bị quý này của Phân bộ Tác chiến & Truy thu, tôi sẽ tự tay niêm phong cửa phòng nghiên cứu của anh đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân khựng lại đúng nửa giây. Chuyện ông mới gửi đơn xin đọc tài liệu mật tầng ba hồi đầu tuần mà lão rùa này đã nắm tận tay rồi — quả nhiên không có thứ giấy tờ nào lọt qua kho lưu trữ của Phó hậu cần."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi mới nộp đơn xin tham khảo, chưa động tới một nét mực nào — Lân đáp tỉnh bơ, quay sang gật đầu với Đại Bàng. — Nhiệm vụ Sóng Quốc tạm khép giai đoạn đầu. Tôi bàn giao lại hai người Tiểu đội Chồn về cho anh. Hai người đi áp giải tù binh từ chiều qua đã về đủ chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Về tới tổng bộ lúc nửa đêm qua và đang trong ca nghỉ bù cùng đội viên số 2 vừa theo anh về — Đại Bàng đáp gọn, giọng trầm đục đầy kỷ luật của một chỉ huy trực chiến lâu năm. — Cả bốn người của Chồn không ai bị thương nặng, vật chứng và hai tù binh đều đã chuyển sang tuyến của Điệp. Còn anh, Lân, Tổng chỉ huy Kình dặn anh nghỉ ngơi bốn tiếng, bảy giờ tối nay lên thẳng phòng làm việc của ngài Đệ Tam cùng các Phó tổng chỉ huy khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ — Lân gật đầu dứt khoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhìn theo bóng lưng Phân bộ trưởng Đại Bàng dẫn hai thành viên Tiểu đội Chồn lui về khu nghỉ ngơi của phân bộ, Quy khép cuốn sổ bìa da lại, giọng bỗng hạ xuống bình tĩnh và nghiêm túc hơn hẳn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói thật một câu ngoài sổ sách nhé, Lân. Cái vết sẹo thời đại chiến trên mấy cuộn giấy của Đệ Nhị không dễ đụng vào đâu. Thuật dịch chuyển điểm neo không phải thứ chỉ dựa vào lượng chakra hay tốc độ kết ấn là ép ra được như mấy chiêu Phong Độn của anh. Nếu sau đợt Sóng Quốc này ngài Đệ Tam đồng ý mở kho cho anh xem, nhớ báo trước cho tổ y tế bên tôi chuẩn bị thuốc hồi phục kinh mạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân im lặng nhìn vị Phó hậu cần hai giây, rồi khẽ gật nhẹ một cái:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lần đầu tiên thấy ông chịu chi thuốc trước khi tôi làm rách người đấy, Quy. Cảm ơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cảm ơn sớm — Quy xoay lưng bước về phía thang máy ngầm. — Thuốc tôi phát có ghi nợ vào phụ cấp quý tới hết đấy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Mẻ lưới từ miệng Yanagi và nước cờ trên tháp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bảy giờ tối cùng ngày, căn phòng làm việc trên đỉnh Tháp Hokage chìm trong làn khói tẩu nhẹ và ánh đèn dầu vàng ấm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng trước bàn giấy của Sarutobi Hiruzen là Tổng chỉ huy Kình, Lân, Điệp và Quy. Cánh cửa gỗ dày đã khóa chốt từ bên trong, ngoài hành lang không có bóng lính gác thường trực mà chỉ có hai đội viên của Phân bộ Hộ vệ & An ninh án ngữ ở hai đầu cầu thang ngầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mặt bàn gỗ, Điệp vừa trải ra hai tập biên bản khai thác còn thơm mùi mực mới: một bản của tên trinh sát thuộc hạ Rikuto bị bắt ngoài tuyến đường ra biển, và một bản dày hơn hẳn mang tên Yanagi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo ngài Hokage và Tổng chỉ huy — Điệp mở lời gọn lỏn. — Sau bốn tiếng ép cung liên hoàn kết hợp đối chiếu vật chứng từ Hẻm Thông Sậm, Yanagi đã khai toàn bộ đường dây buôn tin phía đông. Tên này chỉ là môi giới cấp trung chuyên gom lịch trình từ nội gián Konoha bán lại cho hai nhóm khách bên ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen khẽ rít một hơi tẩu thuốc, ánh mắt nâu sẫm lướt qua tập hồ sơ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai nhóm khách đó là ai? Hắn có biết mặt kẻ mua không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhóm phương Bắc đặt mua lịch trình của Uchiha Sasuke là một toán săn huyết kế đánh thuê hoạt động dọc vùng núi giáp Lôi Quốc — Điệp chỉ vào dòng tên khoanh tròn trên biên bản. — Chúng thuê người của Làng Mây đào ngũ là Rikuto đi bám sát, mục tiêu là bắt sống đứa trẻ tộc Uchiha ngay khi Đội 7 ra khỏi làng để bán lại cho một đầu nậu giấu mặt ở vùng biển phía bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn nhóm phương Đông nhắm vào Uzumaki Naruto? — Kình hỏi trầm tĩnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Yanagi khai nhóm này kín tiếng hơn nhiều — giọng Điệp hạ xuống sắc lạnh. — Chúng không tự lộ mặt mà liên lạc qua trạm thư chết ở thị trấn giáp ranh Thảo Quốc và biên giới đông, trả tiền bằng vàng thỏi không dấu đúc. Người của chúng từng dặn Yanagi chỉ cần kiểm tra lỗ hổng bảo vệ quanh Naruto và tìm cách tách Hatake Kakashi ra khỏi học trò càng lâu càng tốt. Riêng về vụ Sóng Quốc lần này, chính một tên trung gian mang giọng vùng biển đã đặt cọc riêng cho Yanagi hai mươi vạn lượng để thuê thêm quân của Rikuto và Zenkichi hớt tay trên ngay sau khi tay kiếm của Gatō hạ gục Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn phòng im lặng vài giây. Chỉ có tiếng lá đêm xào xạc lướt qua khung cửa kính tròn phía sau lưng vị Hokage già."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thế còn tờ giấy thông hành xuất kho tầng trong mang nửa con dấu vuông mực đỏ? — Lân hỏi thẳng, ánh mắt hướng xuống mảnh giấy xé góc nằm trong túi niêm phong giữa bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điệp khẽ lắc đầu dưới mặt nạ bướm đêm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó mới là phần đáng lo nhất. Yanagi khẳng định tờ giấy đó là do Matsuoka Kōzō đưa cho hắn để làm tin, bản thân hắn chưa từng tiếp xúc với người ký. Nhưng tổ Phản gián của tôi vừa truy ngược lô mực kháng nước và chất giấy gai dầu dùng để in tờ thông hành đó — Điệp dừng lại một nhịp, liếc nhanh sang Hokage Đệ Tam rồi mới nói tiếp: — Loại giấy đó thuộc lô vật tư lưu trữ từ mười hai năm trước của một kho phụ cũ dưới tầng hầm cánh tây, vốn đã bị niêm phong và chuyển giao quyền quản lý cho Hội đồng cố vấn sau vụ Cửu Vĩ. Hiện tại, chỉ có tuyến hậu cần khép kín của Shimura Danzō vẫn sử dụng lô giấy và mực đó cho các văn bản nội bộ ngoài sổ sách làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cây tẩu gỗ trên tay Hiruzen khựng lại trên không trung nửa tích tắc, rồi nhẹ nhàng hạ xuống khay sứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vẻ mặt già nua của Hokage Đệ Tam không hề lộ sự giận dữ bộc phát, nhưng nếp nhăn quanh khóe mắt ông sâu hẳn xuống, mang theo nỗi nặng nề của người từng chứng kiến biết bao mưu đồ chính trị xé nát nội bộ Konoha suốt nhiều thập kỷ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Góc dưới bên phải có chữ ký và con dấu đầy đủ đã bị xé mất — Hiruzen trầm giọng phân tích. — Chỉ dựa vào chất giấy gai dầu cũ và một nửa viền dấu vuông thời chiến, nếu ta đem ra đối chất trước Hội đồng cố vấn lúc này, Danzō có thể dễ dàng chối đây đẩy rằng kho cũ bị thất thoát giấy từ nhiều năm trước, thậm chí quay ngược lại cáo buộc ANBU chính quy tự dựng chứng cứ vu khống cố vấn cấp cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy nên chúng ta tạm thời chưa động vào lão già đó — Lân nói bình tĩnh, nhớ lại ánh mắt lạnh băng của Danzō ở hành lang tây sáng hôm qua. — Lão ta đã co tay cắt đuôi sạch sẽ từ cái hòm thư số bảy rồi. Nhưng nếu tên trung gian đặt cọc cho Yanagi ngoài Sóng Quốc vẫn còn liên lạc với mạng lưới của Gatō, đó sẽ là sợi dây mới dẫn ngược về những kẻ đang muốn làm suy yếu lực lượng quanh Naruto và Sasuke."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen gật đầu đồng tình, ánh mắt chuyển sang Lân:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta vừa đọc báo cáo sơ bộ của cậu về trận bờ hồ sương. Chuyện cậu nghi ngờ Momochi Zabuza chưa chết vì thái độ bất thường của tên thiếu niên đeo mặt nạ Truy Sát Vụ Ẩn... cậu đánh giá khả năng hắn quay lại đánh Đội 7 là bao nhiêu phần trăm?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trên tám mươi phần trăm, thưa ngài Đệ Tam — Lân đáp dứt khoát. — Thứ nhất, Zabuza là kẻ kiêu ngạo, bị một Thượng nhẫn Konoha đánh gục ngay hiệp đầu sẽ không bao giờ nuốt trôi cục tức đó nếu còn thở. Thứ hai, hai cây kim châm của tên thiếu niên kia mảnh như kim châm cứu huyệt của y nhẫn chứ không phải ám khí phá tim phổi; và đội Truy Sát Vụ Ẩn thực thụ không bao giờ vác nguyên một cái xác nặng gần trăm cân chạy khỏi hiện trường thay vì cắt thủ cấp mang về và đốt phần thân tại chỗ. Cuối cùng, theo lời khai của Yanagi, Gatō vẫn chưa thanh toán hết nửa khoản thù lao còn lại cho Zabuza — muốn lấy đủ tiền, gã đại đao kia bắt buộc phải quay lại cầu lớn Sóng Quốc trước khi ông lão Tazuna hoàn thành công trình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong khi đó, Hatake Kakashi vừa cạn kiệt chakra vì sử dụng Sharingan liên tục suốt trận đầu — Quy lên tiếng bổ sung ngắn gọn, giọng thực tế đúng chuyên môn y tế–hậu cần. — Theo hồ sơ sức khỏe lưu tại bệnh viện Konoha, mỗi lần Kakashi ép Sharingan quá ngưỡng ở trận kéo dài đều cần ít nhất năm đến bảy ngày mới hồi phục hoàn toàn thể lực lẫn tinh thần. Nếu Zabuza quay lại trong tuần này cùng với tên thiếu niên biết dùng kim châm y thuật kia, một mình Kakashi đang suy nhược rất dễ rơi vào thế hai đánh một."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí trong phòng trở nên đặc quánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sarutobi Hiruzen đứng dậy khỏi ghế, chắp hai tay sau lưng bước ra sát khung cửa kính nhìn xuống ánh đèn vàng rực trải dài khắp Konoha. Ông im lặng suy nghĩ khoảng mười nhịp thở rồi xoay người lại, giọng quyết đoán không chút chần chừ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta phê chuẩn mũi tăng viện ẩn mật thứ hai sang Sóng Quốc ngay trong đêm nay. Kình, anh truyền đạt yêu cầu sang Phân bộ trưởng Phân bộ Tác chiến & Truy thu cắt một tiểu đội khỏe mạnh, sở trường ẩn mật và phản ứng nhanh phối thuộc cùng Lân. Nhiệm vụ của cậu, Lân: bám sát vùng quanh cây cầu lớn và xưởng cảng của Gatō, cắt đứt mọi toán lính đánh thuê hoặc kẻ nối dây chợ đen muốn tiếp cận Đội 7; xác minh xem Momochi Zabuza có thực sự còn sống hay không và sẵn sàng bọc hậu cho Kakashi nếu trận đánh cầu lớn vượt khỏi tầm kiểm soát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa ngài Hokage — Kình cúi đầu nhận lệnh rồi quay sang Lân dặn thêm một câu ngắn. — Toàn quyền xử lý tình huống vòng ngoài thuộc về cậu, nhưng giữ vững nguyên tắc như cũ: không để Đội 7 phát hiện thân phận ANBU chính quy đang yểm trợ trừ trường hợp tính mạng của họ bị đe dọa trực tiếp không thể cứu vãn bằng cách khác. Ca trực điều phối ở tổng bộ tiếp tục giao Cụm trưởng Tê giữ thay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nắm rõ giới hạn — Lân gật đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước khi cả nhóm giải tán, Hiruzen bất ngờ gọi với lại một câu ngắn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— À, Lân. Đơn xin xem hai cuộn ghi chép sơ thảo về điểm neo không gian của ngài Đệ Nhị mà cậu nộp hồi đầu tuần... ta đã ký duyệt tạm thời rồi. Khi nào xong việc ở Sóng Quốc trở về lành lặn, Quy sẽ mở kho tầng ba cho cậu mượn đọc tại chỗ trong phòng niêm phong. Đừng để ta phải nghe tin Phó tác chiến mải nghiên cứu cấm thuật đến mức gãy chân ở ngoài đảo đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân gật đầu ngắn gọn một cái rồi theo chân Tổng chỉ huy Kình bước xuống lối ngầm để gặp Phân bộ trưởng Đại Bàng nhận người xuất kích ngay trong đêm."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Bến gỗ bốc cháy và toán quân của Sugiyama",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ba ngày sau, Sóng Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ rưỡi đêm, gió biển thổi lùa qua những rặng thông thưa ven vịnh Sóng Quốc mang theo hơi muối lạnh buốt và mùi nhựa gỗ mới xẻ từ bãi tập kết vật liệu bên rìa công trường cầu lớn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nằm cách ngôi làng chài nơi gia đình ông Tazuna sinh sống khoảng ba cây số về phía nam, bến gỗ phụ bên nhánh sông cạn vốn là chỗ công nhân Sóng Quốc chứa đà thép, xà gỗ lim và dây cáp phục vụ việc nối nhịp cuối cùng cho cây cầu vượt biển. Nhưng mấy ngày nay công trình tạm đình trệ một phần vì thợ xây cầu sợ bị người của Gatō đánh úp ban đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ đỉnh một giàn giáo gỗ cao mười hai mét ở góc tối bến bãi, Lân ngồi thu mình sau thanh xà ngang, chiếc mặt nạ Kỳ Lân sứ trắng phủ tro xám hoàn toàn ẩn mình trong bóng tối không đèn. Bên cạnh ông là Tiểu đội trưởng Dơi; ba đội viên còn lại của Tiểu đội Dơi — đơn vị vừa được Phân bộ trưởng Đại Bàng cắt sang sau gần một tuần nghỉ đủ từ trận Hẻm Thông Sậm — đang ém sát dọc ba gò đất khuất quanh bãi gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tai nghe vô tuyến tầm ngắn lúc này đang hoạt động ổn định ở tần số mã hóa vì trời đêm quang sương, nhưng cả đội vẫn giữ tuyệt đối im lặng, chỉ dùng hai nhịp gõ nhẹ vào vỏ tai nghe để truyền tin tránh lộ sóng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba ngày qua kể từ lúc trở lại đảo Sóng Quốc rạng sáng ngày thứ mười, đội năm người của Lân đã lập một trạm quan sát bí mật trên dãy đồi đá phía tây bắc, giữ liên lạc đường dài về Konoha bằng chim truyền tin giấu dưới hốc đá ven biển. Họ phát hiện Kakashi đang dưỡng thương tại nhà ông Tazuna và ngày nào cũng chống nạng dẫn ba đứa nhỏ Đội 7 vào rừng luyện leo cây kiểm soát chakra. Nhưng song song với sự yên ắng giả tạo đó, từ hai đêm nay, bến cảng của tập đoàn Gatō liên tục có thuyền nhỏ chở vũ khí và những nhóm côn đồ mang dao rựa từ đất liền sang đảo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng gõ đôi rất khẽ vang lên trong tai nghe của Lân — tín hiệu từ mũi trinh sát phía hạ lưu của Tiểu đội Dơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy hai phút sau, hai chiếc thuyền đáy bằng tắt đèn lướt êm vào bãi sỏi bên rìa bến gỗ. Mười hai gã đàn ông nhảy xuống bãi cát ướt, không mặc đồng phục thợ thuyền mà toàn bộ đều khoác giáp da sẫm lỉnh kỉnh trường đao, mã tấu và mấy bình dầu hỏa lớn vác trên vai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đi đầu toán người là một gã đàn ông cao gầy có chỏm tóc buộc ngược sau gáy, đeo chiếc bao tay sắt kín mu bàn tay phải và dắt hai thanh đoản đao bên hông — Sugiyama, kẻ cầm đầu đám tay chân đánh thuê vùng cảng dưới trướng quản lý cảng Kawabata của Gatō."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chia làm hai tổ — Sugiyama hạ giọng khàn đặc, vung tay chỉ thẳng vào dãy nhà kho chứa xà gỗ và dây cáp cầu lớn. — Ba đứa theo tao đi vòng qua khe suối phía bắc đem thùng thuốc bổ và gạo muối lên cho gã Zabuza trước khi tên nhóc mặt nạ quay lại kiểm tra. Tám đứa còn lại đổ sạch dầu hỏa quanh bãi gỗ này, đợi nghe tiếng còi từ bờ sông thì châm lửa đốt rụi toàn bộ vật liệu của lão Tazuna! Sáng mai tụi thợ cầu thấy sạch nhẵn sẽ tự động bỏ việc hết!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn chữ *đem thuốc cho Zabuza* vừa lọt qua gió đêm lên tới giàn giáo cao, ánh mắt Lân sau mặt nạ Kỳ Lân lập tức lạnh đi thấy rõ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Xác nhận hoàn toàn chính xác. Momochi Zabuza không hề chết, và đang ẩn náu ở một chỗ kín dọc khe suối phía bắc để hồi phục thương thế cùng tên thiếu niên đeo mặt nạ Vụ Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân không cần chờ chúng châm lửa vào đống gỗ sống còn của dân làng. Ông giơ tay phải ra hiệu thẳng xuống dưới: *cắt đường rút xuống thuyền, ưu tiên bắt sống Sugiyama hoặc một tên dẫn đường biết tọa độ hang ổ Zabuza, số còn lại dứt điểm gọn trước khi kịp châm dầu!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám gã côn đồ cầm bình dầu hỏa vừa tản ra sát chân đống gỗ lim chưa kịp vặn nắp bình thì ba bóng đen của Tiểu đội Dơi đã đáp xuống từ bóng tối như những con dơi săn đêm thực thụ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hả?! Cái gì...?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tiếng hô chiến đấu thừa thãi. Ba lưỡi đoản kiếm đen của Tiểu đội Dơi lướt qua cổ họng ba tên đi sát mép ngoài cùng trong một nhịp thở không kẽ hở, gọn đến mức bình dầu trên vai chúng còn chưa kịp chạm đất đã được đội viên Dơi dùng mũi giày đỡ nhẹ đặt xuống cát không gây một tiếng va chạm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng số còn lại quá đông và tản rộng. Tên thứ tư đứng gần đống dây cáp vừa kịp rút cây đuốc đánh lửa định ném vào vũng dầu vừa đổ loang ra mặt đất!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trên giàn giáo cao mười hai mét, Lân bật người lao thẳng xuống giữa sân bãi. Trên đường rơi, tay phải ông đã kẹp sẵn hai thanh kunai phóng vút xuyên màn đêm, một thanh cắm phập xuyên qua cổ tay cầm đuốc của tên côn đồ thứ tư khiến cây đuốc rơi bộp xuống vũng bùn ẩm tắt ngóm, thanh còn lại ghim gọn vào cổ họng gã trước khi hắn kịp mở miệng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có ninja phục kích! — Sugiyama gầm lên kinh hãi, lập tức buông phăng thùng thuốc tiếp tế trên tay, hai bàn tay kết nhanh bốn ấn hệ Thủy thô ráp. — Thủy Độn: Thủy Pháo Đạn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một quả cầu nước lớn đường kính hơn một mét phóng vút từ miệng Sugiyama lao thẳng vào lưng Tiểu đội trưởng Dơi khi anh vừa lao tới khống chế khu vực giữa bãi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gần như cùng lúc, ba tên hộ vệ đi cùng Sugiyama lập tức rút đoản đao chắn đường bên sườn, trong khi bốn gã còn lại của tổ đốt kho điên cuồng lao về phía đống bình dầu để vớt vát một ngọn lửa hòng gây hỗn loạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dơi, khép cánh! — Lân ra lệnh trầm gọn ngay khi hai chân vừa chạm nền cát ướt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không cần rút tới những chiêu thức tiêu hao quá lớn hay phá nát bãi gỗ của dân làng. Tay trái đưa ngang trước ngực giao chéo với ngón trỏ tay phải — một ấn Ảnh Phân Thân cực gọn vang lên một tiếng \"bụp\" rất khẽ. Ba phân thân của Lân lập tức hiện ra chia làm hai hướng: một phân thân lao vút lên đón đầu quả Thủy Pháo Đạn của Sugiyama bằng năm ấn Thổ Lưu Bích dựng bức tường đất cao hơn hai mét chắn gọn luồng nước nổ tung, bảo vệ trọn vẹn sau lưng Tiểu đội trưởng Dơi; hai phân thân còn lại đồng thời kết tám ấn Hỏa Độn phóng hai dải lửa mảnh của Viêm Xà Trận quét sát mặt đất phía ngoài, chặn phăng đường chạy của bốn tên côn đồ định lao vào đống bình dầu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh lửa cam bùng lên chói lòa trong nửa giây rồi tắt ngay khi cắt xong mặt cát sỏi, vừa đủ ép bốn tên tổ đốt kho dồn ngược vào đúng góc kẹt giữa bức tường đất của Thổ Lưu Bích và ba mũi áp sát của Tiểu đội Dơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở khoảng trống đó, Tiểu đội Dơi cho thấy vì sao họ là mũi đột kích tinh nhuệ của Phân bộ Tác chiến & Truy thu. Ba đội viên chia góc tam giác phối hợp với hai phân thân của Lân áp sát không hề có động tác thừa; chỉ trong chưa đầy sáu giây, tiếng rên ngắn tắt lịm nối tiếp nhau vang lên giữa mùi thép lạnh. Toàn bộ tám tên ở tổ đốt kho và ba gã hộ vệ đi theo Sugiyama đều gục sạch trên nền cát lạnh, không một bình dầu nào kịp bén lửa vào đống xà gỗ của ông Tazuna."
+        },
+        {
+          "type": "paragraph",
+          "text": "Riêng Sugiyama biết thế trận đã vỡ hoàn toàn liền xoay lưng phóng thục mạng về phía chiếc thuyền đáy bằng, tay phải rút từ trong áo ra một ống pháo khói đỏ định bắn lên trời báo động cho trạm gác cảng Gatō!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân siết chặt chuôi kiếm. Ông phóng thẳng qua khoảng sân trong hai bước đạp đất, thanh đoản kiếm bên hông trái rút phăng ra bằng tay phải thuận với lớp Phong chakra trắng mờ rít lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sugiyama vội vung thanh đoản đao lên đỡ chéo sau lưng, nhưng lực chém từ tay phải Lân nặng gấp đôi sức gã. Thanh đoản đao thép thường gãy đôi ngay giữa thân lưỡi; sống kiếm bọc Phong của Lân thuận đà giáng sầm vào bả vai phải Sugiyama làm gãy rắc xương đòn, hất văng ống pháo khói xuống mép sông ướt sũng rồi dùng mũi chân trái đá văng gã lăn ba vòng đập mạnh lưng vào mạn thuyền gỗ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân bước tới giẫm chặt mũi giày lên cổ tay phải đang run rẩy của Sugiyama, mũi đoản kiếm lạnh ngắt kề sát ngay yết hầu gã:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói gọn: Zabuza đang trốn ở căn nhà nào dọc khe suối phía bắc, và khi nào Gatō định kéo quân lên cầu lớn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sugiyama mặt mày cắt không còn giọt máu, nhìn ba cái bóng mặt nạ dơi đen đang đứng lặng lẽ bên hàng xác chết phía sau lưng Lân mà hàm răng va vào nhau lập cập:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng... đừng giết tôi... Zabuza và thằng nhóc mặt nạ trắng ở trong căn nhà gỗ bỏ hoang cuối khe suối đá cách đây bốn cây số về hướng bắc... Ba ngày nữa lúc rạng sáng, khi nhóm thợ của lão Tazuna lắp xong nhịp dầm cuối trên cầu lớn, Gatō sẽ cho hơn một trăm tên côn đồ cảng cùng Zabuza tràn thẳng lên cầu giết sạch toàn bộ công nhân lẫn mấy tên ninja Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân liếc mắt sang Tiểu đội trưởng Dơi đứng bên cạnh. Tiểu đội trưởng Dơi lập tức tiến tới lục soát nhanh người Sugiyama, rút từ túi ngực gã ra một mảnh sơ đồ bến cảng có ký hiệu tiếp tế của quản lý Kawabata rồi gật đầu xác nhận lời khai khớp thực địa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn đã hợp tác — Lân nói bình tĩnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không bao giờ để lại tù binh sống hay một kẻ đã nhìn thấy mặt nạ ANBU Konoha lọt về phía cảng của Gatō giữa lúc cần giữ kín tung tích tuyệt đối. Cổ tay phải của Lân khẽ xoay một đường cực gọn dứt khoát, chấm dứt gọn ghẽ mạng sống của tên chỉ huy đánh thuê ngay tại chỗ rồi hất cằm ra hiệu cho Tiểu đội trưởng Dơi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ném cả xác hắn và mảnh sơ đồ không dùng nữa xuống khoang kín dưới gầm thuyền của chúng, chất gọn toàn bộ xác chết vào đó rồi đánh thủng đáy thuyền đẩy trôi ra luồng nước sâu ngoài cửa vịnh cho chìm hẳn. Không để lại một giọt máu hay mảnh xác nào trên bến gỗ cho thợ cầu sáng mai nhìn thấy phải hoảng loạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — Tiểu đội trưởng Dơi đáp gọn, lập tức phân công ba đội viên dọn dẹp hiện trường với tốc độ thuần thục."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ trong vòng năm phút, bến gỗ trở lại vẻ tĩnh mịch vốn có dưới ánh sao đêm; không một thanh gỗ nào bị cháy, không một dấu vết giao chiến nào sót lại trên nền cát ẩm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân ngước nhìn lên bầu trời đêm phía bắc hướng về khu rừng thông tối om phía trên khe suối đá, nơi dòng nước lạnh đang chảy ra từ dãy núi mờ sương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dơi, đội anh giữ nguyên vị trí quanh bến gỗ và theo dõi trục đường nối từ cảng Gatō lên đầu cầu lớn — Lân trầm giọng ra lệnh. — Tôi tự mình đi ngược lên khe suối phía bắc bốn cây số xác minh chỗ ẩn náu của Zabuza trước khi trời sáng. Chừng nào nghe tiếng chim ưng hoặc thấy tín hiệu khói xanh thì mới tiến sang hỗ trợ; ngoài tầm bộ đàm khu vực khe suối, giữ nguyên kỷ luật im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thưa Lân, một mình anh áp sát ổ của một tay kiếm Thất Kiếm Vụ Ẩn có quá mạo hiểm không? — Tiểu đội trưởng Dơi hơi chần chừ hỏi lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chỉ đi trinh sát xác minh vị trí và tình trạng hồi phục của hắn chứ không đánh tổng lực trong rừng đêm — Lân đáp ngắn gọn, thu thanh đoản kiếm vào vỏ bên hông trái. — Bốn người các cậu ở lại đây mới giữ kín được cả mặt cầu lẫn đường vào làng của Đội 7. Rạng sáng gặp lại ở triền đồi sau nhà ông Tazuna."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nói dứt lời, bóng áo choàng đen của Lân bật nhẹ lên mái nhà kho gỗ rồi hòa tan hoàn toàn vào dãy rừng thông đen kịt hướng về phía bắc."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Sương giá lúc rạng đông và ấn một tay",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ rưỡi sáng, khe suối đá phía bắc đảo Sóng Quốc chìm trong một lớp sương núi buốt lạnh, đặc hơn hẳn không khí ngoài bờ biển."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân men theo vách đá phủ rêu chạy song song phía trên dòng suối cạn gần bốn cây số, giữ hơi thở mảnh như sợi chỉ và tuyệt đối không để tia chakra nào rò rỉ ra ngoài cơ thể. Khoảng hai mươi phút sau, xuyên qua tầng lá thông rậm rạp trên sườn đồi thoai thoải, ông nhìn thấy một căn nhà gỗ cũ kỹ mái phủ lá mục nằm khuất sâu dưới bóng hai cây cổ thụ lớn sát mép suối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có ánh đèn bên trong khe cửa đóng kín, nhưng trực giác chiến trường của Lân lập tức cảm nhận được hai nguồn hơi thở bên dưới rặng cổ thụ: một luồng trầm nặng, đứt quãng đầy sát khí của kẻ đang nén đau hồi phục thương thế nằm sau bức vách gỗ mỏng — chắc chắn là Momochi Zabuza; luồng còn lại mảnh mai, nhẹ bẫng như gió đêm vừa tách khỏi cửa nhà men theo bãi cỏ ẩm ven bờ suối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân không tiến sát vào căn nhà gỗ mà chọn một gốc tùng cổ thụ cách cửa nhà khoảng sáu mươi mét về phía đông nam, định ghi nhớ chính xác cấu trúc lối thoát, hướng gió và tầm nhìn quanh căn nhà để làm phương án khống chế nếu cần tung lực lượng lên cầu lớn sau này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc Lân vừa đặt mũi giày lên chạc cây thứ ba không gây ra lấy một tiếng động nhỏ, một luồng gió lạnh bất ngờ cắt ngang qua phía sau gáy ông như lưỡi dao băng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phập! Phập! Phập!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba cây kim châm dài mảnh lóe ánh bạc trong bóng tối trước bình minh lao vút tới từ khoảng sương mù bên trái, nhắm chuẩn xác vào ba điểm hở ở gáy, vai phải và khớp khuỷu tay trái của Lân!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phản xạ thực chiến hàng chục năm cứu ông thoát chết trong gang tấc. Lân ngửa đầu lách sang phải nửa tấc để hai cây kim đầu tiên sượt qua bên mép mặt nạ Kỳ Lân cắm sâu vào thân cây tùng, đồng thời tay phải thuận rút phăng đoản kiếm gạt phăng cây kim thứ ba bằng một tiếng \"keng\" thanh mảnh vang lên giữa rừng khuya!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa kịp để dư âm tiếng thép tan đi, từ trong màn sương trắng dày đặc sát bờ suối, bóng dáng mảnh khảnh mang chiếc mặt nạ sứ trắng vẽ họa tiết làn sóng của Vụ Ẩn bất ngờ xuất hiện trên mặt nước, lướt đi không hề gợn sóng như một bóng ma."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thiếu niên đeo mặt nạ Truy Sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu thiếu niên không nói một lời cảnh cáo hay tra hỏi nào. Đứng cách Lân chưa đầy mười lăm mét giữa lòng suối đá ẩm ướt, đối thủ lập tức đưa duy nhất cánh tay phải lên trước ngực — năm ngón tay thon dài lướt qua nhau cực nhanh tạo thành một chuỗi ấn khép kín mà tay trái vẫn buông thõng bình thản bên hông!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đồng tử Lân lập tức co rút lại trong nửa nhịp thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Kết ấn bằng một tay?!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Suốt hơn mười lăm năm lăn lộn từ Đại chiến thứ ba cho tới ghế Phó tổng chỉ huy tác chiến ANBU Konoha, số lượng nhẫn giả có thể kết ấn thủy thuật thuần thục chỉ bằng một bàn tay như thế đếm chưa hết năm đầu ngón tay!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thiên Sát Thủy Tường!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giọng nói trong trẻo nhưng lạnh băng vang lên khẽ khàng giữa tiếng suối chảy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu thiếu niên dậm nhẹ mũi chân xuống mặt nước nông. Lập tức, dòng nước lạnh ngắt dưới chân đối thủ dựng ngược lên thành một bức màn nước xoay tròn dữ dội rồi tách thành hàng trăm mũi kim băng sắc nhọn lấp lánh ánh bạc, lao vút từ bốn phía như một trận mưa tên không lối thoát ép thẳng vào vị trí Lân đang đứng trên cành tùng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí quanh thân Lân đột ngột tụt xuống lạnh buốt đến mức đầu ngón tay trái ông thoáng cảm thấy hơi tê cóng, mép vạt áo choàng đen vừa chạm vào màn sương xung quanh lập tức đọng lại một lớp tinh thể băng trắng mỏng tang!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thứ chakra lạnh lẽo dị thường đó hoàn toàn không phải Thủy Độn thông thường!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân không hề lùi xuống dưới khe đá để rơi vào vùng có lợi của dòng nước. Ông bật mạnh người nhảy ngược lên tầng cành cao hơn năm mét, tay phải kẹp nhanh chuôi đoản kiếm kết sáu ấn Phong Độn gọn ghẽ rồi chém ngược xuống không trung một luồng áp lực khí sắc lạnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phong Độn: Áp Không Ba!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khối khí nén trong suốt giáng thẳng xuống giữa lòng trận mưa kim băng, thổi văng hàng trăm mũi băng nhọn sang hai bên sườn đồi tạo thành những tiếng cắm rào rào dày đặc vào hàng chục thân thông già! Sóng gió tạt mạnh xuống mặt suối hất tung lớp sương mù trắng đục ra xung quanh gần hai mươi mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngay khi luồng áp suất vừa tan ra, thân hình mảnh khảnh của cậu thiếu niên đã biến mất khỏi mặt nước như chưa từng tồn tại, chỉ còn sót lại vài tinh thể tuyết li ti lơ lửng giữa không trung tan dần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vút!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bóng trắng lướt sát ngang qua bên hông trái Lân nhanh tới mức ngay cả mắt thường cũng chỉ kịp bắt được một vệt mờ nhòe! Ba cây kim châm lạnh buốt khác đồng loạt phóng ra từ góc mù phía sau vai trái ông ở cự ly chưa đầy hai mét!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảnh khắc sinh tử ngắn ngủi như tia chớp. Cánh tay trái Lân xoay cực gọn dùng mặt ngoài giáp ống cẳng tay gạt văng hai cây kim đầu tiên bắn tóe tia lửa lạnh, đồng thời nghiêng đầu né nửa tấc để cây kim thứ ba sượt sát qua mép gò má sứ trắng mà không chạm nổi vào da thịt! Ngay trong nhịp xoay người đó, thanh đoản kiếm trên tay phải thuận chém vòng cung ngược ra sau ép đối thủ phải nhảy bật lùi ra xa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi đoản kiếm bọc Phong chakra lướt sát qua mép mặt nạ sứ trắng của cậu thiếu niên chỉ cách đúng nửa phân, cắt đứt một sợi tua nhỏ buộc trên phần cổ áo tối màu trước khi đối thủ đạp thân thông bật vọt lùi ra ngoài khoảng cách hai mươi mét!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hai cùng dừng lại đối diện nhau trên hai ngọn cây thông cao, cách nhau một khoảng không ngập sương lạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơi thở của cậu thiếu niên vẫn đều và nhẹ; Lân nhận thấy đôi mắt sau hai khe mặt nạ Truy Sát đang lặng lẽ dừng lại quan sát bàn tay trái vừa gạt kim châm của ông lẫn lớp áo choàng đen trơn không mang phù hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ANBU Konoha... — cậu thiếu niên cất tiếng, giọng vẫn giữ nguyên vẻ bình thản kỳ lạ nhưng mang theo một sự cảnh giác tuyệt đối. — Ngài không thuộc đội của Thượng nhẫn Hatake Kakashi. Tại sao người của Konoha lại lần lên tận khe suối này?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân giữ nguyên thanh đoản kiếm hướng mũi xuống đất, không giải thích cũng không thừa nhận mục đích thật sự của mình. Mục tiêu của ông đêm nay đã hoàn toàn đạt được: chính mắt xác nhận Zabuza còn nằm sau bức vách gỗ kia, và chính tay nếm thử thứ huyết kế băng giá kỳ dị cùng tốc độ kết ấn một tay đáng sợ của tên thiếu niên đứng trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần biết lý do — Lân đáp trầm tĩnh, giọng không lộ một chút gợn sóng. — Chỉ cần nhớ kỹ một điều: đừng tưởng trò giả chết bên bờ hồ hôm trước có thể qua mắt được tất cả mọi người ở Konoha. Nếu các ngươi định bước chân lên cây cầu lớn kia thêm một lần nữa, đối thủ của các ngươi sẽ không chỉ có bốn người đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khóe mắt sau mặt nạ của cậu thiếu niên hơi nheo lại. Trong căn nhà gỗ phía sau đối thủ sáu mươi mét, một luồng sát khí trầm nặng đột ngột dâng lên rồi phải kìm xuống giữa tiếng thở dốc nặng nề — Momochi Zabuza bên trong đã tỉnh giấc và nhận ra có kẻ lạ ngoài vòng ngoài, nhưng nội thương rõ ràng vẫn chưa cho phép hắn lao ra giao chiến trực diện lúc này."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thiếu niên đeo mặt nạ Truy Sát không nói thêm lời nào nữa. Cậu ta khẽ giơ tay phải lên kết nửa ấn, một cơn gió mang theo mảnh băng vụn và sương muối lạnh buốt lập tức bùng lên che kín tầm nhìn trong bán kính mười lăm mét. Khi màn sương băng tan ra sau hai giây, cả bóng dáng lẫn luồng chakra của đối thủ đều đã thu gọn biến mất hoàn toàn về phía rặng cây bảo vệ căn nhà gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân không đuổi theo vào rừng sâu hay xông thẳng vào căn nhà gỗ lúc này. Chiến đấu dứt điểm với một kẻ sở hữu huyết kế băng giá kết ấn một tay và Momochi Zabuza ngay giữa địa hình khe suối nhiều nước khi không có Tiểu đội Dơi yểm trợ sát cạnh là hành động liều lĩnh vô nghĩa — chưa kể mục tiêu tối thượng của ông là bảo toàn Đội 7 và tóm đầu dây phía sau chứ không phải đổi mạng vô ích trước giờ G."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông tra thanh đoản kiếm vào vỏ bên hông trái, quay lưng bật người lướt nhanh dọc sườn núi trở về hướng nam."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáu giờ rưỡi sáng, nắng bình minh vàng ấm xuyên qua tầng sương mỏng đổ xuống khu rừng thông nằm sau ngôi nhà sàn của ông lão Tazuna."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng trên đỉnh một mỏm đá cao khuất sau tán cây rậm, Lân nhận lại báo cáo ngắn gọn từ Tiểu đội trưởng Dơi về việc bến gỗ đã sạch bong dấu vết và chiếc thuyền chở xác toán đánh thuê của Sugiyama đã bị đánh chìm hẳn ngoài luồng nước sâu đúng kế hoạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía dưới sườn đồi cách đó hơn một trăm mét, trên khoảng rừng bằng phẳng ngập nắng sớm, một khung cảnh quen thuộc hiện ra trong tầm mắt ông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hatake Kakashi chống hai chiếc nạng gỗ đứng tựa lưng vào gốc cây lớn, vừa ung dung đọc cuốn sách bìa cam quen thuộc vừa ngẩng lên nhìn hai ngọn thông cao hơn mười lăm mét trước mặt — nơi vỏ cây bị băm nát bởi hàng chục vạch kunai đánh dấu từng nấc leo trèo. Uzumaki Naruto và Uchiha Sasuke quần áo nhem nhuốc đất cát nhưng đôi mắt rực lửa cạnh tranh không chịu thua kém đang đạp chân chạy thẳng lên ngọn cây thông cao nhất, còn Haruno Sakura ngồi vắt vẻo trên cành cao cổ vũ phía dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân đứng lặng nhìn hình ảnh đó đúng năm nhịp thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Những đứa trẻ đó không hề yếu đuối như vẻ ngoài ồn ào thường ngày của chúng, và người đồng đội cũ tóc bạc kia dù đang chống nạng vẫn giữ vững phong thái thầy dẫn đội không hề lay chuyển."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khi quay đầu nhìn về phía xa tít hướng đông nam — nơi khung sườn thép và đá xám của cây cầu lớn Sóng Quốc đang vươn dài ra giữa mặt biển mờ sương — đôi mắt Lân lại thu về vẻ trầm tĩnh lạnh lẽo của người chỉ huy chiến trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba ngày nữa. Hơn một trăm tên đánh thuê của Gatō, Momochi Zabuza, và tên thiếu niên sở hữu thứ huyết kế băng giá kết ấn một tay kỳ dị kia sẽ cùng lúc ập lên cây cầu đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dơi — Lân rút từ trong giáp ngực ra một ống tre mật thư nhỏ đã viết sẵn mấy dòng báo cáo ngắn gọn bằng nét chữ mã hóa, buộc gọn vào chân con chim cắt xám vừa lấy từ lồng lưới nhỏ sau lưng Tiểu đội trưởng Dơi. — Thả chim bay thẳng về tổng bộ Konoha báo cho Tổng chỉ huy Kình và Điệp: xác nhận Momochi Zabuza còn sống, xuất hiện thêm một thiếu niên huyết kế băng giá kết ấn một tay ở đẳng cấp cực kỳ nguy hiểm, và thời điểm Gatō đánh úp cầu lớn là rạng sáng ba ngày tới. Xin phép lệnh giữ nguyên vị trí bọc hậu tại cầu lớn cho tới khi Đội 7 hoàn tất hộ tống ông Tazuna."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ — Tiểu đội trưởng Dơi nhận ống tre, tung mạnh con chim cắt bay vút lên bầu trời xanh thẳm hướng thẳng về phía tây bắc Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn ba ngày nữa mới tới hạn — Lân xoay người bước vào bóng râm tán thông, giọng lạnh và gọn như lưỡi thép vừa tuốt khỏi vỏ. — Một người giữ điểm cao nhìn thẳng ra trục cảng của Gatō, ba người còn lại chia ca rà sạch các đường mòn dẫn tới nhà ông Tazuna. Từ giờ tới ngày động thủ trên cầu lớn, bất kỳ kẻ nào của Gatō dám bén mảng tới gần ngôi làng này một bước... cứ xử lý im lặng như đêm nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn bóng đen Tiểu đội Dơi đồng thanh đáp khẽ rồi tan biến vào tán rừng ngập nắng sớm, khép kín một vòng lưới bảo vệ vô hình quanh thung lũng bình yên cuối cùng trước cơn bão lớn trên cây cầu Sóng Quốc."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 6."
+}
