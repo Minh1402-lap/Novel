@@ -1,0 +1,713 @@
+{
+  "id": "hoa-anh-chiec-mat-na-thu-hai-ch-003",
+  "storyId": "hoa-anh-chiec-mat-na-thu-hai",
+  "number": 3,
+  "title": "Cánh cổng sắt dưới hẻm Thông Sậm",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6966,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-10"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Đường mòn ra biên giới đông",
+      "blocks": [
+        {
+          "src": "assets/images/mn2-ch03-pine-gorge.jpg",
+          "alt": "Những bậc đá cổ phủ đầy rêu xanh và lá khô chạy sâu vào hẻm rừng núi rậm rạp, minh họa lối mòn dẫn xuống Hẻm Thông Sậm gần biên giới phía đông Hỏa Quốc.",
+          "caption": "Lối mòn đá phủ rêu dẫn vào hẻm núi hoang sơ giáp ranh giới phía đông — nơi trạm gác cũ thời đại chiến biến thành chiến trường giữa Nhất Trọng La Sinh Môn và ba đợt Hỗ Thừa Khởi Bạo Phù. Ảnh phong cảnh minh họa, không phải địa điểm thực trong truyện.",
+          "source": "OKJaguar — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Moss_and_fern-covered_stairway,_Oirase_Gorge,_Aomori_Prefecture,_Japan.tif",
+          "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — ảnh giữ nguyên bản.",
+          "type": "image"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba giờ chiều. Gió rừng phía đông Konoha thổi khô khốc qua những tán thông già, mang theo mùi nhựa cây nồng và mùi đất đỏ nung nắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy bốn mươi phút sau khi mảnh giấy cháy phục chế từ nhà Matsuoka Kōzō được chuyển lên phòng Tổng chỉ huy, lệnh phê chuẩn đánh chặn đã đóng dấu đỏ chót. Tổng chỉ huy Kình không nói thừa một chữ khi giao nhiệm vụ: toàn quyền đánh chặn trong phạm vi ranh giới Hỏa Quốc, ưu tiên bắt sống Matsuoka để moi tận gốc kẻ chống lưng trong tháp, tuyệt đối không tự ý vượt sang lãnh thổ nước khác khi chưa có mật lệnh Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười bóng áo choàng đen trơn không viền lao đi như những vệt mực loang trên tầng cành cao, không gây lấy một tiếng lá gãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đi đầu là Lân. Mặt nạ Kỳ Lân sứ trắng phủ lớp phấn tro xám chống lóa dưới nắng xế, thanh đoản kiếm cài chéo bên hông trái vừa tầm rút nhanh của tay phải thuận. Bám sát hai cánh phía sau ông là Tiểu đội Dơi và Tiểu đội Nhạn cùng một chuyên viên phong ấn đi giữa đội hình, cắt thẳng qua những tán thông dày về phía đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Càng tiến sát về rìa đông Hỏa Quốc, địa hình càng dốc và thưa bóng người. Những con đường mòn thương nhân nhường chỗ cho các sườn núi đá xám dựng đứng và những rặng thông cổ thụ mọc ken dày che kín ánh mặt trời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi mặt trời bắt đầu khuất sau đỉnh núi phía tây, Tiểu đội trưởng Dơi từ cánh trái lướt sát lên ngang tầm Lân, tay chỉ xuống một gốc thông già có vết khắc hình cánh bướm nhỏ bằng đầu ngón tay nằm sát lớp rêu xanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ký hiệu dẫn đường của đội trinh sát Tình báo — Dơi báo gọn qua tiếng gió. — Vết dao còn ướt nhựa cây, mới khắc chưa quá nửa tiếng. Phía trước còn hai vạch chéo: mục tiêu đã đi qua đây và có người đón."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải một mình Matsuoka — Lân hạ thấp trọng tâm, tốc độ không giảm nửa phần. — Một tên thư ký bốn mươi lăm tuổi cụt ngón tay không thể tự băng qua ba mươi dặm đường rừng trong nửa ngày nếu không có kẻ cõng hoặc đội hộ tống dẫn lối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm giờ rưỡi chiều, sắc trời chuyển sang màu tím thẫm. Cả đội dừng phắt lại trên mỏm đá cao phủ đầy lá thông rụng nhìn thẳng xuống Hẻm Thông Sậm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên dưới vách đá dựng đứng gần ba mươi thước là một khe núi hẹp chạy ngoằn ngoèo như vết chém rìu xẻ đôi sườn đồi. Đáy khe là dòng suối cạn lổn nhổn đá cuội xám mang tên khe Đá Chì, chạy thẳng về phía đông thêm hơn bốn trăm thước nữa là chạm cột mốc đá đánh dấu ranh giới Hỏa Quốc. Nép sát vào vách đá phía bắc của lòng khe là một trạm gác gỗ đá hai tầng bỏ hoang từ thời Đại chiến thứ ba, mái ngói vỡ quá nửa, phía trước chỉ còn một khoảng sân đá rộng chừng hai mươi thước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bóng người mặc áo choàng tối màu của trinh sát Tình báo tách khỏi bóng thân thông gần đó, khẽ cúi chào Lân rồi chỉ nhanh xuống lòng khe:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Lân. Matsuoka Kōzō tới trạm gác cách đây hai mươi phút cùng hai kẻ dẫn đường. Bên trong trạm đã có bốn người chờ sẵn từ trưa, tổng cộng bảy người kể cả Matsuoka. Không có bẫy cảm biến trên sườn đá tây, nhưng hai đầu khe Đá Chì đều đặt dây báo động chìm sát mặt đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Địch có nhận diện được ai không? — Lân hỏi trầm, mắt quét dọc địa hình lòng khe và hai vách đá dựng đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một kẻ đeo mặt nạ gỗ sứt có vẻ là đầu mối giao dịch — người trinh sát đáp khẽ. — Đáng ngại nhất là gã to con mặc giáp vai đá xám đứng ngay cửa trạm. Hắn mang băng trán Nham Ẩn bị gạch ngang, khí tức hệ Thổ rất nặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nham Ẩn phản nhẫn — Lân nheo mắt sau lớp mặt nạ sứ trắng. — Tốt. Cậu rút về tuyến sau giữ liên lạc với Điệp, đừng dính vào tầm đánh dưới khe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người trinh sát gật đầu, lùi hai bước rồi tan biến vào rặng thông tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân không chần chừ, quay sang hai tiểu đội trưởng đứng hai bên, ngón tay phải vạch nhanh ba đường gọn lỏn trên mặt đá phủ bụi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe phân công. Hẻm này chỉ có một lối thoát sang biên giới ở hướng đông qua khe Đá Chì. Đội Dơi theo sườn đá nam ép xuống khóa chặt cửa khe đông, gỡ dây báo động chìm, ưu tiên chặt sạch bốn tên hộ vệ vòng ngoài. Đội Nhạn theo vách bắc áp sát mái trạm gác cũ; mục tiêu số một của các cậu là tách sống Matsuoka Kōzō khỏi đám người kia, chặn sạch độc và khóa hàm ngay khi tiếp cận. Chuyên viên phong ấn đi sát Đội Nhạn để khóa chakra mục tiêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn gã Nham Ẩn với tên đeo mặt nạ gỗ? — Tiểu đội trưởng Nhạn hỏi gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai tên đó để tôi — Lân đứng dậy, tay phải chạm nhẹ vào chuôi đoản kiếm bên hông trái. — Nhớ kỹ: nếu thấy tôi đập tay xuống đất giữa lòng khe thì toàn bộ hai đội bật ngược lên vách đá ngay lập tức, không được đứng dưới đáy khe. Vào vị trí đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chín bóng đen lập tức chia hai cánh tản đi không một tiếng động, hòa vào lớp bóng tối đặc quánh đang tràn xuống hai bên vách núi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Cánh cổng sắt giữa lòng khe đá",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Trong tầng trệt lạnh lẽo của trạm gác bỏ hoang, một ngọn đèn bão đặt trên thùng gỗ mục hắt ra thứ ánh sáng vàng vọt, kéo dài bóng của tám con người lên vách đá ẩm mốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matsuoka Kōzō ngồi co ro trên chiếc ghế gỗ gãy một thanh tựa, trán bóng loáng mồ hôi dù gió hẻm núi đã bắt đầu buốt lạnh. Chiếc áo haori xanh thẫm thường ngày của gã đã thay bằng bộ áo du hành vải nâu nhàu nhĩ; bàn tay phải cụt đốt đầu ngón áp út run nhè nhẹ khi đặt một cuộn giấy bọc vải dầu lên nắp thùng gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Toàn bộ bản sao lịch luân chuyển chốt tuần tra phía tây và lịch phân bổ nhiệm vụ dự kiến của nhóm Thượng nhẫn mới đều nằm trong này — giọng Matsuoka khàn đặc, mắt liếc đầy cảnh giác sang hai kẻ đứng đối diện. — Hôm qua ngoài rừng tây hỏng việc, đêm qua bến đông cũng mất liên lạc. Lũ ANBU đánh hơi nhanh hơn tôi tưởng nhiều. Đưa giấy thông hành với nửa khoản tiền còn lại đây, tôi phải qua biên giới trước khi trời tối hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng phía bên kia thùng gỗ là một người đàn ông dáng mảnh khảnh, khoác áo choàng xám tro dài chấm gót, trên mặt đeo một chiếc mặt nạ gỗ mộc sơn đen bị sứt một góc nhỏ bên má trái. Gã không vội chạm vào cuộn giấy, chỉ dùng hai ngón tay bọc găng lụa gõ nhẹ lên chiếc hộp sắt mỏng đặt cạnh ngọn đèn bão."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cuống thế, thư ký Matsuoka — giọng gã môi giới vang lên êm nhẹ, trơn tuột như dầu. — Hàng của ông lần này suýt nữa khiến tôi mất trắng một mối làm ăn lớn đấy. Khách phương Bắc trả cọc hậu hĩnh cho lịch trình đôi mắt cuối cùng của tộc Uchiha, còn khách phương Đông lại muốn kiểm tra lỗ hổng quanh đứa trẻ mang ấn. Ông bán lịch cho đội Kuroda Gō trước làm động ổ, khiến cả hai vị khách đều đang không vui đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải lỗi của tôi! — Matsuoka gắt lên, giọng run vì sợ hãi pha lẫn bực tức. — Chữ ký xuất kho tầng trong tôi phải liều mạng đánh tráo mới lấy được! Nếu không giao tiền và đưa tôi sang Thang Quốc đúng hẹn, tôi sẽ không giữ miệng về tên người..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ồn quá đấy, lão già — một giọng nói trầm đục như đá nghiền vang lên cắt ngang lời Matsuoka."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng ngay sát khung cửa đá đổ nát là một gã đàn ông cao gần hai thước, vai rộng bè, trên cánh tay trần dày đặc vết sẹo trắng xen lẫn những mảng da sần sùi như đá vôi. Chiếc băng trán Nham Ẩn gạch ngang buộc chéo quanh cổ họng gã. Đôi mắt nhỏ dữ tợn của gã không thèm nhìn Matsuoka, mà bất ngờ nheo chặt hướng thẳng ra khoảng tối ngoài khe Đá Chì."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Yanagi, cất cuộn giấy đi — gã to con trầm giọng, hai nắm tay khổng lồ siết lại kêu răng rắc. — Dây báo động ở đầu khe đông vừa bị cắt đứt mà không có tiếng động. Có khách không mời tới rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người đeo mặt nạ gỗ sứt tên Yanagi khựng tay nửa tích tắc, rồi cực kỳ điềm tĩnh cuốn phăng cuộn giấy bọc vải dầu trên thùng gỗ nhét thẳng vào chiếc hộp sắt mỏng, cài khóa cái tách rồi giấu gọn vào sau vạt áo choàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhanh thật đấy — Yanagi khẽ cười lạnh. — Ishigaki Bando, tiền thuê anh tháng này coi như đáng từng xu. Dọn sạch bọn chúng rồi chúng ta qua biên giới. Còn thư ký Matsuoka... sợ là ông không đi cùng được nữa rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matsuoka Kōzō tái xanh mặt, bật ngửa khỏi chiếc ghế gỗ định lùi vào góc tường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng chưa kịp để gã hét lên nửa tiếng, một đường sáng trắng mảnh đã xé toạc bầu trời tím thẫm phía trên trạm gác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiểu đội Dơi phát động trước ở đầu khe đông. Bốn bóng đen đổ ập xuống từ vách đá nam, lưới dây thép và phi tiêu bọc gió quét ngang hai tên hộ vệ đứng gác trước sân trạm gác trước khi chúng kịp kết xong ấn đầu tiên. Hai tiếng rít ngắn tắt lịm giữa tiếng đá vụn văng rào rào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng nhịp đó, mảng mái ngói vỡ phía trên tầng trệt trạm gác sụp ầm xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khóa mục tiêu! — Tiểu đội trưởng Nhạn bật lệnh gọn lỏn. Bốn bóng người mang mặt nạ chim én lao xuyên qua làn bụi ngói đổ xuống thẳng vị trí Matsuoka Kōzō. Hai tên hộ vệ đứng trong phòng lập tức rút trường đao vung chém chặn đường, lửa thép tóe sáng mù mịt giữa căn phòng chật hẹp nhưng chỉ cầm cự được hai nhịp trước khi gục hẳn dưới đòn cắt cổ gọn lỏn của Tiểu đội Nhạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matsuoka ôm đầu hét thất thanh lăn xuống gầm thùng gỗ, nhưng một đội viên Đội Nhạn đã lướt sát sàn đá, mũi kunai đảo ngược đập trúng khớp cổ tay gã làm rơi tuột chiếc nhẫn bạc chứa kim độc gã vừa kịp mò tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bọn chó săn Konoha! — Ishigaki Bando gầm lên một tiếng rung cả khung cửa đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã phản nhẫn Nham Ẩn không thèm cứu đám thuộc hạ vòng ngoài. Hai bàn tay to như chiếc quạt mo của gã đập sầm vào nhau, kết nhanh sáu ấn hệ Thổ nối liền hai ấn nén Hỏa nặng nề đến mức luồng khí quanh thân gã đột ngột nóng hầm hập."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổ Hỏa Phối Hợp: Liệt Nham Pháo!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bando hít sâu một hơi, rồi đập mạnh cả hai lòng bàn tay xuống nền đá trước cửa trạm gác. Mặt đất dưới chân Đội Nhạn đột ngột nứt toác, một khối đá lớn đường kính hơn năm thước bị ép chặt bởi luồng hỏa khí nung đỏ rực phóng vút lên từ lòng đất, gầm rít lao thẳng vào sườn vách đá phía bắc ngay trên đầu trạm gác!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã không đánh trực diện để giết từng người — gã định đánh sập toàn bộ vách đá bắc đè nát trạm gác cũ, chôn sống cả Tiểu đội Nhạn, chuyên viên phong ấn lẫn Matsuoka Kōzō dưới hàng trăm tấn đá lửa để cắt đứt nhân chứng và mở đường máu cho Yanagi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiểu đội trưởng Nhạn lập tức biến sắc sau lớp mặt nạ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tránh khỏi mái sập! Kéo Matsuoka ra sân!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội Nhạn vừa túm được cổ áo Matsuoka kéo vọt ra khỏi khung cửa trạm gác thì khối đá nén lửa đã gầm rít nổ tung vào chân vách đá phía trên. Hàng chục tảng đá lớn nung đỏ cùng luồng sóng lửa đặc quánh lập tức sụp xuống như một cơn lũ đá cháy, nuốt trọn khoảng sân đá rộng hai mươi thước nơi Đội Nhạn và chuyên viên phong ấn vừa lao ra!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tốc độ đổ sập quá nhanh. Với khoảng cách chưa đầy mười thước và một tù binh tay trói gà không chặt đang vướng trên tay, Đội Nhạn không thể nào chạy kịp khỏi vùng quét của khối đá lửa đang ập xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay trong khoảnh khắc bóng tối của mảng vách đá khổng lồ phủ trùm xuống đầu năm thành viên ANBU, một bóng áo đen từ vách đá đối diện lao xuống như sao băng, đáp thẳng xuống giữa khoảng sân trống chắn trước mặt Đội Nhạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông không chạy, cũng không dựng tường đất thường — Thổ Lưu Bích không thể nào cản nổi sức công phá của hàng chục tấn đá nóng đang lao xuống theo thế dốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tay phải Lân đưa nhanh lên mép dưới mặt nạ Kỳ Lân, cắn phập đầu ngón cái rút ra một vệt máu đỏ tươi. Năm ngón tay ông lướt qua nhau kết trọn năm ấn thông linh hạng nặng trong một nhịp thở ngắn ngủi, luồng chakra khổng lồ bùng lên dữ dội khiến lớp sỏi đá quanh chân ông bật nảy lên không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bật lên vách đá! — Lân quát trầm, xoay người đập mạnh cả bàn tay phải dính máu xuống nền đá cứng giữa lòng hẻm núi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thông linh: Nhất Trọng La Sinh Môn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một trận đồ mực đen khổng lồ tỏa ra chớp nhoáng phủ kín mặt đất dưới lòng bàn tay ông. Tiếng nổ ầm vang trầm đục như tiếng sấm gầm từ dưới lòng đất dội ngược lên hai vách hẻm núi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa làn khói trắng đặc quánh vừa phụt lên, nền đá khe Đá Chì nứt toác làm đôi. Một cánh cổng sắt đen khổng lồ cao tới mười lăm thước, dày gần hai thước, chạm khắc gương mặt quỷ dữ tợn nhe nanh lạnh lẽo, từ từ nhưng đầy uy áp trồi vọt lên chắn ngang toàn bộ lòng hẻm núi ngay trước mặt Lân và Đội Nhạn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khối đá cháy nung đỏ và hàng chục tảng đá sạt lở giáng thẳng vào mặt ngoài cánh cổng quỷ bằng một lực va chạm kinh thiên động địa. Tiếng kim loại va đập gầm rú dội vang khắp Hẻm Thông Sậm, bụi đá và tàn lửa bắn tung tóe cao hơn ba mươi thước lên nền trời chạng vạng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cổng sắt đen rung lên bần bật, bề mặt thép đen rạn ra một vết nứt sâu kéo xéo từ trán xuống cằm gương mặt quỷ, nhưng đứng sừng sững không hề lùi lại lấy một tấc. Toàn bộ luồng sóng lửa và hàng chục tấn đá sập bị hất bật ngược sang hai bên sườn hẻm, rơi rào rào xuống lòng suối cạn cách Đội Nhạn chưa đầy ba thước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhân nửa nhịp sống còn đó, Tiểu đội trưởng Nhạn lập tức kéo vọt Matsuoka Kōzō cùng chuyên viên phong ấn nhảy ngược lên mỏm đá cao bên sườn nam, tránh xa khỏi tầm đè của đống đá vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khối chakra trong cơ thể Lân vừa hụt xuống gần một phần ba chỉ sau đúng một cú triệu hồi hạng nặng. Bàn tay phải chống trên mặt đất hơi tê rần vì dư chấn truyền ngược qua trận đồ. Ông thu tay đứng thẳng dậy, lách nhanh qua mép cánh cổng sắt khổng lồ ngay khi nó bắt đầu rạn vỡ tan thành một màn khói trắng dày đặc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên kia làn bụi đá mù mịt, nụ cười hung tợn trên gương mặt đầy sẹo của Ishigaki Bando lập tức đông cứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— La Sinh Môn?! — gã phản nhẫn Nham Ẩn trố mắt nhìn cánh cổng quỷ vừa tan khói giữa lòng khe đá, giọng khàn đặc pha lẫn kinh hãi. — Đệ Tam thả quái vật nào xuống cái khe núi khỉ ho cò gáy này thế?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa màn khói trắng loang lổ ánh tàn lửa, chiếc mặt nạ Kỳ Lân sứ trắng phủ phấn tro bước ra điềm tĩnh, mũi đoản kiếm bọc luồng Phong chakra trắng mờ trên tay phải chỉ thẳng về phía gã."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn tên hộ vệ đã xong rồi — giọng Lân vang lên bình tĩnh, lạnh như băng giữa lòng hẻm tối. — Ở đây chỉ còn hai người các ngươi. Bỏ cái hộp sắt lại, hay muốn nằm chung một hố với đám kia?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng hòng! — Yanagi gầm nhẹ sau chiếc mặt nạ gỗ sứt, không chút do dự xoay lưng phóng vọt về phía khe Đá Chì hướng thẳng ra cột mốc biên giới. — Bando! Chặn hắn lại! Ta qua ranh giới trước!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khốn kiếp, đừng bỏ tao! — Bando chửi thề một tiếng, nhưng cũng biết nếu quay lưng chạy ngang hàng thì cả hai đều bị ANBU chặt đầu. Gã dậm mạnh chân phải xuống đất, kết liền bảy ấn hệ Thổ, cả hai cánh tay phủ kín lớp giáp đá xám dày cộm như hai thanh chùy khổng lồ, lao thẳng vào Lân để khóa đường truy kích."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Ba đợt bùa nổ trước vạch ranh giới",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cú đấm bọc giáp đá của Ishigaki Bando giáng xuống nền suối cạn làm vỡ tung một hố đá rộng hơn hai thước. Lân không chọn đôi công cận chiến với một gã Thổ Độn nặng gần trăm cân; ông bật lùi hai bước nhẹ như tờ giấy, vừa né kình phong vừa xoay cổ tay phải chém xéo một đường Phong chakra mỏng cắt rách mép áo giáp ngực Bando nhưng bị lớp đá xám dày cộm cản lại chỉ để lại một vết rạch trắng xóa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cánh cổng quỷ kia cũng đốt sạch nửa bình chakra của ngươi rồi phải không?! — Bando gầm gừ, không hề lơi cảnh giác, hai chân đạp mạnh đẩy bật người tới đồng thời dựng hai bức tường đá xám chắn hai bên hông khe Đá Chì để chặn Đội Dơi từ trên cao. — Trong lòng khe hẹp này, lớp giáp Thổ Độn của tao cứng hơn sắt rèn đấy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khi Bando gồng mình ép sát để câu giờ, bóng áo xám tro của Yanagi đã lao đi được hơn hai trăm thước dọc đáy khe Đá Chì. Chỉ cần thêm mười lăm giây nữa, gã môi giới sẽ vượt qua cột mốc đá biên giới sang địa phận nước láng giềng — nơi ANBU Konoha không có quyền tự ý vượt tuyến truy sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân không hề tỏ ra nôn nóng. Ông khẽ liếc qua hai vách đá dựng đứng hai bên khe Đá Chì: Đội Dơi đang bám dọc mép vách nam khóa chặt đường thoát trên cao; phía sau lưng ông hơn trăm thước, Đội Nhạn và chuyên viên phong ấn đã khóa gọn Matsuoka Kōzō trên mỏm đá cao an toàn. Dưới lòng khe hẹp rộng chưa tới tám thước này, không còn một đồng đội hay người dân nào cả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Địa hình lý tưởng tuyệt đối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dơi! Giữ vách trên cao, không xuống lòng khe! — Lân bật lệnh gọn qua tiếng gió rít. — Chặn đường rút của thằng mặc áo xám ở cửa mốc biên giới bằng phi tiêu, chỉ cần làm chậm hắn năm giây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trên vách đá phía nam, hai bóng đen Tiểu đội Dơi lập tức tăng tốc phóng song song phía trên đầu Yanagi, tung liền hai loạt phi tiêu kẹp dây thép và bùa sáng nổ rầm trước mặt gã môi giới, buộc Yanagi phải khựng bước nhảy giật sang sườn đá né đòn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Còn dưới đáy khe, Ishigaki Bando vừa vung nắm đấm đá khổng lồ lao tới định đập nát Lân thì đột ngột thấy đối phương dừng phắt lại, thu đoản kiếm về tay trái giữ hờ rồi rút từ túi trong áo choàng ra đúng một lá bùa giấy dài hơn thường lệ — viền giấy sẫm màu như mực khô, chính giữa vẽ ký hiệu vòng xoáy đỏ thẫm đặc trưng của phong ấn triệu hồi liên hoàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân kẹp lá bùa đó vào chuôi thanh kunai trên tay phải, không ném thẳng vào người Bando mà phóng găm phập vào tảng đá chắn ngay giữa lòng khe cách gã phản nhẫn hai thước, ngay khoảnh khắc ông bật người nhảy vọt ngược lên gờ đá cao năm thước bên vách bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thấy màu mực đỏ sẫm bất thường trên lá bùa, Bando lập tức nheo mắt cảnh giác, hai tay đan chéo trước ngực dựng vội một tấm khiên đất đặc dày gần một thước để chặn trọn sức công phá của vụ nổ đơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên gờ đá cao, hai bàn tay Lân kết gọn ba ấn kích hoạt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỗ Thừa Khởi Bạo Phù — Khóa ba đợt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đoàng!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lá bùa gốc trên tảng đá vừa phát nổ đã không tan thành tro. Từ giữa quầng lửa đầu tiên, hàng chục lá bùa thứ cấp mang đúng nét mực đỏ sẫm đột ngột bật bung ra như đàn bướm giấy rực lửa, hút chặt lấy mặt đá, vách khe và bám kín đặc lên lớp giáp Thổ Độn trước ngực Ishigaki Bando!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sắc mặt gã phản nhẫn Nham Ẩn lập tức trắng bệch trong ánh lửa cam:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái quái gì thế này?! Bùa tự nhân...?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ẦM! ẦM! ẦM!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đợt nổ thứ hai dội ầm ầm ngay sát mặt đất, xé toạc lớp khiên đất dày gần một thước của Bando thành trăm mảnh vụn. Gã chưa kịp thở ra một hơi thì hàng chục lá bùa đợt thứ ba đã ập tới phủ kín cả hai cánh tay và ngực gã, phát nổ đồng loạt trong lòng khe Đá Chì hẹp như một khẩu đại pháo bắn thẳng vào vách núi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sóng xung kích gầm rú dội ngược giữa hai vách đá dựng đứng, hất tung cột khói đen kịt cao quá ngọn thông già. Cả lòng khe rung chuyển dữ dội. Đúng tới hết đợt nổ thứ ba, nét mực khóa giới hạn trên di sản cấm thuật của Đệ Nhị lập tức cắt phăng chuỗi tự nhân tại điểm dừng, không để biển lửa lan thêm một tấc nào ra ngoài khoảng khe mười lăm thước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi làn khói đặc vừa bị gió hẻm núi thổi dạt sang một bên, dưới lòng khe chỉ còn một hố đá cháy đen sâu hoắm. Ishigaki Bando nằm gục bất động giữa đống đá vụn, lớp giáp Thổ Độn nát vụn hoàn toàn, hơi thở tắt lịm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân không dừng lại nhìn cái xác quá nửa giây. Ngay lúc tiếng nổ đợt thứ ba vừa dứt, ông đã đạp mạnh vách đá phóng vọt thẳng về phía đầu khe đông như một tia chớp đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ cách cột mốc đá ranh giới Hỏa Quốc chưa đầy ba mươi thước, Yanagi vừa gạt phăng hai thanh kunai của Tiểu đội Dơi bằng một chiếc quạt xếp cốt thép giấu trong tay áo, thân hình đang lao vút tới vạch đá biên giới. Gã nghe tiếng nổ liên hoàn rung chuyển sau lưng, biết Ishigaki Bando đã xong đời nên dồn toàn lực vào bước chạy cuối cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng một luồng gió lạnh buốt đột ngột cắt ngang ngay trước mũi giày gã."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân đáp xuống chắn thẳng giữa Yanagi và cột mốc đá biên giới, đoản kiếm trên tay phải lóe lên ánh Phong chakra trắng xóa chém ngang tầm ngực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yanagi giật mình hẫng nhịp, lập tức bung chiếc quạt cốt thép ra đỡ chéo trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lực chém truyền từ cánh tay phải thuận của Lân nặng tới mức làm gãy phăng ba nan thép ngoài cùng của chiếc quạt. Không giảm tốc độ, Lân xoay cổ tay lật lưỡi kiếm đâm sượt lên trên. Mũi đoản kiếm sắc lẹm rạch toạc một đường dài, chém vỡ phăng nửa chiếc mặt nạ gỗ sứt bên má trái của Yanagi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mảnh gỗ đen văng xuống đất, để lộ thoáng qua nửa gương mặt tái nhợt, lạnh lẽo với một vết sẹo chéo chạy dài từ khóe mắt xuống gò má của một gã đàn ông tầm bốn mươi tuổi — và trên vạt áo ngực bị lưỡi kiếm rạch đứt dây buộc, chiếc hộp sắt mỏng trượt rơi xuống đất kêu loảng xoảng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân lập tức xoay mũi chân hất gọn chiếc hộp sắt về phía sau cho Tiểu đội trưởng Dơi vừa đáp xuống tiếp ứng, còn bản thân lao thẳng tới khóa cổ tay đối phương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khá lắm, mặt nạ Kỳ Lân — Yanagi rít lên một tiếng đầy cay cú, biết rõ mất hộp sắt là mất sạch đợt hàng nhưng vẫn không dám liều mạng ở lại trước hai mũi ANBU. — Mối nợ hôm nay ở Hẻm Thông Sậm, ta ghi sổ đấy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã không đánh trả mà bóp nát hai ống thủy tinh nhỏ giấu trong lòng bàn tay trái rồi ném thẳng xuống chân mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Xèo!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đám khói màu tím sẫm đặc quánh mùi hạnh nhân đắng lập tức bùng lên mù mịt, tràn kín hai mươi thước đầu khe Đá Chì. Đây là khói độc ăn mòn đường thở chuyên dùng để cắt đuôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nín thở! Không vượt cột mốc! — Lân quát gọn, vung tay phải quét một đường Phong Độn xé toạc màn khói tím sang hai bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi làn khói độc tan ra sau hai giây, bên kia cột mốc đá ranh giới Hỏa Quốc chỉ còn lại những ngọn thông rậm rung nhẹ trong bóng tối đang sụp xuống. Yanagi đã kịp mượn làn khói cắt đuôi vượt sang bên kia đường biên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân dừng bước đúng trước vạch cột mốc đá nửa thước, không bước thêm một bước nào theo đúng giới hạn mệnh lệnh của Tổng chỉ huy Kình. Trữ lượng chakra của ông lúc này đã vơi quá nửa sau chuỗi Nhất Trọng La Sinh Môn và Hỗ Thừa Khởi Bạo Phù, hơi thở trầm xuống đều đặn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiểu đội trưởng Dơi bước tới ngay bên cạnh, hai tay cầm chiếc hộp sắt mỏng còn nguyên khóa niêm phong:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Lân. Thu được hộp sắt của tên môi giới. Trên sườn bắc, Tiểu đội Nhạn báo hiệu đã bắt sống nguyên vẹn Matsuoka Kōzō, chuyên viên phong ấn đã khóa sạch chakra và kiểm tra xong hàm răng không có viên độc. Bốn tên hộ vệ và gã Nham Ẩn đều đã tắt thở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân thu đoản kiếm tra vào vỏ bên hông trái, đón lấy chiếc hộp sắt nặng trĩu trong tay rồi gật đầu ngắn gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Dọn sạch bùa nổ sót lại trong khe Đá Chì, xóa dấu vết rồi áp giải Matsuoka về thẳng khu giam ngầm bàn giao cho Phản gián. Chuyên viên phong ấn theo đội hộ tống tù binh về tổng bộ rồi trả biên chế về Hỗ trợ kỹ thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Màn đêm sụp kín xuống Hẻm Thông Sậm. Cuối cùng, con chuột chui ra từ kho Cánh Tây cũng đã nằm gọn trong lồng sắt."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Con mèo hoang giữa phố chợ và nửa chữ ký bị xé",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười giờ sáng hôm sau, phố chợ phía tây Konoha rộn ràng tiếng xe kéo hàng và mùi bánh rán nóng hổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau đêm áp giải Matsuoka Kōzō về bàn giao trọn vẹn cho Điệp lúc gần nửa đêm, nộp xong bản báo cáo ngắn cho Tổng chỉ huy Kình và nhận lại lịch trực bình thường từ chiều nay, Kirishima Shun có một buổi sáng thảnh thơi hiếm hoi đúng nghĩa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông mặc lại bộ thường phục vải thô màu xám sẫm dài tay quen thuộc, che kín hình xăm ANBU trên bắp tay trái và dải băng gạc mỏng quấn sát cổ tay trái. Tay phải ông xách chiếc túi giấy đựng mấy quả quýt và hộp thuốc mỡ, còn bàn tay trái để trống, thỉnh thoảng lại xoay nhẹ cổ tay kiểm tra độ linh hoạt của khớp gân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vừa đi tới góc ngã tư gần tiệm rau củ, một tiếng gào thất thanh kèm âm thanh xoảng một tiếng của sạp gỗ đổ rạp bất ngờ vang lên từ con hẻm bên phải:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt lấy nó! Đừng để nó chạy ra đường lớn! Sasuke! Chặn bên trái đi! — giọng Uzumaki Naruto hét ầm lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Im mồm đi đồ ngốc, cậu vừa dẫm lên dây của tôi đấy! — giọng Uchiha Sasuke gắt lại khô khốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Aaa! Đừng cào mặt tớ nữa! Con mèo quỷ này! — Naruto lại ré lên giữa tiếng đổ vỡ loảng xoảng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bóng lông nâu vàng mập ú mang chiếc nơ đỏ lệch xệch trên tai đột ngột phóng vút ra khỏi con hẻm như một quả đạn pháo, nhảy phóc qua đầu một bà bán rau đang hét toáng lên, đạp trúng mái bạt xanh rồi vọt thẳng về phía bờ tường đá thấp ngay sát vai Kirishima Shun."
+        },
+        {
+          "type": "paragraph",
+          "text": "Theo sát phía sau nó là một cảnh tượng tan hoang không khác gì vừa có bão cấp tám đi qua: Uzumaki Naruto mặt mũi chằng chịt ba vết cào đỏ ửng đang trượt chân té sấp mặt xuống bụi đường; Uchiha Sasuke vừa lộn một vòng trên không để tránh làm đổ sạp củ cải nên hụt mất nửa nhịp vồ tới; còn Haruno Sakura thì chạy hổn hển phía sau, tay cầm bộ đàm nhỏ xíu gắn tai đang réo ầm ĩ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con mèo Tora — nỗi ám ảnh kinh điển của mọi lứa Genin mới tốt nghiệp Konoha — nhảy phóc lên bờ tường đá, nhe nanh rít lên một tiếng hung dữ rồi phóng thẳng qua ngang tầm vai Shun định nhảy lên mái ngói thoát thân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shun thậm chí không hề đổi tốc độ bước chân, cũng chẳng buồn đổi tay cầm túi quýt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay trái để trống của ông đưa lên trong nửa tích tắc — không dùng chakra, thuần túy là phản xạ cổ tay trái ông đang cố rèn lại mấy hôm nay — kẹp gọn phăng vào đúng phần da gáy sau cổ con mèo đang bay giữa không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chụp!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Con mèo mập ú lập tức đông cứng bốn chân, treo lơ lửng ngoan ngoãn giữa không trung như một cục bông bị cắt dây cót, chỉ còn kêu meo một tiếng nhỏ xíu đầy cam chịu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả con phố nhỏ khựng lại đúng hai giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto chống tay bò dậy từ mặt đường, miệng há hốc nhìn con mèo vừa hành hạ cả đội mình suốt hai tiếng đồng hồ đang nằm im thin thít trên tay trái người đàn ông mặc thường phục xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú... chú bắt được nó bằng một tay luôn á?! — Naruto gào lên, quên luôn mấy vết cào trên má. — Con mèo quỷ đó nhanh hơn cả chồn hoang đấy chú ơi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura chạy tới nơi thở không ra hơi, vội vàng giơ hai tay ra đón lấy con mèo khi Shun bình tĩnh đặt nó gọn gàng vào lòng cô bé."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dạ... dạ cháu cảm ơn chú nhiều lắm ạ! — Sakura ôm chặt con mèo đang vùng vẫy yếu ớt, cúi đầu lia lịa. — Tụi cháu đuổi nó từ công viên trung tâm tới tận đây rồi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ góc hẻm đối diện, một bóng người mặc áo vest xanh lá tay cầm cuốn sách bìa cam lững thững bước ra, con mắt phải cong lên đầy vẻ thích thú khi nhìn cảnh tượng trước mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáng trong tuần mà rảnh rỗi ra chợ mua quýt sớm thế này — Hatake Kakashi dừng lại cách Shun ba bước, khép nhẹ cuốn sách gõ lên lòng bàn tay. — Xem ra bộ phận hành chính của anh dạo này nhàn quá, hay lại trốn việc ra phố bắt mèo giùm hạ nhẫn rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shun phủi nhẹ vài sợi lông mèo dính trên ống tay áo trái, liếc xéo sang gã Thượng nhẫn tóc bạc không chút nao núng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chẳng phải tại thầy dẫn đội của tụi nhỏ mải đứng ngoài góc phố cắm mặt vào cuốn sách bìa cam, không thèm chỉ cách khép góc đuổi mèo để học trò bị cào nát mặt, nên tôi mới phải tiện tay giữ giùm để nó khỏi đạp nát túi quýt của tôi sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy Kakashi rõ ràng đứng nhìn tụi em bị cào nát mặt nãy giờ! — Naruto lập tức quay sang chỉ tay tố cáo ông thầy tóc bạc. — Thầy nói gì đi chứ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy đang rèn luyện tinh thần đồng đội cho các em mà — Kakashi đáp tỉnh queo, rồi liếc qua sắc mặt thư thái hơn hẳn của Shun, giọng hạ xuống nửa tông vừa đủ hai người nghe. — Trông mặt anh hôm nay nhẹ nhõm hơn trưa hôm qua nhiều đấy. Mấy chuyện làm anh nhăn nhó hôm qua xem ra đã gọn gàng phần nào rồi nhỉ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shun khẽ nhướn mày, đáp gọn không thừa một chữ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xong được một nửa. Phần còn lại vẫn nằm ngay dưới mái ngói làng này thôi. Dẫn tụi nhỏ về trả mèo đi, kẻo phu nhân Lãnh chúa lại trừ tiền công nhiệm vụ đầu tiên đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách đó chỉ ba bước chân, Shun bắt gọn ánh nhìn đen sâu của Uchiha Sasuke đang ghim chặt vào bàn tay trái mình rồi liếc nhanh sang Kakashi. Đứa trẻ tộc Uchiha không hỏi nửa câu, chỉ khẽ hừ một tiếng cực nhỏ trong cổ họng rồi thu con kunai vào túi hông, quay lưng đi theo bước Sakura và Naruto đang cãi nhau ầm ĩ về phía Tháp Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thôi, tôi đi trước đây — Shun vẫy nhẹ tay trái với Kakashi rồi rẽ vào con phố nhỏ dẫn về nhà, để lại gã đồng đội cũ đứng cười híp mắt sau lớp khẩu trang đen."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm giờ chiều cùng ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng làm việc trên đỉnh Tháp Hokage, ánh nắng cuối chiều chiếu xiên qua khung cửa kính tròn, nhuộm đỏ những cuộn giấy xếp chồng trên bàn gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng trước bàn làm việc của Hokage Đệ Tam Sarutobi Hiruzen lần này là Tổng chỉ huy Kình, Lân và Điệp — cả ba đều đeo mặt nạ kín mít trong bộ áo choàng chức vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên dưới tầng hai của tòa tháp, tiếng la hét quen thuộc của một cậu nhóc tóc vàng vừa hoàn tất thêm mấy việc vặt hạng D buổi chiều sau vụ bắt mèo Tora sáng nay và đang đòi làm nhiệm vụ lớn hơn vẫn loáng thoáng vọng lên qua khoảng sân gió, khiến khóe miệng vị Hokage già khẽ cong lên một nếp cười ấm áp trước khi ông thu lại vẻ mặt nghiêm nghị nhìn xuống chiếc hộp sắt mở nắp trên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Matsuoka Kōzō đã khai sạch sau ba tiếng thẩm vấn dưới khu giam ngầm — Điệp đặt tập biên bản khai thác dày cộm xuống cạnh hộp sắt, giọng sắc và lạnh. — Hắn thừa nhận suốt hai năm qua đã bán các bản sao lịch tuần tra ngoại vi cho Yanagi — tên môi giới đeo mặt nạ gỗ sứt hoạt động dọc tuyến chợ đen biên giới đông. Đợt vừa rồi, hai vị khách lớn của Yanagi cùng đặt mua thông tin: một nhóm từ phương Bắc muốn biết lịch trình di chuyển của Uchiha Sasuke, nhóm còn lại từ phương Đông muốn kiểm tra khe hở bảo vệ quanh Uzumaki Naruto. Matsuoka tham khoản tiền thưởng gấp năm lần nên liều mạng bán lịch ngày chia Đội 7."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen khẽ rít một hơi tẩu thuốc, làn khói trắng lơ lửng che khuất nửa đôi mắt nâu sẫm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ một thư ký phòng lưu trữ không thể tự ý đóng dấu mực kháng nước tầng trong và tự xuất bản sao lịch bảo mật cấp cao ra khỏi kho Cánh Tây mà không qua kiểm duyệt hai lớp. Hắn khai ai đã ký giấy xuất kho cho hắn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Điệp lập tức rút từ trong chiếc hộp sắt thu được ở Hẻm Thông Sậm ra một mảnh giấy dày đã bị xé rách chéo mất toàn bộ góc dưới bên phải, đặt thẳng trước mặt Hokage Đệ Tam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đây là thứ chúng tôi tìm thấy trong ngăn bí mật đáy hộp sắt của Yanagi, vốn được Matsuoka mang ra làm vật bảo chứng uy tín với kẻ mua tin — Điệp chỉ ngón tay vào vệt mực đen đỏ còn sót lại ngay mép rách. — Một tờ giấy thông hành xuất kho tầng trong hợp lệ. Chính Matsuoka khai rằng hắn không biết mặt người ký; mỗi lần cần lệnh xuất kho, hắn chỉ để yêu cầu vào hòm thư nội bộ ở hành lang cũ phía tây tháp, sáng hôm sau sẽ có tờ lệnh đóng dấu đặt sẵn trong ngăn kéo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân cúi mắt nhìn kỹ mép giấy bị xé dở trên bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nét chữ phê chuẩn trên dòng lệnh cực kỳ cứng cáp, gãy gọn, sắc lạnh như nét bút của một võ quan lão luyện — và ngay sát góc mép bị xé mất, còn sót lại nửa viền của một con dấu mực đỏ sẫm hình vuông không phải dấu của văn phòng Hokage, mà là mẫu dấu điều phối cũ vốn từng được cấp cho tuyến hậu cần mật thời Đại chiến thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn phòng đột ngột chìm vào một sự im lặng nặng nề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy Kình nhìn chằm chằm mảnh giấy bị xé góc ấy suốt năm giây, rồi chậm rãi ngước lên nhìn Hokage Đệ Tam:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mẫu dấu hành chính cũ này đã ngừng lưu hành chính thức từ sau khi tuyến ngầm cũ bị giải thể. Ngoại trừ kho niêm phong của Hội đồng cố vấn... trong làng này chỉ còn một nơi vẫn giữ quyền đóng loại dấu đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sarutobi Hiruzen không đáp ngay. Ông chậm rãi gõ tẩu thuốc vào gạt tàn sứ, tiếng gõ lách cách vang lên nặng trĩu giữa căn phòng ngập ánh hoàng hôn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tạm thời niêm phong toàn bộ lời khai của Matsuoka Kōzō ở mức tuyệt mật, không để lọt ra khỏi căn phòng này — giọng vị Hokage già trầm xuống, kiên quyết mà lạnh lẽo. — Điệp, cô tiếp tục truy dấu nguồn gốc tờ giấy thông hành và theo dõi chặt tuyến chợ đen của tên Yanagi ngoài biên giới đông. Không được rút dây động rừng với những kẻ ở tầng trên khi chưa có bằng chứng chỉ thẳng mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa ngài Hokage — Điệp cúi đầu nhận lệnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen quay ánh mắt sang Lân, giọng dịu lại một chút nhưng vẫn đầy sức nặng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lân, chiến dịch ở Hẻm Thông Sậm rất xuất sắc. Bắt sống được Matsuoka và giữ sạch ranh giới Hỏa Quốc giúp chúng ta chặn đứng một đợt đổ máu ngay cửa ngõ làng. Nhưng như cậu vừa thấy, con rắn trong bóng tối vẫn còn nằm trong tháp, còn hai vị khách ngoài biên giới thì vẫn đang nhắm mắt vào Đội 7."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngài muốn tôi tăng cường vòng bảo vệ kín quanh Đội 7? — Lân hỏi thẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần điều động lộ liễu làm động ổ — Hiruzen khẽ lắc đầu, rồi mỉm cười một nụ cười sâu xa khi nhìn ra ngoài khung cửa sổ hướng về phòng giao nhiệm vụ tầng dưới. — Thằng nhóc Naruto dưới kia sau một ngày chạy bắt mèo với nhổ cỏ đã bắt đầu gào ầm đòi làm nhiệm vụ lớn hơn rồi. Sớm muộn gì trong vài ngày tới, Kakashi cũng sẽ dẫn chúng nhận một nhiệm vụ hạng C ra ngoài làng. Kình, khi nào có đơn nhiệm vụ ngoài làng đầu tiên cho Đội 7, báo thẳng cho ta và để Lân nắm trước lộ trình vòng ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, thưa ngài Hokage — Kình gật đầu dứt khoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lân đứng thẳng lưng, ánh mắt sau hai khe mặt nạ Kỳ Lân sứ trắng nhìn lướt qua mảnh giấy bị xé góc trên bàn rồi hướng ra dãy rừng thông xa tít ngoài cửa sổ đang chìm dần vào ánh chiều đỏ rực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matsuoka Kōzō đã sa lưới, nhưng vết rách trên tờ giấy thông hành tầng trong mới chỉ là điểm khởi đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu tụi nhỏ sắp bước chân ra khỏi cổng làng — Lân nói khẽ, giọng trầm lạnh nhưng pha một tia sắc bén quen thuộc — thì tôi sẽ bảo đảm bất kỳ kẻ nào ngoài biên giới dám thò tay vào lịch trình của Đội 7 đều phải trả giá trước khi chúng kịp chạm tới bóng áo của tụi nhỏ, thưa ngài."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 3."
+}

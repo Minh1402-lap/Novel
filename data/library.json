@@ -788,11 +788,11 @@
       "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
       "subtitle": "Kirishima Shun (Lân) · Phó tổng chỉ huy ANBU phụ trách tác chiến",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 2 chương",
+      "statusLabel": "Đang cập nhật · Đã có 3 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 2,
-      "nextChapter": 3,
-      "verifiedFullTextRange": "1–2",
+      "latestVerifiedChapter": 3,
+      "nextChapter": 4,
+      "verifiedFullTextRange": "1–3",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -810,7 +810,8 @@
           "note": "Nguyên văn bản khởi tạo lại đã đối chiếu bản lưu cục bộ.",
           "chapterIds": [
             "hoa-anh-chiec-mat-na-thu-hai-ch-001",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-002"
+            "hoa-anh-chiec-mat-na-thu-hai-ch-002",
+            "hoa-anh-chiec-mat-na-thu-hai-ch-003"
           ]
         }
       ],
@@ -834,6 +835,16 @@
           "sectionCount": 4,
           "wordCount": 9291,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-002.json"
+        },
+        {
+          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-003",
+          "number": 3,
+          "title": "Cánh cổng sắt dưới hẻm Thông Sậm",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6966,
+          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-003.json"
         }
       ]
     }
