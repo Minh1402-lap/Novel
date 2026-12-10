@@ -1,0 +1,641 @@
+{
+  "id": "ch-060",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 60,
+  "title": "Khi cơn mưa chợt tạnh",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6295,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-10"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Hai ngày bên rìa đất chết",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/mlcc-ch04-gorge.jpg",
+          "alt": "Lối đá vôi hẹp kẹp giữa hai vách đá dựng đứng tối sẫm, ảnh phong cảnh minh họa khe đá vôi phía đông Hẻm Cột Đá gần biên giới Vũ Quốc.",
+          "caption": "Khe đá vôi chật hẹp giữa vách núi — ảnh phong cảnh minh họa địa hình Hẻm Cột Đá giáp biên Vũ Quốc, không phải địa điểm thực trong truyện.",
+          "source": "Gaya.psd, Grotto Canyon Banff — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Grotto_Canyon_Banff.jpg",
+          "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — ảnh giữ nguyên bản."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đêm thứ nhất và ngày thứ hai trên vách đá Hẻm Cột Đá trôi qua trong thứ âm thanh đơn điệu đến mài mòn thần kinh: tiếng mưa rào rào không dứt từ bên kia ranh giới Vũ Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hốc đá nơi đội Lang dựng chốt nằm khuất sau một gờ đá vôi nhô ra như lưỡi mái hiên, vừa đủ năm người ngồi bó gối mà không lộ bóng khỏi đường chân trời. Không lửa, không hơi khói, ngay cả nước uống cũng chỉ có nước lạnh đựng trong ống tre và lương khô nén mặn chát nhai trệu trạo cho đỡ đói. Gió lạnh thổi ngược từ vùng đầm lầy biên giới lên mang theo mùi rỉ sắt và bùn mục đặc trưng của Vũ Ẩn, thấm qua hai lớp áo choàng đen khiến khớp ngón tay ai nấy đều tê buốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ngồi tựa lưng sát góc trong cùng, chiếc hộp tre đục lỗ đặt ngay trên đầu gối. Bên trong, chú cóc tín hiệu màu xanh thẫm vừa nuốt gọn hai con bọ cánh cứng mà một đội viên đội Lang bắt được dưới kẽ đá, đôi mắt vàng rực chớp chậm rãi rồi nằm im trên lớp rêu ẩm. Cổ họng nó vẫn giữ nguyên màu xanh xám bình lặng — không có tín hiệu nào từ phía bên kia màn mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáng ngày hai mươi tháng tư, sau hai lượt đổi ca gác, đội trưởng Lang trượt nhẹ từ mép đá bên ngoài vào hốc, đặt ống nhòm trinh sát xuống cạnh chân Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hơn một ngày rưỡi kể từ lúc toán bốn tên Vũ Ẩn biến mất rồi, — Lang nói khẽ, giọng trầm đều của một chỉ huy thực địa dày dạn. — Nếu bọn gác tháp chỉ coi đó là chậm giờ đổi ca thì còn kéo dài tới trưa nay. Nhưng nếu tên cầm pháo hiệu hôm kia phải báo về mỗi ngày một lần, thì chậm nhất chiều nay Vũ Ẩn sẽ cho người ra soát lại miệng Cống Đá Xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải \"nếu\", — Hồ đáp gọn, mắt vẫn nhìn thẳng ra khe đá hẹp hướng về màn mưa trắng xóa. — Bọn chúng chắc chắn sẽ ra. Vấn đề là chúng ra để tìm xác đồng bọn, hay ra để đánh sập luôn cửa cống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó tiểu đội đội Lang — gã trinh sát phân gia Hyūga ngồi sát mép phải hốc đá — đang nhắm mắt dưỡng thần sau lượt quét Bạch Nhãn dài buổi sáng. Nghe câu đó, anh khẽ ấn hai ngón tay lên thái dương rồi nói nhỏ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ sáng tới giờ tôi quét hai lượt về phía rìa đầm lầy. Chưa thấy đội hình lớn, nhưng luồng chakra trên hai tháp gác ngoài cùng của Vũ Ẩn đang dồn về góc tây nam nhiều hơn hôm qua. Nếu chúng mang theo bùa nổ ra đánh sập vòm Cống Đá Xám, đường rút khô duy nhất của ngài Jiraiya coi như bị chôn sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không đáp ngay. Hai ngày nghỉ tĩnh trên hốc đá đã giúp kinh mạch anh hồi lại trạng thái thông suốt, gân cốt dẻo dai như trước trận rừng thưa; đầu óc anh quay nhanh qua các phương án trên nền đá vôi lởm chởm dưới chân hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng ta không được để chúng chạm tới vòm đá của Cống Đá Xám, — Hồ kết luận lạnh tanh. — Nhưng cũng không thể lao xuống đánh vỗ mặt ngay trước cửa cống. Sáu hay tám tên đánh nhau ngay sát rìa đầm lầy chắc chắn sẽ tạo ra sóng chakra và tiếng động dội thẳng sang đài gác bên kia màn mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lang nheo mắt sau lớp mặt nạ sứ, hiểu ý ngay trong nửa hơi thở:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh định tách bọn chúng ra khỏi cửa cống trước khi giết?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng, — Hồ rút từ túi đồ ra một dải vải đen dính chút máu khô mà anh cố ý giữ lại từ ống tay áo gã chỉ huy Vũ Ẩn đêm mười tám. — Bọn Vũ Ẩn quen nghi ngờ đám buôn lậu Thảo Quốc hơn là Ám Bộ Konoha. Nếu chúng thấy cửa cống sạch bong không dấu vết, chúng sẽ nghi có gián điệp chui vào và cho nổ sập vòm đá ngay tại chỗ. Ngược lại, nếu chúng nhìn thấy dấu máu và mảnh vải rách kéo về phía khe đá phía đông — hướng chạy trốn của đám buôn lậu — bản năng của đội tuần tra biên giới là tách quân đuổi theo bịt đầu mối trước khi tốn công phá cống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lang gật đầu một cái gọn lỏn, liếc sang hai đội viên đang ngồi kiểm tra dây thép mảnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khe đá phía đông cách cửa cống gần bốn trăm thước, vách đá hai bên dựng đứng khép hẹp lại chỉ vừa hai người đi ngang. Vào tới đó thì kể cả có nổ bùa cũng không lọt ánh sáng ra tới rìa màn mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cũng không dùng bùa nổ, — Hồ đứng dậy, thu gọn hộp tre cóc tín hiệu vào túi hông áo choàng, buộc chặt dây đai. — Lát nữa khi Bạch Nhãn phát hiện quân tuần tra bước ra khỏi màn mưa, tôi sẽ là người thả dấu máu dẫn hướng vào khe đá phía đông. Đội Lang ở lại sát gờ đá trên miệng Cống Đá Xám; hễ bọn chúng tách quân đuổi theo dấu giả, bốn người các cậu dọn sạch đám ở lại cửa cống trong im lặng và gỡ hết bùa nổ nếu chúng kịp dán lên vòm đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn đám đuổi vào khe đá phía đông? — phó tiểu đội Hyūga ngẩng lên nhìn Hồ. — Nếu chúng kéo bốn hoặc năm tên vào khe hẹp, một mình Phó Chỉ huy..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khe hẹp càng ít người càng dễ khóa đường thở, — giọng Hồ sau lớp mặt nạ hồ ly phẳng lì mà lạnh buốt. — Ở ngoài cửa cống mới cần Bạch Nhãn soi góc mù để chắc chắn không có tên nào núp dưới nước đầm lầy chờ giật dây nổ. Làm sạch việc của các cậu, phần trong khe đá để tôi lo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai phản bác thêm một lời. Quá trưa ngày hai mươi tháng tư, khi bóng mây đen từ phía Vũ Quốc tràn nặng hơn xuống sườn núi đá vôi, cả năm người lặng lẽ rời hốc đá, triển khai đúng vào các điểm mù dọc triền hẻm trước khi con mồi kịp xuất hiện."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Khe đá không âm thanh",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chạng vạng tối ngày hai mươi tháng tư, sương lạnh từ vùng đầm lầy bốc lên dày đặc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó tiểu đội Hyūga áp sát vách đá phía trên cửa Cống Đá Xám, gân xanh nổi rõ quanh hốc mắt. Chỉ vài nhịp sau khi mặt trời khuất hẳn sau tầng mây chì, anh giơ bàn tay phải ra hiệu bằng ám hiệu ngón tay cực gọn về phía Hồ và Lang: *Sáu mục tiêu. Đang rời khỏi màn mưa. Mang theo cuộn bùa nổ lớn.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trong bức rèm nước trắng xóa, sáu bóng áo mưa màu xám sẫm bước nhanh lên nền đá khô trước miệng Cống Đá Xám. Đi đầu là một gã nhẫn giả Vũ Ẩn vóc người gầy cao, trên cổ đeo chiếc chuông đồng nhỏ bọc vải đen giảm âm — loại pháp cụ cảm tri dòng khí yếu của lính trinh sát vùng biên — hai mắt lộ ra trên chiếc mặt nạ lọc khí lạnh lẽo và sắc bén như diều hâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vừa bước qua tán dây leo khô che miệng cống, gã đội trưởng Vũ Ẩn đã khựng lại ngay. Hắn cúi xuống gờ đá ướt, nhặt lên một mẩu vải đen rách gọn rơi cạnh vũng bùn loãng, rồi lia mắt sang vệt máu khô loang mờ trên tảng đá xanh cách đó ba bước, dẫn thẳng về phía lối mòn hẹp chạy sâu vào khe đá phía đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải dấu người chui vào trong cống, — gã đội trưởng Vũ Ẩn rít khẽ qua ống thở, giọng khàn đục mà đầy cảnh giác. — Bọn buôn lậu Thảo Quốc đã đụng độ toán gác hôm trước rồi kéo xác chạy về hướng đông. Hoặc có kẻ đang cố tình dẫn ta đi chỗ khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không hề ngu ngốc. Thay vì kéo cả sáu người đuổi theo mù quáng, gã đội trưởng vung tay chia đội hình trong chớp mắt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người ở lại đây. Dán sẵn bùa nổ lên hai trụ đá cửa cống nhưng đừng kích hoạt vội, chờ tín hiệu của ta. Có bất kỳ thứ gì bò ra từ trong cống thì giết tại chỗ rồi giật dây nổ sập vòm đá luôn. Ba người còn lại đi theo ta soát khe đá phía đông!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên Vũ Ẩn ở lại nhanh chóng áp sát hai bên trụ đá miệng cống, rút cuộn bùa nổ bằng giấy dầu chống ẩm ra khỏi ống đeo lưng. Trong khi đó, bốn bóng áo mưa xám dẫn đầu bởi gã đội trưởng gầy cao lao nhanh theo vệt máu khô, lách sâu vào khe đá vôi chật hẹp phía đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách cửa cống gần bốn trăm thước, lòng khe đá đột ngột bóp hẹp lại thành một hành lang đá vôi cao ngất gần chục trượng, bề rộng chỗ hẹp nhất chỉ hơn hai thước, tối đen như mực. Không khí bên trong ẩm lạnh và đặc quánh, hai bên vách đá lởm chởm những mỏm đá nhọn chĩa ra như răng cưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vừa tiến sâu vào lòng khe chừng năm chục bước, gã đội trưởng Vũ Ẩn bỗng giơ tay ra hiệu dừng khẩn cấp. Chiếc chuông đồng nhỏ trên cổ hắn không hề rung, nhưng vệt máu dưới chân đột ngột dừng bặt giữa nền đá sạch trơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng lại! Là bẫy nghi binh! Quay ngược ra cửa cống..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn chưa kịp quay hẳn gót giày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ bóng tối phía sau lưng toán bốn người, ngay sát lối vào khe đá, hai vách đá vôi đột ngột rung nhẹ rồi hai khối đá nhọn hoắt trồi xéo ra từ nền đá thật chắn ngang lối rút!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Thổ Độn: Khởi Nham!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải công sự khổng lồ tốn khí, chỉ là hai mũi đá thấp vừa đủ chặn tầm bước chân và bẻ gãy đội hình chạy ngược của tên đi cuối. Tên Vũ Ẩn đi chót vấp mạnh vào mỏm đá nhọn, ngã chúi về phía trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng khoảnh khắc ấy, ba mũi kim gió trong suốt xé bóng tối từ khe nứt phía trên đầu lao xuống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Độn: Châm Phong!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phập! Phập! Phập!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên Vũ Ẩn vừa ngã nhào chưa kịp gượng dậy đã trúng trọn ba mũi kim gió xuyên thẳng vào khớp vai và cổ họng, giật nảy người rồi nằm im không kịp phát ra lấy một tiếng rên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trên đầu! Tản ra! — gã đội trưởng Vũ Ẩn phản ứng cực nhanh, tay trái giật phắt ống pháo còi báo động bên hông, tay phải xoay ngược thanh đoản thương bọc nước chém vọt lên khoảng tối phía trên!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng khoảng tối phía trên chỉ còn lại một làn khói trắng vừa tan vỡ của Ảnh Phân Thân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bản thể thực sự của Hồ đã tiếp đất êm ru ở đúng đầu khe phía trước mặt ba tên còn lại, cách gã đội trưởng Vũ Ẩn chưa đầy năm bước chân. Cả thanh kiếm dài bên hông trái lẫn đoản đao sau lưng vẫn nằm yên trong vỏ, giải phóng hoàn toàn hai bàn tay anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười hai ấn Phong Độn đã nối đến ấn cuối cùng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã đội trưởng Vũ Ẩn vừa trông thấy chiếc mặt nạ hồ ly sứ trắng vân đỏ hiện ra lờ mờ trong bóng tối khe đá, bản năng lão luyện báo động dữ dội. Hắn dồn hơi định thổi mạnh vào chiếc còi hiệu âm sắc bén ngậm sẵn trên môi, đồng thời hai tên thuộc hạ sau lưng đồng loạt giơ tay kết ấn Thủy Độn định dội sóng nước càn quét lòng khe hẹp!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng không một âm thanh nào vang lên cả."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Độn: Vô Thanh Đoạn Không!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn bộ không khí trong đoạn khe đá hẹp dài sáu thước bị rút sạch trong chớp mắt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong lòng khe đá vôi kín hai bên vách cao ngất, vùng chân không câm lặng hình thành đặc quánh và tàn khốc. Chiếc còi đồng trên môi gã đội trưởng Vũ Ẩn câm bặt dù hai má hắn phồng căng hết cỡ; lồng ngực hai tên thuộc hạ phía sau thắt nghẹt lại, mắt trợn trừng, hai bàn tay đang kết ấn Thủy Độn run bần bật mất hẳn nhịp vì thiếu dưỡng khí đột ngột!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nín chặt buồng hơi — anh chỉ có bốn giây trước khi vùng chân không vỡ tan. Đạp mạnh mũi chân lên nền đá cứng, anh lao thẳng vào khoảng tối câm lặng như một bóng ma, bàn tay phải vươn ngược ra sau rút phắt thanh đoản đao tantō sắc lạnh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên Vũ Ẩn đứng bên trái còn đang ôm cổ họng giãy giụa thì lưỡi tantō trên tay phải Hồ đã lướt ngọt qua cổ hắn không một tiếng động. Nhưng gã đội trưởng Vũ Ẩn quả nhiên không phải hạng xoàng. Nhận ra phổi bị rút sạch khí, hắn không phí nửa phần giây hoảng loạn mà dốc toàn bộ chakra vào cánh tay phải, vung một sợi roi nước áp suất cao quất ngang tầm ngực Hồ, đồng thời tay trái đập vỡ luôn một lọ bột độc màu tím đen ngay trước cổ áo mình để biến khoảng không trước mặt thành vùng chết!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay trái của Hồ bọc lớp đá xám sần sùi của Nham Giáp Thủ giơ lên che ngang mặt và cổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sợi roi nước sắc lẹm quất vào giáp tay trái anh trong im lặng tuyệt đối, cắt rách toạc lớp vải áo choàng và cào thành một đường rát bỏng xuyên qua mép giáp cổ tay trái, máu tươi rịn ra. Nhưng lớp bột độc tím đen vừa bung ra khỏi lọ thủy tinh lại không thể khuếch tán thành mây vì thiếu không khí — nó rơi lả tả xuống mặt đất như bụi chì nặng trĩu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không dừng lại vì vết rách ở cẳng tay trái. Nương theo đà cú quất roi nước, anh cúi rạp người luồn thẳng dưới cánh tay phải của gã đội trưởng Vũ Ẩn, bàn tay trái bọc giáp đá nện thẳng một cú vào hõm ức hắn — truyền thẳng cảm giác xương sườn gãy rắc lên khớp tay giữa khoảng không câm lặng. Ngay khi đầu gã Vũ Ẩn gập xuống, thanh tantō trên tay phải Hồ đâm thẳng lên từ dưới cằm, chấm dứt toàn bộ sức kháng cự của kẻ địch trong đúng nhịp thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên Vũ Ẩn cuối cùng ở phía sau điên cuồng vung kunai định liều chết xông lên thì giây thứ tư vừa hết!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ÙM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng nổ khí trầm đục vang lên bị hai vách đá cao vút nuốt gọn khi không khí từ bên ngoài ập ngược vào lấp đầy vùng chân không! Luồng gió áp suất đập mạnh khiến tên Vũ Ẩn cuối cùng mất thăng bằng chao đảo đập lưng vào vách đá vôi — và ngay khi hắn vừa mở miệng hớp lấy hơi thở đầu tiên, một mũi kim gió Châm Phong từ tay trái Hồ đã ghim thẳng vào giữa yết hầu hắn, khóa chết tiếng kêu ngay trong cổ họng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng khe đá tối đen trở lại tĩnh lặng hoàn toàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ quỳ một gối xuống nền đá lạnh, thả lỏng buồng hơi hít vào hai ngụm không khí sâu để bù lại bốn giây nín thở liên tục. Mồ hôi lạnh thấm ướt lớp vải lót sau lưng, lồng ngực nặng trĩu sau đợt rút khí lớn, còn cẳng tay trái đang rỉ máu thành một vệt mảnh dọc theo mép giáp rách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh tra nhanh thanh tantō về sau lưng, rút cuộn băng vải nhỏ tự quấn chặt vết rách trên cẳng tay trái bằng một tay và răng — không có mùi độc trên vết cắt. Khi đội trưởng Lang lặng lẽ trượt vào đầu khe đá báo hai tên ngoài cửa cống đã bị hạ trước khi kịp rút dây kíp và vòm Cống Đá Xám còn nguyên, Hồ chỉ đứng dậy chỉnh lại ống tay áo che kín vòng băng trắng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vũ Ẩn đã mất liên tiếp hai toán tuần tra ở hướng này — đợt sau chúng sẽ không dừng ở sáu người đâu. Dọn sạch xác xuống hố sụt khô, xóa dấu bột độc rồi dời chốt lên hốc đá cao hơn ngay đêm nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm bóng người nhanh chóng xóa sạch dấu vết trận đánh trước khi màn đêm đặc quánh phủ kín toàn bộ Hẻm Cột Đá."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Khoảng lặng rợn người",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chiều tối ngày hai mươi mốt tháng tư — ngày thứ ba kể từ lúc Jiraiya bước vào lòng Vũ Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên hốc đá cao mới dời lên sát sống núi phía bắc, gió lạnh thổi rít từng hồi qua những bụi cỏ khô cứng. Vết cắt nông trên cẳng tay trái của Hồ đã khô miệng dưới lớp băng tẩm thuốc cầm máu; hơi thở và mạch khí sau một đêm nghỉ luân phiên đã trở lại đều đặn, sung sức. Bên hông anh, trong chiếc hộp tre ấm hơi người, chú cóc tín hiệu màu xanh thẫm vẫn nằm im lìm trên lớp rêu ẩm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bỗng nhiên, toàn bộ thế giới trước mặt họ đổi khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Lang đang ngồi mài nhẹ đầu kunai bỗng khựng tay lại. Một đội viên đang ăn dở miếng lương khô cũng ngừng nhai, ngoái phắt đầu ra phía cửa hang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng mưa rào rào không dứt suốt ba ngày đêm qua từ phía Vũ Quốc... đột ngột tắt lịm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải nhỏ dần rồi ngớt như những cơn mưa tự nhiên ở Hỏa Quốc. Bức rèm nước khổng lồ đổ xuống bầu trời Vũ Ẩn giống như vừa bị một lưỡi dao vô hình chém đứt phăng giữa không trung. Chỉ trong vài nhịp thở, màn mưa trắng xóa tan rã, để lộ ra những tòa tháp thép xám ngoét cao chọc trời đứng sừng sững dưới tầng mây đen nặng trĩu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sự im lặng đột ngột ập tới còn đáng sợ hơn cả tiếng mưa gào trước đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bạch Nhãn! — Hồ hạ lệnh ngắn gọn, bàn tay đặt sẵn lên chuôi kiếm dài bên hông trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó tiểu đội Hyūga đã kết ấn ngay từ trước khi lời anh dứt. Những đường gân xanh nổi hằn dữ dội quanh hai thái dương anh sau lớp mặt nạ sứ trắng; tầm nhìn xuyên thấu đẩy lên tối đa, quét thẳng qua dải đầm lầy hướng về cụm tháp thép phía xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chừng mấy nhịp thở sau, hơi thở của gã trinh sát Hyūga bỗng cứng lại:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phó Chỉ huy... mưa thật sự ngừng hẳn trên toàn bộ dải ngoài của Vũ Ẩn rồi! Phía dải tháp ngoài cùng cách đây vài dặm đang có những vệt trắng mờ tỏa rộng lên không trung như sương tuyết, quá xa tầm Bạch Nhãn để nhìn rõ hình thù."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nheo mắt. Mưa ngừng — nghĩa là kẻ điều khiển thuật cảm tri mưa đã phát hiện ra kẻ xâm nhập, hoặc đang thu hồi cơn mưa để dồn lực sang một việc khác!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa kịp dứt dòng suy nghĩ, một chấn động trầm nặng kỳ lạ bỗng truyền từ lòng đất đá vôi dưới chân họ lên tới tận đầu gối!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách đó hơn năm dặm đường chim bay, giữa cụm tháp thép cao vút của Vũ Ẩn, một cột khói trắng khổng lồ đột ngột bùng lên cao quá đỉnh tháp, kèm theo một luồng áp lực chakra dữ dội và hỗn loạn đến mức ngay cả những người không phải hệ cảm tri đứng ở Hẻm Cột Đá cũng cảm thấy da gáy nổi gai ốc!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đánh nhau rồi! — giọng đội trưởng Lang đanh lại. — Quy mô cột khói ở tầm đó... là thuật thông linh cỡ lớn! Ngài Jiraiya đã lộ thân phận bên trong Vũ Ẩn rồi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó tiểu đội Hyūga nghiến răng, mồ hôi rịn ra sau mép mặt nạ vì cố nheo mắt nhìn về cụm tháp xa mờ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ khoảng cách này không soi rõ chi tiết từng người, nhưng hướng cụm tháp trung tâm vừa bùng lên một cột khí rực lửa quen thuộc của ngài Jiraiya, đang va trực diện với một mảng áp lực cực lạnh phía trên cao!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc câu nói ấy vừa rơi xuống, một tiếng cào lạch cạch gấp gáp bỗng vang lên từ túi hông áo choàng của Hồ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ giật nhanh chiếc hộp tre ra, mở nắp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong lớp rêu ẩm, chú cóc tín hiệu màu xanh thẫm đã bật ngồi thẳng dậy, hai chân trước bám chặt vào thành tre, đôi mắt vàng mở trừng trừng đầy vẻ hoảng loạn. Trước ánh mắt dán chặt của cả năm người Ám Bộ, phần cổ họng của chú cóc bỗng phồng to lên, chuyển sang màu đỏ thẫm rực lửa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Xẹp xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Xẹp xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba lần liên tiếp!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo động cấp một!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hốc đá nhỏ đông cứng lại trong cái lạnh của núi đá. Lời dặn của Jiraiya đêm mười tám vang lên rõ mồn một trong đầu Hồ: *Thấy cổ họng nó phồng đỏ lên ba lần liên tiếp nghĩa là báo động cấp một — lúc đó cậu biết phải làm gì rồi đấy.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo động cấp một rồi, Phó Chỉ huy! — một đội viên đội Lang bật người đứng dậy, tay nắm chặt chuôi đao. — Lệnh Hokage cho phép ta vượt ranh giới khi có tín hiệu cầu cứu khẩn cấp. Chúng ta lập tức xông vào trong..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đứng yên đó! — giọng Hồ vang lên lạnh buốt, cắt đứt sự nóng vội trong tích tắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đóng nắp hộp tre cất lại vào túi hông, đôi mắt sau lớp mặt nạ hồ ly không hề dao động dù lòng bàn tay anh đang siết chặt lấy chuôi kiếm dài tới trắng bệch các đốt ngón tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Năm người chúng ta chạy bộ năm dặm xông thẳng lên đỉnh tháp thép nơi ngài Jiraiya đang giao chiến với một kẻ có thể điều khiển cả cơn mưa — đó không phải đi cứu người, đó là đi nộp thêm năm cái xác cho địch và phá nát đường rút của ngài ấy! — Hồ nói cực nhanh, từng câu rõ ràng sắc bén như lưỡi dao mổ. — Nghĩ cho kỹ đi! Mưa vừa ngừng, nghĩa là lưới cảm tri nước mưa tạm thời đang tắt để chúng dồn lực đánh nhau. Và nếu ngài Jiraiya kích hoạt báo động cấp một ngay lúc này, chỉ có hai khả năng: một là ngài ấy đang tìm cách đánh mở đường rút ngược về Cống Đá Xám; hai là ngài ấy đang cố đẩy một tin tình báo sống còn hoặc một con cóc mang tin chạy thoát về phía cửa cống trước khi bị vây chết!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Lang hiểu ra trọng điểm, ánh mắt sáng quắc lên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dù là khả năng nào, nút cổ chai sinh tử cũng nằm ở lòng Cống Đá Xám! Nếu Vũ Ẩn đã biết ngài Jiraiya chui từ đường cống tây nam vào, bọn chúng chắc chắn sẽ cho người bịt đầu trong của đường cống ngay bây giờ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chính xác, — Hồ gật đầu dứt khoát, chia quân ngay không chần chừ nửa hơi thở. — Tách làm hai mũi. Đội trưởng Lang, cậu và hai đội viên giữ cứng cửa ngoài Cống Đá Xám và lối rút lên triền đá. Chuẩn bị sẵn bom khói, bùa che dấu và cắt một người sẵn sàng chạy tốc lực thẳng về Konoha ngay khi nhận được mật tin hoặc kéo được ngài Jiraiya ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ quay phắt sang gã trinh sát phân gia Hyūga:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu đi cùng tôi. Chỉ hai người chúng ta luồn thẳng vào lòng Cống Đá Xám tiến sát tới lưới sắt đầu trong nối vào khu ống ngầm Vũ Ẩn. Tôi cần Bạch Nhãn của cậu soi xuyên qua tường đá và tầng ống thép để đón đầu bất kỳ ai — hoặc bất kỳ con cóc nào — đang cố bò ra từ bên trong. Nếu gặp đội chặn cống của Vũ Ẩn, giết sạch và giữ cửa cống mở bằng mọi giá!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phó tiểu đội Hyūga không chút do dự, cúi đầu gọn lỏn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu quá một canh giờ mà chúng tôi không quay ra, hoặc thấy màn mưa đổ sầm xuống trở lại kèm lực lượng lớn tràn ra từ cửa cống, — Hồ nhìn thẳng vào mắt đội trưởng Lang lần cuối, giọng trầm xuống lạnh lùng, — cậu lập tức kích nổ đánh sập cửa ngoài Cống Đá Xám rồi dẫn hai người rút thẳng về Konoha báo cáo Hokage. Không được ở lại chờ xác tôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lang siết chặt chuôi đao, đáp lại bằng một cái gật đầu nặng trĩu của người lính Ám Bộ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ giữ cửa cống mở tới phút cuối cùng. Cẩn thận đấy, Phó Chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không nói thêm lời nào, cả năm người lao vọt xuống triền dốc đá vôi hướng về miệng Cống Đá Xám đang há rộng trong bóng tối chạng vạng."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Dưới chân những tòa tháp thép",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lòng Cống Đá Xám dài hơn ba dặm, tối đen như họng một con quái vật đá đã ngủ quên hàng chục năm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nền đá bên dưới chỉ hơi ẩm lạnh vì sương thấm qua khe vữa, hoàn toàn khô ráo không có dòng nước chảy xiết. Hai bóng người lướt sát mặt đá với tốc độ cực cao nhưng gần như không phát ra tiếng bước chân — Hồ dẫn trước, tay phải đặt hờ trên chuôi kiếm dài, tay trái giữ nhịp thăng bằng; phía sau anh đúng ba bước là phó tiểu đội Hyūga với đôi Bạch Nhãn mở cầm chừng cho đỡ hao khí, quét đều về phía trước và cả tầng đất đá phía trên đỉnh đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Càng tiến sâu vào lãnh địa Vũ Ẩn, bầu không khí bên trong vòm đá càng trở nên ngột ngạt và nặng mùi gỉ sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng nổ kinh thiên động địa dội thẳng từ mặt đất phía trên xuyên qua lớp đá dày hàng trượng, làm bụi đất và vô số mảnh sỏi vụn từ vòm cống rơi rào rào xuống vai áo hai người! Luồng áp suất từ trận chiến cấp Kage trên mặt đất rung mạnh tới mức những thanh sắt gỉ cắm dọc tường cống kêu lên ken két."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không hề giảm tốc độ, chỉ nghiêng vai né một mảng vữa vỡ rơi xuống, giọng vọng khẽ trong đường hầm tối:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cách đầu cống phía trong bao xa nữa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa đầy năm trăm thước, thưa Phó Chỉ huy! — giọng người phó tiểu đội gấp hẳn lên khi tầm nhìn Bạch Nhãn của anh bắt đầu chạm vào cấu trúc tầng thấp của nội thành Vũ Ẩn. — Phía trên đầu chúng ta là mạng lưới ống thép khổng lồ và khu tháp cao. Trận đánh đang diễn ra dữ dội ngay phía đông bắc đầu cống... ngài Jiraiya đã kích hoạt một luồng chakra kỳ lạ, đặc quánh và cuồng bạo khác hẳn bình thường, như kéo cả luồng khí xung quanh dồn vào cơ thể — nhưng trên đầu ngài ấy có tới mấy thân ảnh đứng tách rời nhau, tất cả đều phát ra cùng một nhịp chảy chakra lạnh ngắt hòa làm một, đang ép ngài ấy lùi sâu về phía lòng tháp thép!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nghiến chặt hàm sau lớp mặt nạ. Một mạch chakra hòa làm một chia ra nhiều thân ảnh... không phải Ảnh Phân Thân thông thường, vì Ảnh Phân Thân sẽ phân tán sức mạnh chứ không thể giữ áp lực ngang ngửa một Tam Nin ở mức làm rung chuyển cả tầng ngầm thế này! Kẻ tự xưng là Thần ở Vũ Ẩn đang sở hữu thứ sức mạnh vượt xa mọi tư liệu mà Konoha từng ghi chép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ còn hai trăm thước nữa tới tấm lưới sắt gỉ ngăn giữa Cống Đá Xám và hệ thống ống thoát nước khổng lồ của tầng thấp Vũ Ẩn. Ánh sáng xanh lờ mờ từ các khe hở ống thép trên cao bắt đầu hắt xuống nền đá phía xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đột nhiên, gã phân gia phanh gấp gót giày, giơ tay kéo nhẹ vai áo Hồ, giọng hạ thấp đầy khẩn trương:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng lại! Phía trước lưới sắt ba trăm thước, ngay ngã ba ống thép tầng dưới!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ ép sát lưng vào vách đá cong, nín thở:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có một con cóc cỡ bằng bắp chân người lớn đang nhảy tháo thân dọc theo lòng ống thép hướng thẳng về phía cửa Cống Đá Xám! Toàn thân nó đầy vết cắt và máu, trên lưng có cột chặt một ống sắt nhỏ đã bị lửa làm sém góc! — gã trinh sát nói cực nhanh, gân xanh quanh mắt giật mạnh. — Đuổi sát ngay sau lưng nó là ba tên nhẫn giả Vũ Ẩn áo đen, và phía trên đỉnh ống thép còn có hàng trăm mảnh giấy trắng mang chakra cực mảnh đang bay lượn dày đặc khóa chặt ngả rẽ! Nếu con cóc đó không kịp chui qua lưới sắt trong vòng ba mươi giây tới, bọn chúng sẽ chặt đứt cổ nó ngay trước cửa cống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ lập tức hiểu ra tất cả. Nếu chiếc ống sắt sém lửa trên lưng con cóc kia rơi lại vào tay Vũ Ẩn, toàn bộ cái giá bằng máu mà Jiraiya đang phải trả trên tòa tháp thép phía trên sẽ tan thành mây khói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuẩn bị phá lưới sắt, — Hồ hạ lệnh ngắn, bàn tay phải rút phắt thanh kiếm dài từ vỏ bên hông trái, ánh thép lạnh lóe lên giữa bóng tối ẩm ướt của đường cống. — Đừng để dải cánh giấy trắng kia nhìn rõ mặt nạ hay đường rút của chúng ta. Tôi lao ra cắt đầu toán đuổi và chặn cánh giấy bằng Phong Độn; cậu chụp lấy con cóc bị thương rồi kéo ngược vào trong lòng Cống Đá Xám. Lấy được hàng là rút hết tốc lực, tuyệt đối không dây dưa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! Nhưng dải cánh giấy trắng phía trên đang mang luồng chakra cực kỳ tinh vi — cảm giác như có ai đó đang nhìn thẳng qua từng tờ giấy đó vậy! — người phó tiểu đội cảnh báo gấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kệ kẻ đứng sau nó nhìn gì, — Hồ hạ thấp trọng tâm, dồn lực vào đôi chân chuẩn bị phát động Phong Ảnh Bộ. — Miễn là kẻ đó không kịp với tay xuống tới đây trước khi tôi chặt đứt đường đuổi của ba tên kia là đủ. Mở lưới sắt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã phân gia áp sát tới tấm lưới sắt gỉ sét, hai bàn tay vận Nhu Quyền đập gọn hai nhịp chuẩn xác vào hai bản lề mục nát — không gây tiếng kim loại va chát chúa mà chỉ làm chốt sắt gãy vụn rơi xuống nền đá khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tấm lưới sắt vừa hé mở đủ một người lách qua, tiếng bước chân dồn dập kèm tiếng rít gió sắc lẹm của phi tiêu và tiếng sột soạt kỳ quái của hàng trăm mảnh giấy trắng đã dội thẳng từ ngã ba ống thép phía trước tới!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trong bóng tối rợn người của ngã ba ống thép, một con cóc màu cam pha xanh mình đầy máu, một chân sau bị thương kéo lê, đang dốc hết sức tàn phóng tới phía cửa cống; cách lưng nó chưa đầy mười bước là ba lưỡi đoản đao sáng lạnh của lính tinh nhuệ Vũ Ẩn và một cơn lốc giấy trắng như tuyết đang cuộn xuống định xé nát nó ngay tại chỗ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không do dự nửa khắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đạp mạnh mũi chân lên ngưỡng đá Cống Đá Xám, lao vọt ra giữa ngã ba ống thép lạnh lẽo của Vũ Ẩn bằng hai bước Phong Ảnh Bộ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ nào?! — tên Vũ Ẩn dẫn đầu vừa thét lên khi thấy một bóng đen bất ngờ lao tới từ miệng cống bỏ hoang, hai thanh đoản đao trên tay hắn đã vung chéo chém xuống đầu con cóc đang kiệt sức!"
+        },
+        {
+          "type": "paragraph",
+          "text": "KENG!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thanh kiếm dài trên tay phải Hồ đỡ trọn cả hai lưỡi đoản đao chỉ cách đỉnh đầu con cóc chưa đầy một gang tay! Sức nặng kinh người từ cú chém phản công của Hồ ép ngược tên Vũ Ẩn bật lùi hai bước trượt dài trên sàn thép ướt. Không cho hai tên phía sau kịp tung phi tiêu, Hồ vặn cổ tay chém quét một đường ngang sắc lạnh bằng lưỡi kiếm phủ Phong chakra, cắt đứt phăng chuỗi dây thép bẫy của tên thứ hai và buộc cả ba tên truy kích phải giạt sang hai bên vách ống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kéo nó vào! — Hồ quát gọn, không ngoái đầu lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người phó tiểu đội đã trượt ra khỏi khe lưới sắt như một cái bóng, hai tay nhanh như chớp ôm gọn lấy con cóc màu cam pha xanh đang thở dốc bê bết máu. Đôi mắt con cóc ánh lên tia sáng của trí tuệ, nó không hề vùng vẫy mà gục đầu vào lớp áo choàng của anh, hai chân trước vẫn bám chặt lấy chiếc ống sắt sém lửa đeo trên lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã giữ được mục tiêu! — gã trinh sát hô ngắn rồi bật ngược vào trong lòng Cống Đá Xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc ấy, hàng trăm tờ giấy trắng phía trên đỉnh ống thép đột ngột đổi hướng! Không còn bay lượn dò đường nữa — chúng xoắn chặt vào nhau tạo thành hàng chục mũi thương giấy cứng như thép nguội, rít lên chói tai rồi lao thẳng xuống như mưa tên nhắm vào lưng Hồ và khe lưới sắt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác hẳn với nhẫn giả Vũ Ẩn bình thường, luồng chakra lạnh lẽo và sắc bén tỏa ra từ cơn lốc giấy ấy làm sống lưng Hồ gai lên một trận ớn lạnh. Kẻ điều khiển đám giấy này không hề ở gần đây, nhưng sức ép và độ chính xác của nó đủ sức xé xác một Thượng nhẫn nếu anh chậm nửa nhịp!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ tra phắt thanh kiếm dài vào vỏ bên hông trái, hai bàn tay nối xong năm ấn Phong Độn trong chớp mắt ngay khi hàng chục mũi thương giấy đầu tiên chỉ còn cách ngực anh ba bước chân!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Độn: Chân Không Ba!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai dải sóng gió trong suốt đan chéo nhau bung rộng ra kín cả lòng ngã ba ống thép! Tiếng xé gió chát chúa vang lên rợn người — hàng trăm mũi thương giấy trắng bị lưỡi gió cắt vụn thành từng mảnh nhỏ như tuyết rơi, hất văng ngược cả ba tên Vũ Ẩn phía sau đập mạnh vào vách ống thép kêu rầm rầm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không dừng lại để xem cơn lốc giấy có tụ hình lại hay không, Hồ đạp mạnh chân nhảy giật lùi xuyên qua khe lưới sắt vào lại lòng Cống Đá Xám. Vừa đặt chân lên nền đá khô bên trong, hai bàn tay anh đã nối liền sáu ấn Thổ Độn, dập mạnh xuống mặt đá sát ngưỡng cửa cống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Thổ Độn: Thổ Lưu Bích!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bức tường đá dày hơn nửa thước trồi thẳng lên từ nền cống, bịt kín hoàn toàn tấm lưới sắt gỉ phía sau lưng anh đúng một tích tắc trước khi đợt mũi thương giấy thứ hai đâm sầm vào mặt đá kêu phập phập như mưa đá!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chạy! Hết tốc lực! — Hồ quay phắt người lại, đuổi sát theo người phó tiểu đội đang ôm chặt con cóc bị thương lao như bay về phía cửa ngoài Cống Đá Xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đằng sau bức tường Thổ Lưu Bích vừa dựng, mặt đá rung lên một tiếng rạn nhẹ dưới sức công phá từ bên ngoài — nhưng nó đã mua đủ cho họ những giây phút vàng ngọc để biến mất sâu vào bóng tối ba dặm của đường hầm đá khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và đúng lúc hai bóng người lao đi trong lòng đất tối đen hướng về phía Hẻm Cột Đá, phía trên đỉnh đầu họ hàng trăm thước, một tiếng nổ kinh hoàng khác xé toạc bầu trời Vũ Ẩn — rồi chỉ vài nhịp thở sau, qua các khe thông khí xa xôi phía trên vòm đá, tiếng mưa lạnh lẽo quen thuộc lại bắt đầu đổ sầm xuống những tòa tháp thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưới cảm tri nước mưa đã bật trở lại. Không ai trong bóng tối lòng cống biết vị Cáp Mô Tiên Nhân phía trên đỉnh tháp kia lúc này còn sống hay đã ngã xuống — thứ duy nhất họ nắm chắc được trong tay là chú cóc mang vết thương chí mạng cùng chiếc ống sắt sém lửa phải đưa sống bằng mọi giá về tới Konoha."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 60."
+}
