@@ -799,11 +799,11 @@
       "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
       "subtitle": "Kirishima Shun (Lân) · Phó tổng chỉ huy ANBU phụ trách tác chiến",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 3 chương",
+      "statusLabel": "Đang cập nhật · Đã có 4 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 3,
-      "nextChapter": 4,
-      "verifiedFullTextRange": "1–3",
+      "latestVerifiedChapter": 4,
+      "nextChapter": 5,
+      "verifiedFullTextRange": "1–4",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -822,7 +822,8 @@
           "chapterIds": [
             "hoa-anh-chiec-mat-na-thu-hai-ch-001",
             "hoa-anh-chiec-mat-na-thu-hai-ch-002",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-003"
+            "hoa-anh-chiec-mat-na-thu-hai-ch-003",
+            "hoa-anh-chiec-mat-na-thu-hai-ch-004"
           ]
         }
       ],
@@ -856,6 +857,16 @@
           "sectionCount": 4,
           "wordCount": 6966,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-003.json"
+        },
+        {
+          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-004",
+          "number": 4,
+          "title": "Bóng gậy hành lang tây và vũng nước không mưa",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 6387,
+          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-004.json"
         }
       ]
     }
