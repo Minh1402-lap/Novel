@@ -887,11 +887,11 @@
       "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
       "subtitle": "Kirishima Shun (Lân) · Phó tổng chỉ huy ANBU phụ trách tác chiến",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 9 chương",
+      "statusLabel": "Đang cập nhật · Đã có 10 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 9,
-      "nextChapter": 10,
-      "verifiedFullTextRange": "1–9",
+      "latestVerifiedChapter": 10,
+      "nextChapter": 11,
+      "verifiedFullTextRange": "1–10",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -916,7 +916,8 @@
             "hoa-anh-chiec-mat-na-thu-hai-ch-006",
             "hoa-anh-chiec-mat-na-thu-hai-ch-007",
             "hoa-anh-chiec-mat-na-thu-hai-ch-008",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-009"
+            "hoa-anh-chiec-mat-na-thu-hai-ch-009",
+            "hoa-anh-chiec-mat-na-thu-hai-ch-010"
           ]
         }
       ],
@@ -1010,6 +1011,16 @@
           "sectionCount": 4,
           "wordCount": 7880,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-009.json"
+        },
+        {
+          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-010",
+          "number": 10,
+          "title": "Lưỡi dao của Phân bộ trưởng và vết trượt ngoài vọng gác",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 7444,
+          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-010.json"
         }
       ]
     }
