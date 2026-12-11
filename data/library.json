@@ -887,11 +887,11 @@
       "title": "Hỏa Ảnh: Chiếc Mặt Nạ Thứ Hai",
       "subtitle": "Kirishima Shun (Lân) · Phó tổng chỉ huy ANBU phụ trách tác chiến",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 10 chương",
+      "statusLabel": "Đang cập nhật · Đã có 1 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 10,
-      "nextChapter": 11,
-      "verifiedFullTextRange": "1–10",
+      "latestVerifiedChapter": 1,
+      "nextChapter": 2,
+      "verifiedFullTextRange": "1–1",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -908,16 +908,7 @@
           "title": "Phần I · Bóng Kỳ Lân dưới tán rừng tây",
           "note": "Nguyên văn bản khởi tạo lại đã đối chiếu bản lưu cục bộ.",
           "chapterIds": [
-            "hoa-anh-chiec-mat-na-thu-hai-ch-001",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-002",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-003",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-004",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-005",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-006",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-007",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-008",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-009",
-            "hoa-anh-chiec-mat-na-thu-hai-ch-010"
+            "hoa-anh-chiec-mat-na-thu-hai-ch-001"
           ]
         }
       ],
@@ -925,102 +916,12 @@
         {
           "id": "hoa-anh-chiec-mat-na-thu-hai-ch-001",
           "number": 1,
-          "title": "Hai khuôn mặt dưới tán rừng tây",
+          "title": "Lưới Gió Đông và ba mũi phá vây",
           "arcId": "arc-01",
           "availability": "verified_prose",
-          "sectionCount": 5,
-          "wordCount": 7919,
+          "sectionCount": 4,
+          "wordCount": 7395,
           "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-001.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-002",
-          "number": 2,
-          "title": "Vùng trời chết gió và mười giây ký ức",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 9291,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-002.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-003",
-          "number": 3,
-          "title": "Cánh cổng sắt dưới hẻm Thông Sậm",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6970,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-003.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-004",
-          "number": 4,
-          "title": "Bóng gậy hành lang tây và vũng nước không mưa",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6387,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-004.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-005",
-          "number": 5,
-          "title": "Sương mù bờ hồ và ngọn lửa đốt đá",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6712,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-005.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-006",
-          "number": 6,
-          "title": "Bóng quỷ bên sườn cầu lớn và dấu mực dưới tháp",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 7519,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-006.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-007",
-          "number": 7,
-          "title": "Tuyết rơi trên cầu lớn và mắt lưới biển đông",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6797,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-007.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-008",
-          "number": 8,
-          "title": "Dòng vàng ngoài Điền Quốc và nét mực Đệ Nhị",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 6924,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-008.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-009",
-          "number": 9,
-          "title": "Cửa chớp tầng hai và cái bẫy phố nam",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 7880,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-009.json"
-        },
-        {
-          "id": "hoa-anh-chiec-mat-na-thu-hai-ch-010",
-          "number": 10,
-          "title": "Lưỡi dao của Phân bộ trưởng và vết trượt ngoài vọng gác",
-          "arcId": "arc-01",
-          "availability": "verified_prose",
-          "sectionCount": 4,
-          "wordCount": 7444,
-          "dataPath": "data/chapters/hoa-anh-chiec-mat-na-thu-hai-ch-010.json"
         }
       ]
     }
