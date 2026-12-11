@@ -1,0 +1,632 @@
+{
+  "id": "ch-063",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 63,
+  "title": "Dấu rễ dưới lòng đất",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 7200,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-11"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Người từ phương nam trở về",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/mn2-ch03-pine-gorge.jpg",
+          "alt": "Những bậc đá cổ phủ đầy rêu xanh và lá khô chạy sâu vào khu rừng hoang vắng, ảnh phong cảnh minh họa lối mòn dẫn vào khu phế tích hầm cũ đông nam Konoha.",
+          "caption": "Bậc đá rêu phong giữa khu rừng hoang — ảnh phong cảnh minh họa khu phế tích cổ phía đông nam ngoài tường làng, không phải địa điểm thực trong truyện.",
+          "source": "OKJaguar — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Moss_and_fern-covered_stairway,_Oirase_Gorge,_Aomori_Prefecture,_Japan.tif",
+          "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — ảnh giữ nguyên bản."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mưa đầu mùa rải xuống Konoha suốt nửa đêm, tới gần chín giờ sáng ngày hai mươi bốn tháng tư mới chịu ngớt, để lại mặt đường lát đá ẩm ướt và những tán cây sũng nước nặng trĩu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ cổng nam, nhóm truy dấu gồm Hatake Kakashi, Yamato, Đội 7 và Đội 8 chạy thẳng về Tháp Hokage không kịp dừng chân rửa bùn đất. Cả tám người đều mệt rã rời sau một ngày đêm rút gấp từ biên giới, trên áo chiến vẫn còn vương tro bụi từ vụ nổ lớn ở cánh rừng phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng làm việc tầng trên cùng, Tsunade lắng nghe báo cáo ngắn gọn của Kakashi về kẻ đeo mặt nạ cam một mắt có thứ nhẫn thuật kỳ dị cho phép mọi đòn tấn công của Naruto lẫn kiếm thuật của Sai xuyên thẳng qua cơ thể hắn như chạm vào hư vô — và việc bọn họ bị cầm chân ngay giữa rừng rậm cho tới lúc một tên lạ mặt khác tới báo tin trận đánh giữa Uchiha Sasuke và Uchiha Itachi đã kết thúc mà không kịp lần ra tung tích của cả hai anh em nhà Uchiha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một kẻ có khả năng xuyên thấu thực tại mang mặt nạ cam... lại còn biết rõ chuyện của Sasuke, — Tsunade siết nhẹ tay trên mép bàn, đôi mày nhíu sâu. — Lại thêm một kẻ đứng sau chiếc áo choàng mây đỏ nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khoan đã, bà già! — Uzumaki Naruto từ đầu buổi vẫn đứng bồn chồn không yên, cánh tay phải vẫn quấn dải băng bảo vệ mỏng nhưng nắm tay trái đã siết chặt lại. — Cháu nghe lính trực ngoài cổng nói ngài Jiraiya đang nằm trong khu cách ly Bệnh viện Konoha... Chuyện đó là thật à?! Thầy ấy bị sao vậy?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí trong văn phòng chùng hẳn xuống. Yamato khẽ đặt tay lên vai Naruto định giữ cậu lại, còn Sakura đứng bên cạnh mở to mắt kinh hãi. Sai đứng lặng phía sau một bước, đôi mắt đen vô cảm thoáng liếc qua nét mặt căng thẳng của Tsunade rồi lại đặt ánh nhìn trống rỗng xuống sàn gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade nhìn thẳng vào Naruto hai giây, không giấu giếm cũng không tô hồng sự thật:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy cậu đã liều mạng xâm nhập vào tận lòng Vũ Ẩn và chạm trán trực diện với thủ lĩnh Akatsuki. Nếu không có một mũi Ám Bộ giữ chốt ngoài biên giới bất chấp lệnh cấm lội xuống cửa xả kéo ông ấy về, Konoha chỉ còn nhận lại một cái xác lạnh. Hiện giờ mạng đã giữ được, nhưng ông ấy mất cánh tay trái vĩnh viễn và cổ họng bị thương rất nặng, vẫn đang hôn mê sâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sắc mặt Naruto trắng bệch trong nháy mắt. Cậu không nói thêm nửa lời nào — cả phòng thậm chí chưa kịp cản, cậu đã quay lưng lao phăng ra khỏi cửa văn phòng Hokage như một cơn gió, chạy thục mạng thẳng về phía Bệnh viện Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để tôi đi theo trông nó, — Sakura vội vàng cúi đầu chào Tsunade rồi đuổi theo ngay sau lưng Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khẽ thở dài một tiếng, ánh mắt dưới băng trán trở nên sắc lạnh hẳn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mất cánh tay trái và suýt chết... Kẻ đứng đầu Akatsuki ở Vũ Ẩn mạnh tới mức đó sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thậm chí còn quái dị hơn thế, — Tsunade đứng dậy, cầm lấy tập mật hồ sơ đã chuẩn bị sẵn trên bàn. — Đội 8 về nghỉ ngơi trước đi; Sai cũng giải tán về khu trọ chờ lệnh mới. Yamato, lát nữa quá trưa cậu tới thẳng sở Ám Bộ gặp Bộ trưởng và Ưng — bên Phản gián vừa có một việc liên quan tới các ngách hầm cũ trong làng cần tới Mộc Độn của cậu. Còn Kakashi, đi theo ta sang Cục Tình báo ngay. Thứ duy nhất Jiraiya đánh đổi nửa cái mạng để gửi về đang nằm trên bàn giải mã, và chỉ có cậu mới mở khóa được nó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nửa canh giờ sau, tại tầng hai Bệnh viện Konoha, Naruto đứng bất động trước ô cửa kính nhỏ của phòng hồi sức số một."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh cậu, Sakura cũng không kìm nổi tiếng nấc nghẹn khi nhìn vào bên trong căn phòng trắng toát lạnh lẽo. Vị Tam Nin tóc trắng lúc nào cũng cười khà khà, lúc nào cũng trêu chọc cậu nhóc học trò giờ đây nằm im lìm giữa đống băng trắng dày cộp. Phần vai áo trái trống không nằm ép sát xuống nệm, vòng băng dày quấn kín ngang cổ họng nối với bùa duy trì nhịp thở phát ánh sáng xanh lục yếu ớt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt đỏ hoe của Naruto bỗng dừng lại ở chiếc bàn gỗ nhỏ đầu giường bệnh — nơi đặt một chiếc bình rượu gốm nhỏ vỡ nứt dính đầy vết bùn khô vùng biên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cái bình rượu vỡ đó... là sao thế ạ? — Naruto hỏi khẽ, giọng run lên vì cố nén cơn giận lẫn nỗi sợ. — Sao lại để một cái bình nứt dính bùn ngay đầu giường thầy ấy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Là thứ rơi ra từ áo ngài ấy đêm ở biên giới, người giữ chốt Ám Bộ đưa ngài ấy về đã đặt lại đó, — Shizune đứng bên cửa phòng trực đáp khẽ, không dám nói to. — Ngài Hokage dặn không được dọn đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay trái của Naruto siết chặt tới mức móng tay cắm sâu vào lòng bàn tay, còn cánh tay phải quấn băng hơi run lên. Thầy cậu đã đánh tới mức nát cổ họng, mất một cánh tay, suýt chết trôi dưới ống xả — và người đưa ông ấy về thậm chí chỉ để lại một chiếc bình gốm vỡ không tên tuổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, Kakashi bước lên từ đầu cầu thang bộ tầng hai, đặt bàn tay nặng nề lên vai cậu học trò:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi thôi, Naruto. Ngồi đây nhìn không giúp thầy cậu trả được món nợ này đâu. Trên bàn Cục Tình báo đang có mật mã cuối cùng của ngài Jiraiya — và có một ký tự mà bà Tsunade nói chỉ có thầy trò mình mới nhìn ra được."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto ngoái đầu nhìn lại gương mặt tái nhợt của Jiraiya qua lớp kính lạnh thêm một lần nữa, lau mạnh khóe mắt bằng cổ tay áo cam, rồi gật đầu dứt khoát theo bước chân của Kakashi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Chữ \"Ta\" và bảy trang sách",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gần trưa ngày hai mươi bốn tháng tư, căn phòng giải mã kín tầng hai Cục Tình báo chật kín người nhưng im ắng tới mức nghe rõ tiếng mực mài khô trong nghiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade ngồi ở đầu bàn, đối diện là Inoichi, Shikamaru, Kakashi, Naruto, cùng hai bóng người mặc giáp chiến Ám Bộ đeo mặt nạ đứng chếch ở góc cửa: Ưng và Phó Chỉ huy Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kỳ nghỉ tĩnh ba mươi sáu tiếng kết thúc từ sáng nay giúp Hồ kịp lấy lại phần lớn thể lực; vừa thấy Naruto bước vào phòng cùng Kakashi, anh giữ nguyên vẻ im lặng sau lớp mặt nạ hồ ly sứ trắng vân đỏ, đứng đúng vị trí quan sát của người nắm hồ sơ hiện trường Vũ Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto liếc nhanh qua chiếc mặt nạ hồ ly đứng cạnh Ưng một thoáng — đôi mắt xanh khựng lại nửa giây như chợt nhớ ra bóng dáng quen thuộc ở rừng thưa hôm mười bốn tháng tư — nhưng nỗi lo cho Jiraiya đang đè nặng trong lòng khiến cậu chẳng còn tâm trí đâu mà so đo chuyện cũ nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru đẩy mảnh giấy da dầu ố vàng dính vết máu khô của Jiraiya ra chính giữa bàn, đặt bên cạnh khay sứ đựng ba khúc sắt đen và chồng sách Thiên Đường Tung Tăng mới mua từ hiệu sách sáng nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Từ dòng thứ nhất tới dòng thứ sáu, bọn tôi đã hiểu đại khái, — Shikamaru chỉ tay vào vết cháy xém cuối tờ giấy da dầu. — Nhưng dòng cuối cùng bị lửa đốt chỉ còn hai chữ \"Không có...\" kèm theo dãy bảy ký tự viết vội này: 9 — 31 — 8 — 106 — 7 — 207 — 15. Hokage nghi ngờ đó là số trang sách của ngài Jiraiya, nhưng không biết ông ấy trỏ tới quyển nào trong cả bộ truyện dài cả chục tập đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto tiến sát tới bàn, cúi đầu nhìn thật kỹ dãy ký tự viết bằng nét máu nguệch ngoạc. Cậu nheo mắt chăm chú nhìn vào ký tự đầu tiên — thứ mà cả Cục Tình báo suốt một ngày qua đều đọc là số 9 hơi lệch nét ngang — rồi bất chợt kêu lên một tiếng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khoan đã! Cái đầu tiên này không phải số 9 đâu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả phòng giải mã đồng loạt nhìn xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ý cậu là sao, Naruto? — Inoichi hỏi gấp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cháu nhìn nét chữ gà bới của thầy ấy suốt ba năm đi tu luyện rồi, chẳng lẫn đi đâu được! — Naruto chỉ ngón tay vào nét hất chéo bên trái và hai gạch cắt chéo của ký tự đầu tiên. — Chữ đó là chữ katakana \"Ta\" viết tắt! Thầy ấy lúc viết nhanh bản thảo hay viết chữ \"Ta\" hệt như số 9 vậy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi khựng người lại một nhịp, rồi đôi mắt mở to dưới băng trán như vừa bị điện giật. Không cần ai nhắc thêm, bàn tay ông thọc ngay vào túi áo chiến, rút ra một quyển sách nhỏ bìa xanh sờn gáy đã bị đọc nát tới mức cong cả mép giấy — tập Thiên Đường Tung Tăng: Chiến Thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta... nghĩa là Chiến Thuật... — Kakashi lẩm bẩm. — Bắt đầu bằng chữ \"Ta\" trong bộ Icha Icha! Vậy sáu con số phía sau chính là số trang trong quyển này!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mở ngay các trang 31, 8, 106, 7, 207 và 15 ra! — Tsunade quát gọn, chống hai tay lên bàn nhìn chằm chằm vào quyển sách trên tay Kakashi. — Đọc chữ đầu dòng trên cùng của từng trang một!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong tích tắc, cả phòng giải mã nín thở chờ đợi. Kakashi lật phắt sang trang ba mươi mốt, vừa liếc xuống dòng chữ đầu tiên thì vành tai vị Thượng nhẫn sao chép bỗng đỏ ửng lên tận mang tai. Ông ngập ngừng đóng hờ quyển sách lại nửa tấc, liếc sang phía Naruto đứng ngay sát bên cạnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ờ... trang ba mươi mốt hơi có chút... ngôn từ không hợp với trẻ vị thành niên đang đứng ở đây lắm. Hay là tôi tự ghi ra giấy nhé?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đọc thẳng lên đi, thầy Kakashi! — Shikamaru cau mày giục gắt, hoàn toàn không có tâm trạng đùa giỡn. — Không có thời gian cho thầy ngại ngùng mấy đoạn văn ba xu của ngài Jiraiya đâu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi hắng giọng một cái đầy bất đắc dĩ, đành đọc thật nhanh chữ cái đứng đầu trang ba mươi mốt, rồi lật tiếp sang trang tám, trang một trăm lẻ sáu, trang bảy, trang hai trăm lẻ bảy và trang mười lăm. Tay cầm bút của chuyên viên giải mã lướt nhanh trên tờ giấy trắng theo từng âm tiết Kakashi vừa đọc lên, ghép liền sáu âm tiết thành một hàng chữ ngay ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi chữ cái cuối cùng ở trang mười lăm vừa đặt xuống giấy, cả căn phòng giải mã chìm vào một sự im lặng lạnh buốt tới tận xương sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi đẩy tờ giấy vừa ghép xong ra giữa bàn. Sáu âm tiết ngắn ngủi nối liền vào phần chữ cháy dở trên mảnh da dầu, tạo thành một câu hoàn chỉnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có bản thể thật trong số chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Naruto mở trừng đôi mắt xanh, lẩm bẩm đọc lại câu đó hai lần mà vẫn chưa kịp tiêu hóa hết ý nghĩa đáng sợ ẩn bên dưới:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— \"Không có bản thể thật trong số chúng\"... nghĩa là sao ạ? Chẳng lẽ cả sáu tên mắt vòng tròn kia đều không phải người thật?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba khúc sắt đen này vừa khớp nốt mảnh còn thiếu rồi, — Hồ lần đầu tiên lên tiếng từ đầu buổi họp, bước lên một bước chỉ vào khay sứ đựng ba mảnh côn kim loại gãy khúc. — Cậu nhìn đi, Kakashi. Sáng nay ban kỹ thuật kết giới đã xác nhận thứ kim loại này hút và truyền dẫn chakra từ bên ngoài, khớp đúng với việc Bạch Nhãn của tôi thấy sáu thân ảnh kia phát ra chung một luồng khí hòa làm một."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi nheo chặt con mắt lộ ra ngoài băng trán, cầm một khúc sắt đen lên ngắm kỹ một hồi rồi đặt xuống khay sứ với vẻ mặt nghiêm trọng chưa từng thấy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu sáu kẻ đó đều chỉ là những cái xác chết được gắn các thanh sắt đen nhận chakra từ xa... thì toàn bộ sức mạnh hủy diệt mà ngài Jiraiya phải hứng chịu vừa rồi chỉ là sáu con rối chiến đấu. Kẻ thực sự giật dây đứng phía sau màn mưa kia vẫn chưa hề lộ mặt lấy một lần!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và chính kẻ đó — hoặc đám xác điều khiển kia — có thể sẽ kéo tới đây bất kỳ lúc nào khi biết ngài Jiraiya vẫn còn sống và mật mã đã về tới Konoha, — Tsunade kết luận lạnh tanh, nắm tay đập nhẹ lên mặt bàn gỗ. — Inoichi, lập tức bàn giao toàn bộ hồ sơ năng lực của sáu thân ảnh này cho các tiểu đội trưởng Thượng nhẫn và chỉ huy Ám Bộ đọc kỹ trong diện tối mật. Kakashi, Naruto, hai người ở lại hỗ trợ Cục Tình báo đối chiếu thêm bất kỳ ghi chú nào còn sót lại trong sổ hành trình của Jiraiya."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà quay đầu nhìn thẳng sang Ưng và Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Toàn bộ tuyến phòng thủ vòng ngoài của Konoha nâng lên trạng thái cảnh giới cấp hai. Phân bộ Tác chiến đặc biệt phối hợp cùng Đội Kết giới rà soát lại tất cả các trạm tiếp vận hướng tây bắc — tuyệt đối không để một con ruồi nào từ Vũ Ẩn lọt qua tường làng mà không bị phát hiện. Còn việc chiều nay Bộ trưởng giao bên khu phế tích đông nam... xử lý cho sạch sẽ, không để lộ gió ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — Hồ và Ưng đồng thanh đáp gọn."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Mồi nhử dưới khu hầm cũ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quá trưa một canh giờ, trong hành lang đá ngầm trụ sở Cục Ám Bộ, Yamato đứng trước mặt Hồ trong bộ giáp chiến quen thuộc của đội trưởng Mộc Độn, giữ mặt trần vì mọi người trong mũi hành động hôm nay đều biết rõ danh tính anh, chỉ bốn người thuộc Phân bộ Phản gián giữ nguyên mặt nạ theo kỷ luật bảo mật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh bàn bản đồ hẹp chỉ trải một tấm sơ đồ hệ thống cống ngầm khu đông nam Konoha, Báo — vị chỉ huy Phân bộ Phản gián với giọng nói khàn lạnh sau lớp mặt nạ họa tiết báo đen — vừa đặt ngón tay lên một chấm mực đỏ nằm sát rìa khu tường thành bỏ hoang thời Chiến Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáng nay, đội rà soát ca trực của tôi đã khóa được lỗ hổng ở Trạm biên phòng số Ba, — Báo nói ngắn gọn, không một chữ thừa. — Một tên nhân viên phụ trách tiếp vận chim đưa tin tên là Kawada, làm việc ở trạm rìa gần sáu năm nay, đã vắng mặt không lý do từ lúc bình minh ngay khi nghe tin đội Phản gián sắp xuống kiểm sổ trực. Đội trinh sát truy vết của bên Truy bắt — Thu hồi lần theo dấu giày dự phòng phát hiện hắn chạy vòng qua rừng thông phía đông, và vừa cách đây nửa canh giờ, trinh sát của tôi thấy hắn lẩn vào khu miếu đổ nát ngoài phế tích đông nam — đúng khu vực tên mặt nạ trắng trơn tối hai mươi hai đã lặn xuống hầm thoát thân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn chạy về gặp chủ để nộp sổ trực làm tin, nhận bạc lộ phí rồi trốn khỏi Hỏa Quốc, — Hồ nhận định ngay, ánh mắt lướt qua bản đồ hệ thống cống cổ. — Nhưng kẻ biết mặt người liên lạc trạm biên phòng sẽ không được phép sống sót bước ra khỏi điểm hẹn đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chính xác, — Báo gật đầu một cái, hất nhẹ tay sang người đàn ông vóc dáng gầy gò đứng bên cạnh, trên mặt nạ có nét sơn dài như lá sậy với đôi găng tay dày chuyên tháo bẫy. — Đây là Sậy, chuyên viên Phản gián phụ trách mũi bốn người trực tiếp phối hợp hiện trường cùng Phó Chỉ huy hôm nay. Mục tiêu là giữ sống tên Kawada để lấy lời khai và tóm gọn toán mặt nạ trắng trơn ở điểm hẹn, tuyệt đối tránh gây tiếng động lớn ra khu dân cư."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato im lặng trong hai giây. Bàn tay phải của anh khẽ siết lại một nhịp — ánh mắt hướng xuống chấm mực đỏ trên bản đồ có thứ lạnh lẽo rất khác vẻ điềm đạm thường ngày khi đi cùng Đội 7."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mấy đường hầm thoát nước dưới khu phế tích đông nam đó tôi biết, — Yamato nói trầm hẳn xuống, giọng khô khốc. — Năm xưa trước khi vào Ám Bộ chính quy, bọn tôi thường bị đẩy xuống tập sinh tồn dưới những ngách đá tối đó. Chỉ cần tôi khóa chặt tầng rễ sâu hai trượng quanh khu miếu đổ, Thổ Độn cấp C hay B bình thường đều không xuyên qua được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba người của tổ tôi đã ém sẵn dọc vòng ngoài phế tích từ hai khắc trước rồi, — Sậy đáp gọn, giọng khô thẳng. — Chỉ chờ lệnh Phó Chỉ huy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy thì lên đường, — Hồ gật đầu. Trữ Khí Ấn dưới ngực vẫn còn trống không nên trận này anh buộc phải đánh thật gọn, không kéo dài vào những thuật hao khí vô ích. — Khu rừng phế tích chiều nay trời lại kéo mây mưa. Khóa miệng giếng thật nhanh rồi rút sạch trước khi tối hẳn."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Mặt nạ không hoa văn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ chiều ngày hai mươi bốn tháng tư, bầu trời phía đông nam Konoha sầm lại dưới tầng mây đen xám xịt, những hạt mưa bụi lất phất bắt đầu rơi xuống khu rừng hoang vắng bên ngoài tường làng cổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa khoảng đất trống ẩm ướt um tùm cỏ dại, ngôi miếu đá bỏ hoang đổ nát chỉ còn lại nửa bức tường rêu phong và một miệng giếng cạn lát đá xanh rộng chừng hai thước nằm khuất sau gốc đại thụ rỗng ruột. Xung quanh tuyệt đối yên ắng, chỉ có tiếng gió rít qua những kẽ tường vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nép mình trên chạc cây cao cách miệng giếng hơn ba mươi thước, Hồ giữ nguyên luồng chakra ở mức gần như bằng không. Bên trái anh hai bước là Yamato, hai bàn tay đã đặt hờ sát thân gỗ cổ thụ để cảm nhận từng mạch rễ ăn sâu dưới lòng đất; dưới tán bụi rậm phía dưới, Sậy và ba thành viên Phân bộ Phản gián đã khóa chặt bốn góc đường mòn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chừng mười phút sau, một bóng người mặc áo khoác màu nâu xỉn bước lén lút từ con đường mòn phía tây tới, vừa đi vừa ngoái đầu dáo dác nhìn quanh. Tên nhân viên tiếp vận Kawada dừng lại cạnh miệng giếng cạn, run rẩy rút từ trong ngực áo ra một quyển sổ nhỏ ghi lịch đổi ca tháp chim tây bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, từ bên trong bóng tối sâu hoắm của miệng giếng đá cạn, không hề có tiếng động hay gợn gió nào — ba bóng người mặc áo choàng ngắn tay sẫm màu, đeo mặt nạ sứ trắng trơn, đột ngột trồi thẳng lên mép giếng như ba bóng ma mọc lên từ lòng đất!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả ba tên đều không nói nửa lời. Không hỏi thăm, không kiểm tra tín hiệu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đi đầu — dáng người cao mảnh, sau lưng đeo hai thanh đoản kiếm đen — chỉ giơ tay phải ra nhận lấy quyển sổ nhỏ từ tay Kawada. Vừa liếc qua nét chữ xác nhận đúng sổ trực trạm biên phòng, tay trái của hắn lập tức rút phắt một thanh dao găm ngắn từ ống tay áo, đâm thẳng một nhát chí mạng vào cổ họng tên nhân viên tiếp vận!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ư...! — Kawada chỉ kịp há hốc miệng trợn mắt kinh hoàng, không ngờ kẻ mình bán mạng phục vụ lại xuống tay ngay trong tích tắc đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng lưỡi dao găm ấy mãi mãi không chạm tới được cổ họng hắn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mũi kim gió trong suốt xé gió không một tiếng rít lao thẳng từ chạc cây cao xuống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Độn: Châm Phong!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Keng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi kim gió cắm trúng phập vào sống dao găm trên tay trái tên sát thủ ROOT, hất lệch mũi thép sượt ngang vai trái của Kawada! Máu tươi phun ra từ bả vai tên nội ứng khi hắn ngã sụp xuống nền cỏ ướt kêu ré lên một tiếng thảm thiết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc mũi kim gió chạm thép, cả ba tên mặt nạ trắng trơn đồng loạt phản ứng với kỷ luật thép đáng sợ. Không một tên nào ngẩng đầu tìm kẻ bắn tỉa hay sững người vì bất ngờ — hai tên đứng sau lập tức ném thẳng bốn quả cầu khói đen mù mịt xuống quanh miệng giếng rồi xoay người nhảy ngược xuống lòng giếng đá để lặn vào hệ thống địa đạo ngầm! Tên cầm đầu cũng thu quyển sổ vào ngực áo, hai tay kết ấn Thổ Độn định chui xuống lớp bùn đá ngay dưới chân mình!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng mặt đất dưới chân chúng đã không còn thuộc về chúng nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato đập mạnh hai bàn tay vào thân cây đại thụ, dồn thẳng luồng chakra Mộc Độn xuống tầng rễ cổ thụ sâu dưới lòng đất!"
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!! RẦM!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ sâu hai trượng bên dưới, hàng chục thân rễ gỗ to như cột nhà đồng loạt phá vỡ mặt đất ẩm ướt gào thét trồi lên! Ba cái rễ lớn đan xoắn chặt vào nhau bít cứng hoàn toàn miệng giếng cạn chỉ trong một hơi thở, ép bật hai tên vừa nhảy xuống giữa đường văng ngược lên không trung giữa màn khói đen! Đồng thời cả một tầng lưới rễ gỗ dày đặc chạy lan khắp bán kính hai mươi thước dưới lòng đất, cắt đứt phăng mọi khe hở Thổ Độn khiến tên cầm đầu vừa chìm được tới mắt cá chân đã đụng phải lớp gỗ cứng như sắt nguội!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lên lưới! Bắt sống! — tiếng Sậy quát gọn từ bụi rậm phía đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ bốn phía, những sợi dây thép mảnh gắn móc chì của đội Phản gián phóng vọt ra như mạng nhện, khóa chặt lấy đường rơi của hai tên vừa bị bật ra khỏi miệng giếng! Một tên xoay người trên không trung dùng đoản đao chém đứt phăng ba sợi dây thép, rồi kết nhanh một ấn hỏa công định kích nổ lá bùa gắn sẵn dưới vạt áo để tự hủy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng một bóng áo choàng đen đeo mặt nạ hồ ly đã đáp thẳng xuống khu đất trống nhanh hơn cả chớp mắt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ tách một Ảnh Phân Thân lao xuống từ cánh phải — mũi tantō trên tay phân thân chém thẳng vào cổ tay tên thứ hai làm đứt phăng ấn hỏa công trước khi hắn kịp bóp cò bùa, rồi ép ngược hắn lùi vào tầm lưới dây của Sậy! Trong khi đó, bản thể thực sự của Hồ dùng Phong Ảnh Bộ áp sát thẳng tên cầm đầu vừa bị kẹt nửa chân trong lớp rễ gỗ của Yamato!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên cầm đầu mặt nạ trắng trơn không hề hoảng loạn. Hắn lập tức đạp mạnh vào thân rễ gỗ bật ngang người né mũi kiếm dài của Hồ vừa rút từ bên hông trái, đồng thời hai tay rút đôi đoản kiếm đen sau lưng chém liên hoàn ba đường cực hiểm vào cổ họng, tim và cổ tay phải Hồ — toàn bộ đòn đánh đều chuẩn xác, lạnh lẽo và tàn nhẫn đúng kiểu sát thủ được rèn từ nhỏ để giết người không chớp mắt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Keng! Keng! Keng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba tiếng thép va chạm tóe lửa chói lòa dưới làn mưa bụi! Hồ xoay người tì cả bàn tay trái lên sống kiếm dài phụ lực gạt văng liên tiếp cả ba nhát đao nặng trịch, nhưng lực phản chấn dội thẳng vào cẳng tay trái vừa kéo da non của anh làm vết cắt dưới lớp băng khẽ nhói lên một nhịp. Tên sát thủ ROOT lập tức nắm ngay lấy nửa nhịp khựng đó, chân phải quét thấp một cú đá ngang có bọc lưỡi dao giấu ở mũi giày nhắm thẳng vào mắt cá chân Hồ, đồng thời tay trái búng ra ba mũi phi tiêu tẩm độc màu xanh lục thẳng vào hai khe mắt mặt nạ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không lùi một bước. Tay trái anh gồng nhanh lớp đá xám sần sùi của Nham Giáp Thủ giơ ngang trước mặt đánh bật cả ba mũi phi tiêu độc ra ngoài, còn chân trái dậm mạnh xuống nền đất ẩm chặn cứng góc đá của địch. Vừa thu tay trái về giải giáp đá, anh lập tức tra phắt thanh kiếm dài vào vỏ bên hông trái để giải phóng hoàn toàn hai bàn tay — nối gọn bốn ấn Thổ Độn sát hông!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Thổ Độn: Địa Động Hạch!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bụp!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một ô đất nhỏ bằng mặt bàn ngay dưới chân trụ của tên cầm đầu bất ngờ sụt sâu xuống hai gang tay! Mất sạch điểm tựa đúng lúc đang xoay hông, gã sát thủ ROOT chới với nghiêng người về phía trước!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không cho hắn lấy lại thăng bằng, Hồ lướt áp sát thêm một bước, hai bàn tay trống nối liền tám ấn phong ấn chỉ trong một hơi thở!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Phong Ấn Thuật: Tỏa Khí Chú Ấn!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốp!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay phải bọc luồng chakra tinh khống nặng trĩu của Hồ đập thẳng xuống huyệt đạo trước ngực và bả vai trái của tên cầm đầu! Những đường mực đen li ti lập tức tỏa ra như mạng nhện chạy dọc hai cánh tay địch, ép nghẽn toàn bộ kinh mạch dẫn khí! Tên sát thủ ROOT giật nảy người, hai thanh đoản kiếm đen tuột khỏi bàn tay đang run rẩy mất sạch lực bấm, thậm chí luồng chakra hắn định dồn lên đầu lưỡi để kích nổ răng độc cũng bị chặn đứng nửa đường!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc đó, từ phía sau lưng tên cầm đầu, hai thanh gỗ sắc lẹm của Yamato trồi lên kẹp cứng hai khuỷu tay hắn vào thân cây, còn tay trái Hồ chặt gọn một cú vào sau gáy làm hắn gục xuống bất tỉnh, rồi rút ngay mảnh giẻ vải nhét chặt vào hàm để phòng hắn kịp cắn răng độc khi tỉnh lại!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía bên kia miệng giếng, trận đánh cũng đang bước vào hồi kết căng thẳng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên thứ hai bị dây thép của Sậy và Ảnh Phân Thân của Hồ ép sát góc tường đá; biết không còn đường thoát, hắn điên cuồng giật tung cổ áo lao thẳng đầu về phía một tên đội viên Phản gián định kích nổ hai lá bùa tự sát giấu dưới lớp giáp ngực để kéo theo đồng quy vu tận!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cẩn thận! Hắn mang bùa nổ ngực! — Sậy gào lên khi tay đang kéo khóa dây kíp trên cổ tay tên thứ ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không chần chừ một tích tắc, Hồ dậm chân lướt tới chắn ngang giữa tên tự sát và đội viên Phản gián, hai bàn tay nối gọn sáu ấn Thổ Độn dập thẳng xuống đất!"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Thổ Độn: Thổ Lưu Bích!*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bức tường đất dày hơn nửa thước trồi thẳng lên ép chặt tên cảm tử vào bức tường đá cũ của ngôi miếu bỏ hoang — biến khoảng trống giữa hai vách đá thành một cái hộp kín hẹp!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ẦM!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng nổ trầm đục bị bức tường đất và lớp rễ gỗ của Yamato nén chặt lại vang rền từ bên trong! Bụi đá và khói đen phụt lên thẳng đứng qua kẽ hở trên đỉnh tường như một ống khói, không một mảnh văng nào lọt ra được ngoài chạm tới đội viên Phản gián hay tên nội ứng Kawada đang nằm rên rỉ dưới gốc cây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi làn khói đen tan dần, bức tường đất hạ xuống — bên dưới chỉ còn lại một phần thân xác cháy sém của tên tự sát ROOT, không còn dấu vết mật lệnh hay giấy tờ nào sót lại trong người hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng hai kẻ còn lại — tên cầm đầu bất tỉnh dưới cặp gông gỗ của Yamato và tên thứ ba đã bị Sậy dùng kìm sắt tháo sạch hàm răng giả chứa bọc độc — cùng gã nhân viên tiếp vận Kawada đang ôm vai bê bết máu đều đã nằm gọn trong tay Phân bộ Phản gián."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả trận đánh từ lúc mũi kim gió đầu tiên bắn ra tới khi làn khói nổ tắt hẳn diễn ra chưa đầy hai phút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yamato đứng thở đều cạnh miệng giếng bị rễ cây bịt kín, chậm rãi thu bớt các nhánh gỗ thừa về lại mặt đất, chỉ chừa đúng cặp còng gỗ khóa chặt tứ chi của hai tù binh. Anh bước tới cúi xuống nhìn kiểu thắt dây đeo kiếm chéo lưng và cách mài phẳng hai bên cổ tay áo giáp của tên cầm đầu mặt nạ trắng trơn, rồi khẽ nhíu mày quay sang Hồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vẫn là kiểu huấn luyện cũ của căn cứ tầng ba ngày trước. Không mang tên thật, không nói một chữ trước khi tự sát... bọn chúng chẳng thay đổi chút nào sau ngần ấy năm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ quỳ một gối xuống cạnh tên cầm đầu đang bất tỉnh, rút từ lớp túi lót ngực áo hắn ra đúng quyển sổ ghi lịch đổi ca trực tháp chim tây bắc mà hắn vừa cướp từ tay Kawada — cùng một miếng thẻ gỗ nhỏ màu đen khắc một ký hiệu chữ triện cổ đơn giản ở góc dưới. Không có chữ ký của Danzō, không có dấu ấn của Konoha, nhưng từng nét khắc trên thẻ gỗ ấy là đủ cơ sở để buộc kẻ giấu mặt sau bức rèm phải bước lên bàn đối chất tối nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giao hết hai tên tù binh và Kawada cho Sậy áp giải thẳng về phòng giam cách ly của Báo, — Hồ đứng dậy, cất miếng thẻ gỗ đen và quyển sổ đổi ca trực vào túi niêm phong giao cho Sậy kiểm tra dấu niêm phong tại chỗ rồi bỏ vào ngực áo giáp mình. — Kawada mới chỉ bị rách bả vai, giữ miệng hắn nói được trước khi tối nay chuyển lên bàn đối chất của Hokage. Còn Yamato... rửa sạch bùn đất rồi đi cùng tôi lên Tháp Hokage. Lão già chống gậy kia chắc chắn sắp mò tới cửa phòng bà Tsunade rồi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Bóng gậy trong sảnh tối",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chập tối ngày hai mươi bốn tháng tư, hành lang tầng trên cùng Tháp Hokage chìm trong ánh đèn dầu vàng nhạt và hơi ẩm lạnh buốt từ bầu trời u ám bên ngoài khung cửa kính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa gỗ phòng họp kín phía sau văn phòng Hokage khép chặt. Bên trong không có đông đủ trưởng ban các cục như buổi sáng — chỉ có Tsunade ngồi sau chiếc bàn dài, hai bên là Bộ trưởng Cục Ám Bộ, Ưng, Hồ đeo mặt nạ hồ ly, và Yamato đứng im lặng sát vách tường bên trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối diện với họ ở phía bên kia bàn là một ông lão gầy khắc khổ khoác chiếc áo choàng rộng màu xám sẫm. Nửa khuôn mặt bên phải và con mắt phải của ông ta quấn kín trong lớp băng vải trắng dày cộp, cánh tay phải đeo đai giấu kín dưới vạt áo nặng nề, bàn tay trái nhăn nheo đặt trên đầu một cây gậy gỗ sẫm màu bóng loáng. Đứng im lìm phía ngoài hành lang sau lưng ông ta là hai bóng người mặc áo choàng tối, đeo mặt nạ trắng trơn đang bị hai cận vệ trực tiếp của Hokage canh chừng không rời nửa bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shimura Danzō."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lão già không ngồi xuống chiếc ghế gỗ đối diện Tsunade mà đứng thẳng lưng tựa nhẹ vào cây gậy, con mắt trái sắc lạnh như mắt chim ưng quét qua từng người trong phòng — dừng lại một nhịp trên gương mặt trầm tĩnh của Yamato rồi chuyển thẳng sang chiếc mặt nạ hồ ly của Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta tưởng Hokage Đệ Ngũ triệu ta tới đây vào giờ này để bàn chuyện phòng thủ làng trước cơn bão từ Vũ Ẩn, — Danzō mở lời trước, giọng khàn đục chậm rãi mà nặng mùi áp đặt. — Hóa ra lại bày cả một đội hình Ám Bộ chính quy ra đây để trình diễn một cái thẻ gỗ cũ nát và lời khai của một tên lính quèn bán đứng trạm biên phòng sao, Tsunade?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ông nhận ra miếng thẻ gỗ đó nhanh thật đấy, Danzō, — Tsunade không hề nổi nóng đập bàn như thường ngày; trái lại, giọng bà lạnh băng như lưỡi dao đặt trên cổ họng. Bà đẩy hai mảnh vật chứng — chiếc thẻ gỗ khắc chữ triện đen và quyển sổ đổi ca trực tháp chim tây bắc — ra giữa bàn. — Hôm hai mươi hai, hai kẻ mặt nạ trắng bắn hạ chim đưa tin của chính Trạm biên phòng số Ba, thiêu hủy ống tin rồi rút xuống hầm cũ đông nam. Chiều nay, ba tên đồng bọn lại tới khu phế tích định cắt cổ nhân chứng diệt khẩu. Còn cần ta đưa nốt tên tù binh vừa tháo hàm ngoài phế tích ra trước mặt ông để đối chất không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō thậm chí không chớp con mắt trái lấy một cái. Lão gõ nhẹ đầu gậy xuống sàn gỗ một tiếng \"cộc\" trầm đục:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã giải tán ROOT từ lâu theo lệnh của Hiruzen. Nếu bên ngoài có một nhóm kẻ mang danh nghĩa tàn dư tự ý đi thu thập thông tin an ninh vì lo ngại sự lỏng lẻo hiện tại của bộ máy cầm quyền, thì đó là hệ quả mà chính sự mềm yếu của bà gây ra! Một Tam Nin suýt chết ở Vũ Quốc, còn cả làng lại chờ đợi vào mấy mảnh giấy rách dính máu từ Vũ Ẩn và một kẻ tàn phế còn chưa mở nổi mắt trong khi kẻ địch đã sờ tới tận cửa! Chừng nào Hokage vẫn còn giữ lối điều hành do dự đó, sẽ luôn có những kẻ trong bóng tối tự đứng ra làm nốt phần việc dọn dẹp mà bà không dám tự tay nhúng chàm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dọn dẹp bẩn thỉu bằng cách mua chuộc lính trực trạm biên phòng và cắt cổ đồng hương ngay dưới chân tường thành Konoha à? — giọng Hồ đột ngột cắt ngang lời lão già, lạnh và sắc như thép nguội sau lớp mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt sắc như dao của Danzō lập tức lia thẳng sang anh. Cả Bộ trưởng và Ưng đều không ngắt lời — họ để mặc Phó Chỉ huy của mình giữ nguyên mũi nhọn vừa tự tay bẻ gãy ngoài khu phế tích chiều nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phó Chỉ huy của Phân bộ Tác chiến đặc biệt... mật danh Hồ, — Danzō nói chậm, từng chữ như đang cân đo giá trị một con cờ. — Nghe nói không có gia tộc, không có huyết kế, chỉ dựa vào mớ công sự đất và chút mưu mẹo chui rúc ngoài biên giới mà leo tới ghế Phó. Cậu nghĩ đứng trước mặt ta lên giọng đạo đức bằng hai cái mạng lính vừa bắt được ngoài bãi hoang là đủ tư cách phán xét cách bảo vệ Konoha sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không nói đạo đức với ông, cố vấn Danzō, — Hồ đáp tỉnh bơ, không lùi nửa bước dưới áp lực nặng nề của một trong những lão tướng sống sót qua ba cuộc đại chiến. — Tôi chỉ nói chuyện thực tế. Ngày mười bốn tháng tư, Ám Bộ chính quy và Thượng nhẫn Konoha bỏ máu ngoài rừng thưa để giữ mạng cho Asuma và diệt hai tên Akatsuki. Ngày hai mươi mốt, chúng tôi bước thẳng vào màn mưa cảm tri của Vũ Ẩn kéo sống ngài Jiraiya và ống mật mã về tận giường bệnh. Còn những kẻ mặt nạ trắng trơn nấp dưới hầm trong suốt hai tuần đó chỉ làm được mỗi một việc là mua chuộc gã giữ tháp chim biên giới và bắn lén con chim đưa tin đồng đội. Nếu đó gọi là \"bảo vệ trong bóng tối\", thì bóng tối đó hơi chật chội quá đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay trái đặt trên đầu gậy của Danzō siết chặt một thoáng, rồi lão bật ra một tiếng cười khẽ khô khốc đến rợn người — không hề yếu thế mà lạnh lùng đâm thẳng vào chỗ đau nhất của Konoha:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kéo về một Tam Nin cụt tay, tàn phế thanh quản cùng tờ mật tin cháy dở mà đã tự mãn gọi là thắng trận sao? Thủ lĩnh Akatsuki vẫn ngồi nguyên sau bức màn mưa Vũ Ẩn, còn lực lượng tinh nhuệ của cái làng này thì kẻ mệt nhoài rút về tay trắng, người nằm dưỡng thương trong bệnh viện ngay từ trước khi trận đánh thật sự bắt đầu! Chừng nào cậu còn nhìn chưa nổi quá ba bước trước mũi mặt nạ hồ ly đó, đừng vội lên giọng dạy đời ta cách giữ ngôi làng này!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ không cãi cố thêm câu nào — vì một nửa sự thật cay nghiệt trong lời lão già kia đúng là thứ đang đè nặng lên vai anh suốt hai ngày qua. Nhưng ánh mắt anh sau lớp sứ trắng vẫn không hề dời đi nửa phân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh nhìn của Danzō lướt sang Yamato đang đứng im như một gốc tùng bên vách tường:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn cậu nữa, Tenzō. Rút khỏi gốc rễ để đứng dưới ánh nắng mặt trời rồi, lại quên mất ai là người từng nhặt cậu ra khỏi đống thí nghiệm chết chóc của Orochimaru ngày xưa à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nhớ rất rõ mình từng đứng ở đâu, — Yamato đáp gọn, giọng trầm ổn không gợn một tia dao động. — Và tôi cũng nhớ rõ ai là người đã bước xuống tận tầng hầm đó để nhắc tôi biết mình vẫn là một nhẫn giả của Konoha chứ không phải một món đồ không có tên. Hôm nay một tên dưới mật lệnh không ký tên kia vừa tự kích nổ bùa ngực chết mất mạng ngoài bãi hoang cũng vì chẳng còn biết mình đang chết cho ngôi làng này hay chỉ chết cho một bóng ma trong lòng đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn phòng họp kín rơi vào im lặng nặng trĩu. Tiếng mưa rơi lộp bộp ngoài mái ngói bỗng nghe rõ mồn một như tiếng bước chân vây quanh Tháp Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade đứng dậy, chống thẳng hai tay lên mặt bàn gỗ, ép trọn khí thế của Hokage Đệ Ngũ lên người lão già đối diện:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe cho rõ đây, Danzō. Hai tên tù binh mặt nạ trắng trơn và tên nội ứng Kawada sẽ nằm trong phòng giam kín của Phân bộ Phản gián cho tới khi giải quyết xong mối họa Akatsuki — không ai có quyền chạm vào nửa sợi tóc của chúng. Toàn bộ ngách hầm cũ quanh khu phế tích đông nam đã bị Mộc Độn khóa cứng từ dưới rễ cây. Nếu từ đêm nay tới khi Akatsuki tìm tới cửa mà còn thêm một bóng mặt nạ trắng trơn nào lảng vảng quanh Bệnh viện Konoha hay Cục Tình báo, ta sẽ không ngồi đây nói chuyện bằng miệng với ông như hôm nay nữa đâu. Ta sẽ coi đó là hành vi phản quốc công khai và giao thẳng lệnh thanh trừng cho toàn bộ Cục Ám Bộ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Danzō nhìn chằm chằm vào đôi mắt hổ phách rực lửa của Tsunade mấy giây dài, rồi khẽ nhếch một bên khóe môi hằn sẹo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cứ giữ lấy lòng tự tôn của bà đi, Tsunade. Nhưng cơn mưa của Vũ Ẩn chẳng bao lâu nữa sẽ rơi xuống tận mái ngói Konoha này thôi... Tới lúc kẻ đứng sau bức màn mưa kia bước qua tường làng và những kẻ mà bà tin cậy nhất gục xuống giữa đống đổ nát, chính bà sẽ hiểu vì sao Konoha luôn cần những bàn tay dám làm điều không thể kể tên trong ánh sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không đợi ai đáp thêm nửa lời, Danzō xoay người đẩy cửa bước ra ngoài hành lang tối. Tiếng gậy gỗ nện xuống sàn đá \"cộc... cộc... cộc...\" vang lên đều đặn rồi xa dần về phía cầu thang, mang theo hai cái bóng mặt nạ trắng trơn hòa mất vào màn mưa đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa gỗ vừa khép lại, Tsunade mới chậm rãi ngồi phịch xuống ghế, khẽ thở ra một hơi dài đầy mỏi mệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lão già đó không nói dọa đâu, — Bộ trưởng Cục Ám Bộ lên tiếng, giọng trầm xuống dưới ánh đèn dầu. — Kẻ đứng đầu Akatsuki ở Vũ Ẩn đã để tuột mất cả mạng người lẫn ống mật mã của Jiraiya ngay trước mũi. Hắn sẽ không ngồi yên chờ chúng ta chuẩn bị xong xuôi mới ra tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết rồi, — Tsunade khẽ day trán, mắt liếc ra khung cửa sổ nơi ánh đèn kết giới vòng ngoài của Konoha vừa bật lên một vòng hào quang xanh nhạt xuyên qua màn mưa. — Cho gọi toàn bộ chỉ huy các phân bộ và Thượng nhẫn kỳ cựu vào sáng mai. Từ ngày mai, Konoha chính thức bước vào thời chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài trời, màn mưa đêm tháng tư vẫn rơi nặng hạt xuống những mái ngói xanh ẩm ướt — mang theo hơi lạnh từ phương tây bắc ập sát tới từng lớp tường thành của làng Lá."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 63."
+}
