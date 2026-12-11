@@ -1,0 +1,612 @@
+{
+  "id": "ch-062",
+  "storyId": "hoa-anh-nhung-ke-khong-co-ten",
+  "number": 62,
+  "title": "Cái giá của một người trở về",
+  "arcId": "arc-03",
+  "availability": "verified_prose",
+  "wordCount": 6665,
+  "source": {
+    "docId": "1NqicGbBAaJiF-UhK2AmLwZWjclcjdQD4owY2VdLzteg",
+    "tabId": "t.0",
+    "verifiedAt": "2026-12-11"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Cánh cửa đỏ trong bệnh viện",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/mn2-ch08-ancient-scroll.jpg",
+          "alt": "Cuộn giấy cổ với những dòng chữ mực đen trên nền giấy sẫm màu, ảnh tư liệu minh họa mảnh giấy mật mã viết vội trong ống sắt của Jiraiya tại Cục Tình báo Konoha.",
+          "caption": "Dòng chữ mực trên nền giấy cổ — ảnh tư liệu minh họa mảnh giấy mật mã trong ống sắt sém lửa, không phải vật chứng thực trong truyện.",
+          "source": "Fujiwara no Yukinari — Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Four_Poems_from_the_Sekido_Version_of_the_Collection_of_Poems_Ancient_and_Modern_(Sekido-bon_Kokin_wakash%C5%AB)_MET_LC-2020_88_sr1-015.jpg",
+          "license": "Public domain (CC0 1.0) — http://creativecommons.org/publicdomain/zero/1.0/deed.en — ảnh giữ nguyên bản."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiều ngày hai mươi hai tháng tư, nắng gắt đầu hè rọi chéo qua hành lang tầng hai Bệnh viện Konoha, nhưng sát cánh cửa sắt khu điều trị đặc biệt, mùi sát trùng nồng hắc khiến không khí đặc quánh như trước một cơn giông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía trên khung cửa đóng kín, ngọn đèn bùa hiệu màu đỏ sẫm đã bật sáng suốt gần hai canh giờ, nhuộm một vệt màu máu nhức nhối lên bức tường vôi trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Lang và người đội viên đi cùng đã mang chiếc ống sắt sém lửa về thẳng Tháp Hokage từ quá trưa. Khi ấy, nắng giữa ngày còn gay gắt trên tầng mái tháp, hai bóng áo choàng bám đầy bụi đỏ đặt chiếc ống đồng sém đen vẫn còn vương mùi máu khét lên bàn giấy của Tsunade ngay trước mặt Yamanaka Inoichi và Nara Shikamaru vừa được triệu tập khẩn. Chưa kịp ngồi xuống ghế uống ngụm nước, Lang đã báo tiếp tin hỏa tốc từ Trạm biên phòng số Ba — bức thư chim gửi trước lúc anh tách đường chạy đêm về làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ hơn một canh giờ sau, tiếng còi báo động khẩn của đội trực cổng tây bắc rít khẽ qua bức tường thành đất. Tổ y nhẫn sáu người từ trạm biên phòng lao xuyên qua con phố chính dưới ánh nắng gay gắt, vây kín chiếc cáng phủ vải bạt dày bịt kín mọi khe gió. Không cần chờ lệnh giấy, cổng sắt khu điều trị đặc biệt tầng hai Bệnh viện Konoha lập tức mở toang; Tsunade cùng Shizune và các trưởng khoa y nhẫn còn trực trong làng đón thẳng chiếc cáng vào buồng mổ kín, chỉ kịp ném lại một câu ngắn gọn giao ống sắt cho Inoichi và Shikamaru mang về hầm Cục Tình báo mở niêm phong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa sắt đóng sập lại. Ngoài dãy ghế gỗ dọc hành lang vắng, tiếng nạng gỗ lộc cộc vang lên chậm rãi từ đầu cầu thang phía đông. Sarutobi Asuma khoác chiếc áo choàng rộng bước tới, phía sau là Yamanaka Ino và Kurenai. Đã mười sáu ngày kể từ đêm ngoài trạm đổi xác đông nam Hỏa Tự, sắc mặt vị Thượng nhẫn quai nón mới đỡ xám đi đôi chút, nhưng khi ngước nhìn vệt đèn đỏ phía trên khung cửa sắt, cả ba người đều lặng hẳn đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thầy Asuma... ngài Jiraiya sao lại ra nông nỗi này? — Ino thì thầm, bàn tay vô thức siết chặt túi y cụ bên hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ ngồi trong Vũ Ẩn không phải hạng như Hidan hay Kakuzu, — Shikamaru từ góc hành lang gần cầu thang bước tới, trên tay vẫn kẹp xấp giấy niêm phong của Cục Tình báo, đôi mắt quầng thâm nhìn thẳng vào cánh cửa đóng chặt. — Tối nay tôi và bố xuống hầm mở khóa thứ ngài ấy đánh đổi mạng sống để gửi về. Còn sau cánh cửa kia, giờ chỉ biết trông vào tay Hokage Đệ Ngũ thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách Bệnh viện Konoha gần hai dặm về phía bắc, dưới lòng đất trụ sở Cục Ám Bộ, sảnh trực cũng lạnh lẽo chẳng kém."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trời sập tối, Hồ cùng phó tiểu đội phân gia Hyūga và người đội viên đội Lang cuối cùng cũng đặt chân về tới nơi sau chặng đường dài kiệt sức. Anh tháo chiếc mặt nạ hồ ly sứ trắng vân đỏ mang một đường nứt mảnh bên thái dương phải đặt lên bàn đá, để lộ vết băng thuốc nhỏ dưới gò má phải và cẳng tay trái quấn gọn dưới lớp tay áo giáp sờn rách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên kia bàn đá, Ưng ngồi thẳng lưng, cạnh đó là Bộ trưởng Cục Ám Bộ — trên mu bàn tay phải vị lão tướng hằn rõ một vết sẹo dài đã liền miệng từ trận giữ neo cửa cống tháng trước. Phía góc phải, Phó Chỉ huy Hạc đặt bút lông xuống cạnh cuốn sổ trực tuần vừa khép lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đánh sập cửa ngoài Cống Đá Xám để cắt đuôi truy kích, tách cánh đẩy ống mật mã về làng trước rồi tự mình xuống cửa xả đầm lầy vớt người, — Bộ trưởng nói chậm, giọng trầm khô như đá mài. — Xét về nguyên tắc giữ quân, bước xuống vùng mưa cảm tri sau báo động cấp một là canh bạc quá đắt. Nhưng xét mục tiêu chiến dịch cấp Hokage, cậu đã kéo về được thứ không một tiểu đội nào khác làm nổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chừng nào ngài ấy còn chưa mở mắt trong phòng bệnh, việc kéo người về mới xong một nửa, — Hồ đáp gọn, giọng vẫn khàn đặc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng đẩy một chiếc mặt nạ hồ ly mới tinh từ ngăn kéo ra đặt cạnh chiếc mặt nạ nứt mép, rồi ra lệnh cho hai thành viên đội Lang xuống khu y liệu kiểm tra gân cơ và nghỉ đủ hai ngày cùng đội trưởng Lang. Riêng Hồ bị bắt buộc nghỉ tĩnh đủ ba mươi sáu tiếng, tuyệt đối không tự ý nhận việc ngoài thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi hai người đội Lang vừa khuất sau khúc ngoặt hành lang, Hạc khép cuốn sổ trực lại, đẩy sang giữa bàn một tờ mật tín đóng dấu đầu báo của Phân bộ Phản gián."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khoảng một canh giờ trước cậu về làng, vành đai rừng đông nam xảy ra chuyện lạ, — Ưng hạ giọng. — Chiều nay ngay sau khi chim hỏa tốc từ Trạm biên phòng số Ba bay qua cổng tây bắc, đội Kết giới vòng ngoài bắt được tín hiệu một con chim ưng không mang mã số của Cục Tình báo lẫn sổ trực Ám Bộ bay lén từ rìa rừng tây bắc về hướng khu phế tích đông nam làng. Hai trinh sát của Báo vừa khép lưới kéo con chim xuống thì hai kẻ mặc áo choàng tối, đeo mặt nạ trắng trơn không hoa văn thú bất ngờ lao ra từ tán cây giết chim, thiêu ống tin rồi rút xuống hầm cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bầu không khí trong sảnh trực lạnh hẳn xuống mấy độ. Mặt nạ trắng trơn không hoa văn thú — thứ không thuộc bất kỳ phân bộ Ám Bộ chính quy nào trong Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo tóm được người không? — Hồ hỏi thẳng, mắt nheo lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt sống được một tên nhờ bẫy dây, kẻ còn lại nổ khói độc thoát xuống ngách hầm cũ đã đóng băng nhiều năm nay, — Bộ trưởng đáp, giọng nặng xuống. — Tên bị bắt đã chuyển sang hầm Cục Tình báo cho Ibiki giữ, nhưng toàn bộ cuống họng và lưỡi hắn bị khóa bởi một ấn chú đen làm co thắt thanh quản mỗi khi bị ép khai thác. Không moi nổi nửa chữ nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ im lặng hai nhịp thở, ánh mắt dừng lại trên mặt bàn đá:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kẻ dám rình ngay dưới đường chim hỏa tốc từ Trạm biên phòng số Ba và có lối rút xuống khu hầm cũ phía đông nam không thể là gián điệp ngoại bang."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tất nhiên không phải người ngoài, — Bộ trưởng chậm rãi đứng dậy, vết sẹo dài trên mu bàn tay phải thoáng hiện dưới ánh đèn dầu. — Về thay thường phục, rửa sạch bùn đất rồi ngủ lấy sức trước đi. Chuyện tên mặt nạ trắng trơn kia, đợi đêm nay Hokage bước ra khỏi buồng cấp cứu rồi ta và Ưng sẽ trình thẳng lên bà ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ thu chiếc mặt nạ mới cất gọn vào túi vải, rời khỏi sảnh ngầm. Nhưng cái gai mang tên hai kẻ đeo mặt nạ trắng trơn cứ bám chặt sau gáy anh suốt dọc đường trở về khu trọ Ám Bộ — ngay giữa lúc toàn bộ mũi nhọn của làng đang dồn cả ra hai đầu biên giới."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Giành từng hơi thở",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tranh thủ mấy canh giờ đầu đêm trước khi trời chuyển khuya, Ren thay bộ thường phục dài tay màu xám nhạt che kín dải băng cẳng tay trái, rẽ sang tiệm thuốc nội bộ lấy thêm thuốc cầm máu rồi ngả lưng ngủ một giấc sâu hiếm hoi sau ba ngày trắng đêm bên rìa Vũ Quốc. Nhưng chưa tới nửa đêm, thói quen của kẻ sống lâu năm trong gió bụi lại đánh thức anh dậy; không ngủ tiếp được, anh lặng lẽ đi bộ tới Bệnh viện Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong dãy hành lang tầng hai lúc quá nửa đêm ngày hai mươi hai tháng tư, ngọn đèn đỏ phía trên cánh cửa sắt khu điều trị đặc biệt vẫn chưa tắt. Chỉ còn Shikamaru ngồi tựa lưng bên bức tường đối diện với tập giấy trắng phủ đầy nháp tính toán, và Asuma vẫn cố ngồi nán lại trên chiếc ghế gỗ cuối hành lang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía sau cánh cửa sắt dày hai tấc, thời gian nặng trĩu như chì. Suốt hơn năm canh giờ liên tục dưới ánh đèn kết ấn trắng bệch, mồ hôi lăn dài xuống hai bên thái dương Tsunade khi bà cùng Shizune và các trưởng khoa ngoại giành giật từng nhịp tim cho Jiraiya."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mạch tuần hoàn vùng ngực lại tụt rồi, Hokage-sama! — giọng Shizune căng như dây đàn khi hai bàn tay cô vẫn ép luồng chakra xanh lục dịu nhẹ vào thanh quản đang ghép nối tạm thời. — Phổi phải rách hai chỗ do áp suất lúc ngài ấy trôi qua ống nước ngầm, lại mất máu quá nặng từ cánh tay trái đứt lìa... nếu ép thêm nữa, tim ngài ấy sẽ ngừng đập mất!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không được dừng tay! — giọng Tsunade khàn đặc vì cạn sức, nhưng đôi mắt hổ phách vẫn sắc như dao mổ. Viên Bách Hào Ấn hình thoi giữa trán bà lóe sáng khi bà dồn thêm một đợt chakra tinh khiết xuống đầu ngón tay, khâu nối nốt những sợi dây thần kinh thanh quản đã bị đánh nát. — Tên khốn già này lết được qua cả đường cống lẫn tay lũ quái vật kia để đẩy ống mật mã về tới đây, ta tuyệt đối không cho phép ông ấy chết trên bàn mổ của ta! Trưởng khoa ngoại, giữ chặt bùa ổn định kinh mạch ở tim! Mất một cánh tay không chết người được — hỏng buồng phổi và đứt mạch máu cổ mới chết người!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một canh giờ nữa trôi qua trong tiếng tim đập thoi thóp và những đường ấn y thuật nối tiếp nhau không ngừng nghỉ. Khi bầu trời phía đông bên ngoài khung cửa kính bệnh viện chỉ còn cách bình minh chừng một canh giờ, đường nối mạch máu quanh cổ họng và hai vết rách trên lá phổi phải của Jiraiya cuối cùng cũng khép miệng hoàn toàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp tim trên bùa đo kinh mạch từ hỗn loạn dần chậm lại, rồi ổn định thành từng nhịp đập sâu và đều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade đứng sững thêm một thoáng kiểm tra lại toàn bộ đường thở và mỏm cụt cánh tay trái khâu kín bằng chỉ chakra tự tiêu, rồi mới rút tay ra khỏi vùng sáng xanh lục. Đôi chân đứng suốt cả đêm hơi khuỵu xuống trước khi Shizune kịp đỡ lấy khuỷu áo choàng của bà."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Qua được rồi... — Shizune thở hắt ra một hơi dài tưởng như rút hết sức lực, đôi mắt đỏ hoe. — Nhịp thở đã tự duy trì được qua bùa hỗ trợ kinh mạch. Nhưng cổ họng tổn thương quá sâu... dù tỉnh lại, ngài Jiraiya chắc chắn chưa thể nói chuyện trong nhiều tuần tới, thậm chí có thể mất giọng hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sống được là tốt rồi, — Tsunade tháo đôi găng tay đẫm máu khô ném vào khay thép. — Không nói được thì viết. Ông ta vẫn còn bàn tay phải để cầm bút. Chuyển sang buồng hồi sức cách ly, đặt hai đội cảnh giới gác kín hai đầu hành lang và cấm tuyệt đối người lạ tiếp cận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi ngọn đèn đỏ cuối cùng cũng tắt lịm và cánh cửa sắt bật mở, cả dãy hành lang đồng loạt đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ được mạng rồi, — Tsunade nói gọn trước khi bước chậm qua dãy ghế, mái tóc vàng bết mồ hôi bên má. — Hiện chưa tỉnh, mất cánh tay trái vĩnh viễn và cổ họng còn phải nghỉ dài, nhưng cửa tử đã qua. Đám nhóc về nghỉ đi, từ sáng còn nhiều việc phải làm lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma nhắm mắt lại trong hai giây, bàn tay tựa đầu nạng gỗ khẽ buông lỏng ra một chút rồi cùng Shikamaru rời xuống cầu thang bộ cho đỡ ồn ào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chờ tiếng nạng gỗ khuất hẳn sau khúc ngoặt, Tsunade mới dừng bước ngay trước mặt Ren ở đoạn hành lang hẹp gần buồng hồi sức. Trong bán kính ba mươi bước không còn một bóng nhân viên y tế nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vết gió quẹt ở đầm lầy à? — Tsunade liếc qua miếng băng nhỏ dưới gò má phải của Ren, giọng hạ thấp chỉ đủ hai người nghe."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ sượt ngoài da thôi, thưa Hokage, — Ren đáp khẽ, ánh mắt lướt qua ô kính nhỏ nhìn vào thân hình to lớn quấn đầy băng trắng đang nằm im lìm trong buồng bệnh tối mờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade đứng cạnh anh một lát, cùng nhìn vào khoảng tĩnh mịch sau lớp kính. Bà không nói lời cảm ơn sáo rỗng nào, chỉ khẽ thở ra một hơi nặng nhọc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta không ra lệnh cho cậu bước chân vào màn mưa Vũ Ẩn. Nhưng nếu cậu giữ đúng từng chữ trên lệnh giấy, hôm nay Konoha chỉ còn nhận về một cái hũ tro. Lần này ta không hỏi tội vượt ranh giới đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bà quay người bước chậm thêm một bước rồi dừng lại, giọng hạ xuống lạnh như băng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bộ trưởng của cậu vừa báo cho ta về tên mặt nạ trắng trơn ở rừng đông nam rồi. Rạng sáng nay, cậu cùng Bộ trưởng và Ưng xuống thẳng hầm thẩm vấn xem qua tù binh và ống tin cháy dở với Ibiki; tới giờ Tị sang phòng giải mã Cục Tình báo họp cùng ta. Chúng ta phải chặn bàn tay của Shimura Danzō trước khi nó thọc sâu hơn vào chuyện này."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Dấu mực trên đầu lưỡi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rạng sáng ngày hai mươi ba tháng tư, căn phòng thẩm vấn số một dưới tầng hầm Cục Tình báo mang một thứ tĩnh lặng đặc quánh khác hẳn mọi ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới ánh đèn vàng đục treo giữa trần đá, gã thanh niên bị trói chặt trên chiếc ghế sắt nặng trịch vẫn ngồi thẳng lưng bất động. Hắn trạc hai mươi tuổi, gương mặt gầy gò nhợt nhạt không có lấy một nét biểu cảm, đôi mắt vô hồn nhìn thẳng vào bức tường đá ẩm mốc trước mặt như một con rối gỗ đã cắt hết dây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh hắn, trên khay thép đặt chiếc mặt nạ trắng trơn thu được tối qua cùng nửa ống đựng tin bằng đồng bị phi tiêu lửa thiêu cháy sém một đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morino Ibiki đứng khoanh tay sát góc bàn thép, nét mặt đầy sẹo lộ rõ sự bực bội kìm nén:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kiểm tra sạch toàn thân rồi: không phù hiệu làng, không giấy tờ, không hình xăm Ám Bộ trên bắp tay, ngay cả vân tay đầu ngón cũng bị mài mờ bằng đá từ nhỏ. Thứ khóa miệng hắn nằm ngay ở đây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki tiến lên một bước, bóp nhẹ hai bên khớp hàm tên tù binh ép miệng hắn há ra rồi chiếu đèn kết ấn vào sâu bên trong. Trên gốc lưỡi gã thanh niên hiện rõ một ấn chú chữ triện màu đen đậm đan chéo thành hình vuông góc cạnh, các đường mực chạy lan xuống tận cuống họng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hễ hắn có ý định nhắc tới kẻ sai khiến hoặc đội của Inoichi ép đọc sâu ký ức, ấn chú sẽ làm co thắt toàn bộ cơ thanh quản lẫn mạch máu cuống họng gây ngạt thở tại chỗ, — Ibiki thả hàm tên tù binh ra; gã thanh niên lập tức khép miệng lại im lìm như chưa từng bị đụng vào. — Kỹ thuật phong ấn cổ cực kỳ thâm độc. Người cài ấn chẳng cần đứng gần để kích hoạt; bản thân cái ấn đã tự khóa chết cái miệng của vật chủ suốt đời rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ — lúc này đã đeo chiếc mặt nạ hồ ly mới nhận từ chiều qua — đứng cạnh Bộ trưởng và Ưng ở phía đối diện. Anh không nhìn tên tù binh lâu mà cầm chiếc kẹp đồng gắp mẩu giấy cháy dở còn sót lại trong nửa ống đồng soi sát dưới ngọn đèn. Phần lớn chữ viết đã thành tro đen, chỉ còn lờ mờ nửa cụm chữ viết bằng nét bút sắt cực mảnh: \"...xả tây nam... Tam Nin mất tay... không có xác...\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Lồng ngực Hồ lập tức lạnh đi một nhịp. Anh lật ngược đầu ống đồng lên soi kỹ phần viền đồng bị cháy sém, rồi ngước nhìn Ibiki và Bộ trưởng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú ý dấu cắt ở miệng ống này chưa? Không phải lửa phi tiêu làm rách ống — đầu ống đã được rọc sẵn bằng dao sắc để lấy mảnh giấy chính ra trước khi tên mặc áo choàng kia phóng lửa đốt phần còn lại. Nửa mảnh chữ sót này chỉ là đoạn đầu tờ giấy bị xé vội, phần tin chính có khi vẫn nằm trong tay tên đã trốn thoát xuống cống cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ibiki hơi nheo mắt nhìn kỹ mép đồng sáng loáng nơi vết rọc ngang trên chiếc ống cháy đen, gật đầu khô khốc một cái thừa nhận:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mắt cậu nhìn ra đúng đấy. Tên chạy thoát mới là kẻ giữ đầu tin chính."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không chỉ có thế, — Hồ đặt mẩu giấy xuống khay thép, quay sang Ưng. — Chúng biết chi tiết cửa xả tây nam và chuyện Tam Nin mất tay chỉ sau khi đội trưởng Lang ghé qua Trạm biên phòng số Ba chưa đầy một canh giờ. Đêm qua trạm trưởng nói Lang chỉ truyền tín hiệu báo động đỏ chưa đầy nửa khắc rồi chạy thẳng; muốn thả ngay một con chim ưng không mã số đuổi sát sau chim hỏa tốc của trạm, kẻ đứng sau phải cài sẵn tai mắt ngay gần vòng ngoài Trạm biên phòng số Ba hoặc dọc đường tháp chim của làng. Cần rà soát lại toàn bộ ca trực tháp chim tuyến tây bắc trong chiều hai mươi hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ưng gật đầu ngắn, ánh mắt sau mặt nạ lộ vẻ tán đồng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đã gửi yêu cầu sang bên Phản gián rồi. Dù nội ứng nằm ở trạm biên phòng hay dọc đường trạm tiếp vận, Báo sẽ bóc hết từng lớp ca trực trong ba ngày gần nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Danzō, — Ưng nói thẳng tên, giọng lạnh tanh. — Trên giấy tờ, bộ phận ROOT của lão ta đã bị Hokage Đệ Tam hạ lệnh giải tán sau đêm thảm sát tộc Uchiha. Nhưng cái rễ ngầm đó chưa bao giờ bị nhổ tận gốc. Hai năm qua, bên Báo rà soát lại sổ hồ sơ mất tích ở các mật cứ cũ thời Orochimaru và tuyến biên giới Thảo Quốc cũng đã vấp dấu những kẻ mặt nạ trắng trơn này ít nhất ba lần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bộ trưởng khẽ gật đầu, ánh mắt sau lớp mặt nạ nhìn thoáng qua cánh cửa sắt đóng kín rồi nói chậm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lão già đó từng giấu cả đứa trẻ mang huyết kế Mộc Độn dưới hầm tối làm vũ khí riêng, tới lúc Ngài Đệ Tam phải dẫn Ám Bộ chính quy xông thẳng vào đối chất mới lôi được người ra. Đừng bao giờ coi thường độ sâu các ngách hầm của lão ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong đầu Hồ thoáng hiện lên dáng vẻ trầm lặng của đội trưởng Yamato — người từng sóng vai cùng anh dưới cơn mưa Bến Sậy mà lại luôn giữ một khoảng im lặng kỳ lạ mỗi khi đụng tới chuyện nội bộ cũ thời trước. Thì ra cái gốc của vị đội trưởng Mộc Độn ấy cũng từng nằm trong bóng tối mang tên ROOT này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hiện giờ không phải lúc mở nội chiến trong làng khi Akatsuki đang chĩa dao vào cổng chính, — Bộ trưởng chuyển sang giọng dứt khoát. — Phản gián của Báo sẽ tiếp quản việc rà soát nội ứng ở Trạm biên phòng số Ba và niêm phong các ngách hầm cũ phía đông nam. Tên tù binh này giam cách ly sâu nhất dưới sự canh giữ của Báo, không để hắn tự sát. Nhiệm vụ của cậu và Ưng là bịt kín tuyệt đối mọi báo cáo về thương trạng ngài Jiraiya và kết quả giải mã ống sắt, không cho lọt nửa tờ giấy nào khỏi tay Hokage và Cục Tình báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ gật đầu gọn lỏn. Nhìn lại gã thanh niên không tên tuổi, không vân tay, mang ấn chú khóa chết đầu lưỡi trên chiếc ghế sắt lần cuối, anh xoay người theo Bộ trưởng và Ưng bước ra khỏi tầng hầm ẩm lạnh."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Dãy số câm lặng",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chín giờ sáng ngày hai mươi ba tháng tư — đúng giờ Tị — căn phòng giải mã kín tại tầng hai Cục Tình báo đóng chặt mọi cánh cửa sổ dán bùa chống nghe lén."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa chiếc bàn gỗ rộng, dưới hai ngọn đèn kết ấn sáng trắng, chiếc ống sắt sém lửa của Jiraiya cuối cùng cũng được mở hẳn phần khớp nối bị cong vênh vì nhiệt trận. Bên cạnh nó, đặt trên một chiếc khay sứ trắng riêng biệt, là ba mảnh côn kim loại màu đen gãy khúc dài khoảng một gang tay mà Tsunade vừa cho Shizune niêm phong chuyển thẳng từ buồng mổ sang hồi sáng sớm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru, Inoichi và hai chuyên viên giải mã kỳ cựu nhất của Cục Tình báo ngồi kín một bên bàn; phía đối diện là Tsunade, Ưng, Bộ trưởng Cục Ám Bộ và Hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trước hết là thứ lấy ra từ trong ống sắt, — Inoichi đẩy nhẹ mảnh giấy da dầu nhỏ được ép phẳng bằng nẹp đồng ra giữa bàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mặt giấy ố vàng có mấy vết máu khô thẫm màu, từng nét chữ viết nguệch ngoạc và run rẩy — rõ ràng được Jiraiya chấm máu viết vội ngay trước lúc đẩy con cóc nhảy xuống ống thoát nước. Tsunade cúi sát xuống đọc từng dòng chữ đứt quãng, sắc mặt bà càng lúc càng tối sầm lại:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáu thân ảnh... cùng một đôi mắt vòng tròn đồng tâm..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một kẻ chuyên gọi quái thú thông linh..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một kẻ hút cạn nhẫn thuật chạm vào người..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một kẻ đánh bật và hút kéo mọi vật quanh thân..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một kẻ có thể kéo rút linh hồn và hồi phục thân xác đã chết..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cẩn thận kẻ bắn tên lửa và mảnh sắt đen truyền dẫn..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tới dòng cuối cùng, một vệt cháy xém đen ngòm ăn lẹm qua nửa dưới mảnh giấy da dầu, đốt rụi hoàn toàn mấy chữ cuối của câu cảnh báo — chỉ để lại ngay bên dưới vết cháy một dãy gồm bảy ký tự viết dọc theo lề phải bằng nét máu run rẩy lệch hẳn sang một bên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "9 — 31 — 8 — 106 — 7 — 207 — 15"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn hồi phục được cả những thân xác đã chết... — Shikamaru lẩm bẩm, đôi mày nhíu chặt khi nhìn dòng ghi chú thứ tư. — Hèn chi trong trận chiến ngài Jiraiya đã hạ được người rồi mà cuối cùng vẫn bị dồn vào đường cùng. Nhưng ngay trước dãy số bị lửa liếm mất nửa chữ: \"Không có...\" cái gì mới được?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng tôi đã thử áp bảy bộ khóa mật mã tác chiến của Konoha, kể cả bảng khóa riêng dành cho tuyến mật thám Tam Nin thời trước, nhưng dãy ký tự kia hoàn toàn không khớp bất kỳ quy ước nào, — một chuyên viên giải mã báo cáo, giọng nặng nề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi lắc đầu chậm rãi, chỉ tay vào dãy số:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhìn cách viết đi: 9, rồi nhảy lên 31, rồi 8, 106, 7, 207, 15. Không phải tọa độ bản đồ vì lưới chia vùng không nhảy số xen kẽ nhỏ lớn như thế. Cũng không có ký hiệu phân cấp sổ trực ở đầu dãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru chống hai khuỷu tay lên mặt bàn, mười ngón tay đan chặt vào nhau, mắt dán vào con số 106 và 207 hồi lâu rồi ngẩng lên nhìn Tsunade:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thưa Hokage, đây có lẽ không phải mật mã quân sự của làng. Ngài Jiraiya gửi thứ này về khi cận kề cái chết — nghĩa là ông ấy tin chắc có người ở Konoha nhìn vào sẽ hiểu ngay vật đối chiếu nằm ở đâu. Trong đời thường, ngài ấy có thói quen đánh dấu sổ sách riêng nào không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade khẽ nheo mắt nhìn thật kỹ nét gạch chân nhỏ dưới số 106 và dáng chữ viết vội ở ký tự đầu tiên — thứ nhìn qua như số 9 hơi lệch nét ngang. Rồi bà bật ra một tiếng thở dài nửa bất lực nửa chua xót:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên khốn già đó không viết mật mã quân sự đâu. Khi viết bản thảo tiểu thuyết, mỗi lần tới đoạn cần cắt ghép trang, hắn hay đánh dấu số trang bằng nét gạch chân y hệt như thế dưới số 106."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả căn phòng khựng lại mất một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ý ngài là bộ sách Thiên Đường Tung Tăng của ngài Jiraiya sao ạ? — Inoichi hỏi lại, giọng có chút ngạc nhiên khó tin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong bộ đó có tới mấy tập liền, chưa kể những bản nháp chưa in, — Tsunade day nhẹ thái dương. — Chỉ có hai người đọc nát mấy cuốn sách đó tới mức đoán ra ngay hắn trỏ vào tập nào: một là chính tác giả còn đang hôn mê dưới bệnh viện, hai là Hatake Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cả Naruto nữa ạ, — Shikamaru nói ngay. — Cậu ta là người từng đứng sửa bản thảo hộ ngài Jiraiya suốt ba năm ra ngoài tu luyện. Tiếc là cả thầy Kakashi lẫn Naruto hiện giờ đều đang đi cùng Đội 8 ở tuyến nam truy dấu Uchiha Sasuke rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade quay sang liên lạc viên trực ban đứng ngoài cửa, ra lệnh dứt khoát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không thể rút toàn bộ đội truy dấu tuyến nam về giữa chừng làm mất dấu Sasuke và Itachi. Cho chim ưng chuyển bản sao chính xác dãy ký tự này qua mật thư phong ấn tới thẳng tay Kakashi ngoài biên giới, đồng thời sai người xuống hiệu sách trong làng mua trọn bộ tiểu thuyết đã xuất bản của Jiraiya mang lên đây trước cho Cục Tình báo dò tìm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi liên lạc viên vừa chạy ra ngoài, Tsunade không dừng lại ở dãy số bế tắc ấy mà đưa tay đẩy chiếc khay sứ trắng sang giữa bàn, đặt thẳng bên cạnh tờ giấy da dầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong lúc chờ mua sách để đối chiếu, đừng bỏ qua thứ nhổ ra từ vết thương của ông ấy tối qua, — Tsunade nói thẳng. — Ba mảnh côn kim loại màu đen này, lúc kéo ra khỏi cơ bắp quanh vai và lưng Jiraiya, đầu mũi côn còn rung nhẹ như vẫn mang theo một luồng chakra quái dị chạy dọc bên trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hồ nhìn lướt qua ba khúc côn đen tuyền dài khoảng một gang tay — bề mặt kim loại dường như hút lấy ánh đèn thay vì phản chiếu như thép rèn thường — rồi ngẩng lên nhìn Tsunade và Inoichi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong mảnh giấy da dầu ngài ấy viết rõ bốn chữ \"mảnh sắt đen truyền dẫn\". Thứ này không phải thép rèn để đâm chém thông thường, mà là vật dẫn chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru lập tức cầm kính lúp trên bàn chuyên viên giải mã lên, cúi sát soi vào mặt cắt ngang nơi chỗ gãy của một khúc sắt đen. Một hồi lâu sau, anh khẽ nhíu mày:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lõi đặc hoàn toàn, không rỗng để nhồi thuốc nổ hay ống dẫn độc... nhưng thớ kim loại bên trong không xếp lớp như thép rèn vũ khí bình thường. Nó chạy dọc theo từng đường vân xoắn cực mảnh từ đầu tới đuôi, giống như một đường dẫn kinh mạch nhân tạo ép vào trong sắt vậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inoichi cũng bước tới, đặt hai đầu ngón tay lên sát mép khúc kim loại rồi truyền vào một tia chakra cảm tri cực mỏng. Chỉ vừa chạm nhẹ, vị Cục trưởng Cục Tình báo bỗng rụt phắt tay lại như vừa đụng phải luồng khí lạnh buốt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lạ thật... Khi chakra của tôi chạm vào thanh sắt này, nó không tản ra ngoài như kim loại thường mà bị hút ngược thẳng vào lõi, tạo cảm giác như mạch khí đang tự tìm đường nối về một nguồn phát cố định ở rất xa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng giải mã rơi vào im lặng nặng nề."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đêm hai mươi mốt ở đầu trong Cống Đá Xám, — Hồ lên tiếng, giọng trầm ổn nhưng sắc lạnh, — trinh sát Bạch Nhãn của tôi soi thấy trên tháp cao có nhiều thân ảnh đứng tách rời nhau nhưng lại phát ra cùng một nhịp chảy chakra hòa làm một. Sáu tên đó không thể là Ảnh Phân Thân, vì Ảnh Phân Thân không thể giữ sức mạnh ngang cấp Kage cho cả sáu cơ thể khi một tên bị giết rồi lại hồi phục nguyên vẹn. Bây giờ lại thêm những mảnh sắt đen dẫn chakra cắm đầy người ngài Jiraiya — và nhiều khả năng cắm trên chính cơ thể bọn chúng nữa..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru ngừng thở một nhịp, đôi mắt sắc lạnh của cậu thanh niên tộc Nara lóe lên tia suy đoán rõ rệt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu những thanh sắt đen này dùng để rót chakra từ một nguồn ở xa vào điều khiển cơ thể... chẳng lẽ sáu thân ảnh kia thực chất chỉ là những cái xác chết được giật dây từ ngoài chiến trường?! Nếu thế, câu cuối cùng bị cháy mất trên mảnh giấy của ngài Jiraiya rất có thể đang nói tới kẻ đứng sau điều khiển toàn bộ sáu cái xác đó!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng chưa có bản đối chiếu chính xác từng chữ từ dãy số kia thì mọi suy đoán mới chỉ dừng ở giả thuyết, — Inoichi giữ thái độ thận trọng của một người đứng đầu tình báo. — Chúng ta cần biết câu đầy đủ của ngài Jiraiya để xác định phạm vi hoạt động của nguồn điều khiển đó xa tới đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade gật đầu dứt khoát, không để sự suy đoán thay thế chứng cứ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giao ngay cả ba khúc sắt đen này cho đội kỹ thuật kết giới và ban nghiên cứu chakra của Cục Tình báo phân tích cơ chế dẫn truyền ngay trong hôm nay. Shikamaru tiếp tục đối chiếu dãy số với sách của Jiraiya khi có đủ tập truyện. Bộ trưởng và Ưng giữ chặt mọi tài liệu ở đây, tuyệt đối không để con chuột mặt nạ trắng kia đánh hơi thấy chúng ta đã lần tới cơ chế chiến đấu của Vũ Ẩn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — cả căn phòng đồng thanh đáp gọn."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "order": 5,
+      "heading": "V. Gió nổi từ hai phía",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gần trưa ngày hai mươi ba tháng tư, từng cơn gió nam mang theo hơi ẩm nặng trĩu bắt đầu thổi tràn qua dãy ngói xanh của Konoha, báo hiệu một đợt mưa rào đầu mùa sắp ập xuống thung lũng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau khi cởi giáp nộp lại báo cáo mật tại sở Ám Bộ, Ren đi bộ một mình dọc con đường rợp bóng cây anh đào dẫn về Bệnh viện Konoha. Vết cắt trên cẳng tay trái đã bắt đầu kéo da non dưới tay áo dài; miếng gạc nhỏ bên gò má phải cũng gần như tiệp vào màu da rám nắng. Trữ Khí Ấn dưới ngực vẫn trống rỗng sau cú xả cạn trước cổng La Sinh Môn, còn mạch khí mới hồi lại được chừng bốn phần — nhưng ít nhất quãng nghỉ phép còn lại cũng đủ để anh đứng vững trước khi những cơn sóng tiếp theo ập tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bước lên tầng hai khu điều trị cách ly, người đội viên Ám Bộ Cụm Một đang đứng gác đầu hành lang nhận ra bóng dáng quen thuộc từ góc cầu thang, khẽ gật đầu nhường lối theo đúng danh sách ngoại lệ được Hokage duyệt riêng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng lại trước ô cửa kính nhỏ của phòng hồi sức số một."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong căn phòng yên tĩnh, Jiraiya vẫn chìm sâu trong giấc ngủ hồi phục. Sắc mặt ông đã bớt vẻ xám ngoét của đêm trước, lồng ngực rộng lớn nâng lên hạ xuống đều đặn hơn hẳn, nhưng dải băng trắng quấn kín cổ họng và phần tay áo trái trống không gấp gọn bên hông vẫn nhắc nhở rõ ràng cái giá không thể rút lại của chuyến đi Vũ Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên chiếc bàn gỗ nhỏ sát đầu giường bệnh, ngay cạnh bình hoa dại mà Shizune vừa thay nước ban sáng, chiếc bình rượu gốm vỡ dính đầy vết bùn khô vùng biên vẫn nằm ngay ngắn ở đó — không bị ai dọn bỏ đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren đứng nhìn một lát, rồi khẽ nhếch môi một cái rất nhẹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nằm yên đây cho tới khi nào nói được đi, lão già, — Ren thì thầm đủ một mình anh nghe thấy qua lớp kính lạnh. — Quỵt rượu của tôi là tôi tính lãi đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rời khỏi ô kính buồng hồi sức, anh bước lên cầu thang bộ lên tầng ba — nơi cánh cửa phòng bệnh của Sarutobi Asuma đang mở hé đón chút gió trưa mát dịu. Vừa định lặng lẽ rẽ qua lối xuống phía đông cho đỡ phiền phức, một giọng nói trầm khàn quen thuộc đã gọi giật lại từ sau khe cửa:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này, Kurose! Đứng lại đã, định lén lút đi đâu qua cửa phòng bệnh nhân thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren dừng bước, tặc lưỡi một cái rồi thò đầu vào khe cửa. Bên trong phòng bệnh đầy nắng, Asuma đã có thể tựa lưng ngồi thẳng trên mép giường, hai tay đặt lên đầu chiếc nạng gỗ dựng sát gối; bên cạnh ông, Yūhi Kurenai đang gọt dở đĩa táo xanh còn Shikamaru ngồi trên chiếc ghế gỗ gác một chân lên thành giường, gương mặt vẫn còn nguyên vẻ thiếu ngủ từ phòng giải mã ban sáng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe bảo Thượng nhẫn Asuma hôm qua còn chống nạng đi dạo suốt nửa hành lang tầng hai cơ mà, — Ren đút tay phải vào túi quần, dựa nhẹ một vai vào khung cửa, mắt liếc xuống đĩa táo trên tay Kurenai. — Sức khỏe hồi nhanh thế này mà vẫn chiếm giường bệnh hạng nhất lâu vậy, không sợ trưởng khoa lại tống cổ ra ngoài sớm à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ít ra tôi không trốn viện khi chưa ký giấy xuất viện rồi để ngài Hokage phải gào tên dọc hành lang như ai kia, — Asuma nhếch mép đáp trả không chút khách khí, ánh mắt thoáng liếc qua miếng gạc nhỏ tiệp màu da trên gò má phải của Ren rồi nheo lại. — Còn cái vết dán bên má kia là sao đấy? Mới nghỉ phép được mấy hôm mà lại đi cãi nhau với ông lão thợ rèn nào hay trèo tường nhà ai bị ngói rơi trúng đầu thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Va phải cành cây khô lúc đi hái thảo dược ngoài đồi thôi, — Ren đáp tỉnh bơ, mặt không đổi sắc lấy một phân. — Mà nói mới nhớ, hộp trà hôm trước tôi mang sang cậu uống hết chưa đấy? Đừng bảo để đám học trò tham ăn nhà cậu uống sạch rồi giờ ngồi uống nước lọc tiếp khách nhé."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trà ngon thì phải để dành lúc rảnh rang, chứ mấy hôm nay trong làng đâu có yên ổn mà ngồi thưởng trà, — Kurenai mỉm cười nhẹ đặt đĩa táo lên tủ đầu giường, nhưng nụ cười ấy chỉ thoáng qua rồi tắt rất nhanh khi ánh mắt cô hướng xuống khoảng cầu thang tầng dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shikamaru cũng ngẩng lên nhìn Ren, giọng hạ thấp đi một quãng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chú Kurose... chuyện trong buồng bệnh tầng dưới kia, người trong viện chắc cũng nghe phong thanh rồi. Trong lúc đám tinh nhuệ như đội thầy Kakashi còn đang kẹt hết ngoài tuyến nam chưa biết ngày nào rút về, nếu quanh bệnh viện có người lạ lảng vảng, phiền chú để mắt giúp một chút được không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lời nhờ vả rất tự nhiên của thằng nhóc tộc Nara — một thằng nhóc thông minh tới mức nhận ra ngay giữa bệnh viện lúc này cần một cặp mắt Thượng nhẫn tin cậy, dù nó hoàn toàn không biết người đứng trước mặt chính là kẻ đêm hôm kia đã tự tay lội xuống cửa xả bùn lầy kéo Jiraiya lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi còn hơn một ngày nghỉ rảnh rỗi, có đi qua khu này mua thuốc thì cũng tiện ngó giúp một mắt, — Ren gật đầu gọn lỏn, giọng không còn chút cợt nhả nào nữa. — Nhưng nhớ giữ kín cửa phòng bệnh này đi, đừng để mấy đứa nhỏ miệng rộng như Naruto về tới nơi lại kéo cả lũ đứng tụ tập ngoài hành lang làm ầm ĩ cả tầng này lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asuma gật đầu nặng nề, bàn tay siết nhẹ lấy đầu nạng gỗ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Yên tâm. Thằng nhóc đó mà về tới nơi, tự tôi sẽ giữ chân nó lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc Ren vừa xoay lưng chào ba người bước xuống tới chiếu nghỉ tầng hai, tiếng bước chân vội vã từ cuối hành lang vang lên dồn dập. Một liên lạc viên mang băng trán Cục Tình báo chạy thẳng tới phòng trực tầng hai, trên tay giơ cao ống tre niêm phong dấu khẩn cấp buộc dải dây xanh lục của đội trinh sát tầm xa phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vài nhịp sau, cửa phòng trực bật mở. Shizune cầm tờ mật tin vừa bóc ra đứng sững lại giữa ngưỡng cửa, khuôn mặt tái đi rõ rệt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội truy dấu của thầy Kakashi vừa gửi tin hỏa tốc về! Sau khi lần dấu từ hiện trường vụ nổ lớn của trận đánh trước đó sang khu rừng kế tiếp, cả nhóm bị một kẻ lạ mặt đeo mặt nạ cam chặn đường cầm chân, mất hẳn dấu vết trận đánh giữa Uchiha Sasuke và Itachi! Đội hình của thầy Kakashi và Naruto đang quay ngược về làng ngay ngày mai!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tin tức ấy rơi xuống giữa hành lang yên ắng như một viên đá nặng ném vào mặt nước tĩnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngoài khung cửa sổ, bầu trời phía nam Konoha vừa kéo tới một dải mây xám đặc, gió thổi xào xạc qua những tán cây anh đào xanh thẫm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ren kéo nhẹ cổ tay áo dài che kín vòng băng trắng bên tay trái, lặng lẽ quay người bước xuống cầu thang bộ hòa vào dòng người vội vã giữa phố trưa — nơi chỉ ngày mai thôi, cả mảnh ghép cuối cùng của Vũ Ẩn lẫn cơn bão từ phương nam sẽ cùng đổ về một chỗ."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 62."
+}
