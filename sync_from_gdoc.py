@@ -10,6 +10,7 @@ DEFAULT_NOVEL = "hoa-anh-nhung-ke-khong-co-ten"
 NEW_NOVEL = "hoa_anh_menh_lenh_cuoi_cung"
 QUOC_CHI_NOVEL = "HOA_ANH_QUOC_CHI_TRONG_KHI"
 SECOND_MASK_NOVEL = "hoa-anh-chiec-mat-na-thu-hai"
+STORM_MASK_NOVEL = "hoa-anh-bao-ngam-duoi-mat-na"
 
 def chapter_id(novel, number):
     return f"ch-{number:03d}" if novel == DEFAULT_NOVEL else f"{novel}-ch-{number:03d}"
@@ -166,7 +167,7 @@ def parse_chapter(lines: list[str], spec: dict, novel: str = DEFAULT_NOVEL) -> d
 
 def main():
     parser = argparse.ArgumentParser(description="Sync verified chapters from Google Doc into reader JSON.")
-    parser.add_argument("--novel", choices=[DEFAULT_NOVEL, NEW_NOVEL, QUOC_CHI_NOVEL, SECOND_MASK_NOVEL], default=DEFAULT_NOVEL)
+    parser.add_argument("--novel", choices=[DEFAULT_NOVEL, NEW_NOVEL, QUOC_CHI_NOVEL, SECOND_MASK_NOVEL, STORM_MASK_NOVEL], default=STORM_MASK_NOVEL)
     parser.add_argument("--input", help="Optional local Chapter Archive text export path.")
     args = parser.parse_args()
 
@@ -359,6 +360,14 @@ def main():
                 "tags": ["Naruto", "ANBU", "Cấm thuật", "Chiến đấu", "Hài hước"],
                 "synopsis": "Dưới chiếc mặt nạ Kỳ Lân trắng–xám, Phó tổng chỉ huy Lân là “dân chơi cấm thuật” khiến cả ANBU lẫn địch ngoài biên giới phải dè chừng. Giữa ngày chia Đội 7, một vụ phục kích mang dấu mực mật nội bộ Konoha kéo ông vào cuộc săn chuột cống ngay dưới ánh sáng ban ngày.",
                 "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Bóng Kỳ Lân dưới tán rừng tây", "note": "Nguyên văn bản khởi tạo lại đã đối chiếu bản lưu cục bộ.", "chapterIds": [c["id"] for c in ordered_chapters]}],
+            })
+        if args.novel == STORM_MASK_NOVEL:
+            story.update({
+                "title": "Hỏa Ảnh: Bão Ngầm Dưới Mặt Nạ",
+                "subtitle": "Tachibana Kōya (Hổ) · Đội trưởng Tiểu đội Xung Kích ANBU",
+                "tags": ["Naruto", "ANBU", "Grimdark", "Hài đen", "Chiến đấu"],
+                "synopsis": "Bảy năm làm lưỡi đao trong bóng tối, Tachibana Kōya mang mặt nạ Bạch Hổ bước từ vị trí đao phủ lên ghế chỉ huy ngay trước thềm Kỳ thi Chūnin — nơi không có anh hùng hay danh tính, chỉ có mệnh lệnh, máu lạnh và những cơn bão điện giật nát mọi ảo tưởng.",
+                "arcs": [{"id": "arc-01", "order": 1, "title": "Phần I · Bão Ngầm Dưới Mặt Nạ", "note": "Nguyên văn đã xác minh từ bản lưu cục bộ.", "chapterIds": [c["id"] for c in ordered_chapters]}],
             })
         for chapter in ordered_chapters:
             chapter["arcId"] = "arc-01"

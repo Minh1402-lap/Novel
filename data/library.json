@@ -1,6 +1,50 @@
 {
   "schemaVersion": "1.0.0",
   "isPreviewBuild": true,
-  "previewNotice": "Thư viện đang được làm mới để chuẩn bị cho bộ truyện ANBU mới.",
-  "stories": []
+  "previewNotice": "Thư viện truyện đang cập nhật. Chọn một bộ truyện để đọc các chương nguyên văn đã xác minh.",
+  "stories": [
+    {
+      "id": "hoa-anh-bao-ngam-duoi-mat-na",
+      "title": "Hỏa Ảnh: Bão Ngầm Dưới Mặt Nạ",
+      "subtitle": "Tachibana Kōya (Hổ) · Đội trưởng Tiểu đội Xung Kích ANBU",
+      "status": "ongoing",
+      "statusLabel": "Đang cập nhật · Đã có 1 chương",
+      "sourceDocUrl": null,
+      "latestVerifiedChapter": 1,
+      "nextChapter": 2,
+      "verifiedFullTextRange": "1–1",
+      "summaryOnlyRange": null,
+      "tags": [
+        "Naruto",
+        "ANBU",
+        "Grimdark",
+        "Hài đen",
+        "Chiến đấu"
+      ],
+      "synopsis": "Bảy năm làm lưỡi đao trong bóng tối, Tachibana Kōya mang mặt nạ Bạch Hổ bước từ vị trí đao phủ lên ghế chỉ huy ngay trước thềm Kỳ thi Chūnin — nơi không có anh hùng hay danh tính, chỉ có mệnh lệnh, máu lạnh và những cơn bão điện giật nát mọi ảo tưởng.",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "order": 1,
+          "title": "Phần I · Bão Ngầm Dưới Mặt Nạ",
+          "note": "Nguyên văn đã xác minh từ bản lưu cục bộ.",
+          "chapterIds": [
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-001"
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-001",
+          "number": 1,
+          "title": "Ở đây không có anh hùng",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 10540,
+          "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-001.json"
+        }
+      ]
+    }
+  ]
 }
