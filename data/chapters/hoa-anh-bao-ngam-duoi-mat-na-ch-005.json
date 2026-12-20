@@ -1,0 +1,593 @@
+{
+  "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-005",
+  "storyId": "hoa-anh-bao-ngam-duoi-mat-na",
+  "number": 5,
+  "title": "Khách Quý Không Cần Mời",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6241,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-21"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Mùi Máu Khô Dưới Nắng Tháng Sáu",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chiều Ngày tám — chỉ còn đúng ba ngày nữa là mở cửa vòng một Kỳ thi Chūnin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con đường đất nện dẫn từ Cổng Chính Konoha vào khu trung tâm đông nghịt người hơn hẳn thường lệ. Đủ mọi màu băng trán từ Làng Thác, Làng Mưa, Làng Cỏ nối nhau đi qua dưới cái nắng tháng sáu oi ả. Vết khâu ba mũi trên cẳng tay phải của Tachibana Kōya sau ba ngày đã khép miệng khô ráo, không còn rỉ máu khi xoay cổ tay; dưới vỏ bọc Giáo quan Kiểm huấn Thực địa, anh được Ban Tổ chức Kỳ thi cắt cử ra đứng chốt kiểm soát kỹ thuật đoạn ngã tư gần bãi tập số ba để phân luồng các đoàn thí sinh ngoại quốc khỏi đi lạc vào khu vực dân sự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Công việc ngoài sáng trông thì nhàn nhã đến phát chán, nhưng Kōya đứng tựa lưng vào bức tường gạch dưới bóng cây phong, tay cầm cốc trà đá uống từng ngụm chậm rãi, ánh mắt lười biếng lại quét không sót một bóng người nào đi ngang qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai giờ chiều, gió từ phía Cổng Chính thổi tới bỗng mang theo một thứ mùi khô khốc, mằn mặn bụi khoáng — mùi của sa mạc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn bóng người khoác trang phục sẫm màu có biểu tượng đồng hồ cát trên băng trán bước vào ngã tư. Đi đầu là một Thượng nhẫn cao lớn quấn khăn trắng che kín nửa mặt bên phải, chỉ để lộ con mắt trái sắc lạnh như chim cắt — Baki của Sa Ẩn. Theo sau là ba Genin trẻ: một cô gái tóc vàng buộc bốn búi vác cây quạt sắt khổng lồ sau lưng, một cậu con trai mặc đồ đen trùm kín đầu vẽ vệt sơn tím trên mặt vác khối bọc băng trắng to bằng thân người, và đi cuối cùng là một cậu bé tóc đỏ sẫm vóc dáng nhỏ nhắn, trên trán khắc chữ Ái màu đỏ máu, sau lưng đeo một chiếc hồ lô lớn nứt nẻ đầy cát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đoàn Sa Ẩn. Đồng minh lớn nhất của Konoha trong kỳ thi năm nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đoàn người đi ngang qua góc ngã tư, một thằng bé dân làng chừng bảy tuổi đang chạy đuổi theo quả bóng vải trượt chân ngã sấp ngay trước mũi dép của cậu con trai mặc đồ đen. Quả bóng lăn lóc đập trúng mũi giày hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu con trai sơn mặt tím khựng lại, khóe miệng nhếch lên một nụ cười khinh khỉnh đầy bực bội, bàn tay đã đưa phắt ra tóm lấy cổ áo thằng bé nhấc bổng lên khỏi mặt đất:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này nhóc con Konoha, mắt mày để trang trí à? Muốn tao bẻ gãy vài cái ngón tay cho nhớ cách đi đường không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này Kankurō, bỏ xuống đi, đừng gây chuyện giữa phố! — cô gái vác quạt sắt nhíu mày nhắc khẽ nhưng không bước tới can ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thằng bé sợ đến cứng họng, mặt tái mét không khóc nổi thành tiếng. Mấy người dân bán hàng quanh ngã tư đều giật mình lùi lại nhưng không ai dám mở miệng trước ninja ngoại quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya không vội vã nhảy xổ ra như kiểu anh hùng chính nghĩa. Anh chỉ chậm rãi đặt cốc trà đá xuống bậc thềm gạch, bước thẳng tới cách Kankurō hai bước chân, hai tay vẫn đút hờ trong túi áo gile xanh lá của Giáo quan, giọng đều đều đầy vẻ chán nản:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thả thằng bé xuống đi, cậu bạn trẻ. Ở Konoha mà đánh trẻ con dân thường giữa phố chính, bên Ban Tổ chức không phạt tù đâu, họ chỉ ghi biên bản gửi thẳng về cho Kazekage Đệ Tứ hỏi xem Sa Ẩn dạo này thiếu bao cát tập đấm tới mức phải mượn trẻ bảy tuổi của đồng minh hay không thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kankurō khựng tay, quay phắt đầu trừng mắt nhìn Kōya. Thấy trước mặt chỉ là một gã thanh niên mặc áo gile xanh lá đeo thẻ gỗ Trường Huấn luyện Sinh tồn, dáng vẻ lười biếng như vừa ngủ dậy, hắn cười khẩy một tiếng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mày là cái thá gì mà dám xen vào việc của Sa Ẩn? Một tên giáo quan trông trẻ con à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ừ, trông trẻ con là nghề của tôi, — Kōya hơi nghiêng đầu, ánh mắt đen lạnh lướt qua chiếc bọc băng trắng sau lưng Kankurō rồi dừng lại trên bàn tay đang nắm cổ áo thằng bé. — Mà trẻ con ngoan thì tôi cho kẹo, trẻ con hư thích nghịch rối giữa đường thì tôi bẻ cổ tay trước rồi viết báo cáo xin lỗi sau. Cậu chọn kiểu nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cô gái tóc vàng vác quạt sắt khẽ hừ lạnh một tiếng, bước lên nửa bước đặt bàn tay lên chuôi quạt sắt to tướng sau lưng, ánh mắt xanh lục sắc bén quét qua Kōya:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói chuyện với thí sinh đồng minh kiểu đó có phải là cách tiếp khách của Konoha không đấy, Giáo quan? Thằng nhóc kia tự đâm sầm vào em trai tôi trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu em trai cô cần một thằng nhóc bảy tuổi làm cớ để khoe cơ bắp thì bên tôi cũng sẵn lòng gọi đội cảnh vệ ra làm chứng cho công bằng, — Kōya đáp gọn không đổi sắc mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sắc mặt Kankurō lập tức tối sầm lại. Hắn vừa định nhấc chân bước tới thì nút gỗ trên miệng chiếc hồ lô cát sau lưng cậu bé tóc đỏ đột nhiên bật khẽ ra một khe nhỏ. Vài dòng cát mịn màu vàng nhạt lặng lẽ trườn ra khỏi miệng hồ lô, lơ lửng ngay quanh cổ chân Kankurō như những sợi dây thòng lọng vô thanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giọng nói trầm khàn, lạnh lẽo như tiếng cát nghiền trên đá cất lên từ phía sau lưng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kankurō. Thả nó xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé tóc đỏ đeo hồ lô cát khổng lồ bước lên một bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi mắt màu xanh ngọc nhạt không có lông mày, viền quanh bằng hai quầng thâm đen kịt của cậu bé từ từ nâng lên khóa thẳng vào Kōya."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc hai ánh nhìn chạm nhau giữa ban ngày nắng gắt, sống lưng Kōya bất chợt lạnh toát một đường dọc từ gáy xuống thắt lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải ảo giác. Suốt bảy năm ở ANBU, anh từng đứng trước phản nhẫn cấp S, từng đối mặt với những tên đao phủ khát máu ngoài biên giới — nhưng thứ khí tức tỏa ra từ thằng nhóc mười hai tuổi trước mặt này lại hoàn toàn khác. Nó đặc quánh, nghẹt thở và nồng nặc mùi máu khô của hàng chục cái xác bị nghiền nát trong im lặng. Một thứ sát khí không mang chút cảm xúc con người nào, giống như nhìn thẳng vào một cái giếng sâu đầy cát và xương vụn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kankurō nghe đúng hai chữ của cậu bé tóc đỏ thì lập tức buông tay như chạm phải than hồng. Thằng bé dân làng rơi phịch xuống đất, hoảng sợ lồm cồm bò dậy chạy biến vào con hẻm phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu bé tóc đỏ vẫn không rời mắt khỏi Kōya. Đôi môi mỏng khẽ mấp máy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ánh mắt của ngươi... giống mấy kẻ hay đến gõ cửa phòng ta vào ban đêm ở Sa Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baki lập tức bước lên chắn nửa người trước mặt cậu bé tóc đỏ. Đôi mắt duy nhất của vị Thượng nhẫn Sa Ẩn liếc nhanh xuống cách Kōya đặt trọng tâm trên mũi chân, rồi nheo lại đầy cảnh giác khi thấy gã giáo quan sinh tồn lười biếng này thậm chí không hề chớp mắt trước sát khí của Gaara."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xin lỗi vì sự nóng nảy của học trò tôi, — Baki gật đầu một góc chuẩn mực ngoại giao, giọng trầm cứng không chút nhiệt tình. — Chúng tôi tới Konoha để dự Kỳ thi Chūnin, không muốn gây rắc rối trước giờ khai mạc. Gaara, đi thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không có gì, — Kōya trả lại vẻ mặt bình thản lười biếng, lùi nửa bước nhường lối giữa ngã tư. — Chúc đoàn Sa Ẩn nghỉ ngơi thoải mái. Đường tới khu nhà trọ phía đông rẽ phải ở ngã tư kế tiếp, đừng đi nhầm sang Khu rừng số bốn mươi bốn kẻo thú trong đó tưởng các vị là bữa tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đoàn Sa Ẩn lặng lẽ đi ngang qua anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đúng lúc Baki bước lướt qua cách Kōya một sải tay, ánh mắt tinh tường của anh khẽ liếc xuống gấu quần và mũi dép xăng đan của vị Thượng nhẫn Sa Ẩn kia. Bám dọc theo mép dép không chỉ có lớp bụi vàng mịn của sa mạc Phong Quốc — mà còn lẫn một vệt đất sét đỏ ẩm ướt đã khô lại thành vảy, thứ đất chỉ xuất hiện duy nhất ở dải đồi thấp ven rừng phía tây bắc Hỏa Quốc, hoàn toàn ngược hướng với tuyến đường cái từ biên giới phía tây nam tới Cổng Chính Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya cầm lại cốc trà đá đã tan gần hết đá lên uống nốt một ngụm, nhìn theo bóng bốn người Sa Ẩn khuất dần cuối phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đồng minh từ Phong Quốc tới dự thi, nhưng giày lại dính đất đồi phía tây bắc Hỏa Quốc, còn mang theo một thằng nhóc mười hai tuổi có sát khí như vũ khí sống. Kỳ thi Chūnin năm nay đúng là chẳng có lấy một vị khách nào bình thường."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Chén Trà Đắng Của Đội Trưởng Thẩm Vấn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ chiều cùng ngày, sau khi hết ca trực phân luồng ngoài sáng, Kōya nhận được một tờ giấy nhắn gấp vuông nhét gọn trong hòm thư công vụ tại Trường Huấn luyện Sinh tồn. Không đóng dấu mật ANBU, chỉ ghi vắn tắt một dòng nét cứng như gạch đao: *Ibiki — quán trà cuối phố cũ, 16h30.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng giờ hẹn, Kōya vén tấm rèm vải sờn màu bước vào một quán trà gỗ tối om nằm khuất cuối con hẻm vắng gần Trụ sở Cục Tình báo. Trong quán không có khách nào khác ngoài một người đàn ông cao lớn ngồi ở chiếc bàn góc trong cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Morino Ibiki — Đội trưởng Đội Thẩm vấn và Tra khảo thuộc Cục Tình báo Konoha, đồng thời là Giám khảo vòng một Kỳ thi Chūnin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã đàn ông mặc chiếc áo khoác đen dài cổ cao, chiếc khăn trùm đầu màu đen buộc chặt che kín mái tóc, khuôn mặt vuông vức hằn ngang hai vết sẹo lớn kéo dài từ sống mũi sang hai gò má. Thấy Kōya bước tới, Ibiki không đứng dậy, chỉ hất cằm về phía chiếc ghế gỗ đối diện rồi đẩy qua một chén trà xanh đặc quánh bốc khói."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngồi đi, Giáo quan Tachibana, — giọng Ibiki trầm đục như tiếng đá mài dao, khóe miệng nhếch lên một đường lạnh lẽo. — Nghe nói dạo này cậu chăm chỉ đi rà rừng với bắt chuột đêm lắm, đến nỗi mang về cho phòng thẩm vấn của tôi một món quà vừa mở nắp đã tự nổ tung não."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya kéo ghế ngồi xuống, bưng chén trà lên nhấp một ngụm — đắng chát đến tê đầu lưỡi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi tưởng Đội trưởng Ibiki có tiếng là bóp miệng được cả đá tảng chứ, — Kōya đặt chén trà xuống mặt bàn gỗ, đáp tỉnh bơ. — Bắt sống nguyên vẹn một tên chỉ huy Làng Âm Thanh giao tận tay, còn giữ nguyên cả chân tay cho anh tiện hỏi cung, cuối cùng bên anh để hắn tự đốt não chết ngay trên ghế. Nói thật đi, dạo này Cục Tình báo thiếu nhân lực hay anh ngồi văn phòng lâu quá nên tay nghề xuống cấp rồi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi mắt nhỏ nhưng sắc như dao mổ của Ibiki nheo lại. Gã không hề nổi nóng, ngược lại còn bật ra một tiếng cười khục khặc nghe rợn cả da gà, rồi liếc thẳng xuống mép băng trắng lộ ra dưới cổ tay áo xanh đậm của Kōya:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Miệng lưỡi cậu vẫn sắc y như hồi cậu còn là thằng lính mới chạy việc sau lưng Kakashi nhỉ, Hổ. Có điều tay nghề cầm đao của cậu dạo này có vẻ tụt hơn cái miệng đấy — đi rà bẫy ban ngày với Anko mà cũng để bị gỗ văng rạch tay, xong tối lại đánh nhau với đám mặt nạ trắng đến toác cả vết rách. Nghe đồn Yết phải khâu cho cậu ba mũi xấu như đường rết bò đúng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya nhướng nhẹ một bên mày. Quả nhiên trong Konoha không có chuyện gì qua mắt được mạng lưới của Cục Tình báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Yết khâu đẹp hay xấu thì tôi vẫn còn đủ hai tay để uống trà đắng của anh, — Kōya tựa lưng vào ghế, khóe môi nhếch nhẹ một đường mỉa mai. — Mà nghe nói năm nay anh lại làm Giám khảo vòng một Kỳ thi Chūnin à? Để Đội trưởng Đội Thẩm vấn đi ra đề thi viết cho lũ nhóc mười hai tuổi, chắc anh định dọa cho nửa phòng thi khóc đòi về nhà trước khi Anko kịp ném chúng vào Rừng Chết chứ gì?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trẻ con mười hai tuổi mà không chịu nổi áp lực tâm lý trong phòng thi thì vào Rừng Chết cũng chỉ làm mồi cho đỉa rừng thôi, tôi giúp làng tiết kiệm công viết giấy báo tử đấy, — Ibiki cười khẩy một tiếng, gõ nhẹ hai đốt ngón tay dày chai sạn xuống mặt bàn gỗ. Khí thế trong gian quán nhỏ lập tức trầm hẳn xuống. — Thôi bớt đùa đi. Hokage Đệ Tam đã xem toàn bộ vật chứng mà Cụm trưởng Điêu trình lên từ đêm Ngày năm — cả chiếc ống tre niêm sáp đen, mảnh mặt nạ trắng lẫn tọa độ kẻ đeo kính gần bệnh viện, — Ibiki hạ giọng vừa đủ chỉ hai người nghe thấy. — Đệ Tam cho phép tôi chuyển trước hai mảnh thông tin này cho cậu để Cụm hai chuẩn bị phương án tác chiến đêm nay. Đừng hỏi thêm về chuyện của Danzo — phần đó Đệ Tam và Tổng chỉ huy Sư trực tiếp khóa lại rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya im lặng gật đầu, chờ nghe tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ nhất, về gã thanh niên tóc bạc đeo kính tròn mà cậu bám đuôi tối Ngày năm, — Ibiki rút một tờ giấy ghi chép nhỏ đặt úp xuống bàn rồi đẩy nhẹ về phía Kōya, không để người ngoài có thể nhìn thấy nếu tình cờ đi qua. — Phân bộ Phản gián vừa rà xong hồ sơ sáng nay. Tên hắn là Yakushi Kabuto, mười chín tuổi, Genin Konoha, con nuôi của cố viện trưởng cô nhi viện ngoại ô, hiện làm phụ tá bán thời gian ở Bệnh viện Konoha. Đã thi trượt Kỳ thi Chūnin sáu lần liên tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáu lần trượt Chūnin mà đi qua phố chợ biết soi bóng mái qua mắt kính, đổi nhịp bước cắt đuôi và giăng tơ chakra tầm thấp không tạo dao động? — Kōya khẽ bật cười lạnh, tiếng cười không chạm tới đáy mắt. — Nếu tiêu chuẩn Genin trượt của Konoha giờ cao cỡ đó, chắc anh nên giải tán luôn đội thẩm vấn cho rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đó mới là điểm khiến tôi ngứa mắt, — Ibiki gật gù, ánh mắt tối sầm lại. — Toàn bộ hồ sơ bảy năm qua của Yakushi Kabuto sạch bóng như mới lau bằng cồn. Không kỷ luật, không nhiệm vụ thất bại lớn, không vết tích xuất cảnh trái phép — sạch đến mức giả tạo. Phân bộ Phản gián đã đặt lưới giám sát từ xa quanh hắn, nhưng Đệ Tam lệnh tuyệt đối chưa được bắt người khi chưa lộ đầu dây phía sau. Cậu nhớ kỹ khuôn mặt đó, lỡ đụng ngoài sáng thì cứ giả ngu như hai hôm trước, đừng đánh rắn động cỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ. Còn mảnh thông tin thứ hai?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gương mặt đầy sẹo của Ibiki bỗng trở nên nghiêm nghị hoàn toàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đêm hôm qua, một tổ tuần tra tiền tiêu ở rừng phía tây giáp biên giới Thảo Quốc mất liên lạc hoàn toàn. Sáng nay đội trinh sát biên giới tìm thấy xác của ba người nằm cách đường mòn hai trăm mét — không phải lính Konoha, mà là ba Genin thuộc đoàn dự thi chính thức của Làng Cỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya hơi khựng lại, ngón tay đang đặt trên thành chén trà dừng hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bị cướp cuộn giấy mời dự thi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tệ hơn thế nhiều, — giọng Ibiki lạnh buốt như gió hầm ngục. — Cả ba cái xác đều bị giết gọn chỉ trong vài giây không kịp rút vũ khí, giấy thông hành dự thi bị lấy sạch... và gương mặt của cả ba đứa đều bị lột trần trụi bằng một thứ nhẫn thuật kỳ dị, không để lại lấy một vết dao rạch quanh xương hàm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả gian quán trà chìm vào sự tĩnh lặng rợn người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lột sạch gương mặt của ba thí sinh chính thức ngay ngoài biên giới Konoha ba ngày trước Kỳ thi Chūnin. Ý nghĩa của hành động đó không cần tới trí thông minh của Shikaku cũng đoán ra ngay lập tức: có ba kẻ ngoại lai — hoặc một con quái vật dẫn theo hai tên thuộc hạ — vừa mượn da mặt và thân phận hợp pháp của đoàn Làng Cỏ để đường hoàng bước qua Cổng Chính Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa hết đâu, — Ibiki uống cạn ngụm trà cuối cùng rồi đứng phắt dậy, bóng dáng cao lớn phủ kín mặt bàn. — Ba cái xác bị giấu tạm trong một thung lũng đá cách tường tây Konoha mười tám kilomet, nhưng đội trinh sát biên giới sáng nay báo có dấu chân mới của một toán bốn người mang trang bị giống Làng Âm Thanh đang quay lại khu vực đó để đốt sạch hiện trường và gài bẫy chặn đường điều tra. Chín giờ tối nay, Cụm hai của các cậu có lệnh xuất kích cấp Cụm ra thung lũng phía tây. Tôi chỉ báo trước để cậu biết lần này kẻ đứng sau không chỉ là mấy thằng trinh sát vặt nữa — mà là một thứ quái thai biết lột mặt người sống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn chén trà đắng của anh, Đội trưởng Ibiki, — Kōya cũng đứng dậy, đốt gọn mảnh giấy ghi tên Yakushi Kabuto vào gạt tàn gỗ bằng một mẩu bùa hỏa nhỏ rồi phủi sạch tro. — Tôi sẽ gửi lời hỏi thăm của anh tới đám dọn rác Làng Âm Thanh ngoài đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng chết sớm quá, Tachibana, — Ibiki vén rèm bước ra con hẻm chiều đang ngả bóng đỏ, ngoái lại ném một câu cụt lủn. — Kỳ thi năm nay tôi còn chưa có ai đủ kiên nhẫn ngồi uống trà chửi nhau lúc giải lao đâu."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Thung Lũng Đá Lúc Nửa Đêm",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ ba mươi phút đêm Ngày tám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thung lũng đá cách tường tây Konoha mười tám kilomet chìm trong lớp sương mù trắng đục đặc quánh, ẩm lạnh đến thấu xương. Giữa lòng thung lũng rộng chừng năm mươi mét là một bãi đất bùn nhão nhoét đầy đá tảng lởm chởm; cách đó không xa, cạnh một bụi gai rậm, ba cái xác không mặt của đoàn Làng Cỏ vẫn nằm im lìm dưới lớp lá khô đã bị ai đó rưới sẵn dầu thông chuẩn bị châm lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên gờ vách đá cao hai mươi mét phía đông thung lũng, chín cái bóng áo choàng đen ANBU đang ép sát vào màn đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đây là lần đầu tiên Kōya tham gia một chiến dịch cấp Cụm đúng nghĩa: chín chiến binh gồm Cụm trưởng Điêu trực tiếp chỉ huy hiện trường cùng Tiểu đội Hổ và Tiểu đội ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điêu quỳ một gối sát mép đá, ngón tay chỉ ngắn gọn xuống hai cửa hẻm dẫn ra phía tây và phía bắc thung lũng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mục tiêu xác nhận: bốn tên ninja áo xám Làng Âm Thanh đang rải dầu và gài bẫy dây quanh hiện trường. Nhiệm vụ của Cụm hai: diệt hoặc bắt sống toàn bộ toán dọn hiện trường, giữ nguyên ba xác Làng Cỏ và mọi dấu vết sót lại cho đội pháp y. Tiểu đội ba theo tôi khóa chặt hai cửa hẻm tây và bắc, tuyệt đối không để một tên nào lọt về Thảo Quốc. Tiểu đội Hổ đánh thẳng mũi chính diện xuống đáy thung lũng. Hổ, cậu toàn quyền triển khai đội hình của mình. Bắt đầu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không một lời giảng giải thừa thãi, không can thiệp vào chiến thuật nội bộ của tiểu đội. Vừa dứt lệnh, Điêu cùng bốn thành viên Tiểu đội ba lập tức tan biến vào màn sương hướng về hai đầu hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ lập tức xoay đầu nhìn ba đồng đội sau lớp mặt nạ Bạch Hổ. Đêm nay khác hẳn trận đầu ở Hẻm Sương Mù hay Hẻm Khô — anh không còn định lao xuống một mình mở máu trước nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe rõ vị trí, — giọng Hổ trầm thấp, tốc độ nhanh và gọn. — Dơi giữ nguyên trên gờ đá phía đông này, tuyệt đối không nhảy xuống đáy thung lũng — thính lực cậu mới hồi chín mươi phần trăm, đứng ngoài tầm sóng âm mà chỉ điểm góc mù và bẫy ẩn cho cả đội. Yết khóa sườn trái, cắt đường rút lên vách đá của hai tên đang rải dầu. Chồn giữ sườn phải, chuẩn bị bùa nổ phá địa hình ngay khi có tín hiệu. Tôi mở góc chính diện kéo hỏa lực tên cầm ống sáo và tên to con nhất. Không đánh đổi thương. Triển khai!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — ba giọng nói vang khẽ rồi lập tức tách hướng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới đáy thung lũng, bốn tên ninja Làng Âm Thanh vẫn đang khom lưng kiểm tra dây bẫy. Một tên vóc dáng cao lớn mặc giáp vai sắt đứng giữa bãi bùn; một tên mảnh khảnh cầm ống sáo kim loại dài chừng bốn mươi centimet đứng cảnh giới trên tảng đá lớn; hai tên còn lại đang tưới nốt bình dầu thông lên đống lá phủ ba cái xác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa kịp để tên cầm đuốc châm lửa, một luồng gió lạnh đã cắt ngang màn sương!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đáp thẳng xuống tảng đá cách tên cầm sáo mười hai mét, thanh Hắc Thiết Trường Đao rút gọn ra khỏi vỏ, không nói một lời mà phóng liền hai thanh kunai buộc dây thép ghim thẳng về phía tay cầm đuốc của hai tên rải dầu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Keng!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên cầm đuốc giật mình gạt văng thanh kunai nhưng bình dầu trên tay hắn bị dây thép quấn vỡ toang, dầu thông đổ lênh láng xuống bùn ướt thay vì bén lửa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ANBU Konoha! — tên cầm sáo kim loại rít lên một tiếng, lập tức đưa ống sáo lên miệng thổi mạnh một hồi âm thanh sắc lẹm xoáy thẳng qua màn sương!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sóng âm vô hình va thẳng vào lớp không khí ẩm làm mặt nước đọng dưới đáy thung lũng rung lên thành từng vòng tròn đồng tâm. Đứng ở khoảng cách hơn mười mét, Hổ vẫn cảm thấy màng nhĩ hơi nhói lên một nhịp — nhưng anh đã chuẩn bị tinh thần từ trước, nén chakra bảo vệ tai trong rồi lao thẳng tới ép sát tên cầm sáo!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng lúc đó, trên gờ đá cao hai mươi mét, Dơi hoàn toàn nằm ngoài vùng sát thương chính của luồng sóng âm. Hai ngón tay cậu ta đặt sát vành tai lành, tiếng báo cực gọn truyền xuống qua tín hiệu ngắn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dưới chân Đội trưởng! Tên to con vừa kết ấn Thổ Độn! Mặt bùn đang sụt! Tên cầm sáo đang hít hơi đổi quãng âm, nửa giây nữa hắn sẽ cắt nốt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không hề do dự một phần giây nào khi nghe cảnh báo từ Dơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi tên to con ở giữa bãi đập mạnh hai bàn tay xuống đất biến cả khoảng đất rộng mười mét quanh chân Hổ thành một vũng đầm lầy hút người sâu tới đầu gối, Hổ đã kịp đạp mạnh vào một mỏm đá nổi bên cạnh bật vọt lên không trung!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bùn nhão bắn tung tóe ngay dưới mũi giày anh. Từ trong đám bùn đó, hàng chục sợi dây xích sắt gài sẵn trước dưới lòng đất bật vọt lên như những cái bẫy gấu khổng lồ định ngoạm lấy cổ chân anh giữa không trung — bẫy phục kích kép mà chúng giăng sẵn để đón đầu ANBU Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chồn! Sườn phải, ngay gốc tảng đá lớn! — Hổ quát ngắn giữa không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không chậm lấy nửa nhịp, từ sườn đá bên phải, Chồn đã lao ra đúng vị trí được giao. Không còn chút do dự nào của cậu tân binh hồi Hẻm Khô, hai mắt Chồn lạnh hẳn sau lớp mặt nạ chồn trắng; cậu ta không ném bùa nổ vào thẳng người tên hệ Thổ để tránh bị hắn dùng khiên đất đỡ, mà vung tay phóng liền bốn thanh kunai buộc bùa nổ liên hoàn cắm phập xuống rìa vũng bùn ngay sát trục kéo dây xích!"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"ẦM! ẦM!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tiếng nổ liên tiếp thổi tung lớp bùn đặc và làm đứt phăng nửa dàn dây xích ngầm, hất văng tên hệ Thổ lùi lại ba bước trong thế mất thăng bằng! Chồn lập tức lộn người đáp gọn xuống một mỏm đá khô, rút kunai giữ thế bọc sườn mà không cần ai phải quay lại kéo mình lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng tích tắc đó, ở sườn trái, hai tên rải dầu vừa định rút đoản kiếm lao vào bọc hậu Chồn thì một làn sương tím mờ nhạt không mùi đã lặng lẽ phủ xuống từ trên cao. Yết đáp xuống cành cây thấp phía sau lưng chúng, hai tay vung liền tám cây kim tẩm độc khóa chặt hai khớp gối của tên đi trước. Tên kia vội nhảy lùi tránh sương độc thì vấp thẳng vào sợi dây thép Yết đã giăng sẵn ngang cổ chân, ngã sấp xuống mặt đá cuội — chưa kịp chống tay đứng dậy đã bị mũi kunai của Yết đâm gọn xuyên qua gáy kết liễu ngay tại chỗ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội hình bốn người của Tiểu đội Hổ vận hành như một cỗ máy được tra dầu trơn tru."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng tên cầm sáo kim loại không phải kẻ tầm thường. Thấy hai đồng bọn sườn trái gặp nguy, hắn không thổi sóng âm diện rộng nữa mà đổi sang thổi một nốt cao chói gắt — từ trong ống tay áo rộng của hắn, hàng chục con rắn nhỏ màu lục sẫm lao vọt ra như mưa tên, nhắm thẳng về phía Chồn đang rơi xuống sau cú ném bùa nổ! Đồng thời tên hệ Thổ cũng đã đứng vững lại, vung đôi găng đá đập vỡ tảng đá trước mặt bắn hàng chục mảnh đá nhọn như đạn về phía Hổ để ngăn anh cứu Chồn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng cách giữa Hổ và Chồn là mười lăm mét. Chạy tới chém từng con rắn sẽ không kịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mắt Hổ sau lớp mặt nạ Bạch Hổ lập tức lạnh ngắt. Đã tới lúc khóa chết toàn bộ mặt trận bằng đòn liên hoàn Thủy – Lôi mạnh nhất của mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tay anh ghép nhanh giữa không trung khi vừa tiếp đất lên một mỏm đá cao — bốn ấn tay đầu tiên kết gọn trong nửa giây, lập tức nối liền sang sáu ấn tiếp theo không một nhịp ngắt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Vụ Vũ Trận!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một màn mưa bụi dày đặc bùng nổ trùm kín toàn bộ nửa thung lũng, làm ướt sũng lớp bùn, đàn rắn lục lẫn thân giáp của cả hai tên địch chỉ trong hai nhịp thở. Ngay lập tức, sáu ấn tay thứ hai hoàn tất, lòng bàn tay Hổ đập mạnh xuống mặt đá ướt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Đoạn Sóng Ngầm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước mưa vừa đổ xuống hòa với lớp bùn lỏng dưới đáy thung lũng đột ngột cuộn vọt lên thành một bức tường sóng nước đục ngầu cao gần ba mét, quét ngang mặt đất cắt đứt hoàn toàn đàn rắn độc đang lao tới chỗ Chồn, hất văng cả bầy rắn lẫn loạt mảnh đá nhọn dội ngược thẳng về phía tên cầm sáo và tên hệ Thổ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hai tên Làng Âm Thanh bị bức tường sóng bùn đập trúng ngực, lùi trượt ba mét giữa vũng nước lênh láng cao tới mắt cá chân!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn bật lùi an toàn lên gờ đá cao, hai mắt mở to nhìn mặt nước tràn ngập khắp đáy thung lũng — và ngay giây tiếp theo, hai bàn tay Hổ đã kết xong sáu ấn cuối cùng, luồng chakra Lôi Độn xanh trắng rít lên chói lòa chạy dọc từ cánh tay phải xuống thẳng lưỡi Hắc Thiết Trường Đao rồi cắm phập mũi đao xuống mặt nước!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Độn: Xà Lôi Võng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàng chục tia sét xanh lam dày bằng ngón tay người lớn bùng nổ từ mũi đao, lan tỏa chằng chịt như một tấm lưới rắn điện khổng lồ bò rít trên toàn bộ mặt nước và lớp bùn ướt của thung lũng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"XẸT — ẦM!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh chớp xanh rực xé toạc màn sương đêm trong tích tắc. Tên cầm sáo và tên hệ Thổ đang đứng ngập chân trong vũng nước không kịp bật nhảy lên cao đã bị tấm lưới sét quấn chặt từ mắt cá lên tới tận cổ! Cả hai co giật dữ dội, mùi thịt khét lẹt bốc lên hòa lẫn vào hơi nước nóng, ống sáo kim loại trên tay tên kia rơi loảng xoảng xuống đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên hệ Thổ bị dòng điện xuyên qua lớp giáp sắt làm cháy đen ngực, đổ gục xuống nước tắt thở ngay tại chỗ. Tên cầm sáo nhờ kịp ném ống sáo dẫn điện ra xa nên còn thoi thóp thở, toàn thân tê liệt cứng đơ nằm vật trên tảng đá ướt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía sườn trái, tên rải dầu còn lại bị tê cứng chân vì sương độc của Yết cũng vừa bị cô ta gạt gãy cổ tay khóa chặt xuống đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn bộ trận đánh từ lúc phát lệnh tới khi hạ gọn cả bốn tên địch chỉ kéo dài chưa đầy một phút rưỡi. Không một thành viên nào của Tiểu đội Hổ bị thương. Không cần bật cấm thuật tự phế kinh mạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt sống được hai tên! — Chồn thở hắt một hơi, lao xuống hỗ trợ Yết khóa tay tên rải dầu, còn Hổ bước nhanh tới bên tên cầm sáo đang nằm co giật nhẹ để móc viên thuốc độc giấu trong răng hắn trước khi hắn kịp tự sát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngón tay bọc găng đen của Hổ vừa chạm vào quai hàm tên cầm sáo thì cả hai đồng tử của hắn đột ngột giãn to, một mảng hoa văn đen ngòm từ sau gáy hắn bỗng bò ngược lên mang tai rồi phát ra một tiếng \"bụp\" trầm đục bên trong hộp sọ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu đen trào ra từ hai lỗ mũi và khóe miệng hắn. Hơi thở tắt lịm ngay lập tức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía bên kia, tên rải dầu dưới tay Yết cũng giật nảy người lên một cái rồi mềm nhũn ra với dấu hiệu y hệt — chú ấn tự hủy trong mạch não kích hoạt ngay khi chúng mất khả năng kháng cự!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại nữa rồi, — Yết buông tay khỏi cổ tên xác chết, giọng khàn đặc đầy ghê tởm. — Bọn này không có lấy một thằng nào để sống mang về cho Ibiki sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiếng bước chân đều đặn vang lên từ phía cửa hẻm bắc. Cụm trưởng Điêu cùng bốn thành viên Tiểu đội ba đáp xuống đáy thung lũng sau khi xác nhận không còn kẻ phục kích nào ở vòng ngoài. Nhìn bốn cái xác nằm gọn trong vũng nước bốc khói và bốn thành viên Tiểu đội Hổ đều lành lặn, ánh mắt Điêu sau lớp mặt nạ chim điêu khẽ gật một cái rất ngắn — sự công nhận hiếm hoi dành cho cách cầm quân đêm nay của Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chặn gọn đấy, Hổ. Đưa Tiểu đội ba sang kiểm tra ba cái xác Làng Cỏ và thu mẫu đất đá hiện trường ngay, — Điêu ra lệnh rồi bước tới gần bụi gai rậm nơi ba cái xác không mặt nằm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đột nhiên, Dơi từ gờ đá phía đông nhảy xuống, bước thẳng tới một hốc đá tối nằm cách chỗ ba cái xác chừng năm mét. Cậu ta dùng mũi kunai gạt nhẹ lớp cành cây khô phủ phía trên, rồi khựng hẳn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cụm trưởng. Đội trưởng. Nhìn thứ này đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ và Điêu lập tức bước tới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nằm vắt ngang trong hốc đá ẩm ướt, còn dính vài giọt máu tươi chưa khô hẳn, là một lớp xác lột màu trắng đục trong suốt — một mảnh da rắn khổng lồ dài hơn hai mét, nhưng phần đầu và phần thân không mang cấu trúc của loài rắn bình thường mà phình rộng kỳ dị như vừa lột ra từ khung vai của một cơ thể người!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả thung lũng đá im phăng phắc đến mức nghe rõ từng giọt nước nhỏ từ vách đá xuống mặt bùn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới ánh đèn soi nhỏ từ túi đồ của một thành viên Tiểu đội ba, lớp da trắng đục kia ánh lên một thứ bóng nhờn lạnh lẽo đến buồn nôn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điêu đứng nhìn chằm chằm vào lớp da rắn trắng ấy suốt năm giây không chớp mắt. Bàn tay ông ta đeo găng đen khẽ siết lại một nhịp rất nhỏ, giọng trầm xuống đến mức gần như thì thầm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng chạm tay trần vào nó. Gói vào cuộn phong ấn cấp S ngay lập tức. Chuyện này... vượt xa một vụ gián điệp Làng Âm Thanh bình thường rồi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Cánh Cổng Đã Mở",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sáng sớm Ngày chín — hai ngày trước vòng một Kỳ thi Chūnin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội pháp y của Oinin đã tiếp quản toàn bộ thung lũng đá phía tây, còn Cụm hai rút thẳng về Konoha ngay trước khi mặt trời mọc để tránh lộ quân số trước các đoàn khách ngoại quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trở về làng lúc sáu giờ sáng, Kōya không về thẳng căn hộ ngay. Trước khi xuống cửa ngầm thay giáp trả vũ khí, anh dừng lại một phút trên nóc chòi gác gỗ bỏ trống nằm cách Cổng Chính Konoha chừng ba mươi lăm mét về phía tây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên dưới con đường lớn lát đá rộng rãi, ánh nắng sớm đang rọi thẳng qua cánh cổng xanh khổng lồ khắc chữ Hỏa. Dòng người đổ vào làng sáng nay còn đông hơn hôm qua gấp đôi. Các trạm kiểm soát của Ban Tổ chức làm việc không ngơi tay, lần lượt kiểm tra giấy thông hành cho từng tốp thí sinh trẻ tuổi mang đầy vẻ háo hức, kiêu ngạo hoặc cảnh giác bước vào Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trên cao nhìn xuống, Kōya thấy thấp thoáng một nhóm ba Genin Làng Mưa đeo mặt nạ dưỡng khí, kế đó là hai nhóm Làng Thác nước ồn ào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và đi ngay phía sau họ là ba bóng người mặc áo choàng sẫm màu trùm mũ vải rộng vành, băng trán khắc hình ngọn cỏ — đoàn thí sinh của Làng Cỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả ba bước qua Cổng Chính với dáng đi hoàn toàn bình thường, xuất trình giấy thông hành hợp lệ cho hai Chūnin trực cổng rồi cúi đầu lễ phép đi thẳng vào khu phố chính. Không ai ở trạm gác nhận ra điều gì khác lạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đúng khoảnh khắc kẻ đi giữa trong ba người Làng Cỏ bước qua bóng râm của cánh cổng lớn, một cơn gió sáng thổi ngang làm vành mũ vải hơi tốc lên một chút. Dưới vành mũ tối om, Kōya thoáng thấy một đôi mắt vàng kim sắc lạnh có đồng tử dọc giống hệt mắt rắn liếc xéo một đường nhàn nhạt lên phía những mái nhà cao tầng của Konoha, trước khi vành mũ sụp xuống che kín gương mặt nhợt nhạt ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya đứng bất động trên nóc tháp gỗ, bàn tay trái đặt hờ lên chuôi thanh Hắc Thiết Trường Đao bên hông trái. Gió sớm tháng sáu thổi tung vạt áo choàng đen ANBU sau lưng anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không còn là những trận phục kích lén lút ngoài biên giới nữa. Mọi con dao từ cát, từ bóng tối nội bộ lẫn từ thứ quái vật lột da rắn kia đều đã đường hoàng bước qua tường làng ngay dưới ánh nắng ban mai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và hai ngày nữa, tiếng trống khai mạc Kỳ thi Chūnin sẽ chính thức vang lên."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 5."
+}
