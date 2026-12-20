@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Bão Ngầm Dưới Mặt Nạ",
       "subtitle": "Tachibana Kōya (Hổ) · Đội trưởng Tiểu đội Xung Kích ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 2 chương",
+      "statusLabel": "Đang cập nhật · Đã có 3 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 2,
-      "nextChapter": 3,
-      "verifiedFullTextRange": "1–2",
+      "latestVerifiedChapter": 3,
+      "nextChapter": 4,
+      "verifiedFullTextRange": "1–3",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -30,7 +30,8 @@
           "note": "Nguyên văn đã xác minh từ bản lưu cục bộ.",
           "chapterIds": [
             "hoa-anh-bao-ngam-duoi-mat-na-ch-001",
-            "hoa-anh-bao-ngam-duoi-mat-na-ch-002"
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-002",
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-003"
           ]
         }
       ],
@@ -54,6 +55,16 @@
           "sectionCount": 4,
           "wordCount": 7230,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-002.json"
+        },
+        {
+          "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-003",
+          "number": 3,
+          "title": "Rừng Chết không cần bia mộ",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 5,
+          "wordCount": 11255,
+          "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-003.json"
         }
       ]
     }
