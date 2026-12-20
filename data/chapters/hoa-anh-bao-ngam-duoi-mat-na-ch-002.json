@@ -1,0 +1,665 @@
+{
+  "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-002",
+  "storyId": "hoa-anh-bao-ngam-duoi-mat-na",
+  "number": 2,
+  "title": "Hẻm Khô không có tiếng gọi cứu",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 7230,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-21"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Trước Giờ Phục Kích",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ chiều, cơn mưa đầu mùa phía bắc Hỏa Quốc không trút xuống ào ạt mà chỉ rây từng đợt bụi nước lạnh lẽo lên những tán thông cổ thụ. Bốn bóng áo choàng đen lướt trên cành cao với nhịp chân đều đặn, không để lại tiếng lá xào xạc nào dù mặt gỗ ẩm trơn trượt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đi đầu là Hổ, phía sau chếch hai bên là Dơi và Yết, còn tân binh Chồn bám sát ở vị trí thứ tư cách Hổ chừng sáu mét. Quãng đường từ cửa ngầm phía bắc Konoha tới hẻm Khô dài hơn ba mươi kilomet rừng núi; với tốc độ hành quân của một tiểu đội ANBU, họ chỉ cần hơn hai tiếng là chạm tới vách đá ranh giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn giữ nhịp thở khá tốt suốt tiếng đầu tiên, nhưng tới con dốc thứ ba gần thung lũng đá, nhịp chân cậu ta bắt đầu nặng hơn một chút so với ba cựu binh đi trước. Không phải vì hụt hơi, mà vì hai bàn tay cậu ta cứ theo phản xạ siết chặt rồi lại thả lỏng trên chuôi kunai bên hông."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thả lỏng cổ tay ra, nhóc, — Yết liếc ngang từ cành thông bên trái, giọng nhỏ vừa đủ át tiếng gió. — Mới đi nửa đường mà cậu bóp chuôi dao đến trắng bệch khớp ngón tay thế kia, lát nữa gặp địch chắc tay cậu tự chuột rút trước khi kịp vung dao đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không sao, — Chồn đáp gọn sau lớp mặt nạ chồn trắng, nhưng giọng hơi căng. Dừng một nhịp, cậu ta hạ thấp người vượt qua một thân cây đổ rồi hỏi khẽ về phía Hổ đang dẫn đầu: — Đội trưởng, nếu đêm nay trong đám tiền trạm đó có kẻ bị thương nặng chịu buông vũ khí xin hàng, hoặc có phu khuân vác dân thường bị chúng ép đi cùng thì ta xử lý thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía trước, Dơi bật ra một tiếng khịt mũi khô khốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phu khuân vác đi bộ đường rừng lúc nửa đêm qua hẻm đá bỏ hoang để đặt đồ dò kết giới à? Cậu tưởng đám Điền Quốc đang tổ chức đoàn du lịch ngắm mưa đêm chắc?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng lỡ có dân thường bị bắt làm con tin dẫn đường thì sao? — Chồn không chịu thua, hỏi tiếp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu là dân thường thật sự bị ép đi, Yết sẽ đánh ngất rồi khóa miệng chuyển về trạm bắc kiểm tra lai lịch, — Hổ đáp ngay, không quay đầu lại, giọng trầm lạnh cắt ngang mọi phỏng đoán. — Còn bất kỳ kẻ nào mặc đồ đen, mang chakra, mang vũ khí hoặc giơ hai tay xin hàng giữa trận phục kích thì đều là mục tiêu giết bỏ. Chúng ta chỉ cần đúng một cái miệng còn sống là tên cầm đầu. Đừng bao giờ tin lời xin hàng của một thằng ninja ngoài biên giới, Chồn — mười thằng giơ tay xin tha thì chín thằng đang kẹp bùa nổ trong kẽ ngón chân."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Và thằng thứ mười thì đang đợi cậu bước tới gần để cắn vỡ răng độc phun thẳng vào mắt cậu đấy, — Yết thản nhiên bổ sung, khóe mắt sau mặt nạ bọ cạp cong lên đầy ác ý. — Yên tâm đi nhóc, nhiệm vụ đầu đời lúc nào cũng nhiều câu hỏi đạo đức lắm. Qua chừng ba nhiệm vụ nữa, câu duy nhất cậu hỏi trước khi xuất phát sẽ là xem hôm nay nhà bếp có phát cơm nắm cá hồi hay lại là bánh lương khô cứng như đá thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn im bặt, không hỏi thêm câu nào nữa, nhưng dáng lao trên cành cây đã bớt cứng nhắc đi đôi chút."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơn sáu giờ rưỡi tối, khi ánh sáng cuối ngày vừa tắt hẳn sau dãy núi đá vôi xám xịt, Tiểu đội Hổ có mặt tại hẻm Khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng như tên gọi, đây vốn là một lòng suối cổ đã cạn nước từ hàng chục năm trước, ăn sâu giữa hai vách đá dựng đứng cao chừng mười tám mét và dài gần ba trăm mét. Đáy hẻm rộng khoảng mười hai mét, ngổn ngang cuội trắng và cỏ dại khô xác; hai bên vách đá có nhiều hốc trũng và rễ cây khô bò lổm ngổm — địa hình hoàn hảo cho một trận phục kích, nhưng cũng là cái bẫy tử thần nếu kẻ phục kích bị đánh úp ngược từ trên đỉnh vách."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác hẳn với đêm ở Hẻm Sương Mù ba ngày trước, Kōya không vội chọn điểm lao xuống đánh chính diện ngay. Anh đứng sát mép vách đá phía đông, ánh mắt lướt chậm dọc suốt chiều dài lòng hẻm, rồi quay sang ra hiệu cho cả ba người tụ lại trong một hốc đá khuất gió."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe kỹ cách bố trí, — Hổ đặt ngón tay vẽ nhanh bốn dấu gạch lên nền đất ẩm. — Dơi chốt điểm cao nhất trên vách tây, giữ tầm nghe toàn bộ ba trăm mét lòng hẻm và canh chừng cả đỉnh đồi phía ngoài đề phòng chúng có trinh sát vòng lưng. Yết giữ hốc đá giữa vách đông, cách mặt đất sáu mét, chuẩn bị sẵn màn sương độc tê liệt và kim khóa huyệt để chia cắt đội hình khi chúng tháo chạy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh dừng lại, ngón tay chỉ xuống điểm hẹp nhất ở cửa thoát phía nam — nơi lòng hẻm thắt lại chỉ còn rộng chừng năm mét hướng về phía kết giới vòng ngoài Konoha:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chồn, cậu giữ cửa nam. Rải hai lớp dây thép buộc chuông không tiếng nối thẳng vào cổ tay cậu, giấu mình sau tảng đá lớn bên mép trái. Nhiệm vụ của cậu không phải là lao vào giữa đám đông chém giết để chứng tỏ bản thân — nhiệm vụ của cậu là khóa chặt cửa nam, bất kỳ tên nào lọt khỏi lưới của tôi mà chạy về hướng kết giới Konoha thì chém gục tại chỗ, không cho thoát một mống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — Chồn gật đầu dứt khoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn cậu? — Yết nhướng mày sau lớp mặt nạ. — Lần này định nhảy thẳng vào giữa bảy tám thằng rồi bật cấm thuật chạy mất hút nữa không đấy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không, — Hổ đáp gọn, giọng bình tĩnh không chút gắt gỏng. — Tôi đón đầu ngay khúc cua giữa hẻm. Lần này tôi giữ nhịp đánh trong tầm nhìn của cả cô lẫn Dơi, tuyệt đối không đẩy quá giới hạn phạm vi bọc lót. Nếu bên địch lộ ra thực lực vượt ngưỡng tiểu đội hoặc có viện binh từ phía Điền Quốc áp sát, Dơi bắn pháo hiệu xanh gọi Cụm trưởng Điêu ở trạm bắc lập tức. Rõ cả chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết nhìn anh chằm chằm hai giây, rồi khẽ cười khẩy một tiếng nghe nhẹ bẫng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cuối cùng thì cái đầu gỗ của cậu cũng chịu thông ra rồi đấy, Đội trưởng. Tốt thôi, vậy đêm nay tôi khỏi phải mang thêm nẹp gỗ dự phòng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bớt mồm lại và vào vị trí đi, — Hổ đứng dậy, bàn tay phải kiểm tra lại dây buộc vỏ thanh Hắc Thiết Trường Đao bên hông trái. — Bốn tiếng nữa là khung giờ sương xuống dày nhất, cũng là lúc kết giới vòng ngoài đổi nhịp tuần tra. Không dùng lửa, không nói chuyện, giữ liên lạc bằng tín hiệu tay. Tản ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn cái bóng lập tức tan vào bóng tối dày đặc của vách đá, biến mất hoàn toàn giữa tiếng gió núi rít qua những kẽ đá lạnh buốt."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Sóng Âm Trong Hẻm Khô",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười giờ bốn mươi phút đêm. Mưa bụi đã tạnh, nhường chỗ cho lớp sương đêm lạnh buốt tràn từ sườn núi xuống phủ mờ đáy hẻm đá cuội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên vách tây, hai ngón tay Dơi khẽ gõ ba nhịp rất nhanh lên mặt đá — tín hiệu truyền qua dây mảnh căng chéo sang hốc đá của Hổ và Yết: mục tiêu đã vào tầm, tổng cộng bảy tên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya nín thở, thu toàn bộ hơi ấm và luồng chakra về sâu trong đan điền. Từ vị trí nấp trên gờ đá cao mười mét, anh nhìn rõ bảy cái bóng lướt cực êm từ cửa bắc tiến vào lòng hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng không đeo băng trán của bất kỳ ngôi làng nào, tất cả đều mặc áo choàng ngắn màu xám chì và quấn băng vải kín nửa mặt dưới. Điểm kỳ lạ nhất là tên đi thứ hai mang trên lưng một ống trụ đồng mảnh có lỗ thoát khí kỳ quái, còn tên đi giữa đội hình — vóc dáng cao gầy, khoác áo dài cổ cao màu tím sẫm — để lộ cánh tay phải quấn chặt bằng dải vải trắng dày bất thường, giữa mu bàn tay gồ lên những vòng kim loại đen gắn thẳng vào da thịt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên trinh sát đi trước cùng đột ngột dừng lại cách chỗ Hổ nấp khoảng hai mươi mét. Tên mang ống đồng cúi xuống áp đầu ống xuống mặt đất đá cuội lắng nghe một hồi, còn tên đi đầu không mang đồ cồng kềnh liền nhảy vọt lên vách đá phía đông — đúng hướng hốc đá cao hơn vị trí của Chồn một quãng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dơi lập tức truyền tín hiệu hai nhịp ngắn xuống cho Chồn: tên trinh sát đã lệch sang góc mù phía nam, xử lý êm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trên cao, Kōya dõi mắt theo bóng Chồn. Cậu tân binh mười tám tuổi bám sát mặt đá lạnh, chờ tên trinh sát Điền Quốc vừa đặt mũi chân lên mỏm đá nhô ra liền lao vọt từ bóng tối phía sau tới, tay trái bịt miệng, tay phải vung kunai nhắm thẳng cổ địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng thay vì một nhát cắt gọn lẹ, bóng Chồn bỗng khựng đứng lại trên mỏm đá giữa màn sương mờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khoảng khựng quá dài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay lập tức, gót chân tên trinh sát Điền Quốc đạp ngược cực mạnh vào bụng đẩy Chồn bật lùi, đồng thời cánh tay hắn giật phăng sợi dây bùa nổ giấu trong cổ tay áo. Ánh lửa vàng chói lóe rực lên ngay sát mặt cậu tân binh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vút!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mũi phi tiêu đen mảnh dẫn dòng điện xanh lè lao vút từ trên cao xuống cắt phăng sợi dây bùa đúng khoảnh khắc cuối, hất văng chùm bùa rơi xuống lòng hẻm trống nổ tung một tiếng ầm rung chuyển vách đá. Đồng thời bóng Hổ đã đổ ập xuống từ trên không như một lưỡi rìu cắt gió, mũi giày đạp mạnh vào hông đẩy Chồn văng sát vào khe đá tránh luồng sóng xung kích, còn lưỡi Hắc Thiết Trường Đao trong tay phải vung ngang một đường gọn gàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lôi Mạch Lưu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên trinh sát Điền Quốc chưa kịp kêu lên tiếng thứ hai, đầu hắn đã lìa khỏi cổ lăn lông lốc xuống đáy hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chậm mất nửa giây là cậu vừa suýt thổi bay cái đầu mình và làm lộ sạch trận phục kích đấy, đồ ngu! — giọng Hổ vang lên sắc lạnh, không có lấy một chút khoan nhượng. — Giữ chặt cửa nam, lần sau còn mềm tay thì tôi không cứu nữa đâu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phục kích! ANBU Konoha! — ở dưới lòng hẻm, tên chỉ huy áo tím sẫm gầm lên một tiếng chói tai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya không phí thêm một giây nào với Chồn. Anh lao thẳng từ mỏm đá xuống giữa lòng hẻm khô, đôi bàn tay khép nhanh kết liền bốn ấn ngay giữa không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thủy Độn: Vụ Vũ Trận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Màn mưa bụi mịn màng vừa kịp buông xuống phủ mờ đoạn hẻm rộng mười hai mét thì tên chỉ huy áo tím sẫm bên dưới đã phản ứng nhanh ngoài dự đoán. Không thèm tản ra né đòn như đám phản nhẫn thường, hắn giơ thẳng cánh tay phải quấn vải trắng dày hướng lên khoảng không, năm vòng kim loại đen gắn thẳng vào mu bàn tay mở tung lỗ thoát khí, một luồng chakra nén cực mạnh rít lên chói tai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sóng Âm Phá Khí!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đợt sóng xung kích trong suốt kèm theo tiếng rít tần số cao xé toạc không khí lao ập tới!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ầm!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Màn mưa bụi của Kōya bị luồng sóng âm khổng lồ thổi bay sạch sẽ ngay khi chưa kịp bám ướt mặt đất! Đá cuội dưới đáy hẻm bị ép bắn tung tóe về hai bên vách."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dơi bị choáng âm rồi! — tiếng Yết hét gọn từ vách đông vang lên giữa tiếng ù tai chói gắt. Kōya liếc nhanh lên vách tây, thấy bóng Dơi đang gập người xuống ôm chặt lấy đầu. Thứ sóng âm tần số cao quái dị kia đánh thẳng vào điểm mạnh thính giác của anh ta!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không còn màn sương che mắt, sáu tên địch lập tức chia mũi áp sát: tên mang ống đồng chĩa ống dò về phía vách đông tìm vị trí Yết, hai tên thường vung dao lao tới khóa sườn trái Kōya, còn hai tên hộ vệ đứng sát tên chỉ huy bỗng xé toạc cổ áo lao xộc lên như hai con chó dại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya chạm gót xuống nền cuội, không cố dựng lại màn sương nữa mà chuyển thẳng sang đánh ép mặt đất cự ly gần. Đôi tay anh nối liền sáu ấn rồi đập mạnh xuống nền đá khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thủy Độn: Thủy Đoạn Sóng Ngầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lớp nước lạnh dày hơn hai mươi centimet phun tràn ra sát mặt đất, quét rào rào hất tung trụ chân hai tên đánh sườn trái. Ngay khi chúng vừa trượt gót ngã nhào, bảy ấn Lôi Độn trên tay Kōya đã hoàn tất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lôi Độn: Xà Lôi Võng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mạng lưới sét xanh chàm phóng thẳng theo dòng nước quật cứng đờ cả hai tên đang ngã, bốc khói khét lẹt. Từ vách đông, bốn cây kim thép của Yết phóng vút ra cắm gọn vào huyệt tử sau gáy cả hai để chắc chắn không còn kẻ nào giả chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cẩn thận hai thằng áp sát, cổ chúng có thứ gì đó đang phát ra chakra rất bẩn! — Yết gọi cảnh báo đồng thời tung liền hai ống khói tím xuống chắn tầm mắt tên mang ống đồng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya trượt lùi ba mét trên nền cuội, thanh Hắc Thiết Trường Đao trong tay phải đã rút sẵn, mũi đao ngân nhẹ ánh điện xanh chàm. Trong khe mắt mặt nạ, anh thấy rõ cổ áo của hai tên hộ vệ vừa xông ra khỏi màn khói tím bị xé toạc — trên xương quai xanh mỗi tên nổi hằn lên một cụm vết mực đen hình ba chấm xoáy dị dạng đang lan ra như rễ cây, khiến tròng mắt chúng vằn tia máu và tốc độ vọt lên nhanh một cách phi lý!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Binh! Keng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên hộ vệ lao kẹp hai bên trái phải, vũ khí trên tay là hai cặp đoản côn thép nặng nện thẳng xuống với lực mạnh đến mức đá cuội dưới chân Kōya vỡ vụn. Kōya xoay cổ tay đỡ ngang thanh trường đao đen: luồng Lôi Mạch Lưu chạy dọc mép đao truyền thẳng sang cặp đoản côn thép làm tay tên bên trái giật nảy lên tê cứng nửa giây, nhưng tên bên phải như mất hết cảm giác đau đớn, vẫn gầm gừ đâm thẳng cùi chỏ vào sườn Kōya bất chấp bàn tay đang cháy xém vì điện!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thứ chakra quái dị đang ăn mòn trên cổ chúng ép cơ thể chúng bỏ qua cả phản xạ đau đớn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong tích tắc ấy, bản năng \"đao phủ độc hành\" suốt bảy năm trong máu Kōya lập tức gào lên đòi anh đóng năm ấn ngược vào ngực, bật Lôi Phược Quá Tải để chém bay đầu cả hai tên này rồi lao thẳng vào chặt đầu tên chỉ huy áo tím kia trong mười giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngón tay trái anh đã hơi co lại trước ngực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngay khoảnh khắc đó, hình ảnh cổ tay phải đứt gân đẫm máu của Rái tối ba hôm trước và ánh mắt của Yết trong phòng y liệu xẹt ngang qua đầu anh. Nếu anh bật cấm thuật ngay bây giờ, ba mươi giây sau tay phải anh sẽ phế hoàn toàn giữa vùng biên giới sát Điền Quốc — trong khi Dơi đang bị choáng tai trên vách tây và tên mang ống đồng thứ bảy đã nhân lúc hỗn loạn lách người chạy thục mạng về phía cửa nam!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya dập tắt ngay ý định bật cấm thuật. Hơi thở anh hạ xuống lạnh băng, đầu óc sắc tỉnh lạ thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Yết! Khóa chân hai con chó điên này bằng sương tê liệt! — Hổ quát ngắn, chân trái đạp mạnh hất văng tên bên trái về phía vách đông, đồng thời vung đao chém rách ngang ngực tên bên phải ép hắn lùi lại nửa bước. — Dơi, rút khỏi mép vách bịt tai lại, chỉ cần canh đỉnh đồi! Chồn, một tên mang thiết bị đang chạy xuống cửa nam, giữ chặt chốt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhận lệnh! — Yết lao vọt xuống khoảng trống phía sau Kōya, đôi bàn tay kết nhanh ba ấn đập xuống đất bung ra một màn sương màu xanh lục nhạt đặc quánh mùi đắng ngắt — không phải độc giết ngay, mà là độc làm cứng cơ khớp chuyên dụng của cô, đồng thời phóng liền sáu cây kim thép ghim thẳng vào gân khoeo hai tên mang dấu ấn đen đang xông tới!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên hộ vệ dù không biết đau nhưng cơ bắp bị độc làm cứng đờ lập tức mất đi một nửa tốc độ. Một tên vung côn loạn xạ trúng khoảng không, bị Yết lách qua góc mù vung thanh tantō cắt ngọt gân cổ chân rồi cắm thẳng lưỡi thép vào tim kết liễu gọn. Tên còn lại gầm rú lao ngược về phía cô, nhưng chưa kịp chạm tới vạt áo thì thanh Hắc Thiết Trường Đao của Hổ đã lướt ngang từ phía sau chém đứt lìa cổ họng hắn — dòng điện cao áp trên mép đao đốt cháy luôn mạch máu đang sủi bọt đen ngòm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả hai tên mang dấu ấn dị dạng bị xử lý sạch sẽ chỉ trong tám giây phối hợp nhịp nhàng — không cần tới một giọt phản phệ cấm thuật nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khá lắm, ANBU Konoha, — tên chỉ huy áo tím sẫm đứng cách đó mười mét, giọng khàn đặc pha chút thích thú bệnh hoạn khi nhìn xác hai thuộc hạ của chính mình. — Hai món đồ thử nghiệm lỗi đó quả nhiên vẫn chưa chịu nổi nhiệt. Để xem cái mặt nạ hổ kia đỡ được bao nhiêu phát sóng âm ở cự ly gần!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn giơ thẳng cánh tay phải cấy ống kim loại lên, toàn bộ luồng chakra xung quanh rung lên dữ dội làm đá cuội dưới chân bật nhảy lách tách. Một đòn Sóng Âm Phá Khí ở mức công suất gấp đôi hồi nãy sắp nổ tung ra giữa lòng hẻm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tránh sang hai bên! — Hổ quát gọn cho Yết, nhưng bản thân anh lại không né sang bên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mắt anh nhìn chằm chằm vào năm lỗ thoát khí kim loại trên mu bàn tay tên chỉ huy. Thứ vũ khí cấy ghép kia dùng áp suất không khí nén cực mạnh kết hợp chakra để bắn sóng âm — mạnh về lực đẩy và phá tán sương mù, nhưng chính vì đẩy bằng áp suất khí nên nó có một điểm yếu chí mạng: nó cần một khoảng không khí thông thoáng để khuếch đại, và nó dẫn thẳng vào mạch máu cánh tay kẻ sử dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáu ấn nối liền trong chớp mắt trên đôi bàn tay Kōya."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thủy Độn: Thủy Đoạn Sóng Ngầm — phiên bản ép ngược hướng lên trên!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc luồng sóng âm trong suốt gầm rít phóng ra từ năm lỗ khí trên mu bàn tay đối thủ, một bức tường nước dày đặc nặng hàng trăm kilogram từ vũng nước đọng dưới chân Kōya dựng đứng lên nghiêng đúng một góc bốn mươi lăm độ như một tấm khiên nghiêng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rầm!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Luồng sóng âm kinh hoàng đâm sầm vào khối nước dày đặc. Nước không biến mất như màn mưa bụi — nó hấp thụ hơn nửa xung lực rồi bị ép bắn tung lên trời như một cơn mưa rào dữ dội, làm lệch hẳn quỹ đạo sóng âm chệch lên vách đá phía trên khiến tảng đá nổ tung rơi lả tả!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Và quan trọng hơn: hàng ngàn giọt nước nặng trĩu vừa bị sóng âm hất tung đã rơi ngược xuống ướt sũng toàn thân tên chỉ huy áo tím sẫm và bít kín miệng năm lỗ thoát khí kim loại trên cánh tay hắn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy biến sắc, lập tức rút tay về định xả áp làm sạch ống khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quá muộn rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ trong màn nước rơi dày đặc, một vệt bóng đen lướt tới nhanh như cắt. Thanh Hắc Thiết Trường Đao trong tay phải Kōya rực lên ánh điện xanh chàm sắc lạnh. Lôi Mạch Lưu không chỉ chạy trên lưỡi đao — khi mũi đao đen đâm thẳng vào cổ tay phải đang ướt nước của tên chỉ huy, toàn bộ dòng điện nén tức thì truyền thẳng qua năm ống kim loại cấy sâu trong xương thịt hắn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Áaaa!! — tên chỉ huy thét lên một tiếng thảm thiết khi chính thứ vũ khí kim loại cấy trong tay hắn biến thành thanh dẫn điện nung chín toàn bộ dây thần kinh cánh tay phải!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya xoay lưỡi đao cắt ngọt một đường làm bung cả mảng ống khí kim loại văng xuống đất, đạp sụp đầu gối ép hắn khuỵu xuống, bẻ khớp vai trái rồi nhanh tay móc sạch răng độc trước khi đánh ngất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xong một con chuột đầu đàn, — Hổ thở ra một hơi dài, đè gối lên lưng tên chỉ huy đang rên rỉ không còn sức chống cự, rồi quay phắt đầu về phía cửa nam. — Chồn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cách đó bốn mươi mét, nơi cửa hẻm phía nam thắt hẹp lại, tiếng thép va chạm chát chúa vừa vang lên hai nhịp rồi đột ngột tắt lịm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya và Yết lập tức lao vọt xuống cửa nam sau khi trói chặt gã chỉ huy bằng dây khóa chakra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới ánh trăng mờ lọt qua kẽ mây vừa tan, gã phản nhẫn thứ bảy — kẻ mang ống trụ đồng dò kết giới — đang nằm sấp bất động trên nền cuội, một vết chém sâu hoắm chạy ngang từ cổ xuống vai trái, ống trụ đồng lăn lóc cách đó hai mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng bên cạnh cái xác là Chồn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bộ đồ đen trên bả vai trái cậu tân binh bị rách toạc một đường dài gần mười centimet, máu đỏ thấm ướt một mảng vải đen nhỏ giọt xuống đầu ngón tay. Thanh kunai trong tay phải cậu ta vẫn đang rỉ máu tươi, cả hai vai cậu ta hơi run lên không kìm được — nhưng đôi chân vẫn đứng vững chãi ngay giữa lối thoát cửa nam, không lùi quá nửa bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Đội trưởng... — giọng Chồn sau chiếc mặt nạ chồn trắng hơi lạc đi, nặng nề và khàn đặc. — Mục tiêu thứ bảy... đã bị tiêu diệt. Thiết bị dò kết giới thu giữ nguyên vẹn. Không có ai lọt qua cửa nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya nhìn xuống cái xác tên địch, rồi nhìn vết chém trên vai trái Chồn và vệt dây thép bẫy bị đứt dưới chân cậu ta — rõ ràng cậu nhóc đã cố ý dùng vai trái hứng một nhát chém nông để giữ chặt đối thủ lại trong tầm dao kết liễu thay vì né tránh để hắn chạy thoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một phút trước cậu ta còn là thằng nhóc mười tám tuổi run tay trước ánh mắt giả vờ cầu xin của địch. Một phút sau, giữa ranh giới sống chết thật sự, cậu ta đã tự bước qua lằn ranh máu đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya không khen ngợi sáo rỗng. Anh chỉ gật đầu đúng một cái rất ngắn, giọng trầm hẳn xuống:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Làm tốt lắm, Chồn."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Dấu Ấn Dưới Lớp Băng Cổ và Bóng Người Trên Đỉnh Đồi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ hai mươi đêm, lòng hẻm Khô trở lại vẻ tĩnh mịch lạnh lẽo, chỉ còn mùi sắt rỉ của máu tươi và mùi khét lẹt của điện áp cao lẩn khuất trong sương đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn đứng tựa trán vào tảng đá lớn sát mép hẻm, một tay chống gối, gập người nôn thốc nôn tháo ra mật xanh xuống hố đất cậu ta vừa dùng kunai đào vội — phản ứng sinh lý không một tân binh nào tránh khỏi sau lần đầu tiên tự tay cắt cổ người sống ở cự ly gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không ai bước tới vỗ lưng an ủi cậu ta bằng những lời dịu dàng kiểu đồng đội nhiệt huyết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết đi tới, ném cái \"bịch\" một bi đông nước muối loãng xuống bên cạnh mũi giày Chồn, rồi tiện tay rạch phăng mảng áo rách trên vai trái cậu ta ra để xem vết chém."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nôn xong thì súc miệng rồi lấp đất kỹ vào, — giọng Yết đều đều, bàn tay cô đổ thẳng cồn sát trùng lên vết rách vai trái khiến Chồn giật nảy người rít lên qua kẽ răng. — Đừng để chó sói biên giới ngửi thấy rồi đoán ra thực đơn cơm tối nhà bếp ANBU hôm nay là món cá thu kho. Nằm yên cho tôi khâu bốn mũi sống, ở đây không có thuốc tê đâu — kêu to là tôi khâu luôn miệng cậu lại đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô... cô không mang thuốc tê thật à? — Chồn rít lên qua kẽ răng, mồ hôi lạnh lăn dài xuống cằm dưới mép mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mang làm gì cho nặng túi? Đau một lần cho nhớ lần sau đừng lấy vai đỡ dao như mấy thằng ngốc nhà Akimichi, — Yết thản nhiên luồn sợi chỉ y liệu qua kim thép, khâu từng mũi cực nhanh và chuẩn xác. — Vết khâu của tôi xấu thật nhưng đảm bảo kín hơn vết dao. Cậu cứ cố sống qua tháng này đi, bộ giáp đen cậu đang mặc vẫn còn vết vá vai của thằng tiền nhiệm thứ hai trong đội đấy — đừng để tôi phải ngồi khâu lại thêm lần nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở giữa hẻm đá, Kōya đang quỳ một gối bên cạnh hai cái xác của hai tên hộ vệ có biểu hiện dị thường. Anh dùng mũi kunai gạt rộng cổ áo của cả hai cái xác ra dưới ánh sáng yếu ớt của thanh phát quang nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dấu ấn hình ba chấm xoáy đen kỳ dị trên xương quai xanh cả hai tên giờ đã biến thành những mảng thịt cháy đen sần sùi, ăn sâu vào lớp cơ như bị một thứ axit đen kịt nào đó gặm nhấm từ bên trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ quái quỷ gì đây? — Kōya nhíu mày sau lớp mặt nạ Bạch Hổ. Anh đã đọc qua không ít hồ sơ cấm ấn và độc dược của Cục Ám Bộ, nhưng chưa từng thấy loại chú ấn nào sau khi kích hoạt lại ép cơ thể vật chủ bỏ qua cảm giác đau đớn rồi đốt cháy luôn da thịt khi chết như thế này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải chú ấn khống chế thông thường của làng lớn, — Yết sau khi buộc xong nút băng trắng cho Chồn cũng bước tới cúi xuống quan sát, đôi mắt sau mặt nạ bọ cạp hằn lên vẻ ghê tởm hiếm thấy. — Nó giống một loại ký sinh trùng chakra cưỡng ép kích hoạt hơn là phong ấn. Mạch máu quanh cổ hai thằng này vỡ nát hết rồi; cho dù ban nãy chúng ta không giết chúng thì quá nửa tiếng nữa chúng cũng tự nổ mạch máu mà chết thôi. Kẻ nào tạo ra cái thứ này coi thuộc hạ không bằng súc vật thí nghiệm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya lục soát kỹ trong lớp áo lót của tên chỉ huy áo tím sẫm đang bị trói cứng bất tỉnh bên cạnh. Ngoài hai ống ghi chép thông số dò kết giới nhỏ gọn và một ít ngân lượng, anh lôi ra từ ngăn bí mật dưới thắt lưng hắn một mảnh giấy da nhỏ đã bị vo nhàu cùng một mảnh sáp niêm phong vỡ đôi mang hình hoa văn đầu rắn mờ nhạt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dòng chữ viết tắt bằng mực đen trên mảnh giấy da ngắn ngủn nhưng đủ khiến sống lưng Kōya lạnh đi một nhịp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Hoàn tất rà soát lưới kết giới bắc trước ngày mười bốn. Chuẩn bị cho buổi thử nghiệm trong Khu rừng số bốn mươi bốn vòng hai.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Khu rừng số bốn mươi bốn — Rừng Chết! Nơi tổ chức vòng hai Kỳ thi Chūnin mà chính anh dưới vỏ bọc Giáo quan Kiểm huấn sắp phải vào rà soát cùng Mitarashi Anko!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, tiếng bước chân nhẹ bẫng vang lên từ phía vách đá tây. Dơi vừa nhảy xuống đáy hẻm, một mảnh băng gạc nhỏ thấm máu đã được anh ta tự nhét gọn vào lỗ tai trái để cầm máu màng nhĩ bị rách nhẹ do sóng âm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tai cậu sao rồi? — Hổ ngước lên hỏi ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Màng nhĩ trái rách nhẹ, ù nặng một bên, giảm gần một phần ba thính lực nhưng bên phải vẫn nghe tốt, chưa điếc hẳn, — Dơi đáp bằng giọng phẳng lỳ quen thuộc, rồi giơ tay trái lên đưa cho Hổ một mẩu vải nhỏ màu đen có đường chỉ viền trắng sắc nét. — Nhưng tin tệ hơn là cái này. Lúc sóng âm dứt, tôi leo lên đỉnh đồi phía đông bắc cách đây hai trăm mét theo lệnh canh lưng của cậu. Có một kẻ thứ tám đứng trên đó quan sát suốt từ đầu tới cuối trận đánh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya cầm lấy mẩu vải đen viền trắng, ánh mắt lập tức trầm lạnh xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn không phải người Điền Quốc?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dấu giày đế mềm chuẩn quy cách nội bộ Konoha, trọng lượng khoảng sáu mươi lăm kilogram, bước rút đi hoàn toàn không để lại dấu chân sau năm mươi mét và hướng thẳng về phía nam — về hướng Làng Lá, — Dơi nói chậm rãi. — Mẩu vải này mắc trên cành gai sát chỗ hắn đứng quan sát. Không phải đồng phục ba phân bộ chúng ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết hít vào một hơi lạnh, buông một câu cộc lốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mặt nạ trắng trơn. Đám chuột cống dưới lòng đất của lão Danzo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn đứng gần đó nghe thấy cái tên ấy thì hơi ngẩn ra, nhưng thấy ánh mắt sắc lạnh của cả ba cựu binh lập tức im bặt không dám hỏi nửa lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya siết chặt mẩu vải đen viền trắng cùng mảnh giấy da nhắc tới Khu rừng số bốn mươi bốn vào lòng bàn tay, nhét gọn vào túi niêm vật chứng chống nước. Mọi mảnh ghép rời rạc từ mấy đêm nay bỗng bắt đầu khớp lại thành một bức tranh đen tối đến rợn người: lịch đổi ca trạm bắc bị rò rỉ từ hành lang cố vấn, toán tiền trạm Điền Quốc mang thứ chú ấn thí nghiệm quái dị nhắm vào Rừng Chết, và một cái bóng của ROOT đứng trên đỉnh đồi lạnh lùng xem ANBU chính quy chém giết nhau với người của Làng Âm Thanh mà không thèm nhúng tay!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đốt sạch bốn cái xác thường bằng bùa tiêu hủy tại chỗ, — Hổ đứng thẳng dậy, ra lệnh ngắn gọn không một chữ thừa. — Mang theo tên chỉ huy sống sót, hai cái xác có dấu ấn đen kỳ dị gói trong cuộn phong ấn bảo quản để Cục Tình báo và Y liệu giải phẫu, cùng toàn bộ thiết bị dò kết giới. Không ở lại đây thêm một phút nào nữa — có kẻ đã thấy mặt trận của chúng ta, ở lâu dễ dính đòn bọc hậu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — Yết và Dơi lập tức chia nhau đóng cuộn phong ấn và rải bùa hỏa tiêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi ngọn lửa xanh nhạt của bùa tiêu hủy bùng lên nuốt gọn những dấu vết cuối cùng dưới đáy hẻm đá, Chồn bước lại gần vác một trong hai cuộn phong ấn lên vai phải lành lặn. Cậu ta nhìn ánh lửa phản chiếu lên lớp mặt nạ Bạch Hổ của Kōya, trầm giọng hỏi khẽ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng... kẻ đứng trên đỉnh đồi kia là người cùng làng với chúng ta sao? Tại sao hắn lại chỉ đứng nhìn?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu bắt đầu học được câu hỏi đúng rồi đấy, Chồn, — Kōya xốc tên chỉ huy bất tỉnh lên vai trái, xoay người nhìn về hướng bóng tối dày đặc phía nam nơi Konoha đang chìm trong giấc ngủ. — Nhưng ở ANBU, biết câu hỏi đúng không có nghĩa là cậu có quyền đi tìm câu trả lời một mình. Việc của chúng ta là mang bằng chứng này đặt thẳng lên bàn Hokage Đệ Tam trước khi trời sáng. Lên đường!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn cái bóng lại lao vút lên những ngọn thông ướt sương. Vì phải vác thêm một tù binh sống, hai cuộn phong ấn nặng và đi đường vòng xuyên rừng già tránh các trạm tuần tra công khai trong tình trạng hai người bị thương, chặng rút quân kéo dài suốt nửa đêm tới tận rạng đông."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Giấy Triệu Tập Từ Rừng Chết",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Năm giờ ba mươi sáng, khi màn sương trắng còn đang bao phủ những mái nhà của Konoha, Tiểu đội Hổ đã có mặt tại cửa ngầm phía bắc Trụ sở Cục Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn bộ tù binh sống, hai cuộn phong ấn chứa thi thể mang dấu ấn dị dạng, thiết bị dò kết giới cùng túi niêm chứa mảnh giấy da và mẩu vải đen viền trắng được bàn giao thẳng cho tổ tiếp nhận của Phân bộ Phản gián và Oinin chờ sẵn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phân bộ trưởng Phân bộ Tác chiến Mãng đứng chờ ngay cuối hành lang đá. Gã đàn ông trung niên cao lớn khoác áo choàng đen sẫm, đeo mặt nạ mãng xà đen bạc lướt ánh mắt qua đủ bốn thành viên của Tiểu đội Hổ — từ miếng gạc thấm máu bên tai trái của Dơi, băng vai trái của Chồn cho tới vẻ tỉnh táo lành lặn của Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn người đi, bốn người tự đi bộ trở về, — giọng Mãng khàn đục vang lên trong hành lang vắng. — Không mất tay chân, bắt sống được đầu sỏ, giữ nguyên vật chứng và không cần bật cấm thuật tự phế mình. Tốt hơn ba ngày trước nhiều rồi đấy, Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Phân bộ trưởng, nhiệm vụ đã hoàn thành, — Kōya đặt báo cáo thực địa viết gọn năm dòng lên tay Mãng. — Chi tiết về dấu ấn cháy đen trên cổ hai xác địch và mẩu vải của kẻ quan sát hướng về Konoha đã ghi rõ ở mặt sau. Xin đề nghị chuyển thẳng lên Hokage Đệ Tam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mãng cầm tờ báo cáo, chỉ liếc đúng ba giây rồi gập đôi lại nhét vào tay áo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổng chỉ huy Sư đã đợi sẵn trên Tháp Hokage để trình trực tiếp lên Đệ Tam rồi. Việc phân tích dấu ấn và truy dấu kẻ đứng trên đỉnh đồi là phần việc của Phản gián và Cục Tình báo — các cậu không được phép tự ý chọc mũi vào tuyến nội bộ đó, rõ chưa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — cả bốn người đồng thanh đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt. Tiểu đội Hổ được lệnh nghỉ phục hồi mười hai tiếng. Yết đưa Dơi sang khu y liệu kiểm tra màng nhĩ trái, kiểm lại mũi khâu vai của Chồn rồi về ngủ đi. Hổ, cậu giữ nguyên lịch công vụ ngoài sáng nếu không có biến cố đột xuất, nhưng tuyệt đối không động vào nhiệm vụ tác chiến mật cho tới tối nay. Giải tán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sau khi Mãng xoay người đi khuất về phía cầu thang dẫn thẳng lên Tháp Hokage, bốn người bước vào phòng thay đồ riêng của đội. Yết vừa gỡ mặt nạ xuống đã ngáp một cái dài thượt, quay sang vỗ cái \"bốp\" lên bả vai lành lặn của Chồn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thấy chưa nhóc, sống sót qua trận đầu rồi đấy. Chúc mừng cậu vừa đánh bại tỷ lệ chết ba mươi phần trăm của sổ thống kê nội bộ. Đi theo tôi sang phòng y liệu kiểm tra lại chỉ khâu, đừng có để nhiễm trùng rồi mất luôn nửa cái vai giống tay của Rái."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn chị Yết, — Chồn tháo mặt nạ chồn trắng xuống, gương mặt mười tám tuổi đã trắng bệch vì thiếu ngủ và mất máu nhẹ nhưng ánh mắt nâu không còn vẻ ngơ ngác hồi mới nhập đội nữa, mà đọng lại một nét lì lợm trầm tĩnh rất rõ. Cậu ta quay sang Kōya cúi đầu một góc chuẩn mực: — Cảm ơn Đội trưởng đã cứu mạng tôi ở mỏm đá. Lần sau tôi sẽ không bao giờ do dự nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng cảm ơn tôi, — Kōya vừa thay chiếc áo dài tay xanh đậm che kín hình xăm bắp tay trái vừa đáp tỉnh bơ. — Cậu sống được là vì ở cửa nam cậu tự biết đổi vết thương vai lấy mạng địch chứ không đứng khóc. Về ngủ đủ giấc đi, còn sống thì tuần sau mới có sức mà đi hầu mấy đám khách quý của Kỳ thi Chūnin."
+        },
+        {
+          "type": "paragraph",
+          "text": "— À mà Đội trưởng, — Dơi từ góc phòng nói vọng ra trong lúc thay gạc tai, giọng vẫn phẳng lỳ không đổi tông. — Nếu sáng nay cậu đi làm vỏ bọc Giáo quan ở ngoài, nhớ ghé tiệm thuốc mua cho tôi hai lọ thuốc nhỏ tai nhé. Tiện thể mua giúp luôn ít đồ ăn vặt cho Chồn kẻo nó lại nôn ra mật xanh nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tự vác xác ra tiệm mà mua, tôi là Đội trưởng chứ không phải thằng sai vặt của các người, — Kōya vặn lại gọn lỏn, cài xong chiếc thẻ gỗ Trường Huấn luyện Sinh tồn bên hông áo gile xanh lá rồi đẩy cửa bước ra lối thoát phụ dẫn lên khu phố đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh nắng bình minh tháng sáu vừa xé rách lớp mây xám nhạt, rọi xuống con phố còn ướt nước mưa đêm qua. Konoha bắt đầu thức giấc với tiếng mở cửa hàng bánh mì, tiếng trẻ con chạy tới Học viện và mùi nước dùng mì ramen thơm phức tỏa ra từ đầu ngõ. Nhìn khung cảnh bình yên đến mức vô tư ấy, khó ai hình dung nổi chỉ cách tường làng hơn ba mươi kilomet về phía bắc, trong một hẻm đá lạnh buốt, dấu vết của những thí nghiệm cơ thể quái dị và những con dao ngầm từ trong chính lòng Konoha đã bắt đầu lộ lưỡi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya mới đi bộ được chừng hai trăm mét về phía căn hộ nhỏ của mình để tắm rửa ngủ bù thì một tiếng gọi lớn đầy khí thế đã vang lên từ phía mái hiên quán bánh trôi xiên bên đường:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ê! Tachibana Kōya! Dừng chân lại đó cho bà chị nhờ chút việc coi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya khựng chân ngước lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngồi vắt vẻo trên hàng rào gỗ trước quán bánh trôi, một nữ Thượng nhẫn mặc áo lưới bó sát dưới chiếc áo khoác màu nâu nhạt, mái tóc tím sẫm cột dựng cá tính đang nhai nốt viên bánh trôi cuối cùng trên que tre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mitarashi Anko — Thượng nhẫn Đặc biệt, đồng thời là Giám khảo phụ trách vòng hai Kỳ thi Chūnin tại Khu rừng số bốn mươi bốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko nhảy phóc xuống đất, bước sải dài tới trước mặt Kōya, tiện tay vỗ mạnh một tờ công văn đóng dấu đỏ của Ban Tổ chức Kỳ thi vào ngực anh rồi nhe răng cười đầy thích thú:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— May quá tóm được cậu ở đây! Nghe nói bên Trường Huấn luyện Sinh tồn vừa phê duyệt điều cậu làm tổ trưởng tổ kiểm huấn kỹ thuật sang hỗ trợ tôi rà soát lại toàn bộ hàng rào và bẫy cũ trong Khu rừng số bốn mươi bốn trước khi đoàn các làng kéo vào!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya cúi nhìn tờ giấy triệu tập trên tay. Chữ ký phê duyệt ở góc dưới là của Ban Chỉ huy Thượng nhẫn, nhưng bên cạnh có một dấu mực nhỏ quen thuộc của văn phòng Hokage Đệ Tam — rõ ràng Đệ Tam đã sớm sắp sẵn đường công khai hợp pháp để Kōya có thể danh chính ngôn thuận bước thẳng vào Rừng Chết mà không gây chút nghi ngờ nào cho cả Làng Âm Thanh lẫn đám mắt tai của Danzo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anko này, — Kōya ngẩng lên, trả lại vẻ mặt lười biếng bất cần quen thuộc. — Tôi vừa thức trắng đi rà tuyến rừng phía nam cả đêm về chưa kịp ngủ, cô định kéo tôi chui vào cái chuồng thú của cô ngay hôm nay để đếm xem năm nay cần chuẩn bị thêm bao nhiêu túi đựng xác thí sinh à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ối chà, bằng tuổi tôi mà mới thức một đêm đã rên như mấy lão già ngoài năm mươi rồi hả Tachibana? — Anko chống nạnh cười khà khà, ánh mắt sắc lẻm liếc xoáy qua vạt áo còn vương mùi sương lạnh của Kōya rồi vẩy que tre chỉ thẳng về hướng khu rừng rậm rạp xanh đen sát vành đai tây bắc. — Yên tâm đi, túi đựng xác bên tôi lúc nào chẳng dư sẵn mấy chục cái, thiếu thì nhét chung hai đứa một bao cũng được. Một giờ chiều nay gặp tôi ở cổng số một Khu rừng số bốn mươi bốn. Đừng có trễ đấy nhé, đợt này trong đó có thứ mùi tanh tưởi rất quen từ hồi tôi còn bé — có thêm một gã giáo quan chỉ biết nói chuyện chết chóc như cậu đi dọn bẫy cùng chắc chắn sẽ vui lắm đây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nói xong, Anko xoay người nhảy tót lên mái nhà, vừa đi vừa gọi thêm một phần bánh trôi mang theo, bỏ lại Kōya đứng giữa phố cầm tờ công văn đóng dấu đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya đứng yên giữa dòng người sớm mai, ánh mắt lạnh lẽo hướng thẳng về phía rặng cây cổ thụ đen kịt của Khu rừng số bốn mươi bốn đang ẩn hiện sau làn sương cuối cùng."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 2."
+}
