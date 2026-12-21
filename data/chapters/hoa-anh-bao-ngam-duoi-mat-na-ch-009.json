@@ -1,0 +1,593 @@
+{
+  "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-009",
+  "storyId": "hoa-anh-bao-ngam-duoi-mat-na",
+  "number": 9,
+  "title": "Dưới Ánh Trăng Thành Cũ",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6255,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-21"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Khói Thuốc Trên Tháp Hokage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chín giờ tối Ngày mười bảy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tầng cao nhất của Tháp Hokage chìm trong ánh đèn vàng trầm ấm, nhưng bầu không khí bên trong phòng làm việc trung tâm lại nặng trĩu như mặt hồ trước cơn giông. Mùi thuốc lá tẩu khô nồng quyện với mùi mực tàu và giấy da cũ. Ngoài ô cửa kính hình tròn lớn nhìn xuống toàn bộ Konoha, ánh đèn từ các khu phố thương mại vẫn sáng rực — những người dân đang bàn tán sôi nổi về chín cái tên vừa lọt vào Vòng Chung kết Kỳ thi Chūnin chiều nay hoàn toàn không hay biết bên dưới lớp mái ngói yên bình ấy, cả bộ máy Cục Ám Bộ đã nâng cảnh giới lên mức cận chiến tranh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng sau chiếc bàn gỗ lớn chất đầy cuộn hồ sơ, Hokage Đệ Tam Sarutobi Hiruzen mặc bộ chiến bào trắng đỏ giản dị, tay trái cầm chiếc tẩu thuốc bằng gỗ sẫm đã lên nước bóng. Gương mặt ông già đi thấy rõ sau bảy ngày căng thẳng liên tiếp, nhưng đôi mắt sâu dưới hàng lông mày rậm vẫn giữ nguyên thứ uy nghiêm tĩnh lặng của kẻ từng giữ vững Konoha suốt hai cuộc Đại chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước bàn làm việc chỉ có bốn cái bóng áo choàng đen đeo mặt nạ sứ đứng thành hàng ngang ngay ngắn: Tổng chỉ huy ANBU Sư, Phân bộ trưởng Phân bộ Tác chiến Mãng, Cụm trưởng Điêu và Đội trưởng Tiểu đội Xung Kích Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mặt bàn gỗ đặt ba món vật chứng đã tháo niêm phong: nửa mảnh mặt nạ sứ trắng trơn dính máu từ kho gỗ bờ kênh, chiếc ống tre niêm sáp đen và tấm bản đồ mực đỏ khoanh đậm Đấu trường Chung kết Kỳ thi Chūnin cùng bốn điểm đặt phong ấn ngoài mái vòm mà Tiểu đội Hổ vừa đoạt được ở đầm lầy đêm Ngày mười lăm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen chậm rãi rít một hơi thuốc, nhả ra một làn khói trắng mỏng rồi đặt chiếc tẩu xuống gạt tàn gỗ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vòng sơ loại chiều nay đã khép lại. Chín thí sinh đi tiếp sẽ có đúng một tháng chuẩn bị cho Vòng Chung kết — cũng là đúng một tháng trước khi các lãnh chúa, đại diện Ngũ Đại Quốc và khách quý từ khắp nơi đổ về khán đài Đấu trường Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông ngẩng mắt nhìn thẳng vào chiếc mặt nạ Bạch Hổ vằn chàm xanh đứng ở đầu hàng bên phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hổ. Trong mười lăm ngày qua, tiểu đội của cậu đã mang về quá nửa số vật chứng quan trọng nhất mà Cục Tình báo có được. Từ toán tiền trạm ở Hẻm Khô, hai tên ROOT ở kho gỗ bờ kênh, mười lăm giây giữ mạng cho Anko trước mặt Orochimaru, cho tới tấm bản đồ đo tần số kết giới Đấu trường Chung kết này. Ta muốn nghe đánh giá trực tiếp của cậu — không qua bản báo cáo giấy: theo cậu, một tháng nữa điều gì sẽ xảy ra ở Đấu trường?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn phòng lặng phắc. Tổng chỉ huy Sư và Phân bộ trưởng Mãng đều không lên tiếng gợi ý; đây là phép thử trực tiếp của Hokage đối với một sĩ quan trẻ đang được cân nhắc giao trọng trách lớn hơn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya giữ nguyên tư thế đứng thẳng, giọng trầm lạnh và gãy gọn sau lớp mặt nạ sứ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo cáo Hokage Đệ Tam. Làng Âm Thanh không đủ quân số để công phá Konoha một mình, ngay cả khi có Orochimaru đứng sau. Việc chúng đo sẵn bốn điểm đặt phong ấn ngoài mái vòm Đấu trường Chung kết cho thấy mục tiêu của chúng không phải đánh chiếm cả làng từ bên ngoài, mà là khóa kín khu vực khán đài danh dự để tấn công trực diện vào ngài và ban chỉ huy ngay giữa giờ thi đấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt Hiruzen khẽ trầm xuống một phân, không ngắt lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để làm được việc đó trong lòng Konoha, chúng cần hai thứ, — Hổ nói tiếp, từng chữ rõ ràng như lưỡi dao đặt lên bàn đá. — Thứ nhất là nội ứng mở đường hoặc tạo khoảng trống tuần tra từ bên trong — đó là lý do Yakushi Kabuto nằm ở bệnh viện và đám mặt nạ trắng bán lịch gác biên giới. Thứ hai là một lực lượng chính quy đủ mạnh có danh nghĩa hợp pháp ngồi sẵn ngay trên khán đài cùng chúng ta. Hôm Ngày tám, thuộc hạ trực tiếp thấy bụi đất sét đỏ vùng đồi tây bắc Hỏa Quốc trên mũi dép Thượng nhẫn Baki của Sa Ẩn, ngược hoàn toàn hướng đường từ Phong Quốc tới. Khả năng rất cao Sa Ẩn đã hoặc đang bị kéo vào kế hoạch này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Một phán đoán táo bạo đấy, Hổ, — Tổng chỉ huy Sư cất giọng trầm vang sau chiếc mặt nạ sư tử vàng sẫm, lần đầu lên tiếng từ đầu buổi. — Cậu biết buộc tội đồng minh Sa Ẩn khi chưa có bằng chứng xác thực sẽ dẫn tới hệ quả ngoại giao gì chứ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuộc hạ hiểu rõ, — Hổ đáp không chút chần chừ. — Vì thế thuộc hạ không đề nghị bắt người công khai hay hủy Vòng Chung kết. Thuộc hạ chỉ đề nghị chúng ta chuẩn bị phương án phòng ngự Đấu trường như thể Sa Ẩn sẽ rút dao sau lưng chúng ta ngay khi pháo hiệu khai mạc vang lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiruzen khẽ thở ra một hơi dài, trong đáy mắt già nua thoáng qua một nét nặng nề pha lẫn sự hài lòng kín đáo. Ông cầm chiếc tẩu thuốc lên gõ nhẹ hai cái vào thành gạt tàn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đáng tiếc là cậu đã nhìn trúng gần hết những điều ta không muốn phải thừa nhận nhất, Hổ ạ. Ta không thể hủy Vòng Chung kết — hủy bỏ đồng nghĩa với việc tự thừa nhận Konoha sợ hãi trước bóng ma của một tên phản nhẫn, sẽ khiến các cường quốc khác lập tức xâu xé biên giới Hỏa Quốc. Vì vậy, chúng ta buộc phải để vở kịch tiếp diễn trên sân khấu, đồng thời giăng lưới sắt sẵn phía sau bức màn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ông quay sang Tổng chỉ huy Sư và Phân bộ trưởng Mãng, ra lệnh dứt khoát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổng chỉ huy Sư tiếp tục điều phối Phản gián theo dõi sát Yakushi Kabuto và kiềm chế mọi động thái trái phép từ phía Danzo. Phân bộ trưởng Mãng giữ toàn quyền bố trí lưới phòng ngự mật quanh Đấu trường Chung kết và khu vực trọ của các đoàn ngoại quốc trong một tháng tới. Riêng Cụm hai của Điêu và Tiểu đội Hổ: giao hai mũi việc song song. Ban ngày, Hổ giữ vỏ bọc Giáo quan kỹ thuật phối hợp rà soát ngầm toàn bộ hệ thống hầm thông gió và chân tường kết giới Đấu trường, vô hiệu hóa trước mọi bùa dẫn hướng bị cài lén. Ban đêm, Tiểu đội Hổ chia ca giám sát tầm xa hai mục tiêu trọng yếu: Baki của Sa Ẩn và các điểm giao liên khả nghi của Yakushi Kabuto. Nguyên tắc cũ vẫn giữ nguyên: không chạm trán công khai với người Sa Ẩn khi chưa có bằng chứng phản bội trực tiếp tại chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — cả bốn người đồng thanh đáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn một việc nữa, — Hiruzen rút từ ngăn kéo bàn ra một tấm thẻ đồng nhỏ có khắc dấu ấn ngọn lửa và đóng sáp đỏ, đẩy sang phía Phân bộ trưởng Mãng. — Mãng, đơn đề nghị mở quyền truy cập ngăn mật cấp Cụm trưởng trong kho lưu trữ chiến thuật cho Hổ mà cậu trình lên chiều nay... ta đã ký duyệt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới lớp mặt nạ Bạch Hổ, hai đồng tử của Kōya khẽ co lại một nhịp. Anh không ngờ Mãng đã tự tay trình đơn lên Đệ Tam ngay từ chiều nay trước khi gặp mình ở hành lang Tháp Trung Tâm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Orochimaru đã nhớ mặt cậu trong Rừng Chết, — giọng Hiruzen trầm xuống, mang theo sức nặng của một vị thầy cũ hiểu quá rõ sự tàn độc của học trò mình. — Trong một tháng tới, nếu thực sự nổ ra biến cố tại Đấu trường, những đòn cận chiến thông thường sẽ không đủ giữ mạng cho cậu và đồng đội. Tận dụng ba mươi ngày này cho tốt đi, Hổ. Đừng để tới ngày khai mạc mà cậu vẫn chỉ biết dựa vào thứ cấm thuật tự đốt kinh mạch kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuộc hạ tuân lệnh! — Kōya cúi đầu một góc chuẩn mực, không nói một lời thề thốt thừa thãi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười phút sau, khi bước ra khỏi Tháp Hokage xuống hành lang đá ngầm dẫn về Cục Ám Bộ, Phân bộ trưởng Mãng ném thẳng tấm thẻ đồng có dấu sáp đỏ vào tay Kōya mà không thèm quay đầu lại:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáng mai sáu giờ xuống kho chiến thuật làm thủ tục lấy bản sao cuộn Thủy Độn của Đệ Nhị. Đọc kỹ trong ba ngày rồi phải trả bản gốc vào hầm khóa. Đừng có làm tôi mất mặt vì đã đặt cược chữ ký bảo lãnh vào cái đầu cứng của cậu đấy, Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi sẽ không để Phân bộ trưởng phải viết đơn kiểm điểm đâu, — Kōya bắt gọn tấm thẻ đồng mát lạnh trong lòng bàn tay, giọng tỉnh bơ đáp lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mãng hừ nhẹ một tiếng qua mũi rồi rẽ khuất vào hành lang tối."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Lưỡi Nước Không Chịu Khuất Phục",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sáng Ngày hai mươi — ba ngày sau buổi triệu tập trên Tháp Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bãi tập ngầm số bốn của Cục Ám Bộ nằm sâu trong một hẻm núi đá vôi cách làng năm kilomet về phía đông, nơi một dòng thác lạnh quanh năm đổ ầm ầm xuống mặt hồ đen thẫm tạo thành bức tường âm thanh tự nhiên che giấu mọi tiếng nổ luyện thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bờ đá ẩm ướt phủ rêu xanh, Tachibana Kōya cởi trần nửa thân trên — để lộ hình xăm ANBU đỏ sẫm trên bắp tay trái và vết sẹo ngang mảnh đã kéo da non trên mạn sườn trái từ cú chém của Orochimaru. Hai bàn tay anh đưa ra trước ngực, các ngón tay chuyển động liên hoàn qua mười hai ấn tay phức tạp với tốc độ ngày càng gấp gáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thủy Độn: Thủy Đoạn Ba — di sản cận chiến tầm trung của Hokage Đệ Nhị Senju Tobirama."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác hẳn với Thủy Đoạn Sóng Ngầm vốn tận dụng mặt nước sẵn có trên sàn đất để quét rộng, Thủy Đoạn Ba không cần nguồn nước ngoài: nó buộc người dùng phải chuyển hóa thẳng một lượng lớn chakra hệ Thủy trong lồng ngực thành nước tinh khiết, rồi ép nén luồng nước đó qua một khe áp suất cực hẹp ngay tại khoang miệng để bắn ra một tia nước mảnh như lưỡi kiếm đủ sức cắt ngọt qua thép rèn và đá tảng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười hai ấn tay vừa khép lại. Kōya hít sâu một hơi nén căng lồng ngực, dồn toàn bộ áp suất chakra Thủy lên cổ họng rồi phóng thẳng về phía thân cây thông mục dày gần nửa mét dựng cách đó mười lăm mét!"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"PHỤT — RÀO!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Một luồng nước trắng xóa phóng vút ra từ miệng Kōya — nhưng chưa đi được nửa quãng đường, lớp màng áp suất bọc ngoài đã vỡ toác! Tia nước không giữ được dạng lưỡi cắt mảnh sắc mà bung xòe ra thành một cột nước tù mù đập \"bộp\" vào thân cây thông, chỉ làm bay một mảng vỏ gỗ mục và bắn nước ướt sũng cả khoảng đất xung quanh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng lúc đó, luồng chakra nén chưa đều dội ngược trở lại thanh quản làm Kōya sặc mạnh một tiếng, phải chống tay lên đầu gối ho khan hai cái, khóe miệng rỉ ra một vệt máu nhạt vì niêm mạc cổ họng bị áp suất nước cứa rát!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách đó mười mét trên một tảng đá khô, Yết đang ngồi vắt chân cắn dở nắm cơm muối vừng, thấy cảnh đó liền vỗ tay hai tiếng lộp bộp đầy vẻ châm chọc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuyệt vời đấy Đội trưởng. Nghe đồn năm xưa Hokage Đệ Nhị phun một phát cắt đôi cả bức tường thành đá, còn Đội trưởng nhà mình luyện suốt ba ngày, tốn nửa bình chakra, phun ba phát liền cuối cùng cũng rửa sạch được lớp rêu trên vỏ cây thông rồi. Kiểu này tháng sau đánh nhau ở Đấu trường, cậu cứ đứng trên mái vòm phun nước tắm mát cho đám khách Sa Ẩn là chúng tự cảm động rút quân thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô im miệng ăn nốt nắm cơm của cô đi Yết, — Kōya lau vệt máu bên khóe miệng bằng mu bàn tay, giọng khàn đặc vì cổ họng rát bỏng nhưng mắt vẫn nhìn chằm chằm vào vết nước tạt trên thân cây thông. — Nói giỏi thì xuống đây nén thử áp suất trong khoang miệng xem có tự nổ phổi trước khi kịp mở mồm không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi chuyên dùng kim với độc, ai dại gì đi học cái trò tự biến mồm mình thành ống bơm cứu hỏa như cậu, — Yết nhún vai cười khà khà, ném sang cho anh một bình nước ấm pha thảo dược làm dịu họng. — Mà nói nghiêm túc nhé Kōya, Dơi vừa đo nhịp phát lực của cậu lúc nãy đấy. Cậu đang ép chakra quá gắt ở ấn thứ chín và thứ mười."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dơi ngồi bên cạnh tảng đá, tay cầm một thanh đoản đao khắc vạch đo khoảng cách, gật đầu bổ sung bằng giọng đều đều:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng thế. Từ ấn một đến ấn tám, tiếng nén khí trong ngực Đội trưởng rất đều. Nhưng sang ấn thứ chín, cậu đột ngột tăng tốc đẩy lượng nước lên gấp đôi để rút ngắn thời gian kết ấn — khiến dòng nước bị xoáy lệch ngay từ cổ họng nên vừa ra khỏi miệng năm mét đã vỡ luồng. Cậu quen đánh tốc độ cao của Hắc Thiết Trường Đao nên muốn rút mười hai ấn xuống ngang nhịp bốn ấn của Vụ Vũ Trận, nhưng thuật của Đệ Nhị không chịu kiểu ép nóng đó đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn đang đứng cạnh thân cây thông mục để kiểm tra độ sâu vết cắt cũng chạy lại gần, tay chỉ vào mảng vỏ gỗ bị tước:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ở cự ly năm mét đầu tiên, mép nước vẫn cắt sâu vào gỗ gần ba centimet đấy ạ. Nếu Đội trưởng giảm bớt một phần ba lượng nước tạo ra để giữ chặt lõi áp suất ở ấn thứ chín tới mười hai, tầm cắt có thể giữ ổn định tới mười hai mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya cầm bình nước ấm uống một ngụm nhỏ, im lặng nhìn lại vết cắt nông trên thân cây rồi gật đầu thừa nhận:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai người nói đúng. Tôi đang cố ép nó chạy theo nhịp của Lôi Độn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đặt bình nước xuống phiến đá, hít thở sâu ba nhịp để làm dịu luồng chakra đang sôi nóng trong ngực. Anh không cần phải luyện thành một chiêu hoàn hảo ngang tầm Hokage Đệ Nhị trong vài ngày — chuyện đó là bất khả thi. Thứ anh cần trong ba tuần tới là kiểm soát được lõi áp suất của chuỗi ấn tay sao cho tia nước không tự vỡ ở tầm trung, đủ sức tạo ra một đòn xuyên phá tầm xa có thể cắt ngang thế công của những đối thủ như Orochimaru hay Baki mà không phải đánh đổi bằng việc tự đốt phế hai cánh tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tập lại, — Kōya đứng thẳng lưng, giơ hai bàn tay lên trước ngực, lần này giữ nhịp chuyển ấn chậm hơn nửa giây nhưng chắc nịch từng khớp ngón tay. — Hôm nay trước khi mặt trời lặn, không cắt đứt đôi được thân cây mục này thì tôi không ăn tối."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy tôi với Dơi ăn hộ phần thịt nướng của cậu nhé, — Yết cười híp mắt vỗ vai Chồn. — Nhóc, đứng ra xa thêm năm mét đi kẻo lát nữa Đội trưởng phun lệch lại tắm cho cậu ướt như chuột lột đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba tiếng đồng hồ tiếp theo, giữa tiếng thác đổ ầm ầm, Kōya lặp đi lặp lại chuỗi ấn tay gần bốn mươi lần cho tới khi lượng chakra trong người cạn xuống dưới hai phần mười, cổ họng rát như nuốt cát nóng và hai đầu gối mỏi rã rời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở lần thử thứ ba mươi tám, khi hoàng hôn bắt đầu nhuộm đỏ vách đá vôi, một tia nước mảnh chỉ dày bằng ngón tay cái bỗng phóng vút ra khỏi miệng Kōya với tiếng rít sắc lẹm như lưỡi thép xé gió!"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"XOẸT!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia nước lao thẳng mười mét không hề bung xòe, chém phăng một đường ngọt lịm ngập sâu hơn nửa thân cây thông mục khiến cả nửa thân cây phía trên kêu lên một tiếng \"rắc\" giòn tan rồi đổ ập xuống đám cỏ ven hồ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya khuỵu một gối xuống bờ đá thở dốc nặng nhọc, mồ hôi nhỏ giọt ròng ròng xuống nền đá ướt. Chưa đạt tới uy lực cắt thép ở tầm hai mươi mét như ghi chép của Đệ Nhị, vẫn mất trọn gần ba giây cho đủ nhịp ấn cuối và ngốn một lượng chakra cực lớn — nhưng lưỡi nước lần đầu tiên đã thực sự thành hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết đứng trên tảng đá nhìn thân cây đổ gục xuống nước, không châm chọc nữa mà chỉ khẽ huýt sáo một tiếng rất nhỏ rồi ném khăn lau mồ hôi xuống trước mặt anh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Được rồi đấy, Đội trưởng. Coi như tối nay cậu vẫn còn phần thịt nướng. Nghỉ đi, từ mai bắt đầu xoay tua ca đêm bám khu thành cũ phía tây nam rồi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Mái Ngói Đêm Trăng",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Đêm Ngày hai mươi hai — còn hơn ba tuần nữa tới Vòng Chung kết Kỳ thi Chūnin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười giờ bốn mươi phút đêm. Một cơn gió lạnh mang theo hơi mưa phùn lất phất quét qua khu thành cũ bỏ hoang ở rìa tây nam Konoha — nơi những dãy lầu gỗ hai tầng đã bị bỏ trống từ sau cuộc tái thiết làng mười hai năm trước, mái ngói rêu phong loang lổ dưới ánh trăng mờ đục khuất sau tầng mây mỏng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Theo lịch phân ca của Cụm hai, đêm nay Hổ và Dơi đảm nhận tuyến giám sát vòng rộng từ khu trọ đoàn Sa Ẩn kéo dài về phía thành cũ tây nam; Yết và Chồn trực ứng cứu tại chốt dự bị cách đó bốn trăm mét về phía đông bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ẩn mình sau bức tường gạch đổ nát trên đỉnh một tháp canh cũ cách khu lầu gỗ bỏ hoang khoảng một trăm tám mươi mét, Hổ giữ nguyên trạng thái nén hơi thở tuyệt đối. Sau năm ngày luyện Thủy Đoạn Ba xen kẽ ca kiểm tra hầm kết giới Đấu trường ban ngày, cơ thể anh hơi gầy đi một chút nhưng ánh mắt sau hai khe mặt nạ Bạch Hổ lại sắc lạnh và tĩnh lặng hơn hẳn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên cạnh anh, Dơi bỗng hơi nghiêng đầu sang trái, hai ngón tay đặt khẽ lên vành tai áp sát gió đêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có chuyển động ở tòa lầu gỗ lớn nhất giữa bãi thành cũ, — giọng Dơi hạ xuống cực thấp. — Hai người đang nói chuyện trên mái ngói tầng hai. Một người có nhịp bước nặng, gió quanh người có mùi cát khô — là Baki của Sa Ẩn. Người còn lại nhịp thở cực mảnh, giọng nói đều đều... khớp với gã Yakushi Kabuto ở Tháp Trung Tâm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lòng bàn tay Hổ lập tức đặt lên chuôi thanh Hắc Thiết Trường Đao bên hông trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baki của Sa Ẩn gặp riêng Yakushi Kabuto giữa đêm khuya tại khu thành cũ bỏ hoang. Đây chính là bằng chứng trực diện cho sự phản bội của đồng minh mà Hokage Đệ Tam cần."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn người thứ ba! — Dơi đột ngột căng cứng bờ vai, giọng gấp hẳn lên. — Nép ngay sát gờ mái hiên cách hai tên kia chưa đầy năm mét! Nhịp thở yếu, có tiếng ho nén rất khẽ trong cổ họng..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gekkō Hayate, — Hổ lập tức nhận ra cái tiếng ho mãn tính đặc trưng của vị Thượng nhẫn Đặc biệt làm giám khảo vòng sơ loại năm hôm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hayate đang đi tuần hoặc tình cờ bám theo Baki tới đây nghe lén một mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nguy rồi! Khoảng cách năm mét với Baki và Kabuto, chỉ cần Hayate ho lỡ một tiếng là mất mạng! — Hổ lập tức bóp vỡ ống khói trắng tầm ngắn thả lên gọi Yết và Chồn ứng cứu, đồng thời bật mạnh chân khỏi tháp canh cũ lao vút như một mũi tên đen xuyên qua màn mưa phùn hướng thẳng về phía tòa lầu gỗ. — Dơi, bám theo yểm trợ góc mù, bắn pháo hiệu báo động cấp Cụm ngay khi tới gần!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một trăm tám mươi mét mái ngói ẩm trơn dưới tốc độ chạy toàn lực của Hổ chỉ mất khoảng bảy giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng trong cuộc chiến giữa những Thượng nhẫn tinh nhuệ, bảy giây dài bằng cả một đời người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi Hổ chỉ còn cách tòa lầu gỗ sáu mươi mét, một tiếng ho khẽ không nén kịp vang lên từ gờ mái hiên, lập tức bị cắt ngang bởi tiếng rút kiếm sắc lẹm. Một bóng người mặc áo khoác xanh lao vọt ra khỏi góc khuất — Gekkō Hayate tung chiêu Tam Nhật Nguyệt Chi Vũ tạo ra ba cái bóng kiếm tấn công trực diện để mở đường máu rút về báo tin cho Hokage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng đối diện anh ta là Thượng nhẫn đầu bảng của Sa Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baki không hề lùi nửa bước. Hai lưỡi kiếm phân thân của Hayate bị hắn gạt lệch dễ dàng, thanh kiếm thật chém thẳng vào vai phải Baki nhưng bị lớp áo vải độn giáp dày kẹp chặt lại giữa cơ vai không rút ra được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng lại! — Hổ gầm khẽ, phóng liền hai thanh kunai buộc dây thép từ khoảng cách ba mươi mét nhắm thẳng vào cổ tay phải đang kết ấn của Baki để cắt đòn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai thanh kunai xé gió lao vút tới — nhưng một bóng áo khoác xám đã lướt ngang chặn giữa không trung, vung bàn tay phủ ánh sáng chakra xanh lam gạt phăng cả hai thanh thép rơi loảng xoảng xuống mái ngói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yakushi Kabuto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chính hai giây bị Kabuto cắt góc đó đã định đoạt tất cả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay trước mắt Hổ khi anh chỉ còn cách mái lầu gỗ chưa đầy mười lăm mét, bàn tay phải của Baki bọc trong một luồng gió trắng xoáy cực mạnh vung ngang một đường vô hình không tạo ra tiếng động lớn — Phong Chi Kiếm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"XOẸT!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Thanh kiếm sắt trên tay Gekkō Hayate vỡ tan thành hàng chục mảnh vụn bay tung tóe dưới ánh trăng. Luồng gió sắc hơn dao cạo không dừng lại mà xé toạc ngực áo Thượng nhẫn của Hayate một đường chéo sâu hoắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gekkō Hayate không kịp kêu lên một tiếng nào. Đôi mắt anh ta mở trừng nhìn về phía chiếc mặt nạ Bạch Hổ vừa đáp xuống cách mình mười bước chân, rồi cả thân hình gầy gò đổ ập xuống mái ngói ướt, máu tươi trào ra nhuộm đỏ cả một mảng ngói rêu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ chậm đúng ba giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi mắt đen sau lớp mặt nạ Bạch Hổ của Kōya lập tức lạnh xuống tới độ đóng băng. Không một lời hô hào, không một giây do dự, anh đáp thẳng xuống chắn trước thân thể đang thoi thóp của Hayate, lưỡi Hắc Thiết Trường Đao rút khỏi vỏ vung lên một vòng điện xanh lam sắc lạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ANBU Konoha! — con mắt duy nhất của Baki nheo lại đầy sát khí, đồng tử co rút khi thấy quả pháo hiệu báo động cấp Cụm từ phía Dơi vừa nổ bùng trên bầu trời cách đó ba chục mét. — Hắn đã thấy mặt ta và nghe thấy kế hoạch! Giết gọn cả hai tên này trước khi quân cứu viện tới!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Biết rồi, — giọng Yakushi Kabuto vẫn giữ nguyên cái âm điệu bình thản lạnh gáy; cặp kính tròn phản chiếu ánh trăng mờ, hai bàn tay hắn đồng loạt bùng sáng lên thứ chakra xanh lam sắc như dao mổ — Chưởng Tiên Thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kabuto không lao vào Hổ mà vọt cực nhanh sang sườn trái chặn thẳng đường đáp xuống của Dơi, hai bàn tay sáng xanh quét chéo nhắm thẳng vào gân cơ đùi và cổ họng Dơi với tốc độ hoàn toàn vượt xa cái mác \"Genin trượt sáu lần\". Dơi phải vội vã xoay người tung ba thanh phi tiêu cản nhịp, lùi trượt hai mét trên mái ngói ướt để tránh bị cắt đứt gân tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng tích tắc đó, Baki lao thẳng vào Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay phải vị Thượng nhẫn Sa Ẩn lại quấn đầy luồng gió xoáy đặc quánh của Phong Chi Kiếm — thứ nhẫn thuật không có hình dạng cố định, không thể đọc điểm dừng bằng mắt thường như vũ khí thép. Baki chém xuống một đường chéo cực nhanh nhắm thẳng vào cổ Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không lùi. Anh xoay nghiêng lưỡi Hắc Thiết Trường Đao đượm dày Lôi Mạch Lưu lên đón lệch góc chém — nhưng Phong Chi Kiếm không phải thép. Luồng gió áp suất cao đập vào mặt đao liền tản ra thành hàng chục lưỡi khí nhỏ sắc lẹm trượt dọc sống thép, xé toạc một đường dài ngang lớp giáp vai trái của Hổ làm máu tươi rỉ ra thấm ướt tay áo đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sức ép cận chiến của Thượng nhẫn đầu bảng Sa Ẩn quả thực nặng nề hơn hẳn đám trinh sát Làng Âm Thanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đao thuật của ngươi chỉ có thế thôi sao, chó săn Konoha? — Baki gằn giọng, bàn tay trái lập tức giơ lên chuẩn bị tung bồi nhát Phong Chi Kiếm thứ hai khóa chặt đường né sang phải của Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng Baki không biết: Hổ cố tình chịu xước vai trái chỉ để mượn đà trượt lùi, tiện chân đá tung một loạt ngói vỡ ướt sũng hất thẳng vào tầm mắt đối thủ rồi bật vọt ra đúng cự ly hơn mười mét — tầm cắt ổn định nhất mà anh vừa đổ máu cổ họng tập suốt năm ngày qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không bật Lôi Phược Quá Tải. Anh cắm ngược mũi Hắc Thiết Trường Đao xuống khe ngói trước mặt làm điểm tựa, hai bàn tay rảnh rỗi lập tức chuyển động liên hoàn qua chuỗi mười hai ấn tay. Nhịp ấn từ một tới tám cực nhanh, sang ấn thứ chín đến mười hai hơi chùng xuống đúng nửa nhịp để ép chặt lõi áp suất nước trong lồng ngực theo đúng lời chỉ của Dơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía sườn trái, thấy Hổ đứng ghìm ấn, Yakushi Kabuto lập tức đổi hướng định lao ngang cắt nhịp — nhưng Dơi đã kịp phóng liền một chùm dây thép gắn năm thanh kunai chắn kín khe hở giữa hai mái ngói, buộc Kabuto phải giơ hai bàn tay sáng xanh lên cắt dây, câu trọn ba giây sống còn cho Đội trưởng mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía trước mặt, Baki vừa gạt văng đám ngói vỡ, thấy chuỗi ấn tay dài bất thường của Hổ liền lập tức vung mạnh tay phải quét ra một dải Phong Chi Kiếm tầm xa để cắt ngang đòn thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhịp ấn cuối vừa khép kín."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Đoạn Ba!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tia nước mảnh như sợi chỉ bạc rít lên một tiếng chói tai xé rách màn mưa phùn từ miệng Hổ, lao thẳng tới chạm trán trực diện với dải Phong Chi Kiếm của Baki!"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"XẸT — RẮC!!!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia nước siêu áp suất chưa hoàn chỉnh của Hổ không đủ sức nghiền nát hoàn toàn đòn gió của Baki, nhưng nó đủ sắc để chém vỡ đôi tâm luồng gió xoáy ở giữa không trung. Phần tia nước còn sót lại tuy đã bắt đầu rung lắc mất ổn định nhưng vẫn lao vút qua trước ngực Baki, chém phăng một vệt sâu hoắm dọc mảng mái ngói ngay dưới mũi dép hắn khiến hàng loạt viên ngói vỡ nát bay tung tóe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baki giật mình bật lùi liền bốn bước sát mép mái lầu gỗ, con mắt duy nhất mở lớn thoáng hiện vẻ kinh ngạc thật sự khi nhìn đường cắt phẳng lì như bị lưỡi kiếm khổng lồ chém xuyên qua lớp ngói dày ngay dưới chân mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ Thủy Độn quái quỷ gì thế kia...?!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cổ họng Hổ nóng rát tanh mùi máu vì cú phát lực chưa thuần thục, lượng chakra sụt đi gần một phần ba chỉ sau một đòn — nhưng anh đã đạt được mục đích: đẩy lùi Baki khỏi chỗ Hayate và câu đủ thời gian cho vòng vây siết lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ hướng đông bắc cách đó chưa đầy một trăm năm mươi mét, tiếng bước chân xé gió dồn dập của Yết, Chồn và hai tổ tuần tra Cụm hai đang ập tới cực nhanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Baki! Rút ngay! — giọng Yakushi Kabuto vang lên sắc lạnh khi hắn đẩy lùi Dơi một bước rồi lập tức nhảy lùi về phía mép mái đối diện. — Lực lượng Cụm hai đang khép vòng vây! Ở lại thêm mười giây là lộ sạch kế hoạch đấy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Baki nghiến răng liếc nhìn chiếc mặt nạ Bạch Hổ lần cuối — ánh mắt ghi tạc mối hận sâu hoắm — rồi không ham chiến nữa. Kabuto vung tay ném thẳng ba quả cầu khói hóa chất trắng đặc cay xè mắt xuống giữa mái lầu gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"BỤP! BỤP!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Làn khói dày đặc tức thì nuốt trọn tầm nhìn trong bán kính hai mươi mét. Hổ rút phắt thanh Hắc Thiết Trường Đao, không đuổi mù vào làn khói hóa chất để tránh dính bẫy phản kích của Kabuto, mà lập tức xoay người lao thẳng về phía Gekkō Hayate đang nằm bất động trên mái ngói ướt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh quỳ sụp xuống cạnh đồng đội, hai ngón tay bọc găng đen ấn vội lên động mạch cổ của Hayate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không còn nhịp đập nào nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi mắt của vị Thượng nhẫn Đặc biệt đã mất hẳn tiêu cự, hướng thẳng lên bầu trời đêm mù sương. Lưỡi Phong Chi Kiếm của Baki đã chém đứt mạch máu lớn ngay từ nhát đầu tiên, gây mất máu ồ ạt không cách nào cứu nổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bàn tay trái của Hayate vẫn siết chặt nửa chuôi kiếm gãy. Còn ngón trỏ bàn tay phải nhuốm đầy máu tươi của anh ta lại đang đặt trên một tấm ngói xám vỡ ngay cạnh đầu gối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ cúi thấp xuống nhìn theo đầu ngón tay đã cứng lạnh của người chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bằng chút sinh lực cuối cùng trong những giây Hổ đang ghìm chân Baki, Gekkō Hayate đã cố gắng vạch gấp gáp lên mặt ngói ướt hai ký tự vỡ nét nguệch ngoạc bằng máu của chính mình — chữ \"Cát\" và chữ \"Rắn\"."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Tấm Màn Đã Rách",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Một giờ sáng Ngày hai mươi ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mưa phùn đã tạnh, chỉ còn lại thứ sương đêm lạnh buốt phủ lên khu thành cũ bỏ hoang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơn mười bóng áo choàng đen của Cụm hai và tổ pháp y Oinin đã phong tỏa kín toàn bộ chu vi khu lầu gỗ. Không ai nói chuyện ồn ào, cũng không có lấy một câu đùa cợt nào vang lên. Sự im lặng trước thi thể một Thượng nhẫn Konoha vừa ngã xuống ngay giữa lòng làng nặng trĩu đến mức gần như không thở nổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết quỳ bên cạnh thi thể Gekkō Hayate, cẩn thận kiểm tra miệng vết thương chéo sâu hoắm trên ngực áo xanh rồi kéo nhẹ tấm vải trắng phủ kín gương mặt tái nhợt của anh ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vết chém không có dấu ma sát của kim loại, mép thịt bị xé bằng luồng áp suất gió cực cao, — giọng Yết trầm thấp, khô khốc, hoàn toàn nghiêm nghị. — Đứt mạch máu lớn, mất máu chí mạng không cứu nổi. Dù cậu có tới sớm hơn một giây cũng không giữ được mạng anh ta đâu, Đội trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đứng im cách thi thể Hayate hai bước chân, hai tay buông thõng dọc thân người. Vết rách trên giáp vai trái anh đã được băng ép tạm bằng vải đen, cổ họng vẫn còn hơi khàn rát sau nhát Thủy Đoạn Ba ban nãy. Anh không đáp lời an ủi của Yết, chỉ nhìn chằm chằm vào hai ký tự viết bằng máu trên mảnh ngói xám mà Dơi vừa dùng khăn sạch gói lại làm vật chứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cụm trưởng Điêu bước tới đứng cạnh Hổ, ánh mắt sau lớp mặt nạ chim điêu lướt qua chiếc cáng vải trắng đang được hai thành viên Oinin nhẹ nhàng nâng lên khỏi mái ngói, rồi dừng lại ở mảnh ngói dính máu trên tay Dơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Baki của Sa Ẩn và Yakushi Kabuto, — giọng Điêu trầm đục, mang theo thứ sát khí nén chặt hiếm thấy ở một chỉ huy cấp Cụm. — Vậy là không còn gì để nghi ngờ nữa rồi. Đồng minh Sa Ẩn đã chính thức bán đứng hiệp ước, bắt tay cùng Orochimaru và Làng Âm Thanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cụm trưởng, — Hổ cất giọng trầm lạnh, ánh mắt không rời chiếc cáng chở thi thể Hayate đang khuất dần xuống cầu thang gỗ. — Hai tên đó đều đã biết ANBU Konoha chứng kiến tận mắt vụ giết người này. Baki sẽ không dừng kế hoạch lại đâu — ngược lại, chúng có thể sẽ đẩy nhanh việc bố trí người quanh Đấu trường Chung kết để ra tay trước khi Konoha kịp công khai vạch mặt chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng thế, — Điêu gật đầu gọn lỏn. — Tôi sẽ báo thẳng cho Phân bộ trưởng Mãng rồi mang báo cáo của cậu cùng mảnh ngói này lên đánh thức Hokage Đệ Tam ngay trong đêm nay. Cái chết của Gekkō Hayate không thể giấu mãi được, nhưng Đệ Tam sẽ là người quyết định thời điểm xé toạc tấm màn ngoại giao với Sa Ẩn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điêu dừng lại một nhịp, ánh mắt liếc xuống vết cắt phẳng lì dài gần hai mét còn hằn sâu trên mảng mái ngói nơi Baki vừa đứng lúc nãy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu mới cầm cuộn Thủy Độn của Đệ Nhị được năm ngày mà đã cắt được cả mảng ngói dày để đẩy lùi Baki rồi sao, Hổ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chưa hoàn chỉnh, — Hổ đáp thẳng thắn, không chút tự mãn. — Mất trọn chuỗi mười hai ấn, hao một phần ba chakra, tầm cắt mới giữ được khoảng mười mét và cổ họng vẫn bị áp suất phản nhẹ. Nếu lúc nãy Baki không sợ viện binh của Cụm hai ập tới mà ở lại đánh thêm một phút, thuộc hạ vẫn chưa chắc trụ nổi nếu không bật cấm thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trong vòng năm ngày mà giữ được mạng trước Baki và Kabuto, ép chúng rút lui để giữ nguyên thi thể cùng di ngôn của Hayate đã là quá đủ rồi, — Điêu đặt bàn tay bọc găng đen lên vai lành lặn của Hổ vỗ nhẹ một cái đầy sức nặng. — Đưa tiểu đội về trụ sở xử lý vết thương vai trái đi. Từ sáng mai, toàn bộ Phân bộ Tác chiến sẽ bước vào chế độ trực chiến cấp cao nhất cho tới ngày khai mạc Vòng Chung kết. Chúng ta chỉ còn đúng ba tuần để chuẩn bị cho một cuộc chiến thật sự ngay trên đất Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ thưa Cụm trưởng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi những người cuối cùng của tổ pháp y rút khỏi khu thành cũ, vầng trăng tàn trên bầu trời tây nam cũng vừa khuất hẳn sau tầng mây dày, chỉ để lại màn sương đêm lạnh buốt bao trùm những mái ngói rêu phong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đứng trên mép mái lầu gỗ đổ nát thêm vài giây, nuốt xuống chút vị sắt rỉ còn sót nơi cổ họng bỏng rát. Đằng xa sau làn sương đêm, mái vòm khổng lồ của Đấu trường Chung kết hiện lên lờ mờ như một con thú khổng lồ đang nằm im chờ máu đổ; còn trong bàn tay bọc găng đen của Dơi đứng bên cạnh, mảnh ngói vỡ khắc hai chữ \"Cát\" và \"Rắn\" bằng máu Gekkō Hayate vẫn còn lạnh ngắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu của người Konoha đã thực sự đổ xuống ngay trong tường làng. Không còn những trò thăm dò trong bóng tối, cũng chẳng còn lý do nào để giữ lại những nụ cười ngoại giao giả tạo nữa."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 9."
+}
