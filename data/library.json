@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Bão Ngầm Dưới Mặt Nạ",
       "subtitle": "Tachibana Kōya (Hổ) · Đội trưởng Tiểu đội Xung Kích ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 10 chương",
+      "statusLabel": "Đang cập nhật · Đã có 11 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 10,
-      "nextChapter": 11,
-      "verifiedFullTextRange": "1–10",
+      "latestVerifiedChapter": 11,
+      "nextChapter": 12,
+      "verifiedFullTextRange": "1–11",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -38,7 +38,8 @@
             "hoa-anh-bao-ngam-duoi-mat-na-ch-007",
             "hoa-anh-bao-ngam-duoi-mat-na-ch-008",
             "hoa-anh-bao-ngam-duoi-mat-na-ch-009",
-            "hoa-anh-bao-ngam-duoi-mat-na-ch-010"
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-010",
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-011"
           ]
         }
       ],
@@ -142,6 +143,16 @@
           "sectionCount": 4,
           "wordCount": 4588,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-010.json"
+        },
+        {
+          "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-011",
+          "number": 11,
+          "title": "Khe Nứt Trên Tường Lửa Tím",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 5385,
+          "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-011.json"
         }
       ]
     }
