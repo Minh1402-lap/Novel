@@ -1,0 +1,401 @@
+{
+  "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-013",
+  "storyId": "hoa-anh-bao-ngam-duoi-mat-na",
+  "number": 13,
+  "title": "Vành Đai Ngoài Thị Trấn Tanzaku",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 4305,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-21"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Hành Lang Bệnh Viện Và Cơn Giận Của Quán Bánh Trôi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn giờ chiều Ngày năm mươi bốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hành lang tầng ba Bệnh viện Konoha vắng lặng, mùi cồn sát trùng lạnh buốt bám chặt vào từng bức tường sơn trắng. Cánh cửa phòng hồi sức số hai vừa khép lại sau lưng bác sĩ trưởng khoa — bên trong là Hatake Kakashi vẫn đang nằm bất tỉnh với nhịp tim bình thường nhưng toàn bộ hệ thần kinh trung ương bị đánh sập hoàn toàn bởi ảo thuật của Uchiha Itachi. Lời chẩn đoán ngắn gọn đến lạnh người: không một y nhẫn nào ở Konoha đủ trình độ chữa khỏi chấn thương tinh thần cấp độ này, ngoại trừ một người duy nhất đang lưu lạc ngoài làng — công chúa Tsunade."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tachibana Kōya đứng tựa lưng vào bức tường đối diện cửa phòng bệnh trong bộ thường phục áo gile xanh lá của Giáo quan Trường Huấn luyện Sinh tồn. Đứng cạnh anh là Morino Ibiki đang khoanh tay tựa vai vào khung cửa sổ, còn Mitarashi Anko thì ngồi vắt vẻo trên chiếc ghế dài chờ bệnh nhân, một que tre bánh trôi trống không kẹp ngang khóe miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này Tachibana, — Anko nheo mắt nhìn Kōya, giọng đầy vẻ bực bội pha lẫn châm chọc. — Nghe đồn trưa nay hai tên phản nhẫn cấp S khoác áo mây đỏ ngồi uống trà ngay tại quán bánh trôi tủ của tôi, đúng lúc cậu đi ngang qua đầu ngõ hả? Sao cậu không tiện tay ném bát nước chấm vào mặt chúng cho đỡ mất chỗ ngồi của tôi?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô muốn tôi cầm thẻ gỗ Trường Huấn luyện Sinh tồn ra đập nhau với Uchiha Itachi và Quái nhân Làng Sương Mù à? — Kōya đáp tỉnh bơ, mắt vẫn nhìn thẳng xuống dãy gạch lát trắng. — Nếu cô thích thì lần sau thấy hai chiếc nón rơm đó quay lại, tôi thả chim tin báo cô chạy ra xin chữ ký trước nhé."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu bớt giả làm giáo quan hiền lành đi, — Anko hừ lạnh một tiếng, vẩy que tre chỉ thẳng vào mặt anh. — Hôm ở Rừng Chết cậu múa dao gọn thế nào tôi chưa quên đâu, chỉ có điều đụng tới Uchiha Itachi thì đúng là dù có cởi cái áo gile xanh kia ra, cả cậu lẫn tôi cũng chỉ đủ làm bia tập mắt cho hắn thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không phải chúng không kiêng nể, mà là chúng biết rất rõ Konoha đang hở sườn ở đâu, — Morino Ibiki cất giọng trầm đục, ánh mắt sắc lạnh hướng ra ô cửa kính nhìn xuống đoạn tường thành phía đông vẫn còn đang dựng giàn giáo sửa chữa. — Đội Kết giới vừa báo cáo sơ bộ về Cục Tình báo cách đây nửa tiếng. Uchiha Itachi từng là Đội trưởng ANBU Konoha. Hắn thuộc lòng mã nhận diện kết giới cũ chưa kịp thay hết sau vụ Phá Hủy Konoha, nên hai tên đó mới đi xuyên qua tường làng mà không làm rung nổi một sợi chuông báo động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya khẽ gật đầu. Điều đó giải thích trọn vẹn lỗ hổng chết người trưa nay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn một chuyện nữa, Giáo quan Tachibana, — Ibiki liếc xéo sang Kōya một cái rất ngắn, khóe miệng đầy sẹo hơi nhếch lên. — Nghe nói tối nay trường sinh tồn của cậu lại có lịch đi thực địa dài ngày hướng tây bắc à? Đi đường nhớ mặc áo ấm vào, mấy hôm nay trên mấy dải đồi gần thị trấn Tanzaku lắm \"chuột trắng\" bò ra khỏi hang lắm đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anko hơi nhướn mày nhìn hai gã đàn ông nói chuyện bằng thứ mật mã nửa đùa nửa thật, nhưng cô ta đủ tinh ý để không hỏi chen vào. Kōya chỉ đút hai tay vào túi áo gile, gật đầu chào cả hai rồi quay lưng bước xuống cầu thang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy hai mươi phút sau, dưới lòng Trụ sở Cục Ám Bộ, mệnh lệnh xuất kích chính thức được niêm phong đặt thẳng lên bàn phòng chỉ huy Cụm hai."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Lần Đầu Cầm Quân Hai Tiểu Đội",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tám giờ tối Ngày năm mươi bốn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng chuẩn bị của Cụm hai sáng rực ánh đèn dầu. Khác với những buổi giao nhiệm vụ trước đây chỉ có bốn thành viên Tiểu đội Hổ, tối nay trong phòng đứng đủ tám cái bóng áo choàng đen đeo mặt nạ sứ chia làm hai hàng thẳng tắp: bốn người Tiểu đội Hổ bên trái và bốn người Tiểu đội hai bên phải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cụm trưởng Điêu đứng trước tấm bản đồ miền tây bắc Hỏa Quốc, giọng trầm khô phổ biến mệnh lệnh trực tiếp từ Tổng chỉ huy Sư — được Hokage Đệ Tam phê chuẩn khẩn từ giường bệnh trước khi bàn giao hoàn toàn quyền điều hành tạm thời cho hội đồng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hai nguồn tin tình báo độc lập của Phân bộ Phản gián vừa xác nhận cùng lúc chiều nay. Thứ nhất, hướng rút của Uchiha Itachi và Hoshigaki Kisame không ra khỏi Hỏa Quốc mà đi thẳng về phía tây bắc — đúng hướng thị trấn Tanzaku nơi ngài Jiraiya đang tìm kiếm công chúa Tsunade. Thứ hai, tàn dư ROOT của Danzo vừa bí mật điều một toán năm đặc vụ mặt nạ trắng rời Konoha từ rạng sáng nay theo đường rừng tây bắc, mang theo khí cụ phong ấn và độc dược hướng thẳng về vành đai thị trấn Tanzaku."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí trong căn phòng đá lạnh xuống thấy rõ. Ai trong Cục Ám Bộ cũng hiểu ý đồ của Shimura Danzo: khi Hokage Đệ Tam vừa thoái vị, chỉ cần cản đường hoặc khiến Tsunade không thể trở về Konoha đúng hạn, phe diều hâu của Danzo sẽ có lý do ép hội đồng đưa lão lên ghế Hokage Đệ Ngũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vì Cụm ba vẫn đang tái cơ cấu sau trận tường đông, tôi buộc phải ở lại chỉ huy hai tiểu đội còn lại của Cụm hai giữ trục nội đô Konoha, — Điêu quay sang nhìn thẳng vào chiếc mặt nạ Bạch Hổ đứng đầu hàng bên trái. — Nhiệm vụ đánh chặn ngoài biên giới lần này giao cho Cụm phó Hổ trực tiếp cầm quân hai tiểu đội — Tiểu đội Hổ và Tiểu đội hai — tổng cộng tám chiến binh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Điêu chỉ thẳng vào vùng đồi rừng thông cách thị trấn Tanzaku mười hai kilomet về phía nam trên bản đồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mục tiêu: hành quân tốc độ cao cắt đường toán năm đặc vụ ROOT trước khi chúng tiếp cận vành đai thị trấn Tanzaku, tước bỏ toàn bộ độc dược và ngăn chặn mọi hành vi cản đường công chúa Tsunade. Sau khi dọn sạch mũi ROOT, chốt vành đai cảnh giới vòng ngoài cách thị trấn ít nhất năm kilomet để đề phòng lính Làng Âm Thanh hoặc hai tên áo mây đỏ đánh úp sau lưng ngài Jiraiya. Nguyên tắc tuyệt đối: không lộ diện trước công chúa Tsunade và ngài Jiraiya, không can thiệp vào cuộc thương lượng chính trị. Xuất phát sau mười phút!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Điêu xoay người bước ra khỏi phòng, giao trọn quyền điều hành hiện trường lại cho Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi cánh cửa gỗ khép lại, sự im lặng kéo dài đúng hai giây trong căn phòng đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng đầu hàng bên phải là Đội trưởng Tiểu đội hai — mật danh Báo, một cựu binh hai mươi bảy tuổi đeo mặt nạ báo đốm vàng sẫm, vào ANBU trước Kōya hai năm. Báo khoanh hai tay trước ngực, dáng đứng không hề vô lễ nhưng ánh mắt sau hai khe mặt nạ nhìn sang Hổ lại mang theo thứ lạnh nhạt dò xét rất rõ ràng của một sĩ quan kỳ cựu vừa bị đặt dưới quyền chỉ huy của kẻ ít tuổi hơn mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cụm phó Hổ, — giọng Báo trầm đục, gọn lỏn. — Tiểu đội hai của tôi chuyên đánh bọc sườn và truy kích đường dài, không quen chạy theo kiểu lao đầu vào chém trực diện như các đội xung kích trẻ đâu. Cậu định chia đội hình hành quân thế nào thì nói gọn đi, chúng tôi không muốn mất mạng vì lệnh nửa vời ngoài biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí giữa hai hàng chiến binh hơi căng lên. Yết đứng sau lưng Hổ khẽ nheo mắt định mở miệng vặn lại, nhưng Hổ chỉ giơ nhẹ hai ngón tay bên hông ra hiệu cô im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya không hề nổi nóng, cũng không lấy cái danh Cụm phó hay công trạng cứu Đệ Tam ra đè người. Anh bước tới mép bàn bản đồ, đặt ngón trỏ lên dải hẻm núi rừng thông cách Tanzaku mười hai kilomet rồi nhìn thẳng vào mặt nạ báo đốm của Báo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết rõ điểm mạnh của Tiểu đội hai. Đường rừng tây bắc có hai lối dẫn tới Tanzaku: đường mòn ven suối cho khách bộ hành và dải hẻm thông trên sườn núi cao dành cho nhẫn giả di chuyển ẩn. Bọn ROOT chắc chắn đi đường hẻm thông, và thói quen của chúng là luôn rải bột phấn cảm ứng ở ngã ba đầu hẻm kèm một tên bọc hậu đi chậm hơn toán chính hai trăm mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ chỉ nhanh hai mũi tên ngắn trên bản đồ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tiểu đội hai của anh tốc độ hành quân tốt hơn, nhận mũi vòng sườn tây cắt qua đỉnh đồi cao hơn để vượt lên trước khóa chặt đầu ra phía bắc hẻm thông — tuyệt đối không đụng mặt trực diện khi chưa có tín hiệu. Tiểu đội Hổ đi sau bám dấu, Dơi lọc âm thanh xác định đúng tên bọc hậu rồi ép toán ROOT lùi thẳng vào miệng lưới của Tiểu đội hai. Anh chỉ huy toàn quyền chiến thuật bên cánh tây, tôi giữ mũi chính diện và chịu trách nhiệm cuối cùng cho toàn chiến dịch. Có vấn đề gì không, Đội trưởng Báo?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo nhìn chằm chằm vào hai mũi tên trên bản đồ suốt ba giây. Phương án không hề bắt Tiểu đội hai làm bia đỡ đạn, không can thiệp vào cách đánh nội bộ của tiểu đội, lại đọc trúng thói quen rải phấn và tách người bọc hậu của ROOT."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ ràng và không thừa chữ, — Báo hạ tay xuống, gật đầu một cái ngắn gọn nhưng đã mất hẳn vẻ dò xét ban đầu. — Tiểu đội hai nhận mũi sườn tây. Đừng để đội cậu tới chậm quá là được, Cụm phó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu đội tôi tới chậm thì anh cứ việc trừ thẳng vào tiền thưởng chiến dịch của tôi, — Hổ đáp gọn, xoay người hướng ra cửa ngầm phía bắc. — Kiểm tra trang bị lần cuối. Lên đường!"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Hẻm Thông Phủ Sương Đêm",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Đêm Ngày năm mươi sáu — hai ngày sau khi rời Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơn một trăm năm mươi kilomet đường rừng tây bắc bị tám cái bóng ANBU vượt qua bằng tốc độ hành quân cưỡng bức suốt hai đêm liên tiếp. Mười một giờ đêm, tại dải hẻm núi rừng thông rậm rạp cách thị trấn Tanzaku đúng mười hai kilomet về phía nam, sương núi đầu hạ đổ xuống đặc quánh, tầm nhìn dưới tán cây thu hẹp xuống chỉ còn mười lăm mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên cành thông cao mười hai mét ở sườn đông hẻm núi, Hổ thu mình sát thân gỗ ẩm. Đúng như anh dự đoán từ trước khi xuất phát, Tiểu đội hai của Báo đã vòng vượt sườn tây lên khóa kín cửa bắc hẻm núi cách đây hai mươi phút và vừa gửi lại một tiếng chim cú cực ngắn xác nhận vị trí đã ổn định."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay bên cạnh Hổ, Dơi hạ hai ngón tay khỏi vành tai trái, giọng nhỏ như hơi thở:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Năm mục tiêu đã lọt hoàn toàn vào lòng hẻm. Bốn tên đi trước cách nhau năm mét, một tên bọc hậu đi chậm phía sau một trăm tám mươi mét. Tên đi đầu mang một ống trụ kim loại dài chừng ba mươi centimet sau lưng, nhịp thở trầm nặng — nhiều khả năng là chỉ huy toán ROOT."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Yết khóa gọn tên bọc hậu không để hắn kịp phát pháo hiệu, — Hổ ra lệnh khẽ, tay trái siết chuôi Hắc Thiết Trường Đao bên hông trái. — Chồn theo sát sườn trái tôi ép bốn tên chính dồn về cửa bắc. Dơi giữ cành cao khóa góc mù cho cả hai tiểu đội. Triển khai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa tới mười giây sau, phía sau hẻm núi vang lên một tiếng \"phập\" cực nhỏ rồi im bặt — Yết đã phóng kim độc kết liễu tên bọc hậu từ góc mù trước khi hắn kịp mở miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc đó, Hổ và Chồn từ hai bên sườn đông lao thẳng xuống giữa lòng hẻm núi chắn ngang đường rút về phía nam của bốn tên ROOT còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn cái bóng áo choàng đen đeo mặt nạ sứ trắng trơn khựng phắt lại giữa đám lá thông khô. Kẻ đi đầu vóc dáng cao gầy, đeo bên hông một thanh đoản kiếm thẳng và một ống trụ kim loại bọc vải dầu đen — ánh mắt sau hai khe mặt nạ trắng lạnh lẽo vô cảm như xác chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ANBU chính quy, — giọng tên chỉ huy ROOT khàn khô, không chút ngạc nhiên. — Đừng dây dưa. Giết sạch đường trước rồi băng qua cửa bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn tên mặt nạ trắng không hề do dự, quay đầu lao vút về hướng bắc hẻm núi — đâm thẳng vào đúng miệng lưới mà Tiểu đội hai của Đội trưởng Báo đã giăng sẵn."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"VÚT — KENG — ẦM!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàng chục sợi dây thép buộc bùa nổ nhỏ căng chéo giữa các thân thông phía bắc giật căng rồi phát nổ liên tiếp. Bốn bóng áo choàng đen của Tiểu đội hai từ trên tầng tán đổ ập xuống như một đàn báo săn, đoản kiếm và kunai vung lên khóa chặt hai tên ROOT đi đầu vào thế cận chiến tàn khốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sườn trái bị hở! Một tên mặt nạ trắng dùng Thổ Độn chui ngầm! — tiếng cảnh báo gọn lỏn của Dơi từ trên cành cao vang xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay sát chân một thành viên trẻ của Tiểu đội hai đang mải ép góc tên ROOT thứ nhất, mặt đất bùn ẩm trồi lên một cánh tay cầm đoản kiếm đâm thẳng lên đùi trong cậu ta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không cần Hổ phải nhắc, Chồn đang chạy mũi trái bật vọt tới, vung thanh kunai gạt lệch mũi kiếm đâm từ dưới đất lên trong gang tấc. Mũi thép chỉ kịp rạch một đường nông trên bắp đùi thành viên Tiểu đội hai thay vì đứt động mạch. Chồn xoay người tung cú đá ngang gót giày nện thẳng vào cằm tên ROOT vừa nhô đầu khỏi mặt đất, hất hắn ngã ngửa ra sau rồi lao tới dứt điểm gọn bằng một nhát kunai cắm thẳng vào cổ họng hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Báo đang khóa kiếm với tên ROOT thứ hai thoáng liếc thấy pha cứu đồng đội gọn gàng của Chồn, khẽ gật đầu một cái rồi xoay cổ tay hạ gục tên trước mặt bằng một nhát chém chéo sắc lạnh ngang cổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía giữa hẻm núi, tên ROOT thứ tư vừa tung ra một làn khói màu trắng đục không mùi — độc tê liệt thần kinh — định trùm kín khu vực giao tranh để đồng bọn rút lui. Một làn gió độc màu tím nhạt từ ống tay áo của Yết ập tới trung hòa góc lan; theo sát là bốn cây kim bạc cắm phập vào khớp vai và đầu gối khiến hắn khuỵu gối đổ sập xuống đất, mất hoàn toàn sức chiến đấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng lúc đó, tên chỉ huy ROOT — kẻ mang ống trụ kim loại sau lưng — nhận ra toàn bộ cánh quân của mình đã bị hai tiểu đội ANBU bóp nghẹt. Hắn không thèm ngoái lại cứu đồng đội mà quay phắt người lao thẳng về phía Hổ để mở đường máu rút ngược về hướng đông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn kết gọn bốn ấn tay cực nhanh trong lúc chạy; hai bóng phân thân đậm đặc tách ra từ sau lưng hắn, vung đoản kiếm thẳng bọc luồng Phong Độn sắc lẹm đánh chéo từ ba hướng khóa kín toàn bộ góc né của Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đứng vững giữa lòng hẻm đầy sương, không hề bật cấm thuật. Anh xoay ngang thanh Hắc Thiết Trường Đao đượm Lôi Mạch Lưu, vung một đường vòng cung xóa tan hai bóng phân thân thành khói trắng — nhưng bản thể tên chỉ huy ROOT đã tận dụng đúng nửa giây đó lách sát xuống tầm thấp, đâm ngược mũi đoản kiếm bọc gió sắc thẳng vào cổ tay cầm đao của Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"CHOANG!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai lưỡi thép chạm nhau tóe lửa xanh trắng. Dòng điện ngầm Lôi Mạch Lưu truyền qua thanh đoản kiếm làm cổ tay tên chỉ huy ROOT giật tê đúng nửa giây — nhưng khác với những đối thủ bình thường, gã cựu phản gián của Danzo này không hề buông kiếm mà đổi sang tay trái rút thanh kunai đâm bồi thẳng vào giữa mặt nạ Bạch Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ nghiêng đầu né mũi kunai chỉ cách mặt nạ sứ hai centimet, chân phải đạp mạnh vào đầu gối đối phương bật ngược ra sau tám mét rồi cắm mũi đao xuống đất. Hai bàn tay anh lướt qua chuỗi mười hai ấn tay với tốc độ đã được rút gọn xuống chỉ còn hơn hai giây sau ba tuần khổ luyện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy ROOT thấy chuỗi ấn Thủy Độn dài liền vung tay phóng ra một dải Phong Độn cắt ngang mặt đất để ngắt đòn — nhưng hắn đã chậm một nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Đoạn Ba!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia nước siêu áp suất mảnh như lưỡi kiếm trong suốt rít lên chói tai xé toạc màn sương đêm, chém vỡ tan dải Phong Độn rồi lao thẳng tới cắt đứt phăng thanh đoản kiếm sắt trên tay tên chỉ huy ROOT, tiện đà cắt đứt luôn dây đeo chiếc ống trụ kim loại sau lưng hắn làm nó rơi \"cạch\" xuống nền lá thông."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy ROOT bị lực cắt ép trượt lùi năm bước, lớp áo giáp ngực rách toạc một đường rỉ máu. Thấy hai thuộc hạ trước mặt đã tắt thở, tên bọc hậu phía sau mất hẳn tín hiệu còn tám chiến binh ANBU đã khép kín cả hai đầu hẻm, gã chỉ huy tung một lá bùa chớp mù mắt kèm quả bom khói đặc quánh, lao tới xốc vai kéo theo tên thuộc hạ bị Yết ghim kim trọng thương nhảy vọt lên vách đá phía đông biến mất vào rừng già."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không ra lệnh đuổi mù vào đêm sương dày tránh bẫy tự sát của ROOT. Anh tra thanh Hắc Thiết Trường Đao vào vỏ, bước tới nhặt chiếc ống trụ kim loại bọc vải dầu đen lên mở nắp kiểm tra dưới ánh đèn soi của Dơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong là ba lọ độc lỏng trong suốt không màu không mùi và một mảnh mật lệnh không chữ ký viết gọn: *Chặn đường hồi hương của Tsunade tại đèo nam Tanzaku. Không để lại nhân chứng.*"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết nhanh chóng bước tới băng ép vết rách nông trên bắp đùi cho thành viên trẻ của Tiểu đội hai, còn Đội trưởng Báo chậm rãi kiểm tra qua ba cái xác mặt nạ trắng — cả ba đều đã tắt thở, không lưu lại dấu hiệu nhận dạng nào — rồi bước lại đứng cạnh Hổ, ánh mắt sau mặt nạ báo đốm nhìn xuống chiếc ống trụ kim loại rồi ngước lên nhìn anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba tên chết, hai tên trọng thương bỏ chạy tay trắng, giữ nguyên vẹn tám người chỉ xước nhẹ một bắp đùi, — giọng Báo trầm xuống, không còn chút lạnh nhạt nào như ở trụ sở. — Cụm phó chia cánh chuẩn đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhờ đội anh khóa cửa bắc kịp lúc thôi, — Hổ đóng chặt nắp ống trụ kim loại niêm phong vào túi vật chứng. — Xử lý sạch dấu vết ba cái xác rồi tiến lên đỉnh đồi phía nam Tanzaku cách thị trấn sáu kilomet lập chốt cảnh giới vòng ngoài. Chưa xong việc đâu."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Tiếng Gầm Của Tam Nhẫn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chín giờ sáng Ngày năm mươi bảy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nắng sớm vùng đồi tây bắc Hỏa Quốc trong vắt, soi rõ cả một thung lũng đất đỏ rộng lớn nằm cách thị trấn Tanzaku khoảng sáu kilomet về phía đông nam. Trên đỉnh một mỏm đồi rừng thông khuất tầm nhìn, hai tiểu đội của Cụm phó Hổ đang ẩn mình giữ chốt cảnh giới vòng ngoài sau khi hoàn tất việc dọn hiện trường hẻm thông đêm qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"ẦM — ẦM — ẦM!\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba tiếng nổ long trời lở đất nối tiếp nhau dội lên từ giữa thung lũng đất đỏ cách đỉnh đồi sáu kilomet. Mặt đất dưới chân tám chiến binh ANBU rung chuyển dữ dội như vừa hứng trọn một trận động đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba cột khói trắng khổng lồ cao hàng trăm mét bùng nổ gần như cùng lúc, che kín cả nửa bầu trời phía trên thung lũng. Khi gió sớm vừa thổi tan lớp khói đặc, hình dáng của ba sinh vật truyền thuyết khổng lồ hiện ra sừng sững giữa nền trời xanh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một con cóc khổng lồ màu đỏ thẫm mặc áo khoác xanh, miệng ngậm tẩu thuốc lớn và tay cầm thanh đoản kiếm to bằng cả tòa nhà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đối diện nó là một con ốc sên khổng lồ màu trắng điểm sọc xanh cao ngang đỉnh đồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và đối mặt với cả hai, uốn lượn vươn cao hơn cả những rặng thông xung quanh là một con rắn khổng lồ màu tím thẫm dài cả trăm mét, vẩy sáng bóng dưới nắng sớm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không cần tới cự ly gần, chỉ nhìn đúng ba thú thông linh truyền thuyết ấy, cả tám chiến binh ANBU đều lạnh gáy hiểu ngay điều gì đang diễn ra dưới thung lũng: Jiraiya, công chúa Tsunade và Orochimaru."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đại chiến Tam Nhẫn Huyền Thoại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên đỉnh đồi thông cách đó sáu kilomet, ngay cả Đội trưởng Báo kỳ cựu hay Yết mồm độc cũng đều im bặt. Từng đợt lửa dầu đỏ rực phụt cao hàng chục mét đốt cháy cả một mảng trời, theo sau là những tiếng gầm rung chuyển lá thông và bụi đất mù mịt bốc lên mỗi lần thân con rắn tím khổng lồ quật nát vách đá thung lũng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn nuốt khan một cái sau lớp mặt nạ chồn trắng, giọng khẽ đến mức gần như bị dư chấn từ thung lũng nuốt mất:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đội trưởng... đó mới là sức mạnh thật sự của Tam Nhẫn khi đánh hết sức sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng, — Hổ đứng bất động trên mỏm đá, bàn tay trái đặt hờ trên chuôi thanh Hắc Thiết Trường Đao bên hông trái, đôi mắt dõi thẳng vào biển lửa đang bùng lên phía xa. — Và đó cũng là lý do lệnh của Tổng chỉ huy Sư cấm chúng ta bước chân vào vòng trong dưới năm kilomet quanh vị trí của ngài Jiraiya và công chúa Tsunade. Ở tầm đó, một tiểu đội ANBU lao vào không giúp được gì ngoài việc biến thành tro bụi dư chấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhưng nhìn thế trận kia... con cóc đỏ và con ốc sên trắng đang áp đảo con rắn tím rồi, — Dơi quan sát kỹ hướng dịch chuyển của ba khối bóng khổng lồ phía xa rồi báo gọn. — Có vẻ hai cánh tay bị Hokage Đệ Tam phế ở Đấu trường thực sự đã khiến Orochimaru không thể trụ nổi trước hai vị Tam Nhẫn còn lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ chưa đầy mười phút sau, một tiếng nổ kinh thiên động địa cuối cùng rung chuyển cả vùng đồi khi thanh đoản kiếm khổng lồ giáng thẳng từ trên cao xuống ghim chặt đầu con rắn tím xuống mặt đất, ép nó phải giải thông linh tan thành một màn khói trắng khổng lồ rút lui. Ba cột khói thông linh dần tan biến vào bầu trời xanh ngắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả thung lũng dần lắng xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ quay người nhìn bảy chiến binh đang chờ lệnh phía sau mình, giọng trầm lạnh và dứt khoát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trận chiến đã kết thúc. Toán ROOT đã bị chặn gãy mũi từ đêm qua, đường về Konoha của công chúa Tsunade đã sạch bóng kẻ cản trở. Toàn bộ hai tiểu đội rút ngầm theo tuyến rừng đông nam trở về làng ngay bây giờ — tuyệt đối giữ nguyên khoảng cách không để lộ tung tích trước đoàn của ngài Jiraiya."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ thưa Cụm phó! — bảy cái bóng cúi đầu nhận lệnh gọn gàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi tám cái bóng áo choàng đen lặng lẽ lướt đi trên những ngọn thông hướng về phía Konoha, Kōya ngoái nhìn lại thung lũng đất đỏ tan hoang phía sau lần cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Công chúa Tsunade đã đứng cùng chiến tuyến với ngài Jiraiya — ngày vị Hokage Đệ Ngũ trở về tiếp quản Konoha chắc chắn không còn xa. Còn trong túi vật chứng bên hông Hổ, ba lọ độc lỏng và mảnh mật lệnh không chữ ký của ROOT vẫn nằm lạnh ngắt, nhắc anh rằng cuộc chiến ngầm dưới lòng đất Konoha sẽ chỉ còn khốc liệt hơn nữa dưới triều đại mới."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 13."
+}

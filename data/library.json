@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Bão Ngầm Dưới Mặt Nạ",
       "subtitle": "Tachibana Kōya (Hổ) · Đội trưởng Tiểu đội Xung Kích ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 12 chương",
+      "statusLabel": "Đang cập nhật · Đã có 13 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 12,
-      "nextChapter": 13,
-      "verifiedFullTextRange": "1–12",
+      "latestVerifiedChapter": 13,
+      "nextChapter": 14,
+      "verifiedFullTextRange": "1–13",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -40,7 +40,8 @@
             "hoa-anh-bao-ngam-duoi-mat-na-ch-009",
             "hoa-anh-bao-ngam-duoi-mat-na-ch-010",
             "hoa-anh-bao-ngam-duoi-mat-na-ch-011",
-            "hoa-anh-bao-ngam-duoi-mat-na-ch-012"
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-012",
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-013"
           ]
         }
       ],
@@ -164,6 +165,16 @@
           "sectionCount": 4,
           "wordCount": 4469,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-012.json"
+        },
+        {
+          "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-013",
+          "number": 13,
+          "title": "Vành Đai Ngoài Thị Trấn Tanzaku",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 4,
+          "wordCount": 4305,
+          "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-013.json"
         }
       ]
     }
