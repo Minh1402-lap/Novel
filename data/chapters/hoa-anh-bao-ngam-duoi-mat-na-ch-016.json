@@ -1,0 +1,681 @@
+{
+  "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-016",
+  "storyId": "hoa-anh-bao-ngam-duoi-mat-na",
+  "number": 16,
+  "title": "Tuyết Đỏ Trên Bờ Băng",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6584,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-22"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": "I. Con Tàu Chở Muối Và Con Tàu Chở Diễn Viên",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gió bắc thổi từ vịnh biển vào bến cảng Kiri-no-Hama mang theo mùi muối mặn chát và mùi cá trích ướp lạnh buốt sống mũi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm giờ bốn mươi sáng Ngày sáu mươi sáu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới ánh đèn dầu vàng vọt trên bầu trời xám chì, hàng chục phu khuân vác đang hối hả chuyển hàng lên các tàu buôn trước khi thủy triều xuống. Ở cầu tàu số ba phía nam bến, tiếng loa sắt và đèn pha sáng rực hắt lên mạn một con tàu hơi nước sơn trắng cỡ lớn mang cờ hiệu đoàn làm phim Hỏa Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách đó một trăm hai mươi mét về phía bắc, trên boong sau hoàn toàn vắng bóng thủy thủ của chiếc tàu chở hàng cũ kỹ mang tên Bạch Hải, Tachibana Kōya đang cúi người siết chặt sợi dây thừng buộc lô thùng cá muối vào lan can gỗ. Chiếc áo vải bông dày sờn vai, khăn len quấn nửa cằm và mũ lưỡi trai kéo sụp che kín diện mạo lẫn hình xăm trên cánh tay. Gió biển rít mạnh qua mạn gỗ, đủ át sạch mọi tiếng nói hạ thấp trong phạm vi năm mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này anh phụ tàu mới, — giọng Yết vang lên ngay sát bên trái, nhỏ nhưng sắc như dao cạo, trong khi cô thản nhiên vác gọn bao muối bốn mươi kilôgam ném phịch xuống sàn. — Cậu cứ nhìn chằm chằm sang con tàu trắng bên kia thêm hai phút nữa là ông đội trưởng cũ của cậu sẽ tưởng chúng ta là cướp biển định bắt cóc nữ diễn viên đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhìn cho rõ mặt khách hàng để lỡ phải vớt xác dưới biển băng còn biết ai mà vớt, — Kōya kéo gút dây thừng chặt đến mức gỗ lan can kêu cọt kẹt, giọng đều đều. — Cô ném kiểu đó vỡ bao muối, lát lão thuyền trưởng trừ nửa tiền công thì tối nay thằng nhóc kia lại phải ăn cá sống trừ bữa đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách họ bốn mét, cậu lính trẻ nhất nhóm đang ngồi xổm giả vờ gỡ lưới, nghe nhắc tới mình liền ngẩng đầu lên, giọng hạ thấp sát mặt gió:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe mấy gã khoang dưới bảo băng trôi năm nay dạt xuống sớm lắm. Cả hòn đảo quanh năm phủ tuyết trắng xóa, chắc đẹp lắm nhỉ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đẹp lắm, — Dơi ngồi tựa lưng vào cột buồm ngay cạnh, tay mân mê chiếc còi gỗ, giọng phẳng lặng đến rợn người. — Đẹp nhất là lúc bị đâm thủng bụng nằm úp mặt xuống tuyết trắng tinh. Máu đỏ nổi bật lắm, nhìn từ cách hai trăm mét cũng không sợ lạc xác. Dở mỗi cái là mười lăm phút sau thì đóng băng cứng ngắc như khúc củi, lúc đồng đội khiêng về phải cưa bớt chân tay mới nhét vừa hòm gỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cậu lính trẻ khựng lại nửa nhịp rồi khẽ hừ mũi, đáp tỉnh rụi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vậy tôi cố không chết trước anh. Nếu anh ngã trước, tôi hứa sẽ dùng lửa rã đông cho anh mềm ra rồi mới cuộn lại mang về, khỏi phải cưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khá hơn hai tháng trước rồi đấy, — Kōya nhếch mép cười nhạt dưới lớp khăn len. — Ít nhất bây giờ biết dùng lửa đúng chỗ thay vì đứng đọc diễn văn bảo vệ hòa bình."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu cũng đừng đắc ý sớm quá, — Yết phủi tay, tựa hông vào đống thùng gỗ liếc xéo anh. — Rạng sáng hôm kia trong cái hầm mỏ cũ kia, ai là người lao thẳng vào con trâu bọc giáp bạc suýt bị nó tống dính tường nhỉ? Nếu thằng nhóc này không ném liền sáu lá bùa ép nóng cái lõi sắt đó lên, sáng nay tôi lại phải ngồi khâu thêm mười mấy mũi trên ngực cậu rồi. Sang đất của bọn nó, đối thủ không chỉ có một bộ giáp đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya không cãi lại. Anh buộc nốt đầu dây cuối cùng, ánh mắt thoáng tối đi. Yết nói không sai — cái thói quen lao lên chốt hạ kẻ mạnh nhất bằng tốc độ vẫn còn vương lại trong phản xạ của anh. Một bộ giáp nguyên mẫu ở Hỏa Quốc đã đủ nuốt trọn lưới sét; sang tận sào huyệt của Kazahana Dotō, thứ chờ họ phía trước chắc chắn là phiên bản hoàn chỉnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng lúc đó, tiếng còi hơi trầm đục vang lên từ cầu tàu số ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya nghiêng đầu qua góc khuất cột gỗ nhìn sang con tàu trắng lần cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên cầu dẫn, nữ diễn viên Fujikaze Yukie — tức công chúa lưu vong Kazahana Koyuki — bước lên boong trong chiếc áo choàng lông trắng muốt, gương mặt lạnh tanh mệt mỏi giữa đám nhân viên đoàn phim ồn ào. Đi ngay phía sau là Đội bảy: Naruto vẫn vung vẩy sổ xin chữ ký để Sakura gõ đầu, Sasuke đứng tách riêng bên lan can với sắc mặt u ám lạnh lẽo chưa dứt dư chấn, còn Hatake Kakashi đứng gần cầu thang boong trên, tay cầm cuốn sách bìa cam quen thuộc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vai trái Kakashi vẫn còn thoáng nét cứng nhẹ của người mới xuất viện vài hôm, nhưng con mắt phải duy nhất không hề đọc lấy một chữ. Ánh nhìn lười biếng mà sắc như lưỡi dao ấy quét chậm rãi dọc bến cảng, lướt qua từng nóc nhà kho..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rồi dừng lại đúng một giây trên boong sau con tàu chở cá muối Bạch Hải, nơi bốn gã phụ tàu đang đứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya không né tránh, không thả ra một tia sát khí hay dao động chakra nào. Anh chỉ bình thản nhấc chiếc thùng gỗ rỗng lên vai, xoay lưng bước chậm rãi về phía cửa khoang hàng như bất kỳ tên phu cảng mệt mỏi nào khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía bên kia, khóe mắt Kakashi khẽ cong lên một đường gần như không thể nhận ra, rồi anh lại cúi xuống lật trang sách, quay người bước vào khoang khách. Không một tín hiệu, không một câu chào. Hai con đường song song — ngoài sáng và trong tối — không được phép cắt nhau trước ngưỡng sinh tử."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đi thôi, — Kōya nói khẽ khi bước xuống cầu thang gỗ sặc mùi muối cá. — Con tàu trắng kéo neo rồi. Bạch Hải sẽ xuất bến sau họ hai mươi phút. Ngủ luân phiên hai ngày vượt biển đi, chạm bờ băng rồi thì không còn giờ nào ngủ yên đâu."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "order": 2,
+      "heading": "II. Đổ Bộ Vịnh Băng Và Giao Dịch Trong Bão Tuyết",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai ngày sau. Một giờ mười lăm sáng Ngày sáu mươi tám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhiệt độ ngoài boong đã tụt xuống dưới âm mười độ. Gió biển phương Bắc biến thành từng đợt bão tuyết khô khốc quất hạt băng sắc như mảnh kính vào mạn tàu. Dưới làn nước đen đặc quánh, những tảng băng trôi lớn bằng căn nhà trồi sụt va vào thân gỗ Bạch Hải phát ra tiếng rắc nặng nề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh đèn vàng mờ của cảng chính Tuyết Quốc đã lùi lại phía tây nam — con tàu đoàn phim đã cập bến từ hơn một tiếng trước. Khi Bạch Hải giảm tốc men theo rìa vịnh đá hoang phía đông bắc chờ trời sáng, bốn bóng áo choàng xám trắng mang mặt nạ sứ ANBU lặng lẽ trượt ra khỏi mũi tàu vắng bóng thủy thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cách vách băng phía đông bắc chín trăm mét, — giọng Dơi trầm thấp qua lớp mặt nạ, lọc sạch tiếng gió rít. — Băng trôi nối từng đoạn, trơn và nứt ngầm. Vách đá cao mười lăm mét, gió thổi ngược từ đất liền ra biển."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kiểm tra sáp chống đông. Không dùng Thủy Độn trực tiếp trên mặt biển, giữ khoảng cách mười mét theo đội hình mũi tên. Xuất phát, — Hổ hạ lệnh gọn lỏn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn cái bóng xám trắng đồng loạt bật khỏi mũi tàu, hòa tan vào màn đêm trắng xóa. Chân Hổ chạm xuống tảng băng trôi đầu tiên, lớp chakra mảnh dưới đế giày ghim chặt anh trên mặt băng chao đảo theo sóng dữ trước khi anh bật tiếp sang tảng kế tiếp. Bảy phút sau, cả bốn người dùng dây móc leo băng trèo gọn lên đỉnh vách đá phía đông bắc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vừa khuất sau mô đá chắn gió, tay Dơi đột ngột giơ ngang ra hiệu dừng. Cả tiểu đội lập tức chìm nửa thân vào lớp tuyết dày."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ba trăm mét hướng tây bắc, dưới khe băng ăn sâu vào vách núi, — Dơi hạ giọng chỉ đủ bốn người nghe. — Động cơ dầu cỡ nhỏ vừa tắt máy. Ít nhất bảy nhịp thở, hai nhóm tách biệt đang nói chuyện, kèm tiếng kéo thùng sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ ra hiệu tiến sát. Bốn chiếc áo choàng xám trắng trườn dọc sườn tuyết, năm phút sau đã nằm phục trên gờ đá cao mười hai mét nhìn thẳng xuống khe vịnh hẹp hình chữ V kẹp giữa hai bức tường băng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên dưới, một chiếc thuyền gỗ bọc tấm sắt dày dài tám mét đang neo sát mép băng, ống khói đuôi còn phả sợi khói trắng mỏng. Cạnh ba chiếc hòm sắt dán bùa niêm phong chống ẩm là bảy bóng người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm người mặc đồng phục tác chiến xanh xám mang băng trán bông tuyết bốn cánh của Tuyết Quốc: bốn lính gác mang súng bắn móc dây sắt gắn cẳng tay cùng đoản kiếm, và một tên chỉ huy cao lớn khoác bộ Giáp Chakra màu xám bạc có các rãnh dẫn sáng mờ màu lam nhạt — gọn và hoàn thiện hơn hẳn bộ giáp nguyên mẫu trong hầm mỏ sắt bốn đêm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng đối diện chúng là hai kẻ mặc áo choàng dài trắng xám, đeo mặt nạ sứ trắng trơn chỉ có dấu đỏ mờ bên thái dương trái. Đặc vụ liên lạc của ROOT."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa tiếng gió rít, giọng tên chỉ huy Tuyết Quốc vọng lên đứt quãng khi hắn gõ tay lên nắp hòm sắt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ...đủ năm bộ lõi giáp thế hệ hai và bản sao mạch khuếch đại theo đúng thỏa thuận với ngài Dotō. Nửa số vàng và độc dược tê liệt thần kinh còn lại đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tên ROOT đáp khô khốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trạm trung chuyển đông bắc Hỏa Quốc bị ANBU của Đệ Ngũ đánh úp bốn ngày trước. Lô hàng đợt hai bị thiêu sạch. Cấp trên lệnh nhận trước năm lõi giáp này về kho dự bị ở Thủy Quốc rồi thanh toán phần sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy Tuyết Quốc cười khẩy khinh miệt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đưa cuộn bản đồ bố phòng biên giới Hỏa Quốc ra đây làm tin, không thì vác xác về tay không."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên ROOT còn lại lặng lẽ rút từ ngực áo ra một ống tre niêm sáp đen đặt lên nắp hòm sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mắt Hổ lạnh buốt sau hai khe mặt nạ Bạch Hổ. ROOT không chỉ mua vũ khí của Dotō mà còn bán cả bản đồ bố phòng biên giới Konoha. Hai tên ROOT có chú ấn khóa trên cuống lưỡi không thể khai thác miệng, nên kẻ phải giữ sống để lấy tọa độ xưởng đúc giáp là tên chỉ huy Tuyết Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh xoay cổ tay ra liền bốn ký hiệu ANBU ngắn gọn trong bóng tối. Ba cái gật đầu cực khẽ đáp lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt đầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay tích tắc đó, Dơi kết nhanh ba ấn tay, thổi luồng chakra Thủy lạnh lẽo tràn xuống khe băng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Vụ Ẩn Chi Thuật!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sương trắng dày đặc cuộn trào từ mép nước hòa lẫn bão tuyết, cắt tầm nhìn dưới khe băng xuống chưa tới hai mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Địch tập kích! Bảo vệ hòm hàng! — tên chỉ huy Tuyết Quốc gầm lên, gạt chốt sau gáy làm bộ Giáp Chakra xám bạc bừng sáng ánh lam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ gờ đá phía trên, Chồn đã kết xong sáu ấn tay theo đúng tọa độ ghim sẵn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỏa Độn: Hào Hỏa Cầu Chi Thuật!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quả cầu lửa rộng hơn bốn mét gào thét đập xéo xuống đúng khoảng trống giữa nhóm lính Tuyết Quốc và hai tên ROOT. Mặt băng nứt toác vỡ tung trong tiếng nổ trầm đục, hơi nước bốc lên nghi ngút. Hai tên lính Tuyết Quốc bị sức nóng và băng vỡ hất văng trượt dài, một tên bốc cháy nửa vạt áo đập mạnh đầu vào vách đá bất tỉnh. Tên chỉ huy đứng rìa lửa vẫn bình an vô sự nhờ lớp màng lam từ bộ giáp nuốt gọn hơi nóng — hắn lập tức kết ba ấn, giậm chân tung Băng Độn: Yên Long phóng ba con chim én băng sắc lẹm lên vách đá, nhưng Chồn đã trượt mất khỏi vị trí từ nửa giây trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khoảnh khắc mọi ánh nhìn bị kéo lên cao, Hổ đã rơi không một tiếng động từ vách đối diện xuống ngay sau lưng hai tên ROOT, lưỡi Hắc Thiết Trường Đao chạy dọc tia điện xanh chàm của Lôi Mạch Lưu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên ROOT phản xạ cực gắt: tên cầm ống tre xoay người rút đoản đao chém ngược, tên đứng cạnh giật tay vào ngực định xé lá bùa nổ tự hủy dán bên trong áo choàng để thiêu cả cuộn bản đồ lẫn năm bộ lõi giáp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai mũi kim thép đen tẩm độc tê liệt từ tay Yết phóng xuyên màn sương cắm phập đúng hai huyệt cổ tay tên ROOT thứ hai. Cổ tay hắn tê cứng buông thõng, lá bùa rơi xuống băng. Yết lướt qua như gió, bàn tay bọc ánh sáng xanh lục của Chưởng Tiên Thuật cắt ngọt gân vai rồi đâm dứt khoát mũi kunai xuyên yết hầu kết liễu hắn trong im lặng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng nhịp đó, đoản đao của tên ROOT cầm ống tre vừa chạm lưỡi Hắc Thiết Trường Đao đã bị xung điện Lôi Mạch Lưu truyền ngược làm cả cánh tay giật cứng nửa nhịp. Hổ lật ngược sống đao hất văng đoản kiếm, tay phải giật phăng ống tre sáp đen bên hông hắn, mũi chân đá gập gối ép hắn chúi tới trước khi lưỡi đao đen lướt ngọt qua cổ họng. Máu đỏ thẫm rơi xuống nền băng trắng bốc khói giữa trời âm mười độ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ANBU Konoha?! — tên chỉ huy Tuyết Quốc rít lên khi nhận ra chiếc mặt nạ Bạch Hổ giữa làn sương đang tan. — Giết sạch chúng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên lính Tuyết Quốc còn đứng vững lập tức nâng cẳng tay bắn bốn mũi móc sắt nối dây cáp về phía Hổ và Yết; tên đứng sát mạn thuyền kết ấn dựng hàng gai băng. Nhưng tiếng chuông nhỏ lệch pha vừa khẽ rung từ mép nước, Dơi đã kết gọn năm ấn ngay sát mạn thuyền:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Lao Thuật!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cột nước biển đen ngòm vọt lên bọc kín tên lính đứng cạnh thuyền trong khối cầu nước nặng trịch. Phía trên, Chồn bồi liền một loạt Hỏa Độn: Phượng Tiên Hỏa kèm phi tiêu cắt phăng hai dây móc sắt, ép một tên lính lộn nhào sang trái đúng tầm đánh của Yết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phong Độn: Liệt Phong Chưởng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Luồng gió nén đập thẳng vào sườn hất văng tên lính đập mạnh vào vách băng. Yết áp sát kết liễu gọn hắn bằng Chưởng Tiên Thuật rồi lướt sang đạp mạnh thanh đoản kiếm xuyên ngực tên lính bị thương nằm gần vũng băng cháy từ cú Hào Hỏa Cầu ban đầu. Tên cuối cùng hoảng loạn nhảy về phía mạn thuyền định nổ máy chạy liền bị một mũi Thủy Tiên Châm từ tay Hổ xuyên thủng bắp chân, rồi Dơi lao lên kết liễu cả hắn lẫn tên đang nghẹt thở trong Thủy Lao Thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn bộ đám lính gác và hai tên ROOT bị quét sạch không để một tiếng máy nổ hay pháo hiệu nào lọt ra ngoài."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bãi băng chỉ còn lại tên chỉ huy mặc Giáp Chakra xám bạc. Hắn dồn cực đại chakra vào lõi ngực làm ánh sáng lam bùng lên chói mắt, hai tay chập bốn ấn giẫm mạnh xuống mặt băng nứt toác:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Băng Độn: Phá Băng Chùy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một khối băng khổng lồ hình đầu sói rộng hơn ba mét trồi lên từ lớp băng dày, ầm ầm lao thẳng tới như đá lở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đã biết rõ cơ chế nuốt nhẫn thuật của Giáp Chakra từ hầm mỏ sắt, Hổ không phí lấy một đòn sét nào vào người hắn. Anh lướt xéo sang phải với tốc độ cực hạn, hai tay kết nhanh năm ấn rồi đập mạnh xuống vũng nước muối loang lổ vừa bị lửa của Chồn làm tan chảy ngay sát chân khối băng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Độn: Địa Tẩu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dải sét xanh trắng rít lên chạy xuyên qua lớp nước muối dẫn điện cực mạnh thẳng tới mảng băng mỏng dưới hai bàn chân tên chỉ huy! Băng vỡ toác dưới sức chấn động cao áp làm khối đầu sói mất điểm tựa vỡ tung sang hai bên, còn tên chỉ huy hụt chân chao đảo hẳn về phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vội bật cánh tay trái bọc giáp bắn liền ba sợi dây cáp móc sắt quét ngang để đẩy lùi Hổ. Hổ nghiêng đầu né hai sợi, chém đứt phăng sợi thứ ba rồi tắt hẳn Lôi Mạch Lưu trên lưỡi đao — không cần phí chakra điện khi sắp đụng tấm giáp bạc — lao thẳng vào cự ly không mét bằng thuần tốc độ và thể thuật!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy giơ cẳng tay bọc thép đỡ đòn bổ thẳng từ trên xuống đồng thời tung cú đấm bọc chakra nặng như búa tạ vào mạng sườn anh. Ngay khi hai thanh sắt va nhau tóe lửa, Hổ lập tức buông lực đẩy, trượt chân lọt ra ngoài cánh tay đấm tới, mượn chính đà lao của đối thủ kéo lệch trọng tâm hắn chúi về trước rồi thúc tàn bạo đầu gối phải vào đúng khớp mềm sau gối trái — chỗ duy nhất không có tấm giáp cứng che chắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khớp gối gãy đánh rắc. Tên chỉ huy gầm lên khuỵu sụp xuống mặt băng. Trước khi hắn kịp kích hoạt sóng đẩy chakra từ lõi ngực để hất văng anh ra, hai sợi dây thép buộc bùa phong ấn của Chồn từ bên sườn đã quấn chặt lấy cổ tay trái đang định gạt chốt giáp của hắn, còn Yết từ phía sau đã phóng thẳng hai cây kim độc xuyên qua khe hở giáp vai làm cánh tay phải hắn tê liệt hoàn toàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không cho hắn nửa giây thở. Mũi Hắc Thiết Trường Đao lách gọn vào khe cổ áo giáp, gạt phăng chốt khóa sau gáy làm bộ giáp phát tiếng xì nhỏ rồi tắt phụt ánh sáng lam, trước khi lưỡi đao đen đặt sát động mạch cổ hắn lạnh buốt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cử động thêm một centimet nữa, tôi cắt đứt cổ anh trước khi anh kịp hét, — giọng Hổ qua lớp mặt nạ trầm lạnh không gợn sóng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy đông cứng cả người, mồ hôi lạnh túa ra rồi đóng băng ngay trên thái dương."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "order": 3,
+      "heading": "III. Lửa Thiêu Trên Băng Và Tuyến Đường Ray Xuyên Núi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mười phút sau, trong một hốc băng sâu ăn vào chân vách đá, khuất hẳn gió biển."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên ngoài khe vịnh, chiếc thuyền bọc thép cùng năm bộ lõi Giáp Chakra đã bị Chồn cài bùa nổ đánh chìm thẳng xuống đáy vịnh sâu ba chục mét; xác địch và vết máu đã được rửa trôi xuống khe nước xiết cho bão tuyết phủ kín. Ống tre niêm sáp đen của ROOT giờ đã nằm gọn trong túi phong ấn chống nước bên hông Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong hốc băng tối om, tên chỉ huy Tuyết Quốc đã bị lột sạch giáp, hai tay khóa bằng dây thép lẫn bùa phong ấn chakra, ngồi bệt đối diện mũi đao của Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không có thời gian chơi trò thẩm vấn của Cục Tình báo, — Hổ ngồi xổm xuống ngang tầm mắt hắn. — Ba câu. Trả lời nhanh thì giữ được đôi tay lành lặn; câu giờ thì đồng đội sau lưng anh sẽ thử độc dược vùng lạnh lên từng khớp ngón tay anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên chỉ huy nghiến răng, mắt vằn tia máu:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cứ giết tao đi lũ chó săn Konoha! Ngài Dotō sẽ không..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết thậm chí không thèm đe dọa. Hai ngón tay cô ấn nhẹ cây kim bạc dài bảy centimet vào đúng huyệt cạnh xương đòn trái của hắn rồi xoay nửa vòng. Tên chỉ huy giật bắn người như bị sét đánh, cổ họng bật ra tiếng rít nghẹn ứ khi từng thớ cơ co rút đau điếng. Yết kẹp sẵn miếng vải bên tay đề phòng hắn cắn lưỡi, giọng bình thản như đang đọc đơn thuốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Độc rễ lạnh nồng độ thấp, chỉ làm dây thần kinh cảm nhận trời âm mười độ như đang bị nhúng vào vạc dầu sôi thôi. Đau liên tục sáu tiếng, trừ khi có thuốc giải. Trả lời Đội trưởng của tôi đi anh bạn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả người tên chỉ huy run cầm cập, mặt tái mét:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng... dừng lại! Tao nói!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câu thứ nhất: xưởng chế tạo Giáp Chakra và kho bản vẽ thiết kế gốc của Kazahana Dotō nằm ở đâu?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dưới tầng hầm nhiệt điện của Pháo đài Cầu Vồng, phía bắc thung lũng băng! — hắn thở hổn hển. — Thành trì chính của ngài Dotō xây bám vào vách núi băng cổ, bên dưới có lò hơi địa nhiệt đốt than chạy toàn bộ dây chuyền đúc lõi giáp! Muốn chở nguyên liệu hay quân vào đều phải đi qua tuyến đường ray tàu hỏa bọc thép chạy xuyên đường hầm núi băng phía đông!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câu thứ hai: hôm nay Dotō điều những ai đi chặn đoàn phim và công chúa Kazahana Koyuki?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi mắt tên chỉ huy mở lớn khi nghe gã ANBU gọi thẳng tên thật của công chúa, rồi cơn đau lại quặn lên ép hắn khai tuột:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bộ ba thân cận nhất của ngài Dotō: Rōga Nadare, Fubuki Kakuyoku và Tsururu Mizore! Cả ba đều mặc Giáp Chakra thế hệ cao nhất tinh chỉnh riêng, mạnh hơn bộ của tao gấp đôi! Họ nhận lệnh mai phục tại thung lũng băng phía nam — chỗ đoàn phim quay cảnh cầu vồng — để giết đám ninja Konoha, bắt sống công chúa và lấy viên Lục Giác Tinh đeo trên cổ nó!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lục Giác Tinh? — Hổ hơi nhíu mày sau lớp mặt nạ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chìa khóa kho báu cũ mà cựu lãnh chúa Sōsetsu để lại cho con gái! Ngài Dotō tìm nó mười năm nay rồi! — hắn run rẩy nói thêm. — Còn nữa... đám mặt nạ trắng hôm kia lên đảo không chỉ có hai thằng vừa rồi đâu! Còn một tên đầu sỏ áo choàng xám vào thẳng Pháo đài gặp riêng ngài Dotō, sáng nay nó xin mượn thêm bốn tay súng bắn tỉa Tuyết Quốc đi bám sau đội của Nadare! Nó bảo muốn tự tay thu dọn một tên Thượng nhẫn mắt đỏ của Konoha nhân lúc hỗn loạn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không khí trong hốc băng lạnh thêm vài độ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thượng nhẫn mắt đỏ vừa rời giường bệnh năm ngày trước — Hatake Kakashi, hoặc tệ hơn là nhắm cả vào đôi mắt của thằng nhóc Uchiha. Vừa đổi bản đồ biên giới lấy Giáp Chakra, Danzo vừa tiện tay cài người sang Tuyết Quốc hớt tay trên một con mắt Sharingan giữa vùng tuyết không ai kiểm chứng được."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Câu cuối: chuyến tàu bọc thép tiếp theo chở tiếp tế về Pháo đài Cầu Vồng chạy lúc mấy giờ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sáu giờ chiều nay, từ ga trung chuyển sườn đông núi băng! — tên chỉ huy gào lên khi thấy Yết lại đưa tay về phía cây kim. — Tao khai hết rồi! Tiêm thuốc giải đi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết nhìn sang Hổ. Anh khẽ gật đầu một nhịp cực nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết không rút dao ồn ào mà lấy ống tiêm chứa dung dịch không màu, đẩy gọn vào mạch cổ tên chỉ huy — triệt tiêu cơn đau thần kinh và kéo nhịp tim hắn chìm thẳng vào giấc ngủ vĩnh viễn không một vết máu thừa. Hai phút sau, cái xác bị vùi sâu xuống tầng tuyết chết cuối hốc băng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn đứng ở cửa hốc băng nhìn trọn từ đầu tới cuối. Đôi mắt sau lớp mặt nạ chồn trắng giờ chỉ còn sự tĩnh lặng lạnh lẽo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng nhìn lâu quá, Chồn, — giọng Dơi vang lên tỉnh rụi ngay bên cạnh khi bước ra gió đêm. — Nếu thấy thương hắn chết êm quá không kịp đọc lời trăng trối, thì nhớ là tuần sau đám lính biên giới Konoha sẽ bớt được khoảng ba chục cái hòm gỗ thông nhờ cuộn bản đồ kia không rơi vào tay Dotō đấy. Mà gỗ thông mùa này đang tăng giá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không thương, — Chồn đáp gọn, kéo chặt vạt áo choàng. — Tôi chỉ đang nghĩ nếu lần sau đám ROOT kéo ra biên giới bằng mấy bộ giáp bạc đó thì người nằm dưới tuyết sẽ là anh em Cụm hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ rồi, — Hổ bước ra khỏi hốc băng, ngẩng nhìn dải núi băng đen sẫm dưới bầu trời đêm phương Bắc không một ánh sao. — Đổi lộ trình. Chạy dọc sống núi về thung lũng băng phía nam trước khi trời sáng, chia ca nghỉ ngắn rồi chốt sẵn điểm cao phía đông. Xử lý tên đầu sỏ ROOT cùng bốn tay bắn tỉa trong điểm mù, tuyệt đối không bước xuống chiến trường chính của Đội bảy và bộ ba Nadare. Xong việc rút ngay sang sườn đông đón chuyến tàu bọc thép lúc sáu giờ chiều. Xuất phát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn bóng xám trắng lập tức lao vút lên sườn núi tuyết, tan biến vào đêm lạnh Tuyết Quốc."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "order": 4,
+      "heading": "IV. Băng Độn Giữa Vách Núi Và Mũi Dao Trong Điểm Mù",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ba giờ chiều Ngày sáu mươi tám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mặt trời nhợt nhạt vùng cực bắc hiếm hoi xuyên qua mây xám, rọi xuống thung lũng băng rộng kẹp giữa hai dãy núi đá phủ tuyết trắng xóa. Cuối thung lũng, đoàn làm phim đã dựng xong máy quay và mấy chiếc lều vải xanh cho phân cảnh cao trào dưới vách băng khổng lồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách đó hai trăm mét về phía đông, bốn chiến binh Tiểu đội Hổ đã nằm chôn nửa thân dưới tuyết trên một mỏm đá cao năm mươi mét suốt hơn một tiếng đồng hồ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đánh cược không Đội trưởng? — giọng Yết thì thầm sát mặt tuyết, hơi thở phả ra làn khói trắng mỏng. — Trận dưới kia nếu thằng nhóc tóc vàng không lao thẳng vào miệng bẫy ngay trong mười giây đầu, về làng tôi bao cậu một chầu rượu nóng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cá cửa chắc thắng kiểu đó mà cô cũng dám mở kèo à? — Hổ đáp khẽ, mắt không rời khu quay phim bên dưới, nơi Naruto đang cãi vã với Sakura còn Kakashi đã bỏ cuốn sách cam vào túi, dáng vẻ lười biếng biến mất hoàn toàn. — Cô mà muốn móc ví tôi thì cược xem đám bắn tỉa kia có chịu thò đầu ra trước khi ngón chân cậu Chồn đóng băng thành kem que không ấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngón chân tôi vẫn ấm lắm, cảm ơn hai tiền bối quan tâm, — Chồn đáp nhỏ, giọng bình thản đến bất ngờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Im lặng, — giọng Dơi chợt trầm hẳn xuống, lọc từng dao động qua vách đá. — Hướng tây bắc, một trăm năm mươi mét: ba nguồn chakra rất dày, kèm tiếng rung cơ học tần số thấp của Giáp Chakra. Còn ở sườn đông nam cách chỗ ta chín mươi mét — năm nhịp thở đang trườn theo khe nứt tuyết, nằm đúng điểm mù sau lưng Kakashi. Bốn tên mang nỏ cơ khí nặng, kẻ ở giữa hầu như không phát tiếng bước chân, chakra lạnh khô đúng chất ROOT cấp cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mắt Hổ sắc lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chờ tiếng băng nổ dưới thung lũng che âm thanh rồi khóa kín khe núi đông nam. Không để một mũi tên nào rời dây, cũng không để tiếng động lọt xuống mắt Đội bảy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười giây sau, bão tuyết trên đỉnh vách băng phía tây bắc vỡ tung. Ba bóng người mặc Giáp Chakra ánh kim tím, đỏ và xám đen đồng loạt nhảy xuống chắn ngang đoàn làm phim: Rōga Nadare, Fubuki Kakuyoku và Tsururu Mizore."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía dưới, Kakashi lập tức bước lên chắn trước đoàn phim, đẩy phăng băng trán lên để lộ con mắt Sharingan đỏ thẫm xoay tròn ba phẩy, quát học trò bảo vệ Yukie rút lui. Chiến trường lập tức bùng nổ: Sasuke bật Sharingan lao ra chặn Fubuki bằng phi tiêu dây thép và Hỏa Độn, Naruto tung Ảnh Phân Thân quấn lấy gã to con Mizore, còn Sakura giữ chặt lấy công chúa đang run rẩy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở mũi chính diện, Nadare đan nhanh chuỗi ấn tay. Cả vùng tuyết rộng hàng chục mét quanh chân hắn bị hút ngược lên không trung, kết tụ thành một con cá voi băng một sừng khổng lồ dài hơn mười lăm mét gầm rú lao thẳng về phía Kakashi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Băng Độn: Nhất Giác Bạch Kình!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kakashi không lùi nửa bước, hai tay chuyển động chóng mặt sao chép ấn pháp, dựng tường nước áp lực cao kết hợp Thủy Long Đạn phản kích trực diện. Tiếng băng vỡ và nước va đập nổ vang rền như sấm động giữa hai dãy núi, hất tung màn hơi nước và bột tuyết dày đặc cao hơn hai chục mét che khuất nửa tầm nhìn từ thung lũng lên sườn đông!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc tiếng nổ kinh thiên động địa đó nuốt trọn mọi âm thanh, năm cái bóng trong khe núi đông nam lập tức hành động. Bốn tên lính Tuyết Quốc đồng loạt nâng nỏ cơ khí nén lò xo gắn đinh thép đen tẩm độc xanh lè nhắm thẳng vào lưng Kakashi, còn tên đầu sỏ ROOT mặc áo choàng xám đã rút cặp đoản kiếm mảnh, chân nén chakra chuẩn bị lao xuống ngay sau loạt đinh thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng một bức tường sương trắng đặc quánh đột ngột dâng lên che kín miệng khe núi hướng ra thung lũng — Thủy Độn: Vụ Ẩn Chi Thuật kết hợp Thủy Trận Bích của Dơi lập tức khóa kín cả tầm nhìn lẫn âm thanh không cho lọt xuống dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên đầu sỏ ROOT mặt nạ trắng trơn giật mình ngước lên đỉnh khe núi. Đáp lại hắn là một vệt sét xanh chàm lao thẳng từ trên cao xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đã nhảy vọt xuống giữa khe hẹp, hai bàn tay kết gọn bốn ấn trước khi chân chạm tuyết:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Độn: Lôi Tiễn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai mũi sét trắng xanh phóng xéo xuống đập trúng chính giữa hai cây nỏ cơ khí của hai tên bắn tỉa đứng đầu. Lò xo nén và dây cáp nổ bung thành mảnh sắt vụn văng ngược vào mặt chúng — và ngay tích tắc đó, Yết trượt dọc vách băng bên trái, vung tay kết ba ấn Phong Độn: Phong Thiết. Một lưỡi gió nén mỏng như dao lam quét ngang cắt ngọt cổ họng cả hai tên trước khi chúng kịp bật ra tiếng hét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tên bắn tỉa còn lại hoảng loạn xoay nỏ chĩa ngược lên liền bị nền tuyết dưới chân sụt lún phập xuống. Chồn trồi lên từ lớp đất đá bên dưới bằng Thổ Độn: Tâm Trung Trảm Thủ kéo ngập một tên tới thắt lưng, đồng thời phun thẳng một đốm Hỏa Độn: Phượng Tiên Hỏa thiêu rụi dây nỏ của tên cuối cùng trước khi bật khỏi hố tuyết kết liễu gọn cả hai bằng lưỡi kunai lạnh ngắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong khe hẹp chỉ còn lại tên đầu sỏ ROOT áo choàng xám."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn không hề nao núng khi bốn tên lính Tuyết Quốc chết sạch. Thấy chiếc mặt nạ Bạch Hổ lao thẳng tới, tên ROOT đạp vách đá lộn ngược lên không trung, hai tay kết nhanh bốn ấn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phong Độn: Chân Không Ngọc!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm luồng đạn khí nén trong suốt gào rít bắn liên thanh xuống khe — hai phát nhắm vào Hổ, ba phát cố tình bắn xéo vào bức tường sương của Dơi hòng thổi tan lớp ngụy trang cho trận đánh lộ thẳng xuống trước mắt Kakashi và Nadare."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ giậm mạnh chân phải xuống nền tuyết đã tan phân nửa từ đòn lửa của Chồn, hai tay kết liền năm ấn cực nhanh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Trận Bích!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bức tường nước áp lực cao phun xoáy lên chặn kín phía trước màn sương của Dơi. Năm luồng đạn khí nén đập ầm ầm vào tường nước vỡ tung thành những cột nước bắn tứ tung, nhưng toàn bộ lực xuyên phá bị khối nước xoay tròn nuốt trọn không lọt ra ngoài nửa phân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vừa khi bức tường nước đổ ập xuống ngập đáy khe hẹp, Chồn lập tức đẩy thêm một đợt Hỏa Độn: Hào Hỏa Cầu lướt sát mặt nước làm hơi nước bốc lên nóng hổi ngăn mặt nước đóng băng. Hổ đã chờ sẵn — anh thu đao vào vỏ bằng tay phải trong nửa nhịp, hai bàn tay kết liền bảy ấn mượt mà tận dụng trọn vẹn khối nước ngập mắt cá chân:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Long Đạn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Con rồng nước xanh đen dài gần mười mét gầm gào cuộn lên trong khe đá hẹp, lao thẳng tới nuốt chửng khoảng không trước mặt tên ROOT. Tên đặc vụ hừ lạnh dưới mặt nạ trắng trơn, vung cặp đoản kiếm bọc chakra Phong chém xéo một đường sắc lẹm xẻ toạc đầu con rồng nước làm nước bắn tung tóe ướt sũng cả bộ áo choàng xám lẫn hai thanh kiếm kim loại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước vừa phủ kín người hắn thì Hổ đã lao xuyên qua màn nước bắn, hai tay đan nhanh bốn ấn đập thẳng xuống vũng nước dưới chân:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Độn: Địa Tẩu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn bộ lớp nước bám trên áo choàng, đôi giày và cặp đoản kiếm của tên ROOT lập tức hóa thành chiếc lồng điện xanh trắng chói lòa! Toàn thân hắn cứng đờ bốc khói xèo xèo trong một giây chết người, hai tay co giật không thể khép thế phòng thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thanh Hắc Thiết Trường Đao từ tay Hổ rút ra trong chớp mắt, vạch một đường thẳng tắp đâm xuyên khoảng hở giáp ngực trái của tên đặc vụ ROOT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên mặt nạ trắng trơn khựng hẳn lại, cúi nhìn lưỡi đao đen cắm sâu vào ngực mình rồi ngước đôi mắt lạnh ngắt nhìn chiếc mặt nạ Bạch Hổ. Hắn không giãy giụa mà cố dồn chút hơi tàn cắn mạnh vào răng hàm để kích hoạt bùa tự hủy xác giấu sẵn trong khoang miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng mơ mang tin chết về cho Danzo, — giọng Hổ lạnh như băng tuyết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh rút phăng thanh đao. Yết từ bên sườn đã lao tới dán thẳng lá bùa phong ấn chakra cấp cao lên trán tên ROOT rồi chặt gọn sống tay sau gáy hắn, ép tắt toàn bộ mạch chakra trước khi cơ chế tự hủy kịp phát nổ. Cái xác áo choàng xám đổ gục xuống nền tuyết ướt, máu đỏ thẫm loang một vệt dài bốc hơi trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả năm kẻ đánh lén bị xóa sổ chỉ trong ba mươi lăm giây — vừa khít lúc con cá voi băng một sừng bên dưới thung lũng vỡ tan dưới đòn phản công của Kakashi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dơi thu hồi Vụ Ẩn Chi Thuật, lắng nghe động tĩnh rồi báo gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trận dưới vừa tách ra. Naruto làm hỏng một phần giáp vai của Mizore, còn Đội bảy đã khép vòng bảo vệ công chúa. Nadare đang ra lệnh rút lên vách băng phía tây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dọn sạch dấu vết, thu toàn bộ mũi đinh độc và phù hiệu của tên ROOT kia, vùi xác sâu dưới hố tuyết. Không để lại dù một sợi chỉ của ANBU, — Hổ vẩy sạch máu trên lưỡi đao rồi tra vào vỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi đồng đội thu dọn xong hiện trường và lùi vào bóng vách đá, Hổ dừng lại nửa giây bên mép mỏm đá nhìn xuống thung lũng lần cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơi nước trắng xóa dưới kia đang tan dần theo gió. Bộ ba mặc Giáp Chakra đã biến mất lên đỉnh núi phía tây, để lại đoàn phim hốt hoảng thu dọn máy móc và Naruto bị Kakashi túm cổ áo kéo lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc làn gió thổi ngược từ khe núi đông nam mang theo chút mùi ozone cực mảnh của Lôi Độn tràn xuống thung lũng, Hatake Kakashi bỗng khựng lại. Đôi mắt anh rời khỏi hướng rút lui của Nadare, ngước thẳng lên mỏm đá cao năm mươi mét phía đông nam — nơi Hổ đang đứng lẫn trong màn tuyết rơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt Kakashi dừng lại đúng hai giây trên gờ đá, không một cử động báo động nào. Rồi anh chậm rãi kéo băng trán che lại con mắt trái Sharingan đang thấm mệt, xoay người gọi ba học trò thu dọn rút về thị trấn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ lặng lẽ lùi một bước khỏi mép đá, quay lưng hòa vào đội hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơn hai tiếng sau, gần sáu giờ chiều."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh nắng nhợt đã tắt hẳn sau dãy đỉnh băng phía tây. Tiểu đội Hổ cắt ngang sống núi, đã đứng gọn trên mỏm đá cao dọc sườn đông nhìn thẳng xuống tuyến đường ray sắt đen chạy uốn lượn bám chân núi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ phía chân dãy băng cách đó gần hai kilômét, một tiếng còi hơi trầm đục và nặng nề bất ngờ hú vang xé toạc bầu trời chiều xám xịt của Tuyết Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dọc theo tuyến đường ray, một đoàn tàu hỏa bọc thép khổng lồ sơn màu xám sắt đang ầm ầm lao tới, đầu máy phun những cột khói than đen kịt cuồn cuộn giữa trời tuyết trắng. Trên nóc các toa xe bọc thép lắp đầy các ụ phóng móc sắt và hàng loạt nhẫn giả Tuyết Quốc đứng gác dày đặc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng giờ hơn cả lịch phát lương ở Konoha đấy, — Yết bật cười khẩy sau lớp mặt nạ Bọ Cạp. — Đứng đây nhìn thôi là thấy mùi thuốc súng rồi. Có định mua vé hay nhảy thẳng lên nóc toa cuối, Đội trưởng?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khỏi mua vé, — Hổ siết nhẹ chuôi Hắc Thiết Trường Đao, đôi mắt đen lạnh sau lớp mặt nạ Bạch Hổ khóa chặt vào đoàn tàu bọc thép đang tăng tốc lao về phía cửa hầm núi băng. — Chuẩn bị dây móc leo băng. Bám theo toa cuối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn bóng người xám trắng đồng loạt lao vút xuống sườn tuyết dốc đứng, hòa thẳng vào cơn bão tuyết đang cuộn trào phía trước đầu máy hơi nước."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 16."
+}
