@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Bão Ngầm Dưới Mặt Nạ",
       "subtitle": "Tachibana Kōya (Hổ) · Đội trưởng Tiểu đội Xung Kích ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 19 chương",
+      "statusLabel": "Đang cập nhật · Đã có 20 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 19,
-      "nextChapter": 20,
-      "verifiedFullTextRange": "1–19",
+      "latestVerifiedChapter": 20,
+      "nextChapter": 21,
+      "verifiedFullTextRange": "1–20",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -47,7 +47,8 @@
             "hoa-anh-bao-ngam-duoi-mat-na-ch-016",
             "hoa-anh-bao-ngam-duoi-mat-na-ch-017",
             "hoa-anh-bao-ngam-duoi-mat-na-ch-018",
-            "hoa-anh-bao-ngam-duoi-mat-na-ch-019"
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-019",
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-020"
           ]
         }
       ],
@@ -241,6 +242,16 @@
           "sectionCount": 1,
           "wordCount": 7385,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-019.json"
+        },
+        {
+          "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-020",
+          "number": 20,
+          "title": "Xương Trắng Dưới Mưa Biên Giới",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 7857,
+          "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-020.json"
         }
       ]
     }
