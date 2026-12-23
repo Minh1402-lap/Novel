@@ -1,0 +1,628 @@
+{
+  "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-021",
+  "storyId": "hoa-anh-bao-ngam-duoi-mat-na",
+  "number": 21,
+  "title": "Lò Rèn Trong Bóng Tối",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6413,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-23"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bốn tháng sau cơn mưa đêm ở Thung lũng Tận Cùng. Mùa thu Konoha lạnh sớm, gió khô thổi ràn rạt qua những tầng đá xám của Bãi Sát Hạch Ngầm số ba bên dưới trụ sở Cục Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt sân đá rộng bốn mươi mét khô rang, không một vũng nước, chỉ có mùi sắt gỉ và bột đá vương vất sau hàng trăm buổi đối kháng thực chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở chính giữa sân đá, Tachibana Kōya — mật danh Hổ, vừa bước sang tuổi hai mươi lăm và đang giữ chức Quyền Cụm trưởng Cụm hai thuộc Phân bộ Tác chiến — đứng thẳng người trong bộ giáp tác chiến đen tuyền, mặt nạ Bạch Hổ vằn chàm xanh úp kín mặt, thanh Hắc Thiết Trường Đao vẫn nằm yên trong vỏ bên hông trái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng đối diện anh ở khoảng cách mười lăm mét là ba chiến binh của Tiểu đội hai: Đội trưởng Báo cùng hai đội viên kỳ cựu đeo mặt nạ Chó Săn và Khỉ Xám. Trên tay cả ba đều là binh khí thật đã bọc lớp cao su cứng giảm bén ở mép lưỡi — quy chuẩn tập trận thực chiến của Phân bộ Tác chiến: không lấy mạng, nhưng đánh gãy xương hay khâu mười mũi là chuyện bình thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quanh rìa sân đá, mười hai chiến binh còn lại của Cụm hai đứng thành hàng ngay ngắn theo dõi. Ở hàng đầu bên trái là Tiểu đội một — đội cũ của Hổ, nay do Yết tạm quyền Đội trưởng, bên cạnh là Dơi, Chồn và một nữ ANBU hai mươi tuổi dáng người mảnh khảnh đeo mặt nạ Mèo Rừng vừa vượt qua kỳ sát hạch bổ sung vào lấp suất trống. Cô gái này thuộc nhóm hiếm không có hệ nguyên tố tự nhiên nào, thuần túy đi theo trục Kiếm thuật tốc độ cao và bẫy dây thép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bục đá cao phía bắc, Phân bộ trưởng Tác chiến Mãng đứng khoanh tay bất động, bên cạnh là cựu Cụm trưởng Điêu — vết thương đùi phải sau bốn tháng điều dưỡng đã lành hẳn cho việc đi lại thường nhật, nhưng ông đã chính thức chuyển sang làm Cố vấn Huấn luyện của khu nội bộ ANBU."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn tháng cầm quyền Cụm trưởng, cậu ta chỉ mới ngồi bàn điều phối ca trực với tập kín trong rừng cấm, — một đội viên của Tiểu đội ba khẽ nói nhỏ khi đứng cạnh hàng Tiểu đội một. — Hôm nay tự dưng lôi cả Tiểu đội Báo ra đánh một chọi ba giữa sân đá khô thế này, không sợ bị Báo ép ngược sao?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đặt cược không? — giọng Yết đều đều cất lên từ phía bên trái, mắt không rời khỏi giữa sân đá. — Một bữa thịt nướng kèm chầu rượu. Tôi bắt Hổ dứt điểm trong dưới một phút mà không rút đao, còn Tiểu đội Báo ít nhất phải nằm phòng y tế khâu vài mũi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thôi đi, tiền bối Yết, — Chồn đứng cạnh lắc đầu rất nghiêm túc, giọng đã trầm và chững chạc hơn hẳn nửa năm trước. — Hôm qua em vừa thấy Hổ thử đồ mới ngoài vách đá phía tây. Cược với chị lúc này khác gì tự ký giấy nộp lương tháng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng làm hỏng kèo của tôi chứ, thằng nhóc này, — Yết liếc Chồn một cái sắc lẹm. — Bốn tháng trước mày còn ngây thơ đòi làm anh hùng trong bóng tối cơ mà. Sao bây giờ khôn lỏi nhanh thế?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ở đội chị lâu mà không khôn lên thì chắc bia mộ em khắc xong từ hồi Tuyết Quốc rồi, — Chồn đáp tỉnh bơ làm Dơi đứng bên cạnh khẽ hừ mũi một tiếng ngắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở giữa sân đá, Đội trưởng Báo xoay nhẹ cổ tay, đôi mắt sau lớp mặt nạ Báo Đốm nhìn thẳng vào Hổ với thứ khí thế ngang tàng khó thuần của một tay cựu binh từng ngang hàng đội trưởng với anh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Quyền Cụm trưởng. Tôi nói thẳng trước mặt cả Cụm: tôi phục khả năng chém giết của cậu ở Khe Đá Xám với hẻm Trúc Đen. Nhưng ghế Cụm trưởng cần kẻ đủ sức ép sập cả một tiểu đội ngay cả khi mất lợi thế sân nhà. Giữa sân đá khô không một giọt nước này, Thủy Độn của cậu mất quá nửa lực — nếu trong ba phút cậu không khóa nổi đội hình ba người bọn tôi, thì đừng trách Tiểu đội hai về sau không dễ nghe lời."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tốt, — giọng Hổ trầm lạnh vang lên sau lớp mặt nạ Bạch Hổ. — Tôi cũng không thích cầm quân mà dưới trướng có kẻ vừa nghe lệnh vừa lầm bầm sau lưng. Ba phút. Không cần nương tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tiếng hô khai cuộc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi chữ cuối cùng vừa rơi xuống, Đội trưởng Báo lập tức biến mất khỏi vị trí cũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một luồng Phong chakra đặc quánh bọc quanh hai ống chân Báo tạo thành lực đẩy gia tốc kinh hoàng — tốc độ cận chiến thuần túy của một chuyên gia Phong Độn một hệ đạt ngưỡng đỉnh cao. Chưa đầy nửa giây, bóng Báo đã lóe lên ngay sát điểm mù bên sườn trái của Hổ, thanh đoản kiếm bọc cao su rít gió đâm thẳng vào khớp nách anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng tích tắc đó, hai đội viên Chó Săn và Khỉ Xám tách rộng sang hai cánh, kẻ tung lưới dây thép bọc bùa chấn động từ trên cao, kẻ đạp mạnh mặt sân đá khô kết nhanh bốn ấn dựng hàng cọc đá Thổ Độn khóa cứng đường lùi phía sau lưng Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một pha phối hợp ba người cực kỳ ăn ý và tàn độc, ép mục tiêu vào thế không thể lùi, không thể nhảy lên trên và không có nước để mượn cho Thủy Độn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bục đá cao, Cố vấn Điêu khẽ nheo mắt quan sát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Báo đánh rất rát. Nó cố tình chọn sân đá khô để triệt đường Thủy Độn và ép Hổ phải đốt chakra tự tạo nước hoặc bật cấm thuật. Xem thằng nhóc của anh xử lý thế nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở giữa sân đá, Hổ không hề rút Hắc Thiết Trường Đao ra đỡ cú đâm của Báo, cũng không tốn chakra tự chuyển hóa nước giữa sân khô."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh chỉ hơi xoay hông lệch đi đúng năm centimet để mũi đoản kiếm bọc cao su của Báo sượt qua lớp giáp lưới mạn sườn trái. Ngay khi cánh tay Báo vừa duỗi hết tầm trong đà lao tới, Hổ bước chéo chân phải áp sát vào trong tầm đánh của đối thủ, hai bàn tay anh đã đan xong tám ấn với tốc độ nhanh đến mức chỉ để lại vệt mờ xanh chàm trước ngực:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Tỏa Tuyệt Mạch Ấn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lòng bàn tay phải rực sáng những đường vân sét mảnh của Hổ đập thẳng vào chính giữa tấm giáp ngực của Đội trưởng Báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không có tiếng nổ lớn. Báo chỉ cảm thấy một luồng tê buốt lạnh ngắt như rắn điện chui tọt qua lớp giáp lưới, in hằn một vòng trận văn màu xanh sẫm ngay trước ngực mình. Theo phản xạ của một chiến binh kỳ cựu, Báo lập tức dồn mạnh Phong chakra xuống hai chân định bứt tốc bật lùi ra khỏi tầm tay Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngay khoảnh khắc dòng chakra trong cơ thể Báo vừa vọt qua ngưỡng vận động tốc độ cao —"
+        },
+        {
+          "type": "paragraph",
+          "text": "XOẸT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vòng ấn sét trên ngực Báo lập tức bùng sáng chói lòa, phóng ngược hàng chục sợi xung điện đâm thẳng vào các huyệt đạo quanh lồng ngực và đan điền của anh ta. Toàn bộ dòng Phong chakra đang dồn xuống hai chân bị cắt ngang đột ngột, khiến cơ thể Báo khựng cứng lại giữa không trung như con thú bị giật đứt gân, mất sạch đà bật và rơi phịch xuống mặt sân đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khốn... — Báo nghiến răng gượng chống tay định đứng dậy nhưng mỗi lần vận chakra quá ba phần, vòng ấn trên ngực lại giật buốt nhói lên như kim châm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ mất đúng mười lăm giây để vô hiệu hóa mũi nhọn nguy hiểm nhất của Tiểu đội hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng hai đội viên Chó Săn và Khỉ Xám không hề khựng lại vì Đội trưởng bị khóa mạch. Thấy Hổ vừa dứt ấn tay với Báo, cả hai lập tức tung đòn hợp kích mạnh nhất từ hai hướng đối diện: Chó Săn ném thẳng một chùm sáu lá bùa nổ luyện tập công suất lớn bọc dây thép siết chặt không gian trên đầu, còn Khỉ Xám đạp mạnh đất đá tung cú đánh Thổ Độn: Nham Quyền nện thẳng vào lưng Hổ hòng ép anh dính trọn cả hai đòn cùng lúc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong thế bị kẹp giữa bùa nổ phía trước và nắm đấm đá nặng hàng tạ phía sau, một Thượng nhẫn thông thường chỉ có thể chọn dùng Thế Thân Thuật rút lui hoặc chịu thương tích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không lùi một bước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh cắn nhẹ đầu ngón tay cái trái rỉ ra một vệt máu đỏ tươi, hai bàn tay kết gọn năm ấn Thông Linh rồi cúi người đập thẳng lòng bàn tay xuống mặt sân đá khô ngay trước mặt mình:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thông Linh: La Sinh Môn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cột khói trắng khổng lồ bùng nổ chấn động cả tầng hầm ngầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ chính giữa vòng trận văn đen kịt dưới mặt sân đá, một cánh cổng sắt đen khổng lồ cao hơn mười lăm mét, dày gần hai mét mang gương mặt quỷ dữ gầm thét kinh dị đột ngột trồi thẳng lên từ lòng đất, chặn kín hoàn toàn không gian trước mặt Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "ẦM! ẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chùm sáu lá bùa nổ công suất lớn đập thẳng vào mặt trước cánh cổng sắt đen tạo thành một quầng lửa chói lòa — nhưng cánh cổng quỷ bằng sắt rèn cổ đại không hề sứt mẻ lấy một milimét, chỉ rung lên một tiếng ngân trầm đục nặng nề."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng tích tắc đó, Khỉ Xám từ phía sau vừa lao tới cách lưng Hổ chưa đầy hai mét với nắm đấm bọc đá cứng như sắt. Hổ không quay đầu lại — anh xoay nhẹ gót chân bước vòng sát vào chân cánh cổng sắt đen, hai tay chập nhanh bốn ấn Lôi Độn rồi đặt thẳng lòng bàn tay phải lên bề mặt kim loại dẫn điện tuyệt hảo của La Sinh Môn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Độn: Địa Tẩu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "XOẸT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn bộ mặt sắt khổng lồ của cánh cổng quỷ biến thành một cột thu lôi rực sáng tia sét xanh trắng, phóng ngược vòng xung điện cao áp bao trùm lấy bán kính năm mét xung quanh. Cả Khỉ Xám đang lao tới phía sau lẫn Chó Săn vừa đáp xuống phía trước cổng đều lãnh trọn luồng điện cao áp, toàn thân tê cứng buông rơi binh khí, ngã khuỵu xuống mặt sân đá bốc khói trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khói bụi từ từ tan đi trong bãi sát hạch ngầm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ thu hồi Thông Linh. Cánh cổng sắt đen khổng lồ biến mất trong một làn khói mỏng, để lại ba chiến binh tinh nhuệ của Tiểu đội hai nằm rải rác trên nền đá — người bị khóa mạch bởi Lôi Tỏa Tuyệt Mạch Ấn, hai người còn lại tay chân vẫn còn hơi tê giật. Thanh Hắc Thiết Trường Đao bên hông Hổ từ đầu đến cuối thậm chí chưa hề rời khỏi vỏ lấy một centimet."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả bãi sát hạch rộng lớn im phăng phắc trong hai giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ bước tới trước mặt Đội trưởng Báo, đặt hai ngón tay lên ngực anh ta kết nhanh một ấn giải trừ vòng Lôi Tỏa Tuyệt Mạch Ấn, rồi chìa tay trái ra kéo đối thủ đứng dậy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bốn mươi lăm giây, — giọng Hổ bình thản sau lớp mặt nạ sứ. — Đội hình của anh phối hợp rất tốt, nhưng quá lệ thuộc vào tốc độ đột phá của cá nhân anh. Nếu gặp kẻ khóa được mạch chakra ở nhịp đầu, hai cánh sau sẽ tự đâm đầu vào bẫy phản công."
+        },
+        {
+          "type": "paragraph",
+          "text": "Báo nắm lấy tay Hổ đứng thẳng dậy, phủi nhẹ bụi đá trên vai áo giáp. Mọi vẻ ngang tàng trong mắt anh ta đã biến mất hoàn toàn, thay bằng sự phục tùng lạnh gọn của một chiến binh thực thụ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi thua tâm phục khẩu phục, Cụm trưởng. Từ hôm nay Tiểu đội hai nghe lệnh anh tuyệt đối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên hàng quân bên trái, Yết khẽ nhếch môi dưới lớp mặt nạ Bọ Cạp, vỗ nhẹ vào vai cậu tân binh Tiểu đội ba đứng bên cạnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đấy, may cho cậu là lúc nãy không nhận kèo thịt nướng với tôi nhé. Nếu không tháng này cậu chỉ còn nước ăn cơm nắm với muối vừng thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên bục đá cao phía bắc, Phân bộ trưởng Tác chiến Mãng khẽ gật đầu hài lòng, giọng trầm vang dội xuống toàn bộ bãi sát hạch:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đạt yêu cầu. Từ ngày mai, Cụm hai chính thức hoàn tất giai đoạn chuyển giao. Chuẩn bị tinh thần đi — biên giới phía tây không yên ổn lâu nữa đâu."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơn một năm sau. Cuối mùa đông, khi Konoha vừa đón những đợt gió lạnh cuối cùng trước thềm năm mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một năm rưỡi đã trôi qua kể từ ngày Uchiha Sasuke rời làng. Tachibana Kōya lúc này đã bước sang tuổi hai mươi sáu, chính thức tháo bỏ chữ \"Quyền\" để ngồi vững trên ghế Cụm trưởng Cụm hai thuộc Phân bộ Tác chiến."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nắng chiều trên vùng hẻm đá đỏ giáp ranh biên giới Phong Quốc và Thổ Quốc gắt đến cháy da. Không một bóng cây xanh, không một dòng suối cạn — chỉ có những vách đá sa thạch đỏ dựng đứng cao hàng chục mét, nền đất toàn cát sỏi khô khốc và những cơn gió sa mạc rít gào thổi tung bụi đỏ mù mịt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nấp kín sau mỏm đá cao nhìn xuống lòng hẻm núi dài hơn ba trăm mét bên dưới là lực lượng tinh nhuệ của một Chiến dịch Liên Phân bộ Cấp ba gồm hai mươi sáu chiến binh ANBU — do Tổng chỉ huy Sư trực tiếp ký lệnh theo phê chuẩn của Hokage Đệ Ngũ Tsunade."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đường dây phản nhẫn đánh thuê cấp A và S vừa cướp phá ba ngôi mộ cổ và đánh úp một đội tuần tra biên giới của đồng minh, chiếm đoạt ba thi thể nhẫn giả mang Huyết Kế Giới Hạn để đem tới hang đá đỏ này giao dịch với đầu mối chợ đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mỏm đá cao phía nam, Hổ đứng cùng hai đại diện của hai Phân bộ còn lại: Phân bộ trưởng Oinin Quạ trong chiếc mặt nạ Quạ đen mỏ dài, và Đội trưởng Cú thuộc Phân bộ Phản gián và Bảo vệ dưới trướng Phân bộ trưởng Hạc — người đã nằm vùng bám theo đường dây chợ đen suốt hai tuần qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Sơ đồ hang đá đã xác nhận xong, — Đội trưởng Cú trải nhanh mảnh giấy vẽ than xuống phiến đá, giọng trầm gọn. — Bên trong hang chính có ba quan tài phong ấn chứa thi thể huyết kế và tên đầu mối chợ đen cùng năm tên gác. Bên ngoài cửa hang nam có mười lăm tay lính đánh thuê và hai tên phản nhẫn cấp S giữ chốt: một tên phản nhẫn Làng Đá chuyên Thổ Độn hạng nặng, và một tên phản nhẫn Làng Sương Mù đeo cuộn trục phong ấn nước lớn sau lưng. Toàn bộ chim bồ câu liên lạc của chúng đã bị đội Phản gián chúng tôi cắt sạch từ một tiếng trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Địa hình toàn đá đỏ và gió cát khô khốc, — Phân bộ trưởng Quạ liếc lạnh xuống lòng hẻm bên dưới rồi quay sang Hổ, giọng khô khốc quen thuộc. — Lần này cậu không có sông suối hay mưa bão để vẩy Thủy Độn miễn phí đâu, Cụm trưởng Hổ. Cẩn thận đừng để hết chakra giữa chừng rồi nằm lại làm mẫu vật cho Oinin chúng tôi thu hồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lo cho cửa hầm bắc của anh đi, Quạ, — Hổ đáp tỉnh bơ sau lớp mặt nạ Bạch Hổ, bàn tay lướt nhẹ qua thanh Hắc Thiết Trường Đao cài bên hông. — Tôi chỉ sợ Cụm hai dọn xong mặt trước rồi mà Oinin các anh vẫn chưa bóc nổi cái khóa quan tài thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng lớn tiếng quá, Cụm trưởng trẻ tuổi, — Quạ bật cười khàn khàn một tiếng đầy mỉa mai. — Năm ngoái ở hẻm Trúc Đen ai là người phải để Oinin bọn tôi lết qua dọn hai tên Thượng nhẫn Âm Thanh hộ thế? Lo mà giữ đủ mười ba cái đầu của Cụm hai đi, giấy phong ấn xác của tôi đợt này không mang dư đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ khẽ hừ lạnh một tiếng dưới lớp mặt nạ, không cãi lại câu vả ngược sắc lẹm đó của vị Phân bộ trưởng tiền bối. Quạ phất tay ra hiệu cho tám chiến binh Oinin sau lưng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chốt phương án theo lệnh Tổng chỉ huy: bốn người Phản gián của Cú khóa vòng ngoài chặn tin lọt ra sa mạc; ta cùng tám người thuộc hai tiểu đội Oinin vòng lên cửa hầm bắc đập thẳng vào kho quan tài thu hồi nguyên vẹn ba thi thể huyết kế. Còn mười ba người Cụm hai của cậu — cậu cùng Tiểu đội một, Tiểu đội Báo và Tiểu đội Trăn, vì Tiểu đội bốn của Ưng đang trực chốt dự bị ở làng — lãnh trọn mặt chính diện và hai tên phản nhẫn cấp S kia. Đúng ba phút nữa đồng loạt nổ súng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chín bóng áo choàng đen của Phân bộ Oinin và bốn người đội Phản gián lập tức biến mất sau những vách đá đỏ theo hai hướng đối lập."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ quay lại nhìn mười hai chiến binh Cụm hai đang chờ lệnh sau lưng mình — Yết, Dơi, Chồn, Mèo của Tiểu đội một; bốn người Tiểu đội Báo; và bốn người Tiểu đội Trăn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nghe rõ địa hình hôm nay, — Hổ phân cánh sắc gọn trong đúng mười giây. — Không có nước tự nhiên. Dơi không dùng đại thuật Thủy Độn tốn chakra — chỉ giữ nhiệm vụ cảm tri âm thanh, khóa tầm địch bằng phi tiêu chuông và dùng bình nước mang theo đánh cận chiến. Chồn, hôm nay không có mưa dập lửa nữa, đất khô gió lớn là sân nhà của Hỏa Độn — cậu phối hợp với Tiểu đội Báo đánh sập vòng ngoài mười lăm tên lính đánh thuê, tận dụng gió hẻm đá đẩy lửa ép đội hình chúng. Tiểu đội Trăn dùng Thổ Độn khóa hai bên vách đá chặn đường chúng rút vào hang. Yết và Mèo bọc sườn hỗ trợ tôi khóa hai tên phản nhẫn cấp S ở cửa hang nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — cả mười hai giọng nói trầm lạnh vang lên đồng bộ, không một chút chần chừ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng ba phút sau, một tiếng nổ trầm đục phát ra từ phía cửa hầm bắc — Phân bộ trưởng Quạ đã chính thức nổ phát súng mở màn đánh thẳng vào kho quan tài."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cụm hai, tấn công!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười ba bóng áo choàng xám đen đồng loạt đổ dốc từ vách đá đỏ phía nam xuống lòng hẻm sa thạch như một cơn bão sắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hẻm đá đỏ lập tức bùng nổ trong tiếng gió rít và mùi thuốc nổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười lăm tên lính đánh thuê đang đứng canh quanh cửa hang nam vừa kịp ngẩng đầu lên nhìn thấy mười ba bóng áo choàng đen đổ xuống từ đỉnh vách sa thạch thì đã bị kẹp gọn trong thế gọng kìm tàn khốc của Cụm hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Báo dẫn đầu Tiểu đội hai lao xuống trước tiên như một cơn lốc gió. Tận dụng luồng gió sa mạc thổi xuôi dọc lòng hẻm đá đỏ, các đòn Phong Độn gia tốc của Báo tăng thêm cả tầm cắt lẫn sức đẩy. Hai lưỡi đoản kiếm trong tay anh ta lóe lên giữa bụi cát, chém gãy liền ba cây nỏ nặng của nhóm lính gác đầu tiên trước khi chúng kịp bóp cò."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay phía sau cánh phải của Báo, Chồn đáp gọn xuống một mỏm đá nhô ra, hai tay kết liền sáu ấn cực nhanh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỏa Độn: Hào Hỏa Cầu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác hẳn cảnh bị cơn mưa biên giới kìm hãm năm ngoái, giữa hẻm đá khô khốc đầy gió cát này, quả cầu lửa đường kính gần bốn mét của Chồn được luồng gió hẻm thổi bùng lên dữ dội, quét rát mặt thiêu rụi toàn bộ mạng lưới dây thép gài bẫy trước cửa hang và ép cả toán lính đánh thuê phải co cụm dạt ngược vào chính giữa lòng hẻm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng tích tắc đó, Đội trưởng Trăn cùng ba chiến binh Tiểu đội ba đồng loạt áp tay xuống nền đất đá đỏ rắn chắc. Không tốn bao nhiêu chakra trên chính địa hình Thổ thuận lợi, hai bức tường đá sa thạch cao gần bốn mét lập tức trồi vọt lên khóa kín hai bên sườn hẻm, cắt đứt hoàn toàn đường chạy trốn của bọn lính đánh thuê về phía hang sâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dơi đứng trên gờ đá giữa lòng hẻm, tuyệt đối không đốt chakra tạo Thủy Độn lớn giữa vùng khô. Đôi tai anh bắt trọn mọi bước chân ẩn trong màn bụi đỏ, cổ tay liên tục vẩy ra những chiếc phi tiêu chuông lệch pha phá nhịp kết ấn của địch. Khi một tên lính đánh thuê lách qua khe khói định đánh lén sau lưng Chồn, Dơi bật nắp bình nước nhôm đeo bên hông, vẩy một vệt nước ngắn ra không trung rồi kết gọn ba ấn đẩy ba mũi Thủy Độn: Thủy Đạn Thuật nén đặc bắn gãy cổ tay cầm đao của đối thủ, dọn đường cho Mèo lướt qua như một vệt bóng đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nữ ANBU trẻ tuổi không dùng đến một chút nhẫn thuật nguyên tố nào — cô xoay người vung cặp đoản kiếm mỏng lưỡi chém ngọt hai đường chuẩn xác, đồng thời hất tung một vòng dây thép mảnh khéo léo quấn chặt cổ chân hai tên lính đánh thuê còn lại kéo sập chúng xuống nền cát cho Yết từ trên cao lao xuống kết liễu gọn bằng kim độc và Chưởng Tiên Thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ trong vòng bốn mươi giây, vòng ngoài mười lăm tên lính đánh thuê đã hoàn toàn vỡ trận dưới nhịp phối hợp trơn tru của ba tiểu đội Cụm hai."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đám rác rưởi vô dụng! — một tiếng gầm trầm đục vang lên từ ngay trước cửa hang nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai bóng người mặc áo choàng sẫm tách khỏi đám khói bụi bước ra chắn ngang lối vào hang đá. Kẻ bên trái là một gã phản nhẫn Làng Đá to lớn vạm vỡ, cánh tay trần cuồn cuộn cơ bắp lấm tấm bụi thạch anh; kẻ bên phải dáng người cao gầy mang băng trán Làng Sương Mù bị gạch ngang sâu hoắm, sau lưng đeo một cuộn trục phong ấn màu xanh lam dài hơn một mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ánh mắt gã phản nhẫn Làng Đá quét qua chiếc mặt nạ Bạch Hổ vằn chàm xanh vừa đáp xuống trước mặt mình cách mười hai mét, khóe miệng nhếch lên đầy khinh bỉ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hổ của ANBU Konoha sao? Ta nghe danh Thủy – Lôi của ngươi từ lâu rồi. Tiếc là hôm nay ngươi chọn nhầm chỗ chết. Một con cá Thủy Độn mò vào hẻm đá đỏ khô khốc này thì phun được mấy giọt nước trước khi cạn sạch chakra?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ để rửa sạch mặt ngươi trước khi chôn, — Hổ đáp gọn, giọng trầm lạnh không chút dao động. Anh ra hiệu tay rất khẽ cho Yết và Mèo lùi ra giữ vòng ngoài chặn đám tàn quân, một mình đứng đối diện hai tên phản nhẫn cấp S."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã Làng Đá hừ lạnh một tiếng, hai bàn tay to bè chập nhanh bốn ấn đập mạnh xuống nền sa thạch đỏ dưới chân. Trên chính sân nhà đất đá khô, chiêu thức Thổ Độn của hắn phát động nhanh và tốn ít lực đến đáng sợ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thổ Độn: Nham Thạch Cự Chùy!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặt đất ngay trước mặt Hổ đột ngột nứt toác, một bàn tay đá sa thạch khổng lồ nặng hàng chục tấn trồi vọt lên từ lòng đất, vung ngang giáng thẳng xuống đầu anh với sức ép làm rung chuyển cả hai vách hẻm đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không hề nhảy lùi hay cố đốt chakra tự tạo Thủy Độn giữa sa mạc khô. Anh nhanh chóng triệu hồi La Sinh Môn ngay giữa lòng hẻm đá đỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cổng sắt đen khổng lồ trồi lên từ màn khói trắng, hứng trọn cú giáng đá long trời lở đất khiến bàn tay sa thạch vỡ vụn thành hàng trăm mảnh đá đỏ văng rào rào tứ tung, trong khi cánh cổng cổ đại vẫn đứng sừng sững."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cổng sắt Thông Linh? Đừng để hắn kéo thời gian! — tên phản nhẫn Làng Sương Mù đứng bên cạnh lập tức nhảy vọt lên mỏm đá cao năm mét phía trên cánh cổng sắt, rút phăng cuộn trục phong ấn màu xanh lam sau lưng ra trải rộng giữa không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bằng một cú kết ấn giải phong ấn cực nhanh, một khối nước xanh thẫm khổng lồ tích trữ sẵn trong cuộn trục bất ngờ trào ra ầm ầm như vỡ đập giữa hẻm đá khô cằn. Tên phản nhẫn Làng Sương Mù nối liền năm ấn tay mượn ngay khối nước khổng lồ đó đẩy thẳng xuống đầu Hổ và cánh cổng sắt đen:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Đại Bộc Bố!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cơn thác nước hung dữ cao gần mười mét gầm gào đổ ập xuống lòng hẻm đá đỏ, tràn ngập toàn bộ mặt cát khô cằn trong chớp mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng phía sau cánh cổng sắt đen, khóe mắt của Hổ dưới lớp mặt nạ Bạch Hổ lại cong lên một tia lạnh lẽo sắc lẹm."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn đã mang nước tới tận nơi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không chạy khỏi dòng thác đang tràn ngập lòng hẻm. Anh đạp mạnh vào cạnh bên cánh cổng La Sinh Môn bật vọt lên mép tường đá cao ba mét ngay khi chân dòng nước vừa ập xuống ngập mắt cá chân tên phản nhẫn Làng Sương Mù, hai bàn tay anh đã đan xong sáu ấn Lôi Độn cực nhanh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Độn: Xà Lôi Võng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh ấn thẳng hai lòng bàn tay xuống chính dòng thác nước khổng lồ mà tên Làng Sương Mù vừa phóng ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "XOẸT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn bộ khối nước hàng chục tấn lập tức biến thành một mạng lưới dẫn điện khổng lồ rực sáng ánh sét xanh trắng chói lòa. Hàng chục sợi tia sét cao áp chạy ngược dọc theo dòng thác lao thẳng lên đỉnh mỏm đá nơi tên phản nhẫn Làng Sương Mù đang đứng giữ thế điều khiển nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Áaaa! — tên phản nhẫn Làng Sương Mù gào lên thảm thiết khi toàn thân ướt sũng của hắn bị chính khối nước của mình biến thành chiếc lồng điện cao áp. Cuộn trục phong ấn tuột khỏi tay hắn rơi tõm xuống vũng nước, cả cơ thể co cứng bốc khói trắng mất sạch khả năng phòng thủ trong hai giây chết người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không bỏ lỡ nửa nhịp. Hai bàn tay anh lập tức tách khỏi dòng nước, kết gọn bốn ấn trước ngực:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Độn: Lôi Tiễn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một mũi sét xanh trắng dài hơn hai mét xé toạc màn hơi nước bắn thẳng lên đỉnh mỏm đá, xuyên ngọt qua lồng ngực tên phản nhẫn Làng Sương Mù hất văng cái xác cháy sém của hắn rơi ầm xuống vũng nước bùn bên dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khốn kiếp! — gã phản nhẫn Làng Đá gầm rú điên cuồng khi thấy đồng bọn bị giết gọn bằng chính khối nước của mình chỉ trong chưa đầy mười giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn dồn toàn bộ Thổ chakra bao phủ kín toàn thân thành một lớp giáp đá đen kịt cứng như thép — Thổ Độn: Thổ Mâu — rồi lao xuyên qua vũng nước bùn còn lấp lóe tia điện, tung cú đấm nặng hàng tạ nện thẳng vào cạnh bên cánh cổng La Sinh Môn làm bề mặt sắt đen lõm vào một vệt sâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ lập tức giải trừ Thông Linh thu hồi cánh cổng sắt. Ngay khi làn khói trắng vừa tản ra, gã Làng Đá theo quán tính lao vọt tới vung nắm đấm đá đen giáng thẳng xuống ngực anh. Hổ lách vai tránh qua luồng gió đấm trong tích tắc, thuận đà áp sát vào trong tầm tay dài của địch và dán gọn vòng Lôi Tỏa Tuyệt Mạch Ấn thẳng vào giữa ngực hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khi gã Làng Đá gầm lên định dồn thêm Thổ chakra gia cố giáp đá và tung cú đấm thứ hai, vòng trận văn xanh sẫm trên ngực hắn lập tức bùng sáng giật ngược cắt đứt hoàn toàn dòng chakra lưu chuyển. Lớp giáp đá Thổ Mâu mất nguồn nuôi lập tức nứt toác rơi lả tả xuống nền bùn như vỏ trứng vỡ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã Làng Đá kinh hoàng lùi bật ba bước, hai tay vội vàng đập xuống mặt đất cố dựng vội một bức tường đá chắn trước mặt bằng chút chakra rời rạc còn sót lại — nhưng Hổ đã đứng vững cách hắn sáu mét, hai bàn tay vừa khóa trọn ấn thứ mười một:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Đoạn Ba!"
+        },
+        {
+          "type": "paragraph",
+          "text": "XÉET!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia nước siêu mảnh ánh bạc nén từ chakra nội tại rít lên chói tai xé rách không khí, cắt ngọt bức tường đá mỏng đang dựng dở làm đôi rồi lướt thẳng qua cổ họng gã phản nhẫn Làng Đá trong một đường cắt lạnh lẽo tuyệt đối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đầu tên phản nhẫn Làng Đá rơi xuống vũng nước bùn còn vương hơi khói."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng khoảnh khắc đó, từ bên trong cửa hang tối om phía trước, một luồng gió cắt rít lên khô khốc kèm tiếng thân xác đổ ập xuống nền đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phân bộ trưởng Oinin Quạ bước ra khỏi cửa hang nam, thanh trường đao mỏng lưỡi trên tay còn nhỏ giọt máu đỏ xuống mặt cát ướt. Phía sau lưng ông, tám chiến binh Phân bộ Oinin đã khiêng gọn ba cuộn trục phong ấn lớn chứa nguyên vẹn ba thi thể huyết kế đã được thu hồi an toàn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tên đầu mối chợ đen định châm bùa đốt quan tài ở cửa hầm bắc, ta vừa cắt cổ hắn xong, — Quạ liếc nhìn hai cái xác phản nhẫn cấp S nằm giữa vũng nước bùn ngập hẻm đá đỏ rồi ngước mắt nhìn Hổ sau lớp mặt nạ Quạ đen, giọng khô khốc nhưng thoáng nét tán thưởng hiếm thấy. — Không tệ. Biết mượn nước của địch để đánh sét giữa sa mạc khô, đỡ tốn gần nửa bình chakra. Giờ thì cậu xứng đáng ngồi ghế Cụm trưởng Cụm hai hơn hồi năm ngoái nhiều rồi đấy, Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chuyện nhỏ thôi, — Hổ vẩy sạch giọt nước trên ống tay áo, đặt tay lên chuôi Hắc Thiết Trường Đao rồi quay sang kiểm tra nhanh đội hình mười hai chiến binh Cụm hai đang tập hợp lại. — Báo cáo thương vong."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không ai tử trận, — Yết bước tới, trên tay vẫn còn cầm cuộn băng trắng vừa quấn nhanh vết rách cánh tay cho một đội viên Tiểu đội Trăn và vết bỏng nhẹ của Chó Săn. — Chỉ có hai ca trầy xước nhẹ. Chú nhóc Chồn hôm nay đốt lửa đẹp lắm, suýt nữa thì nướng chín luôn cả vạt áo choàng của Đội trưởng Báo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Là gió hẻm đá thổi đổi chiều bất ngờ đấy chứ, tiền bối Yết! — Chồn vội vàng lên tiếng thanh minh dưới lớp mặt nạ, giọng nghe vừa bất lực vừa quen thuộc với kiểu chọc ngoáy của đàn chị."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đội trưởng Cú của Phân bộ Phản gián và Bảo vệ từ trên đỉnh vách đá nam nhảy xuống báo gọn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vòng ngoài sạch bóng, không có chim tin hay lính trinh sát nào của địch thoát ra sa mạc. Đường dây chợ đen này coi như bị nhổ tận gốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dọn dẹp hiện trường rồi rút quân về Konoha theo ba hướng tách biệt, — Hổ và Quạ đồng loạt ra hiệu cho toàn đội hình ba Phân bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiến dịch Liên Phân bộ Cấp ba tại hẻm đá đỏ khép lại trọn vẹn chỉ trong chưa đầy mười lăm phút thực chiến, không một tổn thất nhân mạng nào."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một năm nữa lại lặng lẽ trôi qua trong những ca trực biên giới liên miên và những đợt tuần tra đêm không tiếng động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mùa xuân Konoha lại về, nắng chiều dịu nhẹ rải vàng trên những con phố lát đá đông đúc tiếng người qua lại — đã tròn hai năm rưỡi kể từ đêm mưa ở Thung lũng Tận Cùng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong một quán trà gỗ nhỏ vắng khách nằm chếch góc đường dẫn ra cổng chính Konoha, Tachibana Kōya lúc này đã bước sang tuổi hai mươi bảy, ngồi tựa lưng bên cửa sổ mở hé nhìn ra con phố đầy gió xuân. Anh mặc bộ thường phục quen thuộc của Giáo quan Kiểm huấn Thực địa — áo sơ mi tối màu, áo gile vải thô màu xanh rêu đã hơi sờn vai, đôi mắt lặng lẽ quét qua từng mái nhà và góc khuất dọc phố như một phản xạ nghề nghiệp không bao giờ tắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngồi đối diện anh, cựu Cụm trưởng Điêu — nay đã quen hẳn với bộ thường phục giản dị của một Thượng nhẫn lớn tuổi chuyển về làm quản kho — chậm rãi nhấp một ngụm trà nóng rồi đặt chén sứ xuống bàn. Đang ở quán trà công khai gần cổng làng, cả hai tuyệt đối không nhắc một chữ nào tới mật danh hay tên đơn vị."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mấy tờ sổ giao hàng từ phòng lưu trữ gửi qua tuần này, cậu đọc kỹ cả rồi chứ? — Điêu hạ giọng vừa đủ nghe qua tiếng bước chân ngoài phố."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đọc rồi, — Kōya đáp gọn, ngón tay gõ nhẹ lên thành chén trà còn ấm. — Hai năm qua bọn buôn lậu ngoài biên giới án binh bất động gần như tuyệt đối. Nhưng riêng tháng này, cả bên quản trang lẫn phòng lưu trữ đều báo về ít nhất ba lần thấy mấy vị khách mặc áo tối màu thêu mây đỏ lượn qua ranh giới phía tây và vùng mưa. Tần suất dày lên bất thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bọn khách đó chẳng bao giờ đi dạo cho mát trời đâu, — Điêu khẽ nhấp thêm ngụm trà, đôi mắt lão luyện thoáng nét sâu lắng. — Hai năm rưỡi vừa rồi cậu giữ lớp học sinh mười sáu đứa kia không rớt mất mạng nào, kể ra cũng giỏi hơn khối giáo quan đời trước rồi. Chỉ e từ mùa xuân này trở đi, bài kiểm tra thực địa sẽ không còn nhẹ tay như mấy vụ đánh chặn chợ đen nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Học trò của tôi không quen trượt môn đâu, tiền bối, — Kōya đáp tỉnh bơ, đặt vài đồng xu lên mặt bàn gỗ rồi đứng dậy. — Cứ chuẩn bị sẵn chỗ trống trong kho vật tư đi, sắp tới chắc phải lĩnh thêm bùa nổ đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu nhớ giữ nguyên hai cái tay về mà ký phiếu lĩnh đồ, — Điêu cười khẩy một tiếng đầy ẩn ý. — Phòng y tế bệnh viện dạo này thiếu người khâu lắm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya chào Điêu một cái gọn gàng rồi đẩy cửa gỗ bước ra con phố ngập nắng chiều hướng về phía cổng chính Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và ngay khoảnh khắc Kōya vừa bước ra tới đầu ngã tư, một tiếng hét phấn khích vang trời — ồn ào, tràn đầy sức sống và quen thuộc đến mức cả con phố đều phải đồng loạt ngoái đầu nhìn — bất ngờ dội xuống từ trên cao:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này! Konoha! Ta đã trở về rồi đây!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya khựng bước, hơi ngước mắt nhìn lên đỉnh cột gỗ cao chót vót dựng ngay cạnh cổng chính làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới ánh nắng chiều rực rỡ nhuộm vàng cả bầu trời, một cậu thiếu niên tóc vàng mặc bộ đồ màu đen pha cam — vóc dáng đã cao lớn và rắn rỏi hơn hẳn cậu nhóc mười hai tuổi nằm bẹp ở Thung lũng Tận Cùng năm nào — đang đứng hiên ngang trên đỉnh cột gỗ, dang rộng hai tay cười toe toét hướng về phía dãy tượng đá các đời Hokage. Ngay bên dưới chân cột, người đàn ông cao lớn tóc trắng bù xù khoác áo choàng đỏ — Tam Nhẫn Jiraiya — đang chống nạnh cười sảng khoái nhìn học trò mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uzumaki Naruto đã trở về sau hai năm rưỡi rời làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya đứng lặng nhìn bóng dáng cậu thiếu niên trên đỉnh cột gỗ đúng hai giây. Khóe môi anh khẽ nhếch lên một đường cực nhạt — không phải sự nhẹ nhõm, mà là cảm giác rõ rệt của một người lính gác nghe thấy hồi trống khai trận vừa điểm nhịp đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh đút tay vào túi quần, quay lưng bước chậm rãi vào dòng người chiều muộn giữa lòng Konoha. Gió xuân thổi nhẹ vạt áo gile xanh rêu — hai năm rưỡi im ắng đã chính thức khép lại."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 21."
+}
