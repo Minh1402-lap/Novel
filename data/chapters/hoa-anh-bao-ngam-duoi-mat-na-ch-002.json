@@ -5,7 +5,7 @@
   "title": "Hẻm Khô không có tiếng gọi cứu",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 7286,
+  "wordCount": 7571,
   "source": {
     "docId": null,
     "tabId": null,
@@ -552,11 +552,31 @@
         },
         {
           "type": "paragraph",
-          "text": "Toàn bộ tù binh sống, hai cuộn phong ấn chứa thi thể mang dấu ấn dị dạng, thiết bị dò kết giới cùng túi niêm chứa mảnh giấy da và mẩu vải đen viền trắng được bàn giao thẳng cho tổ tiếp nhận của Phân bộ Phản gián và Oinin chờ sẵn."
+          "text": "Đợi sẵn ở cuối hành lang đá không chỉ có Phân bộ trưởng Phân bộ Tác chiến Mãng trong chiếc mặt nạ mãng xà đen bạc, mà còn có hai nhân vật chủ chốt của hai phân bộ còn lại vừa trực tiếp xuống tiếp nhận vật chứng cấp cao: Phân bộ trưởng Phân bộ Phản gián và Bảo vệ Hạc — dáng người mảnh khảnh trong áo choàng đen sẫm, mặt nạ Hạc sứ trắng thanh mảnh — cùng Cụm trưởng Oinin Cắt Đen mang chiếc mặt nạ chim cắt đen tuyền đi đầu tổ thu hồi của Phân bộ trưởng Quạ."
         },
         {
           "type": "paragraph",
-          "text": "Phân bộ trưởng Phân bộ Tác chiến Mãng đứng chờ ngay cuối hành lang đá. Gã đàn ông trung niên cao lớn khoác áo choàng đen sẫm, đeo mặt nạ mãng xà đen bạc lướt ánh mắt qua đủ bốn thành viên của Tiểu đội Hổ — từ miếng gạc thấm máu bên tai trái của Dơi, băng vai trái của Chồn cho tới vẻ tỉnh táo lành lặn của Hổ."
+          "text": "Cắt Đen bước lên trước đón lấy hai cuộn phong ấn chứa thi thể mang dấu ấn đen dị dạng từ vai Chồn, ngón tay bọc găng đen lướt qua lớp niêm phong rồi buông một câu khô khốc đúng chất dân Oinin:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đánh sạch gọn đấy, Tiểu đội Hổ. Cụm Oinin chúng tôi sẽ giao hai cái xác có chú ấn này sang phòng giải phẫu của Phân bộ trưởng Quạ bóc tách công thức rồi thiêu sạch tro, không để nửa mảnh bí thuật nào lọt ra ngoài biên giới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay bên cạnh, Phân bộ trưởng Hạc trực tiếp cầm lấy túi niêm phong chứa mảnh giấy da nhắc tới Rừng Chết và mẩu vải đen viền trắng của kẻ đứng quan sát trên đỉnh đồi. Đôi mắt lạnh như băng sau chiếc mặt nạ Hạc sứ trắng dừng trên mẩu vải hai giây rồi ngẩng lên nhìn thẳng vào Hổ, giọng nữ trầm sắc không một gợn thừa:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đường chỉ viền trắng này đúng là chuẩn áo lót cũ dưới lòng đất. Từ giờ phút này, tuyến truy dấu đám chuột ROOT, rà soát kẻ bán lịch đổi ca trạm bắc và siết hành lang cố vấn thuộc quyền Phân bộ Phản gián và Bảo vệ tôi chủ trì — Cụm trưởng Nhện Trắng đã bắt đầu rải lưới nội đô từ hai tiếng trước. Phần của Tác chiến dừng ở đây, tuyệt đối đừng tự ý thò mũi vào lưới phản gián nội bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đã rõ, thưa Phân bộ trưởng Hạc, — Hổ cúi đầu chuẩn mực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đợi Hạc và Cắt Đen dẫn người đưa tù binh sống cùng vật chứng rẽ sang hành lang Cục Tình báo và khu giải phẫu Oinin, Phân bộ trưởng Tác chiến Mãng mới bước lên trước, ánh mắt sau mặt nạ mãng xà lướt qua đủ bốn thành viên Tiểu đội Hổ — từ miếng gạc thấm máu bên tai trái của Dơi, băng vai trái của Chồn cho tới vẻ tỉnh táo lành lặn của Hổ."
         },
         {
           "type": "paragraph",
@@ -572,15 +592,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Tổng chỉ huy Sư đã đợi sẵn trên Tháp Hokage để trình trực tiếp lên Đệ Tam rồi. Việc phân tích dấu ấn và truy dấu kẻ đứng trên đỉnh đồi là phần việc của Phản gián và Cục Tình báo — các cậu không được phép tự ý chọc mũi vào tuyến nội bộ đó, rõ chưa?"
-        },
-        {
-          "type": "paragraph",
-          "text": "— Rõ, — cả bốn người đồng thanh đáp."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tốt. Tiểu đội Hổ được lệnh nghỉ phục hồi mười hai tiếng. Yết đưa Dơi sang khu y liệu kiểm tra màng nhĩ trái, kiểm lại mũi khâu vai của Chồn rồi về ngủ đi. Hổ, cậu giữ nguyên lịch công vụ ngoài sáng nếu không có biến cố đột xuất, nhưng tuyệt đối không động vào nhiệm vụ tác chiến mật cho tới tối nay. Giải tán."
+          "text": "— Tổng chỉ huy Sư đã đợi sẵn trên Tháp Hokage cùng Phân bộ trưởng Hạc và Phân bộ trưởng Quạ để trình trọn hồ sơ lên Đệ Tam rồi. Việc của Tiểu đội Hổ tới đây là xong. Nghỉ phục hồi mười hai tiếng. Yết đưa Dơi sang khu y liệu kiểm tra màng nhĩ trái, kiểm lại mũi khâu vai của Chồn rồi về ngủ đi. Hổ, cậu giữ nguyên lịch công vụ ngoài sáng nếu không có biến cố đột xuất, nhưng tuyệt đối không động vào nhiệm vụ tác chiến mật cho tới tối nay. Giải tán."
         },
         {
           "type": "paragraph",

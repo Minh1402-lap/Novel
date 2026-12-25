@@ -5,7 +5,7 @@
   "title": "Dưới Ánh Trăng Thành Cũ",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 6435,
+  "wordCount": 6859,
   "source": {
     "docId": null,
     "tabId": null,
@@ -540,7 +540,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cụm trưởng Điêu bước tới đứng cạnh Hổ, ánh mắt sau lớp mặt nạ chim điêu lướt qua chiếc cáng vải trắng đang được hai thành viên Oinin nhẹ nhàng nâng lên khỏi mái ngói, rồi dừng lại ở mảnh ngói dính máu trên tay Dơi."
+          "text": "Cụm trưởng Điêu bước tới đứng cạnh Hổ; ngay bên cạnh chiếc cáng vải trắng chở thi thể Hayate, Cụm trưởng Oinin Cắt Đen vừa tự tay hoàn tất bùa niêm phong bảo quản vết thương và gật đầu ngắn gọn với Điêu trước khi ra hiệu cho tổ Oinin đưa thi thể xuống cầu thang gỗ. Ánh mắt Điêu sau lớp mặt nạ chim điêu dừng lại ở mảnh ngói dính máu trên tay Dơi."
         },
         {
           "type": "paragraph",
@@ -552,7 +552,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Đúng thế, — Điêu gật đầu gọn lỏn. — Tôi sẽ báo thẳng cho Phân bộ trưởng Mãng rồi mang báo cáo của cậu cùng mảnh ngói này lên đánh thức Hokage Đệ Tam ngay trong đêm nay. Nhiều khả năng Đệ Tam sẽ cố tình cho công bố vụ án của Hayate là án mạng chưa rõ hung thủ để đánh lừa Sa Ẩn rằng chúng ta chưa nắm được bằng chứng ngoại giao, giữ nguyên thế trận chờ chúng tự chui vào lưới tại Đấu trường."
+          "text": "— Đúng thế, — Điêu gật đầu gọn lỏn. — Sáng mai bên đơn vị Phản gián của Phân bộ trưởng Hạc sẽ báo tin cho Uzuki Yūgao — cô ấy từng cùng lứa dưới trướng Kakashi với cậu, chắc cú sốc này sẽ nặng lắm. Còn cậu, Hổ — Yết băng ép lại vai cho cậu xong thì theo tôi mang thẳng mảnh ngói dính máu này lên Tháp Hokage ngay bây giờ. Tổng chỉ huy Sư đã triệu tập đủ cả ba Phân bộ trưởng lên gặp Hokage Đệ Tam lúc ba giờ sáng rồi."
         },
         {
           "type": "paragraph",
@@ -568,23 +568,63 @@
         },
         {
           "type": "paragraph",
-          "text": "— Trong vòng năm ngày mà giữ được mạng trước Baki và Kabuto, ép chúng rút lui để giữ nguyên thi thể cùng di ngôn của Hayate đã là quá đủ rồi, — Điêu đặt bàn tay bọc găng đen lên vai lành lặn của Hổ vỗ nhẹ một cái đầy sức nặng. — Đưa tiểu đội về trụ sở xử lý vết thương vai trái đi. Sáng mai bên đơn vị Phản gián sẽ báo tin cho Uzuki Yūgao — cô ấy từng cùng lứa dưới trướng Kakashi với cậu, chắc cú sốc này sẽ nặng lắm. Còn toàn bộ Phân bộ Tác chiến sẽ bước vào chế độ trực chiến cấp cao nhất cho tới ngày khai mạc Vòng Chung kết. Chúng ta chỉ còn đúng ba tuần để chuẩn bị cho một cuộc chiến thật sự ngay trên đất Konoha."
+          "text": "— Trong vòng năm ngày mà giữ được mạng trước Baki và Kabuto, ép chúng rút lui để giữ nguyên thi thể cùng di ngôn của Hayate đã là quá đủ rồi, — Điêu đặt bàn tay bọc găng đen lên vai lành lặn của Hổ vỗ nhẹ một cái đầy sức nặng. — Đi thôi."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
         },
         {
           "type": "paragraph",
-          "text": "— Rõ thưa Cụm trưởng."
+          "text": "Ba giờ sáng Ngày hai mươi ba. Căn phòng làm việc tầng cao nhất của Tháp Hokage sáng đèn giữa màn đêm đặc quánh."
         },
         {
           "type": "paragraph",
-          "text": "Khi những người cuối cùng của tổ pháp y rút khỏi khu thành cũ, vầng trăng tàn trên bầu trời tây nam cũng vừa khuất hẳn sau tầng mây dày, chỉ để lại màn sương đêm lạnh buốt bao trùm những mái ngói rêu phong."
+          "text": "Xung quanh tấm bản đồ Konoha trải rộng trên bàn gỗ sồi là bộ máy đầu não trọn vẹn của Cục Ám Bộ: Hokage Đệ Tam Sarutobi Hiruzen ngồi thẳng lưng trong bộ áo choàng đêm, bên cạnh là Tổng chỉ huy ANBU Sư khoác áo choàng đen viền bạc với chiếc mặt nạ sư tử vàng sẫm tỏa ra uy áp trầm nặng của vị lão tướng hai kỳ đại chiến; đứng hàng ngang phía đối diện là đủ mặt cả ba Phân bộ trưởng — Mãng của Phân bộ Tác chiến, Quạ của Phân bộ Oinin và Hạc của Phân bộ Phản gián và Bảo vệ — cùng Cụm trưởng Điêu và Đội trưởng Hổ đứng trình vật chứng."
         },
         {
           "type": "paragraph",
-          "text": "Hổ đứng trên mép mái lầu gỗ đổ nát thêm vài giây, nuốt xuống chút vị sắt rỉ còn sót nơi cổ họng bỏng rát. Đằng xa sau làn sương đêm, mái vòm khổng lồ của Đấu trường Chung kết hiện lên lờ mờ như một con thú khổng lồ đang nằm im chờ máu đổ; còn trong bàn tay bọc găng đen của Dơi đứng bên cạnh, mảnh ngói vỡ khắc hai chữ \"Cát\" và \"Rắn\" bằng máu Gekkō Hayate vẫn còn lạnh ngắt."
+          "text": "Mảnh ngói xám khắc hai chữ \"Cát\" và \"Rắn\" bằng máu khô của Gekkō Hayate nằm lạnh ngắt ngay chính giữa bản đồ Đấu trường Chung kết."
         },
         {
           "type": "paragraph",
-          "text": "Máu của người Konoha đã thực sự đổ xuống ngay trong tường làng. Không còn những trò thăm dò trong bóng tối, cũng chẳng còn lý do nào để giữ lại những nụ cười ngoại giao giả tạo nữa."
+          "text": "— Ta sẽ công bố cái chết của Hayate là một vụ án mạng chưa rõ hung thủ, — giọng Hokage Đệ Tam trầm tĩnh mà kiên quyết đến rợn người. — Giữ nguyên ngày khai mạc Vòng Chung kết sau ba tuần nữa để buộc Sa Ẩn và Orochimaru phải bước đúng vào bàn cờ ta bày sẵn, thay vì rút ra biên giới mở chiến tranh tiêu hao. Sư, triển khai phương án Tổng chiến dịch Cấp bốn cho cả ba Phân bộ đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy ANBU Sư không nói lời thừa, bàn tay gân guốc đặt bốn quân cờ gỗ đen xuống bốn góc bản đồ Konoha:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Toàn Cục Ám Bộ kích hoạt trực chiến Cấp bốn trong ba tuần tới, hiệp đồng cùng Ban Thượng nhẫn Nara Shikaku, luôn giữ hai mươi phần trăm quân số bảo vệ Tháp Hokage và trung tâm kết giới làng. Chia rõ bốn mũi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ nhất, Phân bộ Tác chiến của Mãng: Cụm một của Sói và Cụm ba của Gấu ém sẵn dọc trục tường thành phía đông hiệp đồng với Chính quy chặn mũi đại quân đột kích từ ngoài rừng; Cụm hai của Điêu chốt kín bốn góc mái vòm Đấu trường, kiểm soát khu khán đài và phá điểm yếu kết giới khi có biến."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ hai, Phân bộ Phản gián và Bảo vệ của Hạc: đích thân Hạc cầm hai tiểu đội cận vệ giữ khu khán đài danh dự của Đệ Tam và khu Lãnh chúa; Cụm trưởng Nhện Trắng nắm hai cụm còn lại khóa chặt toàn bộ nội đô, bịt mọi đường đột nhập của nội gián và chặn đứng bất kỳ động thái thừa nước đục thả câu nào từ tầng hầm ROOT của Danzo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ ba, Phân bộ Truy bắt và Thu hồi Oinin của Quạ: Quạ và Cụm trưởng Cắt Đen chốt trục tây nam và khu Cục Tình báo — gia tộc Huyết Kế Giới Hạn, sẵn sàng chặt đầu mọi đội ám sát và săn xác của địch không để nửa giọt máu huyết kế nào lọt ra khỏi tường làng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ tư, ta sẽ đích thân giữ nóc tháp cao phía đông Đấu trường điều phối toàn cục và chặn mọi đòn tập kích tầm cao xuống đầu dân thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả ba Phân bộ trưởng Mãng, Quạ, Hạc cùng Điêu và Hổ đồng loạt cúi đầu dứt khoát:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tuân lệnh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Máu của người Konoha đã thực sự đổ xuống ngay trong tường làng. Không còn những trò thăm dò trong bóng tối, cũng chẳng còn lý do nào để giữ lại những nụ cười ngoại giao giả tạo nữa — toàn bộ cỗ máy một trăm hai mươi chiến binh của cả ba Phân bộ ANBU chính thức lên nòng chờ ngày nổ súng."
         }
       ]
     }
