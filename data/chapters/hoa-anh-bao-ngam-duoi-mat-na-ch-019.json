@@ -5,11 +5,11 @@
   "title": "Đêm Rạn Vỡ Và Lưỡi Cắt Sóng Ngầm",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 7385,
+  "wordCount": 7605,
   "source": {
     "docId": null,
     "tabId": null,
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-26"
   },
   "sections": [
     {
@@ -147,7 +147,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Trời Konoha về khuya lặng gió đến kỳ lạ. Không khí đầu hạ oi bức và đọng hơi ẩm nặng nề báo hiệu một cơn mưa giông sắp đổ xuống nhưng mây đen cứ treo lơ lửng mãi trên đỉnh tượng đài các đời Hokage không chịu rơi lấy một giọt."
+          "text": "Trời Konoha về khuya lặng gió đến kỳ lạ. Không khí cuối hạ oi bức và đọng hơi ẩm nặng nề báo hiệu một cơn mưa giông sắp đổ xuống nhưng mây đen cứ treo lơ lửng mãi trên đỉnh tượng đài các đời Hokage không chịu rơi lấy một giọt."
         },
         {
           "type": "paragraph",
@@ -155,7 +155,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Đúng sáu giờ ba mươi sáng ngày bảy mươi chín, khi mưa bụi vừa bắt đầu rơi lất phất và tín hiệu triệu tập khẩn cấp nội bộ của ANBU vang lên khắp khu nhà tập thể, toàn bộ chín chiến binh của Cụm hai — gồm Cụm trưởng Điêu, Tiểu đội Báo bốn người và Tiểu đội Hổ bốn người — đã có mặt đông đủ trong phòng hành quân ngầm bên dưới Tháp Hokage."
+          "text": "Đúng sáu giờ ba mươi sáng ngày bảy mươi chín, khi mưa bụi vừa bắt đầu rơi lất phất và tín hiệu triệu tập khẩn cấp nội bộ của ANBU vang lên khắp khu nhà tập thể, chín chiến binh cơ động trực chiến của Cụm hai — gồm Cụm trưởng Điêu, Tiểu đội Báo bốn người và Tiểu đội Hổ bốn người (hai tiểu đội còn lại của Cụm đang chốt chặn tuyến tuần tra biên giới phía nam và đông) — đã có mặt đông đủ trong phòng hành quân ngầm bên dưới Tháp Hokage."
         },
         {
           "type": "paragraph",
@@ -343,7 +343,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Tên đội trưởng Âm Thanh vừa kịp dồn hết chakra dựng một bức tường đất chắn trước mặt liền bị luồng Áp Lực Không Trảm xẻ ngọt cả tường đá lẫn hai ống cộng hưởng kim loại trên cánh tay thành từng mảnh vụn. Sóng xung kích nghiền nát cả hai vách hố đất, hất tung bốn tên lính Âm Thanh chết ngay tại chỗ, ba tên còn lại bị trọng thương nằm la liệt dưới đáy khe."
+          "text": "Tên đội trưởng Âm Thanh vừa kịp dồn hết chakra dựng một bức tường đất chắn trước mặt liền bị luồng Áp Lực Không Trảm xẻ ngọt cả tường đá lẫn hai ống cộng hưởng kim loại trên cánh tay thành từng mảnh vụn. Sóng xung kích nghiền nát cả hai vách hố đất, hất tung bốn tên lính Âm Thanh chết ngay tại chỗ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ba tên mang Chú Ấn cấp một vẫn không hề vỡ trận! Lớp mực đen lan kín nửa mặt khiến chúng bỏ qua cả đau đớn lẫn choáng váng — hai tên bật vọt khỏi đáy hố sụt như hai mũi tên đen, một tên tung chuỗi chông đá ép ngược về phía Điêu, tên còn lại vung cặp móng sắt cấy ống khí nén lao thẳng vào điểm mù bên sườn Cụm trưởng, trong khi tên thứ ba cùng đám tàn quân đồng loạt tung bùa nổ khoét vách hố hòng phá vòng vây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Điêu không lùi một bước. Hai thanh đoản đao trong tay ông xoay ngược chém vỡ hàng chông đá thành bụi xám, đồng thời vai trái ông khẽ lệch đi ba centimet tránh ngọt mũi móng sắt rồi thúc ngược chuôi đao dẫn sét nện nát xương hàm tên đánh lén."
         },
         {
           "type": "paragraph",
@@ -351,15 +359,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Đội trưởng Báo không dùng đến một nhẫn thuật màu mè nào — thuần túy là Phong Độn gia tốc bọc quanh đôi chân kết hợp Thể thuật cận chiến tốc độ kinh hoàng. Bóng anh ta lóe lên ba vệt mờ liên tiếp trong không khí, mỗi vệt lướt qua là một tiếng xương vỡ khô khốc và một tên Âm Thanh mang Chú Ấn cấp một gục xuống không kịp phản công nửa chiêu. Ba đội viên Tiểu đội Báo khóa chặt hai đầu khe đá bằng vòng bùa nổ và phi tiêu Phong Độn, khép kín hoàn toàn con đường rút lui của đám tàn quân."
+          "text": "Đội trưởng Báo không dùng đến một nhẫn thuật màu mè nào — thuần túy là Phong Độn gia tốc bọc quanh đôi chân kết hợp Thể thuật cận chiến tốc độ kinh hoàng. Anh ta chạm trán trực diện tên mang Chú Ấn thứ hai giữa làn khói bùa nổ: hai lưỡi đoản kiếm chạm cặp móng sắt tóe ra chùm tia lửa dài, Báo trượt người thấp xuống quét gãy gối trái đối phương rồi xoay người cắt ngọt cổ họng hắn trước khi gã kịp phát sóng âm. Cùng lúc đó, Chó Săn và Khỉ Xám kẹp sườn đánh gục tên mang Chú Ấn thứ ba bằng lưới dây thép buộc bùa nổ, còn đội viên thứ tư khóa chặt miệng hố bằng một loạt phi tiêu Phong Độn khép kín hoàn toàn con đường rút lui của đám tàn quân."
         },
         {
           "type": "paragraph",
-          "text": "Chỉ trong đúng bảy giây đồng hồ, toàn bộ ổ phục kích mười hai tên Âm Thanh bị Cụm trưởng Điêu và Tiểu đội Báo đánh sập hoàn toàn thế trận."
+          "text": "Trong vòng gần hai mươi giây giao tranh khốc liệt rung chuyển cả ngã ba Khe Đá Xám, toàn bộ ổ phục kích mười hai tên Âm Thanh đã bị Cụm trưởng Điêu và Tiểu đội Báo đánh sập hoàn toàn thế trận."
         },
         {
           "type": "paragraph",
-          "text": "Từ trên cành cây cao nhìn xuống, Chồn khẽ hít vào một hơi lạnh dưới lớp mặt nạ — cậu lần đầu tiên tận mắt chứng kiến uy lực thực sự khi một Cụm trưởng ANBU đích thân ra tay dẹp đường. Không cần dài dòng, không cần chiến thuật rắc rối, chỉ hai thuật kế tiếp nhau đã bẻ gãy hoàn toàn cả một đội hình phục kích."
+          "text": "Từ trên cành cây cao nhìn xuống, Chồn khẽ hít vào một hơi lạnh dưới lớp mặt nạ — cậu lần đầu tiên tận mắt chứng kiến uy lực thực sự khi một Cụm trưởng ANBU phối hợp cùng tiểu đội xung kích cựu binh đánh phá tuyến địch. Không thừa một nhịp động tác, hai lớp hỏa lực Địa Động Hạch — Áp Lực Không Trảm mở đường cho mũi cận chiến tốc độ cao của Báo nghiền nát cả đội hình Chú Ấn của địch."
         },
         {
           "type": "paragraph",

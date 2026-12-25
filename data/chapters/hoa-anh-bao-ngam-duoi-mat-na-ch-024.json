@@ -5,7 +5,7 @@
   "title": "Đêm Dưới Vách Mặt Quỷ",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 6466,
+  "wordCount": 6825,
   "source": {
     "docId": null,
     "tabId": null,
@@ -23,7 +23,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hơn hai giờ sáng đêm Ngày sáu."
+          "text": "Hơn hai giờ sáng rạng sáng Ngày bảy."
         },
         {
           "type": "paragraph",
@@ -87,7 +87,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cùng khoảnh khắc kết giới sụp xuống, từ rìa rừng tây nam cách đó nửa kilomet vọng lại hai tiếng va chạm kim loại rất khẽ, nối tiếp bằng một luồng gió ép ngắn ngủi rồi im bặt — Tiểu đội Báo đã áp sát điểm mù, dùng Phong Độn bịt tiếng kêu và nhổ sạch năm tên canh vòng ngoài chỉ trong vài nhịp thở, đúng lúc bốn luồng chakra dữ dội bùng lên quanh bốn điểm đặt bùa nơi Đội Guy đang vấp phải cạm bẫy phản kích của chính kết giới."
+          "text": "Cùng khoảnh khắc kết giới sụp xuống, ở rìa rừng tây nam cách đó nửa kilomet, cuộc phục kích chớp nhoáng của Tiểu đội Báo cũng vừa khớp nhịp đến từng phần mười giây. Giữa bóng tối dày đặc quanh chốt canh bùa, năm tên lính đánh thuê của Akatsuki vừa giật mình nghe tiếng chuông dây cảnh báo khẽ rung đã bị Chó Săn và Linh Dương cắt phăng toàn bộ dây nối đất sét báo động bằng hai lưỡi kunai bọc vải. Không để chúng kịp há miệng hô hoán hay đốt pháo hiệu, Đội trưởng Báo bật Phong Độn gia tốc lướt qua như một vệt gió đen chém gục ba tên đứng đầu trong im lặng tuyệt đối — luồng gió ép bọc quanh lưỡi đoản kiếm nuốt trọn cả tiếng kêu cuối cùng trong cổ họng chúng — trong khi Khỉ Xám đập tay xuống nền đất ẩm tung Thổ Độn: Tâm Trung Trảm Thủ kéo ngập hai tên còn lại tới tận cổ rồi khóa gọn sinh mạng chúng bằng hai nhát dao lạnh ngắt, dọn sạch toàn bộ vòng ngoài ngay lúc bốn luồng chakra dữ dội bùng lên quanh bốn điểm đặt bùa nơi Đội Guy đang vấp phải cạm bẫy phản kích của chính kết giới."
         },
         {
           "type": "paragraph",
@@ -195,19 +195,39 @@
         },
         {
           "type": "paragraph",
-          "text": "Nhận rõ mối đe dọa từ gã mặt nạ Bạch Hổ đứng dưới mặt sông, Deidara nghiến răng cười gằn, móc một nắm đất sét lớn nhồi vội vào cái miệng trên lòng bàn tay phải rồi vung thẳng xuống khoảng không phía trên mặt sông:"
+          "text": "Nhận rõ mối đe dọa từ gã mặt nạ Bạch Hổ đứng dưới mặt sông, Deidara nghiến răng cười gằn, thúc con chim đất sét vọt cao lên bốn mươi mét rồi móc hai nắm đất sét lớn nhồi liên tiếp vào cái miệng trên lòng bàn tay phải:"
         },
         {
           "type": "paragraph",
-          "text": "— Lôi Độn tắt được mấy con nhỏ à? Vậy thử đỡ quả bom đất sét nén cỡ lớn này xem lưới điện của ngươi với tới không! Katsu!"
+          "text": "— Lôi Độn tắt được mấy con nhỏ à? Để xem đám chuột nhắt Konoha các ngươi đỡ nổi màn oanh tạc đa tầng này thế nào!"
         },
         {
           "type": "paragraph",
-          "text": "Một con cú đất sét trắng lớn bằng cả chiếc thuyền gỗ không hề bay chạm vào màn sương sét của Hổ, mà chủ động nổ tung ngay trên không ở độ cao hai mươi mét — vượt hẳn tầm với của lưới điện."
+          "text": "Hắn vung tay rải xuống không trung hai con rồng đất sét nhỏ dài gần bốn mét lao xiên xuống hai bên vách đá hẻm sông nhằm đánh sập vách đá chôn sống cả đội hình Konoha, đồng thời thả tiếp một con cú đất sét trắng lớn bằng cả chiếc thuyền gỗ lơ lửng ngay trên bầu trời ở độ cao hai mươi lăm mét — vượt hẳn tầm với của màn sương điện!"
         },
         {
           "type": "paragraph",
-          "text": "ẦM!"
+          "text": "— Katsu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai con rồng đất sét đập thẳng vào hai bên vách đá bờ sông nổ tung ầm ầm! Hàng chục tảng đá nặng hàng tấn vỡ toác lăn rào rào xuống khúc sông hẹp, hất tung cột nước cao hơn mười mét!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chồn dựng tường đá chắn bên phải! Yết, Mèo Rừng cắt góc sườn trái đẩy đá rơi khỏi miệng hang! — Hổ quát lệnh sắc lẹm giữa tiếng đá lở ầm vang."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn đập mạnh hai lòng bàn tay xuống bãi sỏi dựng lên một dải Thổ Lưu Bích dày đặc chắn trọn loạt đá nặng đang đổ sập về phía bờ đông; Mèo Rừng vung dây thép kéo văng hai tảng đá vỡ chệch xuống hạ lưu còn Yết tung Phong Độn: Liệt Phong Chưởng bẻ lệch một chùm chim đất sét rơi lạc đang lao xiên về phía cửa hang nơi Sakura và bà Chiyo chiến đấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và ngay đúng tích tắc khói đá vừa bốc lên, con cú đất sét khổng lồ trên đỉnh đầu đồng loạt phát nổ ở độ cao hai mươi lăm mét!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ẦM!!"
         },
         {
           "type": "paragraph",
@@ -219,11 +239,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Bức tường nước dày đặc cao hơn tám mét cuộn dựng lên chắn trực diện trước năm người; song song đó Chồn đáp xuống bờ đá dựng thêm lớp Thổ Lưu Bích bọc sườn phải còn Yết tung Phong Độn: Liệt Phong Chưởng bẻ lệch góc lửa tạt xiên về phía Mèo Rừng."
+          "text": "Bức tường nước dày đặc cao hơn tám mét cuộn dựng lên chắn trực diện trước năm người; Dơi lập tức nối tiếp thêm một lớp Thủy Đạn áp suất ngang làm lệch mép sóng nhiệt, còn Chồn và Yết gồng chặt sau lưng lớp chắn nước."
         },
         {
           "type": "paragraph",
-          "text": "Sóng nổ đập rầm vào tường nước tạo ra tiếng va chạm điếc tai, hất hơi nước nóng rát mù mịt khắp khúc sông và ép Hổ trượt lùi trên mặt nước hơn ba mét mới ghìm lại được trọng tâm. Khi màn hơi nước loãng ra, con chim đất sét chở Deidara đã vút qua ngọn cây tiến sâu vào rừng bắc, bám sát phía sau là bóng áo cam của Naruto cùng Kakashi."
+          "text": "Sóng nổ đập rầm vào tường nước tạo ra tiếng va chạm điếc tai, hất hơi nước nóng rát mù mịt khắp khúc sông và ép Hổ trượt lùi trên mặt nước hơn ba mét mới ghìm lại được trọng tâm, hai cánh tay tê rần vì xung chấn. Khi màn hơi nước loãng ra, con chim đất sét chở Deidara đã vút qua ngọn cây tiến sâu vào rừng bắc, bám sát phía sau là bóng áo cam của Naruto cùng Kakashi."
         },
         {
           "type": "paragraph",
@@ -255,7 +275,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Giữa màn bụi đặc quánh cuộn ra ngoài bờ sông, hai mươi bóng hình khoác áo choàng đỏ sẫm treo lơ lửng trên những sợi dây chakra mỏng manh bị luồng xung chấn bên trong hang hất văng tràn ra ngoài khoảng trống bờ nước. Trên tay đám khôi lỗi mang gương mặt gỗ vô hồn là trường kiếm, lưỡi liềm và ống phun độc tím. Bị tách khỏi vòng vây chính bên trong hang nhưng vẫn còn quán tính sát thương, cả hai mươi con rối đồng loạt lao xiên thẳng xuống năm bóng người đứng án ngữ ngoài mép sông."
+          "text": "Giữa màn bụi đặc quánh cuộn ra ngoài bờ sông, hai mươi bóng hình khoác áo choàng đỏ sẫm treo lơ lửng trên những sợi dây chakra mỏng manh bất ngờ đổ tràn ra từ các hốc đá phía trên vòm hang — một phân đội khôi lỗi hộ vệ vòng ngoài mà Sasori cố tình cài sẵn cơ chế tự kích hoạt để quét sạch mọi toán viện binh Konoha dám bén mảng quanh miệng hang. Trên tay đám khôi lỗi mang gương mặt gỗ vô hồn là trường kiếm, lưỡi liềm và ống phun độc tím. Cả hai mươi con rối đồng loạt chia đội hình tấn công lao xiên thẳng xuống năm bóng người đứng án ngữ ngoài mép sông."
         },
         {
           "type": "paragraph",
@@ -367,7 +387,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ở chính giữa bãi trống, Naruto đang ôm chặt thân thể bất động của Gaara với đôi mắt đỏ rực hơi khí cuồng bạo vừa rút xuống, xung quanh là bốn thành viên Đội Guy vây vòng chắn phía trước. Cách họ ba mươi mét, một bản thể đất sét của Deidara mất cả hai tay đang phồng to lên một cách quái dị như quả bóng lửa sắp vỡ tung, tỏa ra thứ ánh sáng trắng lóa thiêu cháy mọi ngọn cỏ trong bán kính hai chục mét."
+          "text": "Ở chính giữa bãi trống, Naruto đang ôm chặt thân thể bất động của Gaara với đôi mắt đỏ rực hơi khí cuồng bạo vừa rút xuống, xung quanh là bốn thành viên Đội Guy vây vòng chắn phía trước. Cách họ ba mươi mét, thân thể mất cả hai tay của Deidara đang phồng to lên một cách quái dị như một quả bóng lửa sắp vỡ tung, tỏa ra thứ ánh sáng trắng lóa thiêu cháy mọi ngọn cỏ trong bán kính hai chục mét."
         },
         {
           "type": "paragraph",

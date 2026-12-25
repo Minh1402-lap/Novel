@@ -5,17 +5,17 @@
   "title": "Mưa Lông Vũ Trên Mái Vòm",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 4842,
+  "wordCount": 4462,
   "source": {
     "docId": null,
     "tabId": null,
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-26"
   },
   "sections": [
     {
       "id": "sec-1",
       "order": 1,
-      "heading": "I. Cái Bẫy Gài Ngược Trước Giờ Khai Mạc",
+      "heading": null,
       "blocks": [
         {
           "type": "paragraph",
@@ -23,11 +23,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ba tuần trực chiến kể từ đêm Gekkō Hayate ngã xuống trên mái thành cũ trôi qua trong một thứ yên bình giả tạo đến rợn người. Ngoài phố lớn, cờ hoa treo kín các con đường dẫn về Đấu trường Chung kết, du khách và thương nhân từ khắp Hỏa Quốc đổ về chật kín các nhà trọ. Nhưng bên dưới lớp vỏ lễ hội ồn ào đó, toàn bộ Cục Ám Bộ đã âm thầm rút hết các đội tuần tra xa về giữ trục nội đô; còn Hokage Đệ Tam thì giữ im lặng tuyệt đối về vụ án của Hayate để không đánh động Sa Ẩn trước khi lưới phòng ngự trong Đấu trường khép kín."
+          "text": "Ba tuần trực chiến kể từ đêm Gekkō Hayate ngã xuống trên mái thành cũ trôi qua trong một thứ yên bình giả tạo đến rợn người. Hokage Đệ Tam đã chủ động tung tin công khai rằng vụ án của Hayate chưa tìm ra hung thủ để giữ chân đoàn Sa Ẩn trong vở kịch ngoại giao, khiến Baki tin rằng Konoha chưa dám xé hiệp ước trước ngày khai mạc. Ngoài phố lớn cờ hoa rợp trời, nhưng bên dưới lớp vỏ lễ hội ồn ào đó, toàn bộ ba Phân bộ của Cục Ám Bộ đã âm thầm rút các đội tuần tra xa về khóa kín trục nội đô và chuẩn bị cho một Tổng chiến dịch Cấp bốn thực thụ."
         },
         {
           "type": "paragraph",
-          "text": "Hai giờ sáng. Bên trong khoang rỗng tối om nằm giữa lớp trần gỗ và mái ngói dày của khán đài danh dự Đấu trường Chung kết, bốn cái bóng áo choàng đen ANBU đang di chuyển êm như mèo đêm."
+          "text": "Hai giờ sáng. Bên trong khoang rỗng tối om nằm giữa lớp trần gỗ và mái ngói dày của khán đài danh dự Đấu trường Chung kết, bốn cái bóng áo choàng đen ANBU di chuyển êm như mèo đêm."
         },
         {
           "type": "paragraph",
@@ -35,7 +35,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Điểm thứ hai rồi, — giọng Yết hạ thấp xuống chỉ vừa đủ ba đồng đội nghe thấy. — Cùng loại mực dẫn chakra với tấm bản đồ chúng ta thu ở đầm lầy hồi tháng trước. Bọn chúng cố tình dán chìm trong khe dầm bốn góc mái khán đài danh dự để làm neo dẫn lực khi dựng kết giới cô lập từ bên ngoài. Nếu không có bản đồ khoanh sẵn bốn tọa độ, đội kiểm tra an ninh ban ngày có rà ba lượt cũng không nhìn ra nổi."
+          "text": "— Điểm thứ hai rồi, — giọng Yết hạ thấp chỉ vừa đủ ba đồng đội nghe thấy. — Cùng loại mực dẫn chakra với tấm bản đồ chúng ta thu ở đầm lầy hồi tháng trước. Bọn chúng cố tình dán chìm trong khe dầm bốn góc mái khán đài danh dự để làm neo dẫn lực khi dựng kết giới cô lập từ bên ngoài. Nếu không có bản đồ khoanh sẵn bốn tọa độ, đội kiểm tra an ninh ban ngày có rà ba lượt cũng không nhìn ra nổi."
         },
         {
           "type": "paragraph",
@@ -51,7 +51,7 @@
         },
         {
           "type": "paragraph",
-          "text": "— Xong. Đã gài ngược ở góc đông bắc và tây bắc. Khi bọn chúng dồn chakra kích hoạt kết giới mái vòm vào ngày mai, hai neo dẫn lực này sẽ bị dội ngược tạo độ trễ khoảng hai tới ba giây và làm rung mép tường lửa. Đủ cho đội cận vệ trên mái nhà phản ứng trước khi bị khóa chết hoàn toàn."
+          "text": "— Xong. Đã gài ngược ở góc đông bắc và tây bắc. Khi bọn chúng dồn chakra kích hoạt kết giới mái vòm vào ngày mai, hai neo dẫn lực này sẽ bị dội ngược tạo độ trễ khoảng hai tới ba giây, đồng thời ghim thẳng một vết nứt ngầm vào chân đá đỡ góc đông bắc. Càng duy trì kết giới lâu trước dư chấn bên trong, vết nứt đó sẽ càng hở rộng ra."
         },
         {
           "type": "paragraph",
@@ -59,7 +59,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cả bốn người lặng lẽ lách qua cửa thông gió nhỏ ra khoảng sân thượng hẹp phía sau mái vòm khán đài, nơi gió đêm tháng bảy thổi mát rượi qua những hàng ngói xanh thẫm. Phía dưới chân họ, toàn bộ lòng Đấu trường hình tròn rộng lớn đang chìm trong bóng tối tĩnh mịch, chỉ có vài ngọn đuốc canh gác cháy lờ mờ quanh các cửa hầm."
+          "text": "Cả bốn người lặng lẽ lách qua cửa thông gió nhỏ ra khoảng sân thượng hẹp phía sau mái vòm khán đài, nơi gió đêm tháng bảy thổi mát rượi qua những hàng ngói xanh thẫm. Phía dưới chân họ, toàn bộ lòng Đấu trường hình tròn rộng lớn đang chìm trong bóng tối tĩnh mịch."
         },
         {
           "type": "paragraph",
@@ -88,14 +88,7 @@
         {
           "type": "scene_break",
           "marker": "***"
-        }
-      ]
-    },
-    {
-      "id": "sec-2",
-      "order": 2,
-      "heading": "II. Dưới Nắng Tháng Bảy",
-      "blocks": [
+        },
         {
           "type": "paragraph",
           "text": "Chín giờ ba mươi sáng Ngày bốn mươi bảy."
@@ -106,15 +99,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ẩn mình sau bức tường chắn gió bằng đá cao hai mét trên đỉnh mái vòm phía đông bắc khán đài, cách khu vực ghế ngồi danh dự của hai vị Kage đúng bốn mươi mét, bốn bóng áo choàng đen của Tiểu đội Hổ nằm sát xuống lớp ngói nóng rực. Giáp đen ANBU, mặt nạ sứ đeo kín, thanh Hắc Thiết Trường Đao nằm gọn bên hông trái — từ góc cao này, Hổ có thể bao quát trọn vẹn cả sàn đấu bên dưới lẫn toàn bộ khu vực khán đài danh dự phía trước mặt."
+          "text": "Ẩn mình sau bức tường chắn gió bằng đá cao hai mét trên đỉnh mái vòm phía đông bắc khán đài, cách khu vực ghế ngồi danh dự của hai vị Kage đúng bốn mươi mét, bốn bóng áo choàng đen của Tiểu đội Hổ nằm sát xuống lớp ngói nóng rực. Giáp đen ANBU, mặt nạ sứ đeo kín, thanh Hắc Thiết Trường Đao nằm gọn bên hông trái cùng hai bình nước nén cỡ nhỏ buộc chắc sau đai lưng đề phòng tác chiến dưới trời nắng gắt."
         },
         {
           "type": "paragraph",
-          "text": "Không chỉ riêng Tiểu đội Hổ. Toàn bộ bộ máy ngầm của Konoha hôm nay đã vận hành theo mức cảnh giới cao nhất của Luật Xuất Kích: Phân bộ trưởng Tác chiến Mãng trực tiếp nắm quyền điều phối vòng ngoài và ba cụm tác chiến quanh chu vi Đấu trường; Cụm trưởng Điêu cùng ba tiểu đội còn lại của Cụm hai chốt chặt các góc mái vòm và lối thoát hiểm tầng trên; hai tiểu đội cận vệ ANBU của Tổng chỉ huy Sư bảo vệ vòng ngoài khán đài danh dự và hai chiến binh gác sát sau lưng ghế Hokage Đệ Tam; trong khi gần hai mươi phần trăm quân số vẫn được giữ lại bảo vệ Tháp Hokage và trung tâm kết giới làng theo đúng kỷ luật chiến trường."
-        },
-        {
-          "type": "paragraph",
-          "text": "Nắng tháng bảy nung nóng rát từng phiến ngói dưới bụng bốn chiến binh Tiểu đội Hổ. Hơi nóng bốc lên từ mái vòm hòa cùng mùi mồ hôi và mùi sắt lạnh của giáp ngực, khiến không khí sau bức tường chắn gió đặc quánh lại. Dưới kia, hàng nghìn người dân vẫn vỗ tay cười nói hồn nhiên — nhưng từ góc cao này, ánh mắt Hổ lướt qua dãy ghế Sa Ẩn phía tây và nhận ra một chi tiết cực kỳ bất thường: hơn một nửa số ninja hộ tống của Sa Ẩn không hề nhìn xuống sàn đấu, mà cứ cách vài phút lại liếc nhanh lên bốn góc mái khán đài danh dự và trục tường thành phía đông như đang đếm ngược giờ khai hỏa."
+          "text": "Toàn bộ cỗ máy chiến tranh ngầm của Konoha hôm nay đã vận hành ở ngưỡng cao nhất của Luật Xuất Kích Cấp bốn — Tổng chiến dịch hiệp đồng giữa gần chín mươi chiến binh ANBU thuộc cả ba Phân bộ và toàn lực Quân Chính quy dưới quyền Ban Thượng nhẫn Nara Shikaku: Tổng chỉ huy ANBU Sư đích thân trấn giữ nóc tháp cao phía đông khán đài điều phối toàn cục; Phân bộ trưởng Tác chiến Mãng nắm Cụm một và Cụm ba án ngữ trục tường thành phía đông nơi nghi ngờ có đại quân đột kích; Cụm trưởng Điêu cùng trọn bốn tiểu đội Cụm hai chốt kín bốn góc mái vòm Đấu trường; Phân bộ trưởng Phản gián và Bảo vệ Hạc trực tiếp điều phối hai tiểu đội cận vệ bảo vệ Hokage Đệ Tam, khán đài Lãnh chúa và khóa đường đánh lén của ROOT; Phân bộ trưởng Oinin Quạ ém ba cụm săn diệt dọc trục tây nam sẵn sàng truy sát phản nhẫn và thu hồi xác bí thuật — trong khi hai mươi phần trăm quân số vẫn chốt chặt Tháp Hokage và trung tâm kết giới làng theo kỷ luật sắt."
         },
         {
           "type": "paragraph",
@@ -122,11 +111,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Vị thủ lĩnh Sa Ẩn khoác áo choàng xanh ngọc đặc trưng, đội chiếc nón rộng vành có tấm mạng vải trắng rũ xuống che kín gần trọn khuôn mặt, ngồi bất động như một pho tượng đá. Đứng gác sau ghế của ông ta là hai cận vệ áo đen đeo mặt nạ lạ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Kōya nheo mắt nhìn sang vị Kazekage ngồi cách mình bốn mươi mét. Dù nắng tháng bảy đang chói chang giữa trời, mỗi lần ánh mắt anh dừng lại trên tấm mạng vải trắng che mặt vị thủ lĩnh Sa Ẩn kia, một cảm giác ớn lạnh cực mỏng lại lặng lẽ bò dọc sống lưng anh. Không có sát khí lộ liễu, cũng chẳng có dao động chakra bất thường — nhưng dáng ngồi hơi nghiêng cổ và cách những ngón tay dài trắng bệch đặt hờ lên tay vịn ghế gỗ kia lại gợi cho anh một sự quen thuộc đến rợn người mà anh chưa thể gọi thành tên."
+          "text": "Vị thủ lĩnh Sa Ẩn khoác áo choàng xanh ngọc đặc trưng, đội chiếc nón rộng vành có tấm mạng vải trắng rũ xuống che kín gần trọn khuôn mặt, ngồi bất động như một pho tượng đá. Mỗi lần ánh mắt Hổ dừng lại trên dáng ngồi hơi nghiêng cổ và những ngón tay dài trắng bệch đặt hờ lên tay vịn ghế gỗ kia, một cảm giác ớn lạnh cực mỏng lại lặng lẽ bò dọc sống lưng anh."
         },
         {
           "type": "paragraph",
@@ -134,66 +119,39 @@
         },
         {
           "type": "paragraph",
-          "text": "Trận mở màn giữa Uzumaki Naruto và Hyūga Neji kết thúc bằng cú đấm ngược từ dưới lòng đất đầy bất ngờ của cậu nhóc tóc vàng khiến cả khán đài nổ tung trong tiếng reo hò. Kế đó, vì Uchiha Sasuke tới muộn nên cặp Nara Shikamaru và Temari được đẩy lên đấu trước; Shikamaru dùng trí tuệ ép góc đối thủ ngoạn mục rồi bất ngờ giơ tay xin bỏ cuộc giữa tiếng la ó lẫn ngỡ ngàng của khán giả. Tới lượt cặp thứ ba, Kankurō của Sa Ẩn lại đột ngột tuyên bố rút lui trước khi bước xuống sân đấu với Aburame Shino — một động thái giữ bài quá lộ liễu khiến ánh mắt Hổ trên mái vòm càng lạnh băng."
+          "text": "Trận mở màn giữa Uzumaki Naruto và Hyūga Neji kết thúc bằng cú đấm ngược từ dưới lòng đất đầy bất ngờ của cậu nhóc tóc vàng. Kế đó, Nara Shikamaru ép góc Temari ngoạn mục rồi bất ngờ giơ tay xin bỏ cuộc; tới lượt cặp thứ ba, Kankurō của Sa Ẩn đột ngột rút lui trước Aburame Shino — một động thái giữ bài quá lộ liễu khiến ánh mắt Hổ trên mái vòm càng lạnh băng."
         },
         {
           "type": "paragraph",
-          "text": "Và rồi, đúng lúc Genma chuẩn bị tuyên bố loại Sasuke vì quá giờ, một cơn lốc lá khô bất ngờ xoay tít giữa sàn đấu. Hatake Kakashi cùng Uchiha Sasuke mặc bộ đồ đen mới tinh xuất hiện giữa tiếng hò reo dậy đất của khán giả."
+          "text": "Rồi cơn lốc lá khô xoay tít giữa sàn đấu đưa Hatake Kakashi cùng Uchiha Sasuke xuất hiện. Trận đấu được chờ đợi nhất nổ ra: Uchiha Sasuke đối đầu Gaara của Sa Ẩn."
         },
         {
           "type": "paragraph",
-          "text": "Trận đấu được chờ đợi nhất bắt đầu: Uchiha Sasuke đối đầu Gaara của Sa Ẩn."
+          "text": "Trên bức tường đối diện, bàn tay phải của Sasuke bùng nổ một chùm tia sét xanh trắng rít lên như hàng nghìn con chim cùng hót vang giữa trưa nắng — Thiên Điểu của tiền bối Kakashi. Cậu bé lao thẳng xuống đâm xuyên lớp vỏ cầu cát cứng như thép của Gaara."
         },
         {
           "type": "paragraph",
-          "text": "Từ trên mái vòm nhìn xuống, Kōya chứng kiến tốc độ của Sasuke tăng vọt so với một tháng trước — cậu bé dễ dàng vượt qua lớp phòng ngự cát tự động của Gaara bằng tốc độ thể thuật thuần túy, buộc thằng nhóc tóc đỏ của Sa Ẩn phải thu mình vào trong một quả cầu cát dày đặc đầy gai nhọn giữa sân đấu."
+          "text": "RẦM!"
         },
         {
           "type": "paragraph",
-          "text": "Ngay trên bức tường đối diện, bàn tay phải của Sasuke bùng nổ một chùm tia sét xanh trắng chói lòa, phát ra tiếng rít chói tai như hàng nghìn con chim cùng hót vang giữa trưa nắng."
+          "text": "Một tiếng gào điên dại, khàn đặc bật ra từ quả cầu cát đang nứt toác. Máu đỏ tươi phun vọt lên nhuộm đỏ lớp cát vàng — lần đầu tiên trong đời Gaara bị thương."
         },
         {
           "type": "paragraph",
-          "text": "— Thiên Điểu của tiền bối Kakashi, — Hổ khẽ thì thầm sau lớp mặt nạ."
+          "text": "Ngay khoảnh khắc tiếng thét ấy vang dội khắp lòng Đấu trường, trên góc khán đài đoàn Sa Ẩn cách đó sáu mươi mét, Thượng nhẫn Baki đứng bật dậy, giơ bàn tay phải cắt ngang không khí."
         },
         {
           "type": "paragraph",
-          "text": "Sasuke lao thẳng từ bức tường xuống mặt đất như một tia chớp, đâm ngập bàn tay rực sáng sấm sét xuyên thủng qua lớp vỏ cầu cát cứng như thép của Gaara."
-        },
-        {
-          "type": "paragraph",
-          "text": "\"RẦM!\""
-        },
-        {
-          "type": "paragraph",
-          "text": "Một tiếng gào thét điên dại, khàn đặc không giống tiếng trẻ con bật ra từ bên trong quả cầu cát đang nứt toác. Từ kẽ hở nơi cánh tay Sasuke rút ra, máu đỏ tươi phun vọt lên nhuộm đỏ lớp cát vàng — lần đầu tiên trong đời, cậu bé tóc đỏ nồng mùi máu khô của Sa Ẩn bị thương."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ngay khoảnh khắc tiếng thét của Gaara vang dội khắp lòng Đấu trường, trên góc khán đài dành cho đoàn Sa Ẩn cách đó sáu mươi mét, Thượng nhẫn Baki đứng bật dậy, giơ bàn tay phải lên làm một dấu hiệu cắt ngang không khí."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Tới rồi! — Dơi căng cứng người trên mái ngói, hai ngón tay siết chặt chuôi kunai. — Hướng ngoài tường thành phía đông có chấn động mặt đất cực lớn! Còn trên khán đài... phía khu vực khán giả dân thường có một tên mặc giáp ANBU vừa kết ấn ảo thuật diện rộng!"
-        },
-        {
-          "type": "paragraph",
-          "text": "Hổ không cần nghe hết câu. Toàn bộ cơ bắp anh bung lực sẵn sàng."
+          "text": "— Tới rồi! — Dơi căng cứng người trên mái ngói, hai ngón tay siết chặt chuôi kunai. — Ngoài tường thành phía đông có chấn động mặt đất cực lớn! Còn trên khán đài dân thường có một tên mặc giáp ANBU vừa kết ấn ảo thuật diện rộng!"
         },
         {
           "type": "scene_break",
           "marker": "***"
-        }
-      ]
-    },
-    {
-      "id": "sec-3",
-      "order": 3,
-      "heading": "III. Mưa Lông Vũ Và Tường Lửa Tím",
-      "blocks": [
+        },
         {
           "type": "paragraph",
-          "text": "Mười một giờ bốn mươi lăm phút trưa. Giữa bầu trời nắng gắt không một gợn mây, hàng nghìn chiếc lông vũ màu trắng muốt từ hư không xuất hiện, rơi lả tả xuống khắp lòng Đấu trường như một trận tuyết mùa hè kỳ quái."
+          "text": "Mười một giờ bốn mươi lăm phút trưa. Giữa bầu trời nắng gắt không một gợn mây, hàng nghìn chiếc lông vũ trắng muốt từ hư không rơi lả tả xuống khắp lòng Đấu trường."
         },
         {
           "type": "paragraph",
@@ -201,43 +159,31 @@
         },
         {
           "type": "paragraph",
-          "text": "— Giải! — Hổ, Yết, Dơi và Chồn ghép ấn đơn cắt ngang dòng chakra trong đầu ngay khi chiếc lông vũ đầu tiên chạm vào tầm mắt. Dưới các bậc khán đài, Kakashi, Might Guy, Kurenai, Asuma cùng toàn bộ các đội ANBU ẩn mình quanh sân đấu cũng tức thì phá giải ảo thuật trong chớp mắt."
+          "text": "— Giải! — Hổ, Yết, Dơi và Chồn ghép ấn đơn cắt ngang dòng chakra trong đầu ngay khi chiếc lông vũ đầu tiên chạm vào tầm mắt. Dưới các bậc khán đài, Kakashi, Might Guy, Kurenai, Asuma cùng toàn bộ các đội ANBU quanh sân đấu tức thì phá giải ảo thuật trong chớp mắt, nhưng hơn ba nghìn khán giả dân thường cùng phần lớn Genin trẻ đã ngã gục chìm vào giấc ngủ sâu."
         },
         {
           "type": "paragraph",
-          "text": "Nhưng hơn ba nghìn khán giả dân thường và phần lớn các Genin trẻ không kịp trở tay — hàng loạt người ngã gục xuống bậc ghế gỗ, chìm vào giấc ngủ sâu không hay biết gì."
+          "text": "ẦM! ẦM! ẦM!"
         },
         {
           "type": "paragraph",
-          "text": "\"ẦM — ẦM — ẦM!\""
+          "text": "Ba tiếng nổ rung chuyển mặt đất dội tới từ ngoài tường thành phía đông Konoha. Một cột khói trắng cao hàng chục mét che khuất rặng cây ngoài thành, và từ trong làn khói đó vươn lên ba cái đầu nâu sẫm của con rắn triệu hồi dài hàng trăm mét đang điên cuồng húc nát đoạn tường bảo vệ phía đông. Hàng trăm ninja Sa Ẩn và Làng Âm Thanh tràn qua lỗ hổng đánh thẳng vào Konoha."
         },
         {
           "type": "paragraph",
-          "text": "Cùng tích tắc đó, ba tiếng nổ rung chuyển mặt đất dội tới từ phía ngoài vành đai tường thành phía đông Konoha. Một cột khói trắng khổng lồ bốc cao hàng chục mét che khuất cả rặng cây ngoài thành, và từ trong làn khói đó vươn lên ba cái đầu khổng lồ màu nâu sẫm của một con rắn triệu hồi dài hàng trăm mét đang điên cuồng đập nát đoạn tường bảo vệ phía đông. Hàng trăm ninja Sa Ẩn và Làng Âm Thanh tràn qua lỗ hổng đánh thẳng vào Konoha."
+          "text": "Cùng đúng tích tắc đó, trên khán đài danh dự cách Hổ bốn mươi mét, một quả bom khói trắng nổ tung giữa ghế ngồi hai vị Kage."
         },
         {
           "type": "paragraph",
-          "text": "Nhưng cú đánh chí mạng nhất lại nổ ra ngay trước mắt Hổ, chỉ cách anh bốn mươi mét."
+          "text": "— Bảo vệ Hokage Đệ Tam! — hai chiến binh ANBU cận vệ thuộc Phân bộ Phản gián và Bảo vệ Hạc đứng sau lưng Hiruzen rút đoản kiếm lao vào làn khói, còn Tiểu đội Hổ trên mái vòm đông bắc đạp mạnh ngói phóng vọt tới nóc khán đài danh dự."
         },
         {
           "type": "paragraph",
-          "text": "Trên khán đài danh dự, một quả bom khói trắng nổ tung giữa ghế ngồi của hai vị Kage."
+          "text": "Khi làn khói mới tan ra nửa phần, cả hai chiến binh cận vệ đã bị hất văng khỏi mái hiên bởi luồng gió ép cực mạnh. Vị \"Kazekage Đệ Tứ\" xé toạc mái rèm che nắng, kề thẳng thanh kunai vào cổ Hokage Đệ Tam Sarutobi Hiruzen rồi kéo thẳng ông nhảy vọt lên đỉnh mái ngói chính giữa khán đài."
         },
         {
           "type": "paragraph",
-          "text": "— Bảo vệ Hokage Đệ Tam! — hai chiến binh ANBU cận vệ đứng sau lưng Hiruzen rút đoản kiếm lao vào làn khói, còn Tiểu đội Hổ trên mái vòm phía đông bắc cũng đạp mạnh ngói phóng vọt thẳng tới nóc khán đài danh dự."
-        },
-        {
-          "type": "paragraph",
-          "text": "Nhưng khi làn khói mới tan ra nửa phần, cả hai chiến binh ANBU cận vệ đã bị hất văng ra khỏi mái hiên bởi một luồng gió ép cực mạnh. Vị \"Kazekage Đệ Tứ\" lúc nãy còn ngồi im như tượng đá đã xé toạc mái rèm che nắng, kề thẳng một thanh kunai lạnh buốt vào cổ Hokage Đệ Tam Sarutobi Hiruzen rồi kéo thẳng ông nhảy vọt lên đỉnh mái ngói chính giữa khán đài."
-        },
-        {
-          "type": "paragraph",
-          "text": "Cùng giây phút đó, bốn bóng người khoác áo choàng đen ANBU giả mạo đang đứng lẫn trong đội hình vòng ngoài bất ngờ tung áo choàng nhảy vọt ra bốn góc mái ngói khán đài danh dự — bốn tên ninja mang hoa văn dị dạng của Làng Âm Thanh."
-        },
-        {
-          "type": "paragraph",
-          "text": "Chúng quỳ một gối xuống bốn góc mái ngay đúng bốn vị trí đặt neo dẫn lực, hai bàn tay ghép ấn đập mạnh xuống mặt ngói."
+          "text": "Bốn bóng người khoác áo choàng đen ANBU giả mạo lập tức tung áo nhảy vọt ra bốn góc mái ngói ngay đúng bốn điểm đặt neo dẫn lực, ghép ấn đập mạnh xuống mặt ngói:"
         },
         {
           "type": "paragraph",
@@ -245,35 +191,27 @@
         },
         {
           "type": "paragraph",
-          "text": "Bốn cột lửa màu tím thẫm khổng lồ phụt lên từ bốn góc mái, vươn dài chuẩn bị nối liền lại thành một khối hộp tường lửa cô lập hoàn toàn Hokage Đệ Tam và vị \"Kazekage\" bên trong."
+          "text": "Bốn cột lửa tím thẫm phụt lên từ bốn góc mái vươn dài chuẩn bị khép kín thành khối hộp tường lửa cô lập Hokage Đệ Tam."
         },
         {
           "type": "paragraph",
-          "text": "Nhưng ngay khoảnh khắc dòng lửa tím chạy qua hai góc đông bắc và tây bắc —"
+          "text": "Ngay khoảnh khắc dòng lửa tím chạy qua góc đông bắc và tây bắc —"
         },
         {
           "type": "paragraph",
-          "text": "\"BỤP! XẸT!\""
+          "text": "BỤP! XẸT!"
         },
         {
           "type": "paragraph",
-          "text": "Hai lá bùa phản chấn màu mực đen mà Yết lồng ngầm dưới khe đá đêm qua kích nổ. Một luồng xung chấn cực gắt dội ngược lên mặt ngói làm hai cột lửa tím góc bắc chao đảo, méo mó và chậm lại đúng hai giây trước khi kịp khép kín thành vách tường."
+          "text": "Hai lá bùa phản chấn màu mực đen mà Yết lồng ngầm dưới khe đá đêm qua kích nổ! Luồng xung chấn gắt dội ngược lên mặt ngói làm hai cột lửa tím góc bắc chao đảo méo mó, chậm lại đúng hai giây và xé một vết nứt ngầm sâu vào phiến đá đỡ dưới tay tên Tứ Quái góc đông bắc."
         },
         {
           "type": "paragraph",
-          "text": "Hai tên Tứ Quái giữ góc đông bắc và tây bắc đều giật mình khựng lại nửa nhịp, gương mặt hiện rõ vẻ kinh ngạc khi thấy neo kết giới bị gài bẫy ngược."
+          "text": "— Vào khe hở! Cứu Hokage! — Hổ gầm ngắn, lao vọt về phía khoảng trống đang chao đảo ở mép tường lửa đông bắc."
         },
         {
           "type": "paragraph",
-          "text": "— Vào khe hở! Cứu Hokage! — Hổ gầm ngắn, lao vọt thẳng về phía khoảng trống đang chao đảo ở mép tường lửa đông bắc. Hai chiến binh ANBU cận vệ vừa lấy lại thăng bằng bên cạnh cũng cắm đầu phóng theo anh, hơi nóng hừng hực từ hai cột lửa tím táp rát cả mặt nạ sứ."
-        },
-        {
-          "type": "paragraph",
-          "text": "Nhưng từ phía góc mái bên cạnh, hai tên đặc nhiệm Làng Âm Thanh mặc áo choàng giả mạo ANBU nhảy xổ ra chặn đầu khoảng trống, vung đôi đoản đao tẩm độc chém thẳng vào sườn Hổ để câu đủ hai giây cho bốn tên đồng bọn ép kín kết giới."
-        },
-        {
-          "type": "paragraph",
-          "text": "Khoảng trống trên bức tường lửa tím chỉ còn lại chưa tới một giây. Hổ không kịp chạy vòng tránh chúng — anh thả lỏng cổ họng, đôi bàn tay lướt qua chuỗi mười hai ấn tay mượt mà sau ba tuần ròng rã đổ máu luyện tập mỗi đêm, tầm kiểm soát đã ổn định vững vàng ở cự ly mười hai mét."
+          "text": "Nhưng từ góc mái bên cạnh, hai tên đặc nhiệm Làng Âm Thanh mặc áo choàng giả mạo ANBU nhảy xổ ra chặn đầu khoảng trống, vung đôi đoản đao tẩm độc chém thẳng vào sườn Hổ để câu đủ hai giây cho đồng bọn khép kín kết giới. Hổ không kịp chạy vòng — anh bật nắp bình nước nén bên hông đổ nhanh một ngụm làm ẩm cổ họng, hai bàn tay lướt qua chuỗi mười hai ấn tay bản sơ khai Thủy Độn của Đệ Nhị:"
         },
         {
           "type": "paragraph",
@@ -281,55 +219,23 @@
         },
         {
           "type": "paragraph",
-          "text": "Một luồng nước nén siêu áp suất lóe sáng dưới nắng trưa rít lên chói tai từ miệng Hổ, bổ ngang không khí như một nhát kiếm trong suốt không gì cản nổi."
+          "text": "XOẸT!"
         },
         {
           "type": "paragraph",
-          "text": "\"XOẸT!\""
+          "text": "Tia nước siêu áp suất cắt đứt lìa đôi đoản đao của tên chặn đầu thứ nhất rồi xé toạc ngực giáp hất văng cả hai tên rơi nhào khỏi mép mái. Nhưng đúng vào một phần giây cuối cùng khi Hổ lao tới cách mép mái chỉ còn hai mét, bốn tên Tứ Quái ở bốn góc nghiến răng ép cạn chakra ban đầu bịt cứng khe trống — bốn bức tường lửa màu tím thẫm khép kín lại thành một khối hộp sáng rực, dù góc đông bắc bên dưới tay tên Tứ Quái to con vẫn giữ nguyên vết rạn đá ngầm từ bùa phản chấn của Yết!"
         },
         {
           "type": "paragraph",
-          "text": "Đôi đoản đao của tên chặn đầu thứ nhất bị tia nước cắt đứt lìa thành hai khúc văng loảng xoảng xuống ngói; luồng nước tiếp tục xé toạc ngực áo giáp, hất văng cả hai tên Làng Âm Thanh rơi nhào khỏi mép mái xuống sân sau."
+          "text": "— Dừng lại! — Hổ quát lớn, phanh gấp gót dép đồng thời vung cuộn dây thép trên tay trái quấn ngang thắt lưng một chiến binh cận vệ lao quá đà kéo giật anh ta lùi lại khi lửa tím vừa bén cháy xèo xèo lên găng tay anh ta."
         },
         {
           "type": "paragraph",
-          "text": "Nhưng đúng vào một phần giây cuối cùng khi Hổ và chiến binh ANBU cận vệ đi sát bên cạnh lao tới cách mép mái chỉ còn hai mét, bốn tên Tứ Quái ở bốn góc nghiến răng dồn toàn bộ lượng chakra cực đại ép vỡ bùa phản chấn của Yết."
+          "text": "Bên trong khối hộp lửa tím rực rỡ, vị \"Kazekage Đệ Tứ\" buông thanh kunai, xé toạc lớp da mặt giả cùng tấm mạng vải trắng ném xuống mặt ngói. Mái tóc đen dài xõa xuống, đôi mắt vàng rắn có đồng tử dọc lạnh buốt cùng hai vệt sơn tím hiện ra giữa ánh lửa nhảy múa: Orochimaru."
         },
         {
           "type": "paragraph",
-          "text": "\"ẦM!\""
-        },
-        {
-          "type": "paragraph",
-          "text": "Bốn bức tường lửa màu tím thẫm khép kín lại thành một khối hộp khổng lồ sáng rực giữa trời trưa, tỏa ra luồng nhiệt rợn người khiến không khí xung quanh vặn vẹo."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Dừng lại! — Hổ quát lớn, phanh gấp hai gót dép trượt rít trên ngói. Chiến binh ANBU cận vệ lao quá đà đi trước anh nửa bước không kịp hãm lực; bàn tay trái anh ta vừa chạm nhẹ vào mặt ngoài bức tường tím thì ngọn lửa tím quái dị bùng cháy dữ dội, liếm thẳng lên tận khuỷu tay kèm tiếng thịt cháy xèo xèo."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hổ vung phắt cuộn dây thép trên tay trái quấn ngang thắt lưng đồng đội giật mạnh anh ta ngã lăn ngược về phía sau, rồi đè vạt áo choàng dày của mình dập vội ngọn lửa đang bén lên giáp vai đối phương. Hai chiến binh ANBU khác lao tới đỡ người bị thương lùi xa khỏi mép tường lửa."
-        },
-        {
-          "type": "paragraph",
-          "text": "— Không chạm vào kết giới được! — giọng một đội trưởng cận vệ khàn đặc khi nhìn vạt áo choàng cháy xém đen ngòm chỉ sau một tích tắc chạm lửa. — Bất kỳ ai từ bên ngoài đụng vào đều bị thiêu thành tro ngay lập tức!"
-        },
-        {
-          "type": "paragraph",
-          "text": "Bên trong khối hộp tường lửa tím rực rỡ, vị \"Kazekage Đệ Tứ\" chậm rãi buông thanh kunai ra khỏi cổ Hokage Đệ Tam, lùi lại năm bước rồi từ từ đưa tay lên xé toạc lớp da mặt giả cùng tấm mạng vải trắng ném xuống mặt ngói."
-        },
-        {
-          "type": "paragraph",
-          "text": "Mái tóc đen dài xõa xuống. Đôi mắt vàng kim có đồng tử dọc lạnh buốt cùng hai vệt sơn tím sắc lẹm hiện ra giữa ánh lửa tím nhảy múa."
-        },
-        {
-          "type": "paragraph",
-          "text": "Orochimaru."
-        },
-        {
-          "type": "paragraph",
-          "text": "Hokage Đệ Tam đứng im trước mặt kẻ học trò cũ đã phản bội mình suốt hơn một thập kỷ, ánh mắt già nua thoáng qua một nét đau đớn rất sâu rồi hóa thành sự kiên định sắt đá. Ông chậm rãi cởi phăng chiếc áo choàng lễ phục trắng đỏ cùng chiếc nón Hokage ném sang một bên, để lộ bộ chiến giáp đen bên trong — rồi quay đầu nhìn xuyên qua lớp tường lửa tím hướng thẳng về phía các chiến binh ANBU đang đứng sững bên ngoài, giọng ông vang dội đầy uy nghiêm:"
+          "text": "Hokage Đệ Tam cởi phăng lễ phục để lộ bộ chiến giáp đen bên trong, ánh mắt già nua kiên định nhìn xuyên qua vách lửa tím, giọng vang dội khắp nóc Đấu trường:"
         },
         {
           "type": "paragraph",
@@ -342,49 +248,82 @@
         {
           "type": "scene_break",
           "marker": "***"
-        }
-      ]
-    },
-    {
-      "id": "sec-4",
-      "order": 4,
-      "heading": "IV. Kẻ Tháo Mặt Nạ Giữa Khán Đài",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Một phần giây sau khi ba quả pháo hiệu đỏ nổ tung trên bầu trời Konoha, toàn bộ Đấu trường Chung kết biến thành một chảo lửa thực sự."
         },
         {
           "type": "paragraph",
-          "text": "Dưới sàn đấu, Baki vung tay ra lệnh cho hơn hai chục ninja Sa Ẩn và Làng Âm Thanh tràn xuống các bậc khán đài nơi hàng nghìn người dân đang ngủ say. Kankurō và Temari xốc lấy Gaara đang ôm vai chảy máu nhảy vọt qua tường thành phía tây bắc rút vào rừng sâu — và Uchiha Sasuke bật chân lao vọt đuổi theo bất chấp tiếng gọi của Kakashi."
+          "text": "Toàn bộ cỗ máy Tổng chiến dịch Cấp bốn của Konoha lập tức chuyển sang trạng thái nghiền nát trên cả bốn mặt trận cùng lúc!"
         },
         {
           "type": "paragraph",
-          "text": "Dưới khu vực khán đài chính, Hatake Kakashi và Might Guy đứng chắn ngang thành một bức tường sống, vung tay hạ gục từng đợt ninja Âm Thanh và Sa Ẩn đang lao vào khu dân thường."
+          "text": "Ngoài bức tường thành phía đông cách Đấu trường hơn năm trăm mét, con rắn ba đầu dài hàng trăm mét vừa húc đổ một đoạn tường thành dài ba chục mét, kéo theo hơn một trăm ninja Sa Ẩn cùng Làng Âm Thanh gào thét tràn vào các con phố ngoại ô. Nhưng chờ sẵn ngay sau lỗ hổng không phải những người dân hoảng loạn — mà là tuyến thép do Phân bộ trưởng Phân bộ Tác chiến Mãng cùng hai mươi bốn chiến binh Cụm một, Cụm ba hiệp đồng cùng Ban Thượng nhẫn Nara Shikaku và bộ ba Ino-Shika-Chō dựng sẵn từ rạng sáng!"
         },
         {
           "type": "paragraph",
-          "text": "Trên nóc mái ngói ngay bên ngoài Tứ Tử Viêm Trận, hai bóng áo choàng đen lớn đáp xuống bên cạnh Tiểu đội Hổ: Phân bộ trưởng Phân bộ Tác chiến Mãng và Cụm trưởng Điêu."
+          "text": "Giữa không trung cách lỗ hổng tường thành bốn chục mét, Phân bộ trưởng Mãng đạp thẳng xuống làn bụi gạch đang cuộn lên, hai bàn tay đan liền tám ấn với tốc độ khủng khiếp:"
         },
         {
           "type": "paragraph",
-          "text": "— Tình hình cực xấu! — giọng Mãng khàn đặc nhưng không hề rối loạn, chiếc mặt nạ mãng xà quay nhanh một vòng bao quát từ khối hộp tường lửa tím đang rực cháy tới cột khói đen bốc lên từ con rắn ba đầu ngoài tường thành phía đông. — Toàn bộ Cụm một và Cụm ba theo tôi ra chặn con rắn khổng lồ và đại quân Sa Ẩn ở tường đông ngay! Hai tiểu đội cận vệ của Tổng chỉ huy Sư ở lại giữ vòng ngoài mái ngói này, tuyệt đối không để ai can thiệp vào trận chiến của Hokage Đệ Tam — hễ thấy tường lửa yếu đi là tìm đường cứu giá ngay!"
+          "text": "— Thổ Độn: Nham Túc Lao! Hỏa Độn: Long Hỏa Trận!"
         },
         {
           "type": "paragraph",
-          "text": "— Rõ! — các đội cận vệ đáp gọn."
+          "text": "RẦM!"
         },
         {
           "type": "paragraph",
-          "text": "— Điêu! Cụm hai của cậu phụ trách toàn bộ khu vực Đấu trường Chung kết, phối hợp với Kakashi, Guy và Ban Thượng nhẫn bảo vệ khán giả dân thường đang bị trúng ảo thuật ngủ, quét sạch toàn bộ toán đặc nhiệm địch bên trong! — Mãng vừa dứt lệnh đã đạp mạnh mái ngói lao vút về hướng bức tường thành phía đông đang rung chuyển bởi tiếng gầm của con rắn ba đầu."
+          "text": "Hai cột đá lớn bằng tòa nhà từ chân tường vỡ trồi vọt lên kẹp chặt lấy cổ cái đầu rắn giữa đang há rộng miệng chuẩn bị quét sập khu dân cư, kéo ghìm nó khựng cứng giữa không trung; đồng thời bốn cột hỏa long rực đỏ từ tay Mãng gào thét lao xiên xuống, biến toàn bộ mũi tiên phong hơn hai chục ninja Sa Ẩn – Âm Thanh vừa tràn qua lỗ hổng thành biển lửa bốc khói mù mịt!"
         },
         {
           "type": "paragraph",
-          "text": "Ngay trước mắt Hổ, giữa không trung cách tường đông còn hơn bốn chục mét, Phân bộ trưởng Mãng đã hoàn tất chuỗi sáu ấn tay với tốc độ khủng khiếp. Một dải Thổ Độn: Nham Túc Lao từ mặt tường vỡ trồi vọt lên như hai cột đá khổng lồ ghim cứng lấy một cái đầu của con rắn khổng lồ vừa thò vào làng, nối tiếp ngay bằng ba cột lửa đỏ rực từ Hỏa Độn: Long Hỏa Trận quét sạch toàn bộ mũi tiên phong hơn chục tên ninja Sa Ẩn và Làng Âm Thanh đang tràn qua lỗ hổng thành tro bụi trước khi ông thậm chí kịp chạm chân xuống mặt tường! Chồn đứng cạnh Hổ bất giác nín thở, quên cả chớp mắt."
+          "text": "Ngay dưới chân cột đá, một tên Thượng nhẫn rối sư đầu bảng của Sa Ẩn điều khiển bốn con rối bọc giáp đồng loạt lao tới định móc sườn cắt ấn của Mãng — nhưng vị Phân bộ trưởng bốn mươi ba tuổi chỉ xoay người trên không, tay phải phóng thẳng Tứ Tượng Tỏa Mạch Ấn kết hợp lưỡi trường đao cắt đứt trọn tám sợi dây chakra rồi đập thẳng lòng bàn tay lên ngực tên rối sư khóa cứng mạch chakra hắn trong đúng ba nhịp thở! Phía bên trái tường vỡ, Akimichi Chōza hóa khổng lồ vung côn gỗ nện văng cái đầu rắn bên trái xuống hào nước, trong khi Cụm một và Cụm ba chia mũi cắt ngang đội hình quân xâm lược như hai lưỡi kéo thép khép kín lỗ hổng!"
         },
         {
           "type": "paragraph",
-          "text": "Còn chưa kịp để tiếng nổ ngoài tường đông lắng xuống, từ mép mái tây nam của khán đài, bốn tên đặc nhiệm Làng Âm Thanh bất ngờ phóng vọt lên định đánh úp sườn hai tiểu đội cận vệ của Hokage. Cụm trưởng Điêu không hề quay đầu tránh, chỉ bước lên nửa bước, đôi tay ghép nhanh bốn ấn rồi vung ngang thanh đoản đao:"
+          "text": "Cùng lúc đó, ngay trên khu vực Đấu trường Chung kết, trận chiến giữ mạng cho hơn ba nghìn dân thường và khu khán đài Lãnh chúa nổ ra dữ dội không kém."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên nóc tháp cao phía đông khán đài, một toán hơn mười tên đặc nhiệm Sa Ẩn mang đại nỏ gắn bùa nổ tầm xa vừa bật lên mái vòm định trút mưa bom xuống khán đài nơi hàng nghìn người dân đang ngủ say — thì một luồng áp lực nặng như núi đổ bất ngờ đè sập xuống đỉnh đầu chúng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy ANBU Sư khoác áo choàng đen viền bạc, chiếc mặt nạ sư tử vàng sẫm lóe sáng giữa nắng gắt, đứng sừng sững ngay giữa đường bay của chúng. Không một lời hô hào, vị lão tướng từ thời Đại chiến II–III ghép nhanh chuỗi mười ấn bằng hai bàn tay gân guốc:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phong Độn kết hợp Hỏa Độn: Hỏa Phong Phần Thành!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cơn lốc lửa xoáy tròn sắc như hàng trăm lưỡi dao rực đỏ bùng nổ ngay trên tầng không phía đông mái vòm, nuốt chửng toàn bộ mười tên mang đại nỏ nổ cùng hàng chục ống bùa nổ trước khi chúng kịp bóp cò — thổi tan xác đám đặc nhiệm thành cơn mưa tro đen rơi rải rác ngoài tường sân đấu mà không để một tia lửa nào rơi xuống đầu dân thường!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở cánh cửa hậu dẫn vào khu khán đài Lãnh chúa phía tây, hai tiểu đội cận vệ cùng Phân bộ Phản gián và Bảo vệ dưới quyền trực tiếp của Phân bộ trưởng Hạc cũng vừa chạm trán một mũi đánh lén cực hiểm gồm mười hai tên ninja Làng Âm Thanh lẫn bóng áo đen khả nghi tìm cách thừa nước đục đánh vào khu yếu nhân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phân bộ trưởng Hạc bước thẳng lên chắn giữa hành lang đá rộng, hai bàn tay mảnh khảnh đan liền sáu ấn dựng vọt lên một vòm Kết giới Phòng thủ trong suốt chặn đứng loạt phi tiêu tẩm độc và sóng âm từ phía trước. Ngay khi tên đội trưởng mũi đánh lén vừa lao lên áp sát định đánh vỡ kết giới, hai ngón tay phải Hạc dựng đứng trước mặt nạ sứ trắng — một luồng ảo thuật khóa thần kinh cấp cao tràn qua hành lang khiến cả năm tên đi đầu cứng đờ buông rơi vũ khí giữa không trung, lập tức bị hai tiểu đội Phản gián lao lên cắt cổ dứt điểm gọn lỏn chỉ trong chưa đầy mười giây!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quay lại đỉnh mái vòm khán đài danh dự bên ngoài Tứ Tử Viêm Trận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ liếc nhanh góc đông bắc kết giới: bốn tên Tứ Quái lúc này vừa mới kích hoạt trận pháp, lượng chakra bảo vệ lớp màng lửa quanh chúng còn đặc quánh tới mức không có lấy một khe hở nào đủ để phá vỡ tức thời. Muốn đánh gãy góc rạn đá đó, phải chờ khi dư chấn trận chiến cấp Kage bên trong bào mòn lớp màng bảo vệ của chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và ngay lúc này, mối nguy cận kề nhất đang nằm ngay dưới chân khán đài!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới sàn đấu, Baki dẫn hơn hai chục ninja Sa Ẩn và Làng Âm Thanh tràn lên các bậc khán đài; Kankurō và Temari xốc lấy Gaara chảy máu nhảy vọt qua tường tây bắc rút vào rừng sâu, Uchiha Sasuke lập tức lao vọt đuổi theo bất chấp tiếng gọi của Kakashi. Dưới dãy ghế trung tâm, Hatake Kakashi và Might Guy đứng lưng tựa lưng thành bức tường thép, hạ gục từng đợt ninja địch tràn vào khu dân thường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Còn trên nóc mái ngói bên cạnh Tiểu đội Hổ, Cụm trưởng Điêu vừa dẫn ba tiểu đội còn lại của Cụm hai đáp xuống chặn cứng mũi đánh úp từ mái tây nam. Bốn tên đặc nhiệm Làng Âm Thanh vừa phóng lên định bọc sườn hai tiểu đội cận vệ của Phân bộ Hạc đã bị Điêu bước lên nửa bước, vung ngang đôi đoản đao dẫn Lôi kết bốn ấn:"
         },
         {
           "type": "paragraph",
@@ -392,11 +331,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Một dải gió nén trắng đục quét ngang mặt ngói như lưỡi hái khổng lồ, đánh văng vũ khí và chém gục cả bốn tên đặc nhiệm giữa không trung trước khi mũi dép chúng kịp chạm vào mép mái, không một tên nào còn đứng nổi. Vừa thu đao về vỏ, Điêu đã giơ tay chỉ thẳng xuống dãy khán đài phía bắc ngay bên dưới mái vòm — nơi một toán sáu tên ninja Làng Âm Thanh vừa tràn xuống giữa đám khán giả đang ngủ gục, đi đầu là một cái bóng mặc giáp ANBU Konoha giả mạo vừa đứng dậy từ hàng ghế trên cùng."
+          "text": "Dải gió nén trắng đục quét ngang mặt ngói chém gục cả bốn tên giữa không trung trước khi mũi dép chúng kịp chạm mái. Thu đao về vỏ, Điêu lập tức giơ tay chỉ thẳng xuống dãy khán đài phía bắc ngay bên dưới mái vòm — nơi một toán sáu tên đặc nhiệm Làng Âm Thanh đang tràn xuống giữa đám khán giả ngủ say, đi đầu là một cái bóng mặc giáp ANBU Konoha giả mạo vừa đứng dậy từ hàng ghế trên cùng:"
         },
         {
           "type": "paragraph",
-          "text": "— Ba tiểu đội còn lại của Cụm hai tỏa ra khóa ba mặt đông, tây, nam của khán đài! — Điêu quát gọn rồi nhìn thẳng vào Hổ. — Hổ! Tiểu đội của cậu lao xuống cắt đầu toán đặc nhiệm phía bắc, triệt hạ hoặc bắt sống tên mặc giáp ANBU giả mạo vừa thi triển ảo thuật lông vũ trắng bằng mọi giá — không để hắn có cơ hội hỗ trợ Orochimaru hay tàn sát khán giả!"
+          "text": "— Ba tiểu đội còn lại của Cụm hai tỏa ra khóa ba mặt đông, tây, nam khán đài, hiệp đồng trực diện với Kakashi và Guy quét sạch địch bảo vệ dân thường! — Điêu quát gọn rồi khóa ánh mắt vào Hổ. — Hổ! Tiểu đội của cậu lao xuống cắt đầu toán đặc nhiệm phía bắc, triệt hạ hoặc bắt sống tên mặc giáp ANBU giả mạo vừa tung ảo thuật lông vũ trắng bằng mọi giá — tuyệt đối không để hắn hỗ trợ Orochimaru hay tàn sát khán giả! Xong mặt bắc thì quay ngược lên mái vòm canh vết nứt kết giới!"
         },
         {
           "type": "paragraph",
@@ -416,15 +355,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ngay phía dưới chân họ, kẻ mặc giáp ANBU giả mạo dường như đã cảm nhận được luồng sát khí sắc lạnh đang đổ ập từ trên mái vòm xuống. Hắn dừng bước giữa hàng ghế khán giả đang ngủ say, thong thả đưa tay gỡ bỏ chiếc mặt nạ sứ ANBU giả mạo trên mặt rồi thả rơi \"cạch\" xuống bậc đá."
+          "text": "Ngay phía dưới chân họ, kẻ mặc giáp ANBU giả mạo dừng bước giữa hàng ghế khán giả đang ngủ say, thong thả đưa tay gỡ bỏ chiếc mặt nạ sứ ANBU giả mạo trên mặt thả rơi cạch xuống bậc đá. Mái tóc bạc buộc gọn lộ ra dưới ánh nắng tháng bảy chói chang, cặp kính tròn phản chiếu ánh lửa tím hắt xuống từ Tứ Tử Viêm Trận."
         },
         {
           "type": "paragraph",
-          "text": "Mái tóc bạc buộc gọn lộ ra dưới ánh nắng tháng bảy chói chang. Cặp kính tròn trên sống mũi khẽ phản chiếu ánh lửa tím hắt xuống từ Tứ Tử Viêm Trận trên đỉnh mái nhà."
-        },
-        {
-          "type": "paragraph",
-          "text": "Yakushi Kabuto ngước mặt lên, nhìn thẳng vào chiếc mặt nạ Bạch Hổ vằn chàm xanh đang lao xuống như một tia chớp đen, đôi môi hắn nhếch lên một nụ cười điềm tĩnh đến rợn người khi hai bàn tay bùng sáng thứ ánh sáng xanh lam sắc như dao mổ:"
+          "text": "Yakushi Kabuto ngước mặt lên, nhìn thẳng vào chiếc mặt nạ Bạch Hổ vằn chàm xanh đang lao xuống như tia chớp đen, đôi môi nhếch lên nụ cười điềm tĩnh đến rợn người khi hai bàn tay bùng sáng thứ ánh sáng xanh lam sắc như dao mổ:"
         },
         {
           "type": "paragraph",
