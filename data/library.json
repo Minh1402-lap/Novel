@@ -8,11 +8,11 @@
       "title": "Hỏa Ảnh: Bão Ngầm Dưới Mặt Nạ",
       "subtitle": "Tachibana Kōya (Hổ) · Đội trưởng Tiểu đội Xung Kích ANBU",
       "status": "ongoing",
-      "statusLabel": "Đang cập nhật · Đã có 24 chương",
+      "statusLabel": "Đang cập nhật · Đã có 25 chương",
       "sourceDocUrl": null,
-      "latestVerifiedChapter": 24,
-      "nextChapter": 25,
-      "verifiedFullTextRange": "1–24",
+      "latestVerifiedChapter": 25,
+      "nextChapter": 26,
+      "verifiedFullTextRange": "1–25",
       "summaryOnlyRange": null,
       "tags": [
         "Naruto",
@@ -52,7 +52,8 @@
             "hoa-anh-bao-ngam-duoi-mat-na-ch-021",
             "hoa-anh-bao-ngam-duoi-mat-na-ch-022",
             "hoa-anh-bao-ngam-duoi-mat-na-ch-023",
-            "hoa-anh-bao-ngam-duoi-mat-na-ch-024"
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-024",
+            "hoa-anh-bao-ngam-duoi-mat-na-ch-025"
           ]
         }
       ],
@@ -296,6 +297,16 @@
           "sectionCount": 1,
           "wordCount": 6466,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-024.json"
+        },
+        {
+          "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-025",
+          "number": 25,
+          "title": "Cây Cầu Máu Ở Thảo Quốc",
+          "arcId": "arc-01",
+          "availability": "verified_prose",
+          "sectionCount": 1,
+          "wordCount": 7083,
+          "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-025.json"
         }
       ]
     }
