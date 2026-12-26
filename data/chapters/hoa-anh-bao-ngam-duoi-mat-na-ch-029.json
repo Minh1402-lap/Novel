@@ -1,0 +1,856 @@
+{
+  "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-029",
+  "storyId": "hoa-anh-bao-ngam-duoi-mat-na",
+  "number": 29,
+  "title": "Đạo Quân Đất Nung Và Chuông Đền Quỷ Quốc",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 9850,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-26"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tối Ngày ba mươi lăm — đêm cuối cùng trước khi mũi xung kích Cụm hai rời Konoha tiến về biên giới tây nam Quỷ Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Căn bếp nhỏ chưa tới tám mét vuông trong khu nhà tập thể phía đông làng tối nay ấm mùi gừng tươi, nước tương hầm và khói cơm mới chín. Cánh cửa sổ gỗ mở hé vừa đủ để gió thu mát dịu lùa qua, cuốn theo tiếng cười nói rì rầm từ con phố đèn lồng cách đó hai dãy nhà. Không có bản đồ tác chiến, không có mặt nạ sứ, cũng chẳng có mùi sắt gỉ của tầng hầm trụ sở Cục Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tachibana Kōya mặc chiếc áo thun dài tay xanh đậm đã sờn cổ. Tay áo phải xắn lên quá cẳng tay lộ lớp da lành lặn không còn vết đỏ của cơn quá tải thần kinh, trong khi tay áo trái vẫn kéo kín che hình xăm ANBU. Anh đứng bên bồn rửa bằng đá mài, chậm rãi tước từng cọng hành lá và rửa sạch rổ rau cải xanh đúng như lời giao kèo hôm trước."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách anh chưa đầy hai bước chân, Yết đứng trước bếp than hồng, mái tóc nâu cột gọn bằng chiếc trâm gỗ đơn giản thay cho sợi dây vải đen lúc hành quân. Trong bộ áo vải lanh xám nhạt ở nhà, nét sắc cạnh của tay y nhẫn chuyên khâu sống ngoài chiến trường dịu xuống đôi phần — dù động tác lật cá nướng trên vỉ sắt của cô vẫn chuẩn xác hệt như đang mổ tách gân cổ tay đối thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhặt rau kiểu anh thì nửa đêm mới có cơm ăn, — Yết không quay đầu lại, chỉ liếc xéo qua khóe mắt thấy Kōya đang cẩn thận gạt từng lá úa. — Bốn ngày ăn cơm tay trái xong giờ tay phải lành rồi lại thành ra lóng ngóng như lính mới cầm kunai thế à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi nhặt sạch sâu cho cô đỡ đau bụng trước ngày xuất kích còn chê, — Kōya đặt rổ rau ráo nước lên mép bàn gỗ, rút khăn vải lau khô ngón tay. — Mà hôm bữa hụt hẹn đâu phải tại tôi; là khoa cấp cứu Bệnh viện tự dưng réo cô giữa tối đấy chứ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ca đó hai đứa Chūnin tuần tra sập bẫy gấu ngoài rừng đông, máu chảy thành vũng không giữ lại thì tôi đi ăn cơm với anh kiểu gì, — Yết gắp hai con cá thu nướng vàng ươm đặt lên đĩa sứ trắng, bưng nồi canh đậu phụ đặt giữa bàn thấp. — Ngồi xuống đi, nguội hết bây giờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bữa cơm diễn ra trong khoảng yên tĩnh dễ chịu hiếm hoi giữa hai người đã nhìn thấy nhau bê bết máu suốt nhiều năm. Ăn xong nửa bát, Yết đặt đũa xuống, ánh mắt dừng trên cổ tay phải của Kōya hai giây khi anh với tay gắp miếng cá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lực cầm đũa ổn định rồi, không còn rung vi mạch, — cô nhận xét bằng cái giọng đều đều của dược sĩ đọc bệnh án, nhưng đáy mắt thoáng nét nhẹ nhõm rất thật. — Trưa mai sang Quỷ Quốc, gặp cái đạo quân đất nung không mang mạch chakra sống kia thì đừng có giở thói lấy tay không thử xem chúng cứng tới đâu nhé."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi trông giống hạng người lấy nắm đấm đập tượng đá lắm à? — Kōya nhấp ngụm trà ấm, khóe môi thoáng nhếch lên một đường mỏng. — Chuyến này đi đủ chín người, có cả Đội trưởng Báo với Khỉ Xám ở cánh bên. Tôi chỉ làm phần việc của Cụm trưởng thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh hứa câu đó từ hồi Tuyết Quốc tới tận Thảo Quốc rồi đấy, Kōya, — Yết hừ nhẹ, đứng dậy lấy từ túi vải đặt cạnh tủ gỗ hai ống thủy tinh mảnh chứa dung dịch trong vắt ánh xanh nhạt đặt cạnh chén trà của anh. — Mang theo người đi. Sáng nay tôi tra lại hồ sơ cổ trong kho lưu trữ Bệnh viện về Quỷ Quốc từ thời Đại chiến thứ nhất. Ma khí phong ấn bên đó không phải độc dược thông thường, mà là dạng chakra hắc ám ăn mòn kinh mạch gần giống biến thể nặng của Chú Ấn. Hai ống này giữ chậm tốc độ ăn mòn được khoảng ba tiếng nếu lỡ dính đòn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya cầm hai ống thủy tinh mát lạnh soi qua ánh đèn vàng rồi cất gọn vào ngăn chống sốc trong áo khoác. Dưới ánh đèn dịu ở cự ly gần, đường sẹo mảnh mờ nhạt phía bả vai trái lộ nhẹ sau cổ áo vải lanh của cô — dấu vết từ trận Tuyết Quốc năm xưa — vẫn còn in dấu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cô ở lại phòng pha chế làm thêm tới chiều để pha mấy ống này, sao lúc trưa nhắn tin lại bảo bận ngủ bù?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nói thật cho anh biết để anh lại mang vẻ mặt nghiêm trọng lên giọng cảm ơn à? — Yết nhún vai, gom chồng bát đĩa trống lại. — Giữ mạng cho Cụm trưởng là giữ tiền phụ cấp hàng tháng cho cả đội, tôi tính toán kinh tế thôi. Đứng dậy rửa bát đi, giao kèo từ đầu rồi đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya khẽ bật cười một tiếng trầm gọn, xắn cao tay áo bưng chồng bát ra bồn đá. Tiếng nước mát xả rì rào qua lòng bàn tay át bớt tiếng gió đêm ngoài khung cửa sổ; trên vách tường gỗ đối diện, chiếc đồng hồ treo tường vẫn nhích từng nấc khô khốc đếm ngược tới giờ khoác lại áo giáp sáng mai."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám giờ sáng Ngày ba mươi sáu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nắng sớm cuối thu hanh khô rải vàng dọc bãi đất rộng phía trước trạm kiểm soát vật tư gần Cổng Chính Konoha. Trước khi vòng sang lối ngầm trụ sở ANBU đổi trang bị xuất kích lúc giữa trưa, Kōya dành hai tiếng buổi sáng hoàn tất bàn giao lịch trực ngoài sáng tại Trường Huấn luyện Sinh tồn để vỏ bọc Giáo quan Kiểm huấn Thực địa không lộ kẽ hở trong tuần vắng mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mặc bộ sơ mi tối màu khoác áo gile xanh rêu đã hơi bạc vai, kẹp tập sổ kiểm tra dưới nách đi ngang bãi kiểm tra quân trang, anh bắt gặp nhóm bốn nhẫn giả đang rà soát đồ nghề chuẩn bị cho chuyến hộ tống công khai sang Quỷ Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng đầu nhóm là một chàng thanh niên mười sáu tuổi mặc trang phục trắng truyền thống của tộc Hyūga với mái tóc đen dài buộc gọn sau lưng, đôi mắt trắng điềm tĩnh và khí chất trầm ổn: Thượng nhẫn Hyūga Neji. Cạnh anh ta là Uzumaki Naruto — dải băng trắng trên cánh tay phải đã rút gọn chỉ còn lớp vải mỏng cố định khớp cổ tay chờ bác sĩ Bệnh viện ký giấy duyệt xuất phát cuối cùng vào chiều nay — cùng Haruno Sakura đang rà túi thuốc cứu thương và Rock Lee buộc chặt lại hai dải băng cổ tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhắc lại một lần cuối trước khi nhận giấy duyệt y tế chiều nay, — giọng Neji vang lên trầm tĩnh, gọn gàng và đầy uy lực của một vị Thượng nhẫn thực thụ. — Nhiệm vụ hộ tống nữ vu sư Shion tại Quỷ Quốc thuộc hạng S khẩn cấp. Địa hình núi tây nam sương dày, tầm nhìn kém và địch sử dụng lực lượng không mang mạch chakra sống. Giữ đúng cự ly đội hình hai mươi mét, cấm tự ý tách lẻ khi chưa có tín hiệu Bạch Nhãn. Naruto, tay phải cậu mới tháo nẹp, cấm tuyệt đối dùng nhẫn thuật Phong Độn mới theo lệnh Hokage Đệ Ngũ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em biết rồi mà Neji! Cậu dặn còn kỹ hơn cả chị Sakura nữa! — Naruto nhăn mặt gãi đầu, rồi chợt quay phắt sang khi thấy bóng áo gile xanh rêu bước ngang lối mòn. — Ơ kìa, thầy giáo mặt lạnh của Trường Sinh tồn! Thầy lại ra đây chấm điểm bọn em chuẩn bị đồ nghề nữa hả?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kōya dừng bước cách nhóm bốn người năm mét, giữ nguyên nét mặt lười biếng khó tính quen thuộc của Giáo quan Tachibana, ánh mắt đảo nhanh qua từng chiếc ba lô và túi nhẫn cụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi không rảnh chấm điểm cho mấy anh hùng vừa đánh sập nửa cánh rừng hồi đầu tuần đâu, Naruto, — Kōya đáp tỉnh bơ, hất cằm về phía cuộn dây móc leo núi cài lỏng lẻo bên hông cậu nhóc tóc vàng. — Có điều đi vùng núi ẩm sương tây nam mà buộc cuộn dây móc kiểu kia, nhảy qua ba dãy đá là đầu móc vướng cành cây giật ngược cậu lộn cổ xuống khe suối trước khi kịp thấy mặt địch đấy."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hả? Làm gì có chuyện đó! — Naruto vội cúi xuống nhìn liền thấy đầu móc sắt đang lủng lẳng hờ hững, đỏ mặt lúng túng buộc chặt lại trong khi Sakura khẽ thở dài vỗ trán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rock Lee dập gót chân đứng nghiêm, đôi mắt sáng rực nhìn sang Kōya:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cảm ơn lời nhắc nhở quý báu của Giáo quan Tachibana! Kỷ luật chặt chẽ ngay từ từng nút buộc chính là ngọn lửa của tuổi trẻ! Tôi sẽ kiểm tra lại toàn bộ dây quấn tạ chân thêm ba lần nữa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thôi đừng cởi tạ chân ngay trước cổng làng làm nứt gạch nữa, Lee, — Kōya khẽ nhướng mày ngăn lại rồi chuyển ánh nhìn sang Hyūga Neji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ đầu tới cuối, vị Thượng nhẫn trẻ tuổi của tộc Hyūga vẫn giữ dáng đứng vững như đá tảng, đôi mắt trắng bình thản quan sát nhịp thở đều đặn và cách đặt trọng tâm kín kẽ của gã giáo quan trước mặt. Với bản lĩnh của kẻ đã kinh qua hàng loạt nhiệm vụ cấp cao, Neji nhận ra ngay người đàn ông mặc áo gile xanh rêu này không đơn thuần là một giảng viên sinh tồn bình thường — nhưng anh ta đủ chín chắn và hiểu luật ngầm của Konoha để không hỏi lấy một câu thừa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đa tạ Giáo quan Tachibana đã nhắc thành viên đội tôi, — Neji hơi gật đầu một góc chuẩn mực, lễ độ nhưng hoàn toàn ngang hàng. — Tuyến núi sương tây nam nhiều khe gió quẩn và đá vôi dễ sạt; tôi đã điều chỉnh tốc độ hành quân để Bạch Nhãn quét trước năm trăm mét ở mọi khúc cua khuất tầm nhìn. Xin phép không làm mất thời gian công vụ của anh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chỉ huy chắc tay đấy, Thượng nhẫn Hyūga, — Kōya gật nhẹ đầu thừa nhận thật lòng; cách Neji quản quân, đọc địa hình và siết kỷ luật đội hình chẳng kém bất kỳ một Đội trưởng ANBU lão luyện nào. — Chúc đội cậu chiều nay xuất phát thuận lợi và về đủ người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Neji gật đầu đáp lễ rồi quay sang thúc Naruto theo Sakura ghé Bệnh viện lấy phiếu xác nhận cổ tay lần cuối trước giờ xuất phát chiều nay. Kōya cất tập sổ vào túi áo, rẽ vào con hẻm vắng dẫn về lối cửa ngầm trụ sở Cục Ám Bộ. Mặt sáng có một vị Thượng nhẫn thực sự đáng tin cậy cầm trịch — còn bây giờ là lúc bóng tối đi trước mở đường."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười hai giờ trưa Ngày ba mươi sáu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tại sảnh xuất quân ngầm của Phân bộ Tác chiến, chín bóng áo choàng đen xám chống thấm nước của mũi xung kích Cụm hai — gồm Cụm trưởng Hổ, bốn chiến binh Tiểu đội một (Yết, Dơi, Chồn, Mèo Rừng) và bốn chiến binh Tiểu đội Báo (Báo, Khỉ Xám, Chó Săn, Linh Dương) — đã kiểm xong trang bị, mang đủ hai cuộn phong ấn nước dự phòng, bùa ánh sáng phá sương và các ống thuốc trung hòa hắc khí Yết vừa phát đều cho từng người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đứng trước cửa đá tiễn quân là Phân bộ trưởng Tác chiến Mãng cùng hai vị Đội trưởng còn lại của Cụm hai: Đội trưởng Trăn và Đội trưởng Ưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phần giữ nhà Konoha và ca tuần tra biên giới tây bắc cứ để tôi với Ưng chia nhau gánh cùng Cụm một của Sói và Cụm ba, — Đội trưởng Trăn khoanh tay, giọng trầm nặng sau lớp mặt nạ xám. — Cậu với Báo sang Quỷ Quốc cứ yên tâm mà đánh. Có điều nghe bảo bên đó địch toàn tượng đất nung không có máu tươi, chết cũng chẳng cần đào hố chôn — lần này sang đó nhớ đừng mang nửa cái xưởng gốm vỡ nào về bắt Oinin của Quạ phải đi quét bụi nhé."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đỡ tốn tiền mua túi đựng xác còn gì, — Đội trưởng Ưng đứng cạnh buông một câu khô khốc. — Tôi chỉ sợ mấy ông tướng Cụm hai mình đánh quen kiểu chọc họng địch, giờ đụng đám tượng không có cổ họng để cắt lại đứng ngẩn ra cho chúng đập bẹp thành bánh rồi về không đủ mẫu xương để khắc ký hiệu lên tường đá thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu giữ cái mồm đó mà lo canh ca đêm cho tỉnh táo đi, Ưng, — Đội trưởng Báo cười khẩy sau lớp mặt nạ Báo Đốm, xoay nhẹ hai chuôi đoản kiếm sau thắt lưng. — Tuổi thọ trung bình của Tác chiến mới nhích qua hai mươi tám được nửa tháng, tôi chưa có hứng nhường suất bia đá cho mấy đứa lính mới đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phân bộ trưởng Mãng gật đầu một cái ngắn gọn với Hổ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phân bộ Phản gián của Hạc đã bố trí tổ trinh sát ba người thuộc mạng lưới Cụm trưởng Nhện Trắng ém sẵn tại tháp canh bỏ hoang sát ranh giới Quỷ Quốc từ hai hôm trước, do Đội trưởng Rắn Nước cầm đầu. Sang tới nơi lập tức ghép kênh hiệp đồng với Rắn Nước nắm tình hình thực địa trước khi động thủ. Mũi xung kích Cụm hai — xuất phát!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mũi chín người lướt êm qua cửa mật tây nam, đạp vọt lên tầng tán rừng già Hỏa Quốc với tốc độ hành quân cưỡng bức cao nhất để đi trước đội hộ tống của Hyūga Neji hơn nửa ngày đường đúng theo mật lệnh Hokage Đệ Ngũ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám giờ tối Ngày ba mươi tám. Biên giới tây nam Quỷ Quốc — khu rừng Sương Đen cách Thần điện Nữ vu sư khoảng tám kilômét về phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Càng đi sâu vào địa phận Quỷ Quốc, sắc trời càng u ám nặng nề. Những dãy núi đá đen dựng đứng như răng cưa bao quanh các thung lũng hẹp đầy sương ẩm, xen lẫn cơn mưa núi rơi không ngớt suốt từ chiều muộn. Dưới nền rừng phủ dương xỉ mục nát thoảng mùi hăng ngái lạnh lẽo của đất sét cổ đại trộn lẫn luồng hắc khí đục ngầu khiến da sau gáy bất kỳ nhẫn giả nhạy cảm nào cũng khẽ căng lên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nằm khuất trên mỏm đá cao giữa rừng thông đen là tàn tích một chòi canh đá bỏ hoang từ thời chiến quốc. Khi mũi chín người Cụm hai vừa chạm bán kính năm mươi mét, hai tiếng gõ đá ngắn theo ám hiệu hiệp đồng của Phân bộ Phản gián liền vang lên từ ô cửa đổ nát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đáp xuống bậc đá ẩm rêu, dẫn Báo, Yết và Khỉ Xám bước vào tầng hầm khuất gió của chòi canh, trong khi năm người còn lại tản ra khóa kín vòng cảnh giới ba trăm sáu mươi độ quanh sườn núi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bên trong khoảng tối chỉ có ngọn đèn dầu che vải xanh hắt ánh sáng lờ mờ lên tấm bản đồ địa hình Quỷ Quốc trải trên phiến đá phẳng. Đợi sẵn ở đó là ba chiến binh mặc giáp tối màu mang ký hiệu mạng lưới Phân bộ Phản gián và Bảo vệ; người đứng giữa vóc dáng cao gầy, đeo mặt nạ Rắn Nước màu xanh đen có đường chỉ bạc mảnh dọc sống mũi — Đội trưởng Rắn Nước dưới quyền trực tiếp của Cụm trưởng Nhện Trắng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng hẹn lắm, Cụm trưởng Hổ, Đội trưởng Báo, — giọng Rắn Nước trầm gọn, sắc bén đúng chất người vừa nằm vùng bốn mươi tám tiếng ngay sát ổ địch. — Hai người của tôi vừa rút từ rìa lăng mộ cổ cách đây bốn mươi phút. Tình hình ngoài kia tệ hơn nhiều so với nội dung bức mật thư gửi về Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rắn Nước đặt một mảnh gốm vỡ màu nâu xám còn vương những vệt tơ tím đen đã tắt sáng lên giữa bản đồ, ngón tay chỉ vào chấm đỏ nằm sâu trong thung lũng phía tây nam:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cách đây năm ngày, năm kẻ lạ mặt đã đột nhập phá phong ấn cổ tại Lăng Mộ Mōryō. Kẻ cầm đầu là gã nam nhân tóc trắng dài mặc đạo bào sẫm màu — thuộc hạ gọi hắn là Yomi. Dưới trướng hắn có bốn tên phản nhẫn tinh nhuệ mang vòng dây rắn đen quấn quanh cổ tay và bả vai, liên tục bơm một dạng chakra màu tím sẫm rất bẩn vào cơ thể để cường hóa sức mạnh và nhẫn thuật."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắc khí ăn mòn kinh mạch giống hồ sơ cổ tôi vừa tra, — Yết cúi xuống dùng nhíp sắt kẹp mảnh gốm soi gần đèn, đôi mắt sau mặt nạ Bọ Cạp tối hẳn lại. — Đất sét nung đặc có trộn bột khoáng dẫn chakra. Không mạch máu, không nội tạng — độc dược của tôi coi như bỏ xó với đám lính này."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chính xác, — nữ trinh sát Phản gián đứng bên phải Rắn Nước tiếp lời gọn lỏn. — Tôi tận mắt thấy chúng nghiền nát đội cận vệ tuyến đầu hơn năm mươi người của Quỷ Quốc chiều qua. Cả nghìn lính đất nung và kỵ binh đá di chuyển thành phương trận câm lặng, không biết đau, không biết sợ. Chém rời đầu hay tay thì luồng tơ tím trong khoang ngực chúng lại hút các mảnh đá vỡ ghép liền như cũ sau vài giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Muốn phá dứt điểm phải nghiền nát lõi ấn chakra tím giấu giữa khoang ngực, hoặc đánh đoản mạch dòng năng lượng dẫn từ xa tới bằng Lôi Độn, — Rắn Nước chỉ sang hoa văn ấn chú mờ ở mặt trong mảnh gốm. — Tổ tôi đã đo được tần số truyền năng lượng của chúng. Nhưng đó mới là tin xấu thứ nhất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngón tay Rắn Nước trượt lên phía bắc bản đồ — nơi ký hiệu quần thể kiến trúc trên đỉnh núi cao bao quanh bởi hẻm sông sâu: Thần điện của nữ vu sư Shion."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tin xấu thứ hai: chúng không đi chậm cùng đại quân đất nung. Cách đây một tiếng, trinh sát của tôi phát hiện hai trong số bốn tên thuộc hạ của Yomi — một gã cao gầy dùng Phong Độn hắc khí cực bén và một gã vạm vỡ mang giáp vai đen có thể biến đổi cánh tay bằng bầy rắn chakra — đã tách khỏi thung lũng, dẫn theo đội tiên phong sáu mươi kỵ binh và thương binh đất nung cắt đường tắt men theo sống núi phía đông tiến thẳng lên Thần điện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chúng muốn giết nữ vu sư trước khi viện binh mặt sáng của Konoha tới nơi, — Hổ nhìn xuống đường đồng mức trên bản đồ, đầu óc quét nhanh địa hình giữa sống núi đông và đỉnh Thần điện. — Đội hộ tống của Thượng nhẫn Hyūga Neji hiện cách đây khoảng bao xa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Với tốc độ hành quân đêm của họ, sớm nhất cũng gần bình minh mới chạm tới chân đồi Thần điện, — Rắn Nước đáp ngay không cần tra sổ. — Còn mũi tập kích hai tên tinh nhuệ cùng sáu mươi lính đất nung kia sẽ đi qua Cầu Đá Hắc Vụ — cây cầu đá duy nhất bắc ngang hẻm sông sâu dẫn lên chân đồi — trong chưa đầy hai tiếng nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mười hai thằng không tên không bảo hiểm nhân thọ đi chặn trước sáu mươi cái tượng bất tử với hai tên bơm thuốc cấm giữa đêm mưa, — Khỉ Xám khoanh tay dựa vách đá, bật ra một tiếng cười khục khặc khô khốc sau lớp mặt nạ. — Nghe cứ như tờ phiếu đặt cọc chỗ nằm ở nghĩa trang Konoha ấy nhỉ, Đội trưởng Báo?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu lo giữ hai bàn tay Thổ Độn của mình cho ấm vào, Khỉ Xám, — Báo vỗ nhẹ chuôi đoản kiếm, mắt ánh lên vẻ hưng phấn lạnh lùng của tay thợ săn thấy mồi chui vào cổ chai. — Một cây cầu đá hẹp bắc ngang hẻm sông sâu giữa trời mưa núi. Địa hình cổ chai đẹp cỡ này mà không đón khách thì phí cả công chạy rừng ba ngày."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đặt ngón tay xuống vị trí Cầu Đá Hắc Vụ cách chân đồi Thần điện ba kilômét về phía nam — một hẻm núi sâu hun hút với dòng sông thác gầm réo trắng xóa bên dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chốt phương án hiệp đồng tác chiến cấp Cụm cùng tổ trinh sát Phản gián, mười hai chiến binh triển khai ngay tại Cầu Đá Hắc Vụ, — giọng Hổ trầm đanh như thép cắt, phân rõ vai trò từng mũi. — Thứ nhất, tổ Phản gián ba người của Đội trưởng Rắn Nước chốt trên mỏm đá cao đầu cầu bắc, đọc lõi hắc khí và dựng lưới phong ấn cắt mạch truyền năng lượng từ xa, khóa khả năng tự ghép xác của đám tượng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổ Phản gián nhận lệnh, — Rắn Nước gật đầu gọn. — Tôi mang đủ bộ dây bùa áp chế tần số hắc khí từ kho Cụm trưởng Nhện Trắng, đủ khóa nửa mặt cầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ hai, Tiểu đội Báo gồm Báo, Khỉ Xám, Chó Săn, Linh Dương cùng Chồn của Tiểu đội một chốt nửa đầu cầu phía nam. Ngay khi đội tiên phong dồn quá nửa cầu, Khỉ Xám và Chồn đánh sập nhịp dẫn đầu cầu cắt đường rút, rồi toàn bộ năm người khóa chặt tên cao gầy dùng Phong Độn, không cho hắn tiếp cận Thần điện hay bọc sườn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đấu Phong với Phong giữa hẻm núi mưa à? Hợp gu tôi đấy, — Báo đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ ba, tôi cùng Yết, Dơi và Mèo Rừng giữ giữa lòng cầu: mượn nước mưa kết hợp Xà Lôi Võng đoản mạch sạch lõi hắc khí của đám kỵ binh đá, đồng thời trực tiếp khóa cổ gã to lớn biến thân kia. Mục tiêu tối thượng là nghiền nát mũi tập kích tại Cầu Đá Hắc Vụ, câu đủ thời gian tới bình minh cho đội Thượng nhẫn Hyūga Neji tiếp quản mặt sáng tại Thần điện, và thu giữ ít nhất một vòng dây rắn hắc khí để Yết cùng Phản gián mổ xẻ cơ chế."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — mười một giọng nói trầm lạnh vang lên đồng bộ trong tầng hầm chòi canh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nếu xuất hiện thêm hai tên còn lại khiến cục diện vượt ngưỡng, không ham đánh kéo dài mất mạng; rút lên giữ vách đá ngoại vi Thần điện hội quân tuyến mặt sáng. Di chuyển ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười hai cái bóng đen xám tan biến vào màn mưa rừng Sương Đen, hướng thẳng về phía Cầu Đá Hắc Vụ."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai giờ mười lăm phút sáng Ngày ba mươi chín. Cầu Đá Hắc Vụ, cách Thần điện Quỷ Quốc ba kilômét về phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơn mưa núi lúc nửa đêm đổ nặng hạt hơn hẳn. Nước mưa xối xả tràn qua những phiến đá xám cổ kính rộng chừng tám mét, dài gần năm mươi mét của cây cầu vòm bắc ngang hẻm sông sâu hơn ba mươi mét. Dưới lòng vực tối đen như mực, dòng thác đổ ầm ầm tung bọt trắng xóa, át gần hết mọi tạp âm nhỏ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thế nhưng giữa tiếng mưa gầm, một nhịp động đều tăm tắp vẫn vọng rõ từ con đường rừng phía nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cộp... cộp... cộp..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sáu mươi đôi chân đá và vó ngựa đất nung dẫm xuống nền đá ướt cùng một tần số lạnh ngắt, không tiếng thở, không tiếng ngựa hý, không tiếng vũ khí va chạm lộn xộn. Xuyên qua làn sương xám là là mặt đất, hàng quân đầu tiên hiện ra dưới ánh chớp nhợt nhạt trên đỉnh núi: những chiến binh đất nung cao hơn hai mét mặc giáp đá cổ đại, tay lăm lăm trường thương và đại đao bằng đá nén, hốc mắt rỗng ánh tím đục lạnh gáy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đi giữa đội hình ấy là hai bóng người khoác áo choàng sẫm trùm mũ vải: gã thanh niên cao gầy mặt lạnh mang mái tóc dài rẽ ngôi cài cặp trâm bạc, và gã đàn ông vạm vỡ da sạm mang cặp vai gồ ghề dị dạng như có vật sống cuộn tròn dưới lớp vải áo."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Qua nốt cây cầu đá này là chạm chân đồi Thần điện, — giọng gã to lớn ồm ồm vang lên giữa tiếng mưa, bàn tay to bè gõ nhẹ vào vai làm một luồng chakra tím đen khẽ trườn ra dưới cổ áo. — Đám cận vệ Quỷ Quốc yếu như bùn, không biết con nhóc vu sư kia còn lôi ra được thứ gì cản đường không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng lơ là, — gã cao gầy khựng bước ngay khi đội tiên phong kỵ binh đá vừa tiến quá giữa lòng cầu, đôi mắt xám lạnh nheo lại nhìn dòng nước mưa chảy bất thường trên phiến đá. — Mùi sắt và mùi người sống. Không phải lính Quỷ Quốc... có phục kích!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lời cảnh báo vừa dứt chưa đầy nửa nhịp, từ mỏm đá cao đầu cầu phía bắc, ba dải tia chớp ánh lam pha trắng từ mạng lưới phong ấn của Đội trưởng Rắn Nước và hai thành viên Phản gián đồng loạt giáng xuống hai bên thành cầu."
+        },
+        {
+          "type": "paragraph",
+          "text": "XẸT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mạng lưới ấn văn màu trắng bạc rực sáng dọc hai hàng lan can đá ướt sũng — Kết giới Áp Chế Tần Số của Phân bộ Phản gián. Luồng hắc khí tím mờ nối từ phía sau truyền lực tái tạo cho sáu mươi tượng đá bị cắt nhiễu rung lên bần bật; hàng chục chiến binh đất nung đi đầu khựng cứng nhịp bước trong nửa giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khóa mạch tái tạo xong rồi! Đánh! — tiếng Rắn Nước vang gọn qua màn mưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tại đầu cầu phía nam sau lưng đội quân đất nung, Khỉ Xám đập mạnh hai lòng bàn tay xuống phiến đá lát đường kích hoạt Thổ Độn: Địa Động Phá. Cả mảng nền đá dài hơn sáu mét ngay sát mố cầu nam sụt sâu xuống hai mét trong tiếng nổ rung mặt đất, hất tung hàng cuối cùng gồm mười thương binh đất nung rơi nhào xuống hẻm sông đen ngòm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa kịp để đám kỵ binh đá ở giữa cầu xoay người, Chồn từ gờ đá cao sườn đông đã ném trước hai lá bùa dầu dẫn lửa xuống đầu cầu nam rồi kết sáu ấn, ép thêm lượng chakra vượt mức để đẩy Hỏa Độn xuyên qua cơn mưa nặng hạt:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hỏa Độn: Hào Hỏa Cầu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngọn lửa gặp mưa lớn lập tức xèo lên dữ dội, thu ngắn tầm cháy nhưng bùng thành một bức tường hơi nước sôi trắng xóa pha lửa đỏ dày đặc khóa chặt đầu cầu nam, ép cả khối quân đất nung xô dạt về phía trung tâm mặt cầu ngập nước — nơi Hổ và Dơi đã đứng chờ sẵn trên hai cột đèn đá cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Vụ Ẩn Chi Thuật! — Dơi kết bốn ấn, mượn ngay màn mưa xối xả phủ một dải sương ẩm dày đặc nối liền mặt cầu ướt với lớp không khí cao bốn mét quanh đám kỵ binh đá, xóa sạch tầm nhìn của kẻ địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng nhịp đó, Hổ đạp cột đá đáp xuống giữa lòng cầu ngập nước mưa cao tới mắt cá chân, hai bàn tay lướt nhanh qua chuỗi ấn Thủy – Lôi quen thuộc trên địa hình mưa bão thuận lợi:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Đoạn Sóng Ngầm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một dải sóng nước đục ngầu nặng hàng tấn cuộn dựng lên từ lớp nước mưa tràn cầu, quét rà sát mặt đá hất đổ rạp gần ba mươi chiến binh đất nung và kỵ binh đá ngay giữa lòng cầu. Khi những thân tượng nặng trịch vừa ngã chồng chất lên nhau trong vũng nước ngập mắt cá chân, đôi tay Hổ đã nối xong bảy ấn Lôi Độn, tay phải ấn thẳng mũi Hắc Thiết Trường Đao xuống mặt nước."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lôi Độn: Xà Lôi Võng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "XOẸT! RẮC!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàng chục sợi tia sét xanh chàm chói lòa rít chói tai, bò lan tức thì qua mặt cầu ngập nước mưa và màn sương ẩm của Dơi, đâm xuyên qua lớp giáp đất nung vào đúng những lõi ấn chakra tím đang bị kết giới của Rắn Nước làm suy yếu bên trong khoang ngực từng tượng đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hơn hai mươi lăm chiến binh đất nung và bảy chiến mã đá đồng loạt vỡ toác kèm hàng loạt tiếng rạn nứt khô khốc. Ánh sáng tím trong hốc mắt chúng tắt phụt hoàn toàn, cả khối xác đá nát vụn bị dòng nước mưa cuốn trôi lăn lóc xuống lòng vực sâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy mười lăm giây mở màn, gần một nửa mũi tiên phong của Yomi đã bị liên quân mười hai ANBU nghiền nát trên Cầu Đá Hắc Vụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ANBU Konoha? Bọn chuột Làng Lá mò tới tận đây từ lúc nào?! — gã cao gầy rít lên đầy giận dữ khi mặt đất dưới chân rung chuyển. Hắn giật tung áo choàng đen để lộ những con rắn chakra tím sẫm đang cắn ngập vào hai bả vai, bơm luồng hắc khí đặc quánh chạy dọc hai cánh tay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phong Độn: Cuồng Phong Ám Trảm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hắn vung hai cánh tay gầy guộc chém chéo giữa không trung. Hai luồng gió xoáy tím đen gào thét với sức cắt mạnh hơn hẳn Phong Độn thông thường nhờ luồng hắc khí cường hóa, xé toạc màn sương của Dơi lao thẳng tới vị trí Chồn và Khỉ Xám ở đầu cầu nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngay trước mặt Chồn, một vệt bóng xám bạc đã lao ngang đón đầu trong chớp mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đối thủ của mày ở đây cơ mà, thằng ẻo lả! — Đội trưởng Báo gầm khẽ, đôi chân bọc Phong chakra tăng tốc hết cỡ, hai thanh đoản kiếm vẽ thành hai đường gió trắng xóa sắc lẹm: — Phong Độn: Liệt Phong Trảm!"
+        },
+        {
+          "type": "paragraph",
+          "text": "XOẸT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai luồng gió — một trắng tinh khiết sắc gọn, một tím đen cuồng bạo — va chạm trực diện ngay đầu cầu nam làm nổ vỡ cả hai đoạn lan can đá. Sức đẩy mạnh từ luồng hắc khí cường hóa ép Báo trượt lùi hai bước trên nền đá ướt, hai cổ tay rung tê dại, nhưng anh ta lập tức bật vọt ngược vào góc mù bên trái đối thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tụi bay bơm thứ rác rưởi gì vào mạch chakra thế? Hôi rình! — Báo vung liên hoàn hai đường đoản kiếm bọc gió ép gã cao gầy giật lùi nửa bước đỡ đòn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khóa chân trái nó rồi! — Khỉ Xám gầm gọn từ sườn đá, đập tay nâng hai trụ đá Thổ Độn chặn cứng đường lùi đối phương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Góc trên để bọn tôi! — Linh Dương bật lên xà trụ nam đọc trọn điểm xoay vai của địch, tung cùng Chó Săn hai tấm lưới dây thép gắn bùa chấn động chụp xuống đỉnh đầu gã cao gầy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn bồi ngay một nắm bùa dầu kèm loạt Phượng Tiên Hỏa nung đỏ dãy dây thép giữa màn mưa sôi hơi nước mù mịt, buộc tên dùng Phong Độn phải liên tục xoay người xả gió tím chống đỡ không có nửa nhịp quay sang hỗ trợ đồng bọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở giữa lòng cầu ngập mảnh gốm và nước mưa, đối thủ của Hổ cùng Tiểu đội một lại là một con quái vật theo nghĩa đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng hòng chạm vào Setsuna! Chết hết dưới cầu này đi lũ sâu bọ Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã to lớn gầm lên một tiếng không còn giống giọng người. Bốn con rắn chakra tím đen dưới lớp áo rách phồng to bằng bắp tay, cắn sâu vào lưng và ngực hắn rồi tan hòa thẳng vào cơ bắp. Toàn bộ thân trên gã phình to gấp rưỡi, làn da chuyển sang màu đỏ sẫm lốm đốm vân tím đen, hai cánh tay mọc tách thêm những khối cơ gồ ghề bọc lớp sừng cứng như sắt nguội."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã giậm mạnh chân xuống lòng cầu đá làm nứt toác mảng đá rộng ba mét rồi vung nắm đấm bọc hắc khí đỏ tím to bằng chiếc lu nước nện thẳng xuống đầu Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ trượt ngang trên lớp nước mưa tránh cú nện làm sập một hố đá sâu nửa mét, thanh Hắc Thiết Trường Đao đượm dày Lôi Mạch Lưu chém ngược thẳng vào khớp cổ tay phải đối phương."
+        },
+        {
+          "type": "paragraph",
+          "text": "KENG!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lưỡi thép đen dẫn điện cao tần chém vào lớp da bọc hắc khí chỉ bật ra chùm tia lửa chói gắt và rạch được đường nông chưa tới hai centimet — lớp hắc khí đặc quánh ngoài da lập tức đẩy bật lưỡi đao ngược ra sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vỏ hắc khí cứng hơn cả Thổ Độn thường, — Hổ lạnh giọng báo nhanh trong lúc xoay người tránh cú quét ngang bằng cánh tay trái phình to của đối thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để tôi thử cắt khớp nó! — Mèo Rừng bật vọt qua đầu Hổ như cái bóng không trọng lượng, hai lưỡi đoản kiếm mảnh lao thẳng vào gân khoeo sau gối đối phương, đồng thời quăng một vòng dây thép quấn chặt cổ chân hắn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gã to lớn chỉ gầm khẽ một tiếng khinh miệt, căng cơ bắp chân làm đứt phựt sợi dây thép gia cường của Mèo Rừng rồi vung cùi chỏ quét ngược hất cô bay văng ra rìa cầu. May nhờ Dơi ở mép cầu kịp tung lớp Thủy Độn: Thủy Trận Bích mỏng làm đệm nước đỡ gọn lưng Mèo Rừng và hãm đà trượt ngay sát mép vực."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Kim độc thường không xuyên qua nổi lớp sừng hắc khí, nhưng vòng dây rắn sau gáy nó là điểm nối cấp chakra! — Yết lao qua màn mưa từ trên xà cột đá, phóng liền năm mũi kim bạc thấm dung dịch trung hòa hắc khí vừa pha chiều nay kèm một đường Phong Độn: Liệt Phong Chưởng đẩy thẳng tốc độ vào sau gáy đối thủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "PHẬP!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba mũi kim bị lớp sừng hất văng, nhưng hai mũi kim thấm thuốc trung hòa xuyên trúng mép cổ áo nơi hai con rắn chakra đang cắm răng vào da gã to lớn. Làn khói tím xì lên khét lẹt; gã gầm rú đau đớn khi luồng hắc khí chạy sang cánh tay trái đột ngột chùng xuống nửa nhịp."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cắt đứt điểm nối trên vai nó! — từ mỏm đá đầu cầu bắc, Đội trưởng Rắn Nước kết liền năm ấn, phóng xuống hai dải bùa xích chakra ánh bạc từ kết giới áp chế. Hai dải xích sáng quấn chặt ngang vai kéo ghì thân hình đồ sộ của hắn khựng lại một giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khốn kiếp! Bọn ruồi nhặng này! — gã to lớn điên cuồng gồng toàn bộ hắc khí trong lồng ngực định xả ra đợt sóng xung kích tím đen quét sạch mặt cầu lẫn cả nhóm Hổ và tổ Phản gián."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khối năng lượng tím đen tụ đặc trước ngực hắn phồng lớn tới đường kính hai mét, áp suất nén khiến nước mưa xung quanh bị ép bắn ngược lên trời. Nếu quả cầu đó nổ thẳng vào đầu cầu bắc, toàn bộ tổ Phản gián và tuyến chắn sẽ bị thổi bay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dơi, Yết, Mèo Rừng lùi sát vách bắc! — Hổ gầm ngắn, không bật Lôi Phược Quá Tải để giữ sức cho trận chính phía trước, mà đạp ngược ba bước về sát mố cầu đá rắn chắc gắn liền vách núi phía bắc, cắn gọn đầu ngón tay cái trái đập mạnh lòng bàn tay xuống trụ đá nền:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thông Linh Chi Thuật: La Sinh Môn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cổng quỷ bằng sắt đen cao hơn mười lăm mét, nặng hàng chục tấn trồi vọt lên cắm chặt trên nền mố đá phía bắc giữa màn mưa xối xả, làm mặt đá đầu cầu rung lên bần bật dưới sức nặng cổ đại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khối cầu xung kích tím đen của gã to lớn nổ tung đập trực diện vào gương mặt ác quỷ bằng sắt đen. Sóng nổ đinh tai làm rung cả hai vách hẻm núi, mặt trước La Sinh Môn bị luồng hắc khí ăn mòn xèo lên khói tím và hai đoạn lan can đá hai bên vỡ vụn rơi rào rào xuống vực sông — nhưng cánh cổng quỷ vẫn đứng sừng sững chắn trọn toàn bộ luồng sát thương hủy diệt, bảo vệ nguyên vẹn tổ Phản gián phía sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không để đối phương kịp hít lại hơi sau cú xả hắc khí nặng nề, Hổ giải trừ Thông Linh ngay khoảnh khắc làn khói tím vừa che kín tầm mắt địch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi cánh cổng sắt đen vừa tan vào làn khói trắng, gã to lớn chỉ thấy hai bóng áo choàng đen xám lao xuyên màn mưa tới sát mặt mình — một bản thể chạy chếch bên trái, một bản thể lao thẳng chính diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chết đi! — gã gầm lên, vung cánh tay bọc sừng đỏ tím còn lành lặn nện thẳng xuyên qua lồng ngực bản thể lao chính diện."
+        },
+        {
+          "type": "paragraph",
+          "text": "BÙM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thủy Phân Thân Bạo Lôi nổ tung ở cự ly không mét. Quả cầu hồ quang điện xanh chàm chói lòa bao trùm trọn cánh tay phải và mặt trước thân thể đối thủ. Dòng điện cao áp gặp lớp nước mưa xối xả giật nứt toác lớp vỏ sừng đỏ tím đang suy yếu vì hai mũi kim trung hòa của Yết, khiến toàn thân gã cứng đờ co giật trong một giây chết người."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một giây đó nằm gọn trong tính toán của Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách đối thủ sáu mét bên sườn phải, bản thể thật của Hổ đã khóa xong ấn thứ mười một — bầu trời mưa núi dày đặc xung quanh giúp nén áp suất nhanh hơn và cắt giảm mạnh lượng chakra tiêu hao so với môi trường khô:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thủy Độn: Thủy Đoạn Ba!"
+        },
+        {
+          "type": "paragraph",
+          "text": "XOẸT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tia nước ánh bạc siêu mảnh rít xé màng nhĩ xuyên qua màn mưa đêm, lướt ngang qua bả vai trái của gã to lớn sắc hơn bất kỳ lưỡi đao nào. Lớp vỏ hắc khí vừa rạn nứt vì sét bị xẻ ngọt không chút cản lực; toàn bộ cụm vòng dây rắn chakra tím đen cắn chặt trên bả vai trái cùng nửa mảng cơ vai biến dị bị tia nước cắt đứt lìa văng phăng xuống mặt cầu đá ướt sũng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— ÁAAA! — gã gầm rú thảm thiết như dã thú bị chặt gân, máu đỏ hòa dịch tím phun xối xả từ bờ vai bị chém toạc, thân hình biến dị lập tức xẹp dần xuống nửa phần khi mất đi một nửa nguồn bơm hắc khí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cùng khoảnh khắc đó ở đầu cầu nam, nghe tiếng gào của đồng bọn, Setsuna thoáng khựng nửa nhịp — và trước tay cựu binh như Đội trưởng Báo, nửa nhịp mất tập trung ấy phải trả giá bằng máu. Báo tăng tốc Phong Độn xuyên qua màn hơi nước sôi của Chồn, vung thanh đoản kiếm chém rách sâu ngang hông trái Setsuna, hất hắn lăn ngược hai vòng trên mặt đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đóng vòng vây! Giữ sống một tên lấy vòng rắn hắc khí! — Hổ rút thanh Hắc Thiết Trường Đao lao tới chuẩn bị ghim cổ tay còn lại của gã to lớn xuống mặt cầu, trong khi Báo và Khỉ Xám ép sát khóa đường lui của Setsuna."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng ngay khi mũi đao của Hổ chỉ còn cách cổ họng địch chưa đầy hai mét —"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một luồng áp suất tím sẫm nặng trịch, lạnh lẽo và đậm đặc gấp đôi cả hai tên trên cầu đột ngột đổ ập xuống từ đỉnh vách núi phía tây nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ rồi đấy, đám mặt nạ Làng Lá, — một giọng nam trầm lạnh, đầy vẻ kiêu ngạo vang xuống xuyên qua màn mưa. — Hai tên vô dụng kia làm mất mặt chúa công Yomi đủ rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên mỏm đá cao cách đầu cầu nam năm mươi mét, hai bóng áo choàng đen nữa vừa hiện ra giữa màn sương đặc: kẻ đứng trước tóc đỏ sẫm vuốt ngược với cặp mắt lạnh tanh ánh tím, kẻ đứng sau vóc dáng cao lớn đội vành mũ sẫm che nửa mặt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tên tóc đỏ sẫm chậm rãi giơ bàn tay phải lên trước ngực. Dải hắc khí tím đặc quanh tay hắn bùng nổ thành một vầng kết giới hình cầu tối màu phóng thẳng xuống giữa mặt cầu đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lùi lại! Thuật áp chế chakra diện rộng! — Đội trưởng Rắn Nước từ mỏm đá bắc hét cảnh báo khi lưới phong ấn của mình bị vầng sáng tím kia ăn mòn đứt phựt."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vầng sáng tím đen nổ bung phủ trùm bán kính mười lăm mét giữa lòng cầu đá, tạo ra đợt sóng đẩy nặng như núi đổ. Ở đầu cầu nam rắn chắc, Khỉ Xám và Chồn kịp đập tay dựng hai bức Thổ Lưu Bích chắn cho cả nhóm Báo; trên lòng cầu ướt phía bắc, Hổ và Dơi dựng liền hai lớp Thủy Trận Bích chống đỡ trượt lùi năm mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi làn khói tím vừa loãng đi trong màn mưa xối xả, giữa lòng cầu chỉ còn lại vũng máu tím đen loang lổ và một đoạn vòng dây rắn chakra bị Hổ chém đứt lìa vẫn đang giãy giụa yếu ớt trên phiến đá ướt — cả gã to lớn ôm vai bê bết máu lẫn Setsuna đều đã bị hai kẻ mới tới kéo rút biến mất vào tầng sương dày bờ nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đám này chạy còn nhanh hơn đám buôn lậu biên giới nữa, — Chó Săn thu cuộn dây thép dính muội lửa, khẽ tặc lưỡi. — Chậm thêm hai giây là tôi đã lấy được cái mũ của tên tóc đỏ về làm quà cho Ưng rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng nguy hiểm thực sự vẫn chưa dừng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dơi từ gờ đá phía đông áp chặt lòng bàn tay xuống vách núi ẩm, đồng tử dưới lớp mặt nạ Dơi co lại:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cụm trưởng! Bọn chúng không rút về lăng mộ! Dưới bến cạn cách cầu nửa kilômét về phía đông có tiếng bước chân đá rầm rập rất lớn — ít nhất hơn hai trăm chiến binh đất nung đợt hai vừa vượt qua lòng sông nông, đang chia làm hai cánh tràn thẳng lên chân đồi Thần điện Nữ vu sư!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cố tình dùng đội tiên phong câu chân chúng ta ở cầu đá để đợt hai vượt bến cạn đánh thẳng lên đền thờ, — Hổ cúi xuống dùng sống kunai gạt đoạn vòng dây rắn hắc khí đã ngừng giãy vào ống sắt niêm phong đưa cho Yết, rồi ngước nhìn về rặng núi bắc nơi mái ngói đỏ của Thần điện lờ mờ hiện ra dưới nền trời đang chuyển sắc xám nhạt của bình minh. — Nhưng chúng tính sót một chuyện: trời sắp sáng rồi, và đội mặt sáng của Thượng nhẫn Hyūga Neji cũng sắp tới chân đồi Thần điện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh quay sang Đội trưởng Rắn Nước vừa trượt từ mỏm đá xuống hội quân, hai tay anh ta còn vương bụi bùa phong ấn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rắn Nước, tổ Phản gián các anh thu dọn mảnh gốm lõi hắc khí tại cầu đá, thả chim báo thẳng tọa độ lăng mộ cổ và đặc điểm bốn tên thuộc hạ của Yomi về cho Phân bộ trưởng Hạc cùng Cụm trưởng Nhện Trắng, sau đó bám chốt cao phía tây Thần điện giữ kênh cảnh báo tầm xa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ, — Rắn Nước gật đầu gọn. — Mảnh vòng rắn hắc khí Yết vừa niêm phong nhớ giữ kỹ, đó là chìa khóa đọc ra nguồn năng lượng của Yomi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mũi Cụm hai! — Hổ tra thanh Hắc Thiết Trường Đao vào vỏ, ánh mắt quét qua tám chiến binh còn nguyên vẹn đội hình sau trận mở màn rực lửa — Báo chỉ rách nhẹ mép găng, Khỉ Xám và Chồn dính vài vết trầy mảnh do đá văng. — Chạy cắt sống núi tốc độ tối đa lên vòng ngoài Thần điện. Không để hơn hai trăm tượng đất nung kia vây kín cổng đền trước khi ta bắt nhịp với đội Hyūga Neji."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chín bóng áo choàng đen xám đạp vỡ vũng nước trên Cầu Đá Hắc Vụ, lao vút lên sườn núi rậm rạp hướng thẳng về phía Thần điện đang ẩn hiện giữa ánh hửng đông."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm giờ bốn mươi sáng Ngày ba mươi chín. Cổng đá đỏ dẫn lên Thần điện Nữ vu sư Quỷ Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơn mưa đêm cuối cùng cũng ngớt dần, chỉ còn làn sương trắng bàng bạc cuộn quanh bậc thang đá dài hun hút dẫn lên khu điện thờ cổ kính. Ngay trước cổng tam quan sơn đỏ đã loang lổ dấu thời gian, hơn bốn mươi chiến binh đất nung dẫn đầu của đợt hai vừa tràn từ hai sườn dốc lên bãi đá rộng — hốc mắt rỗng ánh tím ngầu, hàng chục mũi thương đá lạnh ngắt chĩa thẳng vào toán cận vệ Quỷ Quốc ít ỏi đang run rẩy chắn trước thềm điện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa khoảnh khắc hàng thương đá sắp nghiền nát cổng đền, bốn bóng người khoác trang phục Konoha đã xé toạc màn sương sớm từ sườn núi phía đông lao thẳng xuống bãi đá."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bạch Nhãn! — giọng Hyūga Neji vang lên trầm tĩnh giữa không trung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đường gân xanh nổi rõ quanh hai thái dương vị Thượng nhẫn trẻ tuổi. Chỉ trong một phần ba giây, tầm nhìn xuyên thấu gần một kilômét của Bạch Nhãn đã đọc trọn cấu trúc quái dị bên trong bốn mươi thân tượng lẫn luồng mạch chakra tím đen đang luân chuyển dưới ngực chúng — đồng thời bắt trọn chín nguồn chakra quen thuộc vừa đáp lên vách đá cao cách cổng đền năm mươi mét về phía đông nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Neji không ngoái đầu nhìn lên vách đá. Ngay khi chân chạm xuống bãi đá ướt, vị Thượng nhẫn lập tức hạ lệnh chuẩn xác từng nhịp:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bọn chúng không có mạch máu hay nội tạng, nhưng giữa khoang ngực mỗi tên đều giấu một lõi chakra tím đen dẫn động. Phải đập nát lõi ngực mới triệt tiêu khả năng ghép xác. Sakura, đánh bung hàng khiên chính diện! Lee cánh phải, Naruto cánh trái khóa góc thương binh — cấm dùng chiêu mới! Ta khóa tâm đội hình!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ! — cả ba đồng thanh đáp, triển khai ngay thành một chuỗi công phá liên hoàn không kẽ hở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Haruno Sakura lao thẳng vào chính diện trước tiên, nắm đấm dồn trọn chakra y thuật giáng rầm xuống nền đá trước hàng khiên đầu tiên. Mặt sân gạch nổ tung hất bổng cả hàng thương binh đất nung lên không trung vỡ vụn lõi ngực thành tro bụi — mở toang hai cánh sườn cho hai mũi xung kích kế tiếp. Từ cánh phải, Rock Lee bật tốc độ như vệt chớp xanh lá, tung Mộc Diệp Đại Toàn Phong quét ngang hất văng năm tượng đá đập nát vào nhau; cánh trái, Uzumaki Naruto gọi liền sáu Ảnh Phân Thân kẹp góc, một phân thân áp tay xoáy gọn quả cầu Loa Toàn Hoàn xanh biếc vào lòng bàn tay trái cậu để giữ nguyên cổ tay phải mới lành rồi nện thẳng vào giữa ngực con chiến mã đất nung dẫn đầu khiến nó nổ tung thành trăm mảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và sắc bén nhất chính là vị Thượng nhẫn dẫn đầu ở trung tâm bãi đá. Khi bốn tượng chiến binh to lớn nhất cùng lúc chĩa thương đá đâm kẹp góc vào giữa khe hở, Hyūga Neji lướt êm như gió xuyên qua lưới mũi thương, hai lòng bàn tay xoay tròn phóng ra luồng Nhu Quyền áp suất cực mạnh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bát Quái Không Chưởng!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai luồng sóng chakra vô hình bắn xuyên qua khoảng không đánh thẳng vào chính giữa ngực bốn tượng đá dẫn đầu. Lực xuyên thấu đặc trưng của Nhu Quyền phá thẳng vào bên trong mà không cần đập vỡ lớp giáp đá ngoài, làm bốn lõi ấn tím đen nổ phụt tắt ngấm, bốn thân tượng sụp đổ tại chỗ thành đống đất vụn chết cứng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên vách đá cao cách bãi chiến trường năm mươi mét, Đội trưởng Báo đứng khoanh tay cạnh Hổ khẽ huýt sáo một tiếng rất nhỏ dưới lớp mặt nạ Báo Đốm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thằng nhóc tộc Hyūga đó lên Thượng nhẫn sớm hơn lứa cùng thời quả không nhờ cái tên gia tộc thật. Đọc ra lõi hắc khí trong chưa tới hai giây, chia nhịp cho đồng đội mở đường rồi đánh Nhu Quyền xuyên thẳng vào lõi chẳng tốn sức đập vỏ. Kiểu này mấy ông tướng ANBU mình mà lơ mơ khéo bị đám Chính quy giành hết phần cơm mất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hắn đọc địa hình với giữ cự ly sạch hơn khối đội trưởng từng qua tay tôi đấy, — Hổ đáp bình thản, đôi mắt sau mặt nạ Bạch Hổ khóa xuống sườn rừng thấp hơn bên dưới chân đồi, nơi hàng trăm tượng đất nung còn lại của đợt hai vẫn đang lầm lũi leo dốc lên dưới lớp sương sớm. — Báo dẫn Tiểu đội Báo cùng Chồn và Dơi vòng xuống bọc sườn nam chặn sạch bầy quân đợt hai dưới chân dốc, đừng để chúng tràn lên bao vây sau lưng đội của Neji. Yết và Mèo Rừng canh góc cao hai bên mái đền đề phòng bốn tên thuộc hạ của Yomi đánh úp nữ vu sư."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn cậu? — Báo hỏi gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xuống giao mảnh thông tin tối thiểu cho Thượng nhẫn Hyūga để họ khỏi mù mờ trước bốn tên mang vòng rắn hắc khí kia, rồi rút về vòng tối ngay. Triển khai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tám bóng áo choàng đen xám tản đi không một tiếng động theo hai cánh sườn đồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới bãi đá trước cổng đền, trận quét sạch bốn mươi tượng tiên phong của đội Hyūga Neji vừa khép lại gọn gàng trong chưa đầy một phút. Naruto phủi bụi trên đầu gối cười toe toét, Lee chống tay hít sâu, Sakura thở phào nhẹ nhõm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Duy nhất Hyūga Neji vẫn chưa tắt Bạch Nhãn. Anh ta xoay người hướng thẳng về phía bức tường đá ẩm rêu góc đông nam sân đền — đúng khoảnh khắc bóng áo choàng đen xám mang chiếc mặt nạ Bạch Hổ sứ trắng vằn chàm xanh nhẹ nhàng đáp xuống mép tường cách anh ta sáu mét."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ơ? Anh mặt nạ Bạch Hổ ở khu rừng hôm đánh Kakuzu?! — Naruto nhận ra chiếc mặt nạ sứ quen thuộc, kêu to đầy phấn khích định bước tới. — Các anh ANBU cũng được bà già Tsunade phái sang Quỷ Quốc nữa à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura cũng thoáng mở to mắt nhận ra bóng dáng cao thẳng lạnh lùng từng xuất hiện ở khe Đá Rêu, Xuyên Quốc rồi trận Kakuzu. Nhưng Neji giơ ngang tay phải ngăn Naruto lại một bước, đôi mắt Bạch Nhãn giữ nguyên vẻ bình tĩnh chuẩn mực của chỉ huy mặt sáng tiếp nhận mật tin từ lực lượng ngầm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Dừng lại, Naruto. Cậu ấy tới trao đổi tình báo chiến trường, không phải tán gẫu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đứng thẳng trên mép tường đá ướt, ép giọng xuống trầm đục, khô lạnh và xa cách đúng chuẩn mật danh:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thượng nhẫn Hyūga. Một đội quân hơn hai trăm tượng đất nung đang leo dốc phía nam, tổ chúng tôi đã chặn vòng ngoài cắt cánh hậu cho đội cậu. Có hai điểm mặt sáng cần nắm rõ ngay."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Xin nghe, — Neji đáp ngắn gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ nhất, kẻ phá lăng mộ là một tên tự xưng Yomi cùng bốn tên thuộc hạ tinh nhuệ mang vòng rắn hắc khí trên vai để cường hóa nhẫn thuật. Chúng tôi vừa xẻ đứt vòng rắn hắc khí cùng nửa mảng vai biến dị của một tên và làm trọng thương một tên ở cầu đá cách đây ba kilômét, nhưng hai tên còn lại mang năng lực áp chế chakra diện rộng rất mạnh. Đừng để thành viên đội cậu tách lẻ khi đụng phải chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thứ hai, — Hổ dừng lại nửa nhịp, ánh nhìn lạnh băng sau hai khe mặt nạ lướt qua dãy bậc thang đỏ dẫn lên chánh điện phía sau lưng Neji, — chúng không đi theo đạo quân đất nung làm bia đỡ đạn. Mục tiêu duy nhất của bốn tên đó là mạng sống của nữ vu sư bên trong điện thờ. Đội cậu giữ chặt mặt sáng bên cạnh cô ta, còn vòng ngoài và dấu vết của Yomi do chúng tôi lo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Neji gật đầu dứt khoát, ghi nhớ trọn vẹn từng chi tiết sắc bén trong ba giây:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ rồi. Cảm ơn tin báo của ANBU Konoha. Đội tôi sẽ bảo đảm an toàn tuyệt đối cho nữ vu sư Shion từ cổng đền này trở đi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc lời cam kết của vị Thượng nhẫn vừa dứt —"
+        },
+        {
+          "type": "paragraph",
+          "text": "BOONG..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tiếng chuông đồng trầm đục, vang dài và lạnh lẽo đến rợn người ngân lên từ đỉnh chánh điện đỏ thẫm phía trên đầu họ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cánh cửa gỗ lớn sơn son thếp vàng của ngôi đền cổ từ từ mở rộng sang hai bên. Từ bóng tối trầm mặc trong điện thờ, một ông thị vệ trung niên mặc áo giáp kiểu cổ vội vã bước ra cúi đầu hành lễ, theo sau là một cô gái trạc mười lăm mười sáu tuổi khoác bộ trang phục nữ vu sư trắng muốt viền đỏ, mái tóc vàng nhạt dài thướt tha và chiếc chuông nhỏ kỳ lạ đeo trên dải lụa đỏ trước cổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nữ vu sư Shion."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gương mặt cô gái xinh đẹp nhưng mang vẻ lạnh lùng, kiêu kỳ và xa cách đến cực điểm — lớp vỏ cứng nhắc của người từ nhỏ đã bị giam kín trong ngôi đền tách biệt với thế giới. Thế nhưng ngay khi Shion bước ra tới mép ban công gỗ đỏ nhìn xuống bốn nhẫn giả Konoha vừa dọn sạch đám tượng đá dưới sân, bước chân cô đột ngột khựng cứng lại."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chiếc chuông nhỏ đeo trước cổ cô chợt rung lên một tiếng leng keng chói gắt dù không có cơn gió nào thổi qua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi đồng tử màu tím nhạt trong vắt của Shion mở lớn, giãn rộng thành một vòng sáng tím ma quái xoay tròn như chiếc kính vạn hoa. Toàn thân cô gái run bắn lên một nhịp, gương mặt trắng bệch không còn giọt máu, rồi bàn tay mảnh khảnh của cô run rẩy giơ lên chỉ thẳng qua vai Hyūga Neji, khóa chết vào Uzumaki Naruto đang đứng ngơ ngác giữa sân đá:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ngươi... — giọng Shion vang lên trong trẻo mà lạnh toát như tiếng đá rơi xuống giếng sâu. — Ngươi sẽ chết. Không sai được... ta đã thấy rõ rồi. Một bóng tối nuốt chửng ngực ngươi... ngươi sẽ chết trên đường hộ tống ta!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hả?! Cái quái gì thế?! Cô vừa nói cái gì vậy?! — Naruto nhảy dựng lên hét ầm ĩ, chỉ ngược vào mặt mình đầy phẫn nộ. — Mới gặp mặt chưa kịp chào câu nào mà cô đã trù tôi chết rồi là sao hả?! Tôi sẽ trở thành Hokage, đời nào lại chết ở cái chỗ khỉ ho cò gáy này chứ!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sakura, Lee và cả Neji đều thoáng biến sắc khựng lại trước bầu không khí quái dị vừa phủ xuống thềm đền."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhưng trên bức tường đá ướt cách đó sáu mét, thứ khiến bàn tay phải của Hổ bất giác siết nhẹ vào chuôi Hắc Thiết Trường Đao lại không phải lời tiên tri dành cho Naruto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay trước khi vầng sáng tím ma quái trong đôi mắt Shion kịp tắt hẳn xuống, ánh nhìn vô hồn đầy kinh hãi của cô gái vu sư ấy bất ngờ lia ngang qua khỏi sân đền trong nửa giây — dừng thẳng vào bức tường đá nơi chiếc mặt nạ Bạch Hổ đang đứng ẩn giữa màn sương sớm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đôi môi nhợt nhạt của Shion khẽ mấp máy không thành tiếng, hàng mi run lên một nhịp dữ dội trước khi cô vội quay phắt mặt đi, kéo chặt vạt áo trắng lùi sâu vào trong bóng tối hành lang đền thờ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ nửa giây chạm mắt. Nhưng đủ để một người lính đã nhìn thấy cái chết hàng trăm lần như Kōya cảm nhận rõ một luồng lạnh cực mảnh bò dọc sống lưng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ không nói thêm chữ nào với nhóm Neji. Anh khẽ gật đầu một nhịp với vị Thượng nhẫn tộc Hyūga rồi thả mình lùi êm vào làn sương trắng sau bức tường đá, hướng thẳng xuống cánh rừng phía nam nơi tiếng gió rít và tiếng nổ đất đá từ tuyến chặn của Tiểu đội Báo vừa bắt đầu rền vang giữa buổi bình minh đẫm sương của Quỷ Quốc."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 29."
+}
