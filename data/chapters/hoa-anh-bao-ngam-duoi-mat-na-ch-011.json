@@ -5,11 +5,11 @@
   "title": "Khe Nứt Trên Tường Lửa Tím",
   "arcId": "arc-01",
   "availability": "verified_prose",
-  "wordCount": 6174,
+  "wordCount": 6859,
   "source": {
     "docId": null,
     "tabId": null,
-    "verifiedAt": "2026-12-27"
+    "verifiedAt": "2026-12-28"
   },
   "sections": [
     {
@@ -111,7 +111,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Hổ đã rời khỏi hàng ghế dân thường, bốn ấn tay ghép kín trong tích tắc khi anh áp sát tới khoảng cách ba mét:"
+          "text": "Bị ép lùi dọc theo lối đi sát rìa khán đài đông bắc, Kabuto đột ngột xoay gót định lách xuống bậc thấp hơn — nơi ngay phía dưới chỉ cách chưa đầy mười lăm mét, Hatake Kakashi và Might Guy đang sát cánh cùng hai tổ Trung nhẫn chính quy giữ chặt tuyến phòng ngự che chắn cho Sakura, Shikamaru cùng hàng chục dân thường đang ngủ say trước đợt tràn lên của quân Sa Ẩn. Hai Trung nhẫn chính quy tuyến ngoài phản ứng cực nhanh: một người lập tức dựng Thổ Lưu Bích chắn góc mù trước mặt Sakura, người kia ném loạt kunai buộc dây thép khóa lối trượt của Kabuto — buộc gã đeo kính phải khựng lại nửa nhịp ngay đúng tầm mắt ngước lên của cả Kakashi, Guy lẫn Shikamaru."
+        },
+        {
+          "type": "paragraph",
+          "text": "Và ngay khoảnh khắc ấy, giữa ánh nắng gắt chiếu xiên qua vòm khán đài, một bóng áo choàng trắng ngà đeo mặt nạ Bạch Hổ lao thẳng từ bậc đá trên cao xuống như tia chớp đen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đã rời khỏi hàng ghế dân thường, bốn ấn tay ghép kín trong tích tắc khi anh áp sát tới khoảng cách ba mét ngay trước tầm nhìn trực diện của Kakashi và Guy:"
         },
         {
           "type": "paragraph",
@@ -119,7 +127,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Anh chủ động thu hẹp bán kính màn mưa bụi xuống chỉ còn năm mét quanh đúng vị trí cây cột đá nơi Kabuto đang đứng, không để giọt nước nào lan sang chỗ người dân. Làn sương lạnh ập xuống làm ướt sũng tròng kính tròn và lớp áo giáp rách của Kabuto, xóa sạch tầm nhìn của hắn trong một nhịp thở."
+          "text": "Anh chủ động thu hẹp bán kính màn mưa bụi xuống chỉ còn năm mét quanh đúng vị trí cây cột đá nơi Kabuto đang đứng, không để giọt nước nào lan sang chỗ người dân hay nhóm Sakura. Làn sương lạnh ập xuống làm ướt sũng tròng kính tròn và lớp áo giáp rách của Kabuto, xóa sạch tầm nhìn của hắn trong một nhịp thở."
         },
         {
           "type": "paragraph",
@@ -131,7 +139,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Ánh điện xanh lam lóe sáng giữa làn mưa bụi. Chiếc kính tròn của Kabuto bị chấn động mạnh làm trượt lệch xuống sống mũi, thân hình hắn bị sức chém hất đập mạnh vào cột đá hành lang, một ngụm máu tươi trào ra khỏi khóe miệng."
+          "text": "Ánh điện xanh lam lóe sáng rạch ngang làn mưa bụi ngay trước mắt Kakashi, Might Guy, Sakura và Shikamaru. Chiếc kính tròn của Kabuto bị chấn động mạnh làm trượt lệch xuống sống mũi, thân hình hắn bị sức chém hất đập mạnh vào cột đá hành lang, một ngụm máu tươi trào ra khỏi khóe miệng."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mặt nạ Bạch Hổ... tốc độ đao thuật dẫn điện đó là cấp Đội trưởng Phân bộ Tác chiến sao?! — Might Guy khựng nửa nhịp giữa lúc vừa đá văng một tên ninja Sa Ẩn, đôi mắt mở lớn nhìn vệt sét xanh vừa cắt ngang màn mưa bụi. Ngay cạnh đó, con mắt Sharingan của Kakashi cũng hẹp lại sắc lẹm, khóa chặt vào dáng đứng và đường kiếm lạnh lùng không một động tác thừa phía trên bậc đá. Còn Sakura và Shikamaru đứng sát sau bức tường đất của hai Trung nhẫn chính quy chỉ kịp nín thở nhìn bóng áo choàng trắng ngà giữa màn máu sương — lần đầu tiên tận mắt thấy thứ sát khí gọn gàng và tàn khốc thật sự của ANBU Konoha."
         },
         {
           "type": "paragraph",
@@ -152,6 +164,14 @@
         {
           "type": "paragraph",
           "text": "Hổ dựng ngang thanh đao gạt mấy mảnh gạch vỡ, lao xuyên qua làn khói cay xè mắt chỉ sau một giây — nhưng phía sau cây cột đá đã trống không. Chỉ còn lại một vệt máu đỏ tươi nhỏ dọc theo lối cửa thoát hiểm dẫn ra dãy hành lang ngầm phía bắc Đấu trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ bậc đá phía trên, chiếc mặt nạ Bạch Hổ khẽ nghiêng xuống nửa nhịp chạm thẳng ánh mắt Sharingan của Kakashi dưới sân, giọng trầm lạnh khô khốc vang gọn qua tiếng gió:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khán đài bắc đã dọn sạch. Giữ vững tuyến dưới đi, Thượng nhẫn Hatake."
         },
         {
           "type": "paragraph",
@@ -218,7 +238,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Còn ngoài bức tường thành phía đông, bầu trời bỗng bùng nổ một cột khói thông linh khổng lồ — vị Tam Nhẫn tóc trắng Jiraiya đứng trên đỉnh đầu Cóc Đại Ca Gamabunta giáng cú chém kinh thiên động địa, phối hợp cùng dải Long Hỏa Trận của Phân bộ trưởng Mãng và thế gọng kìm của Cụm một Sói – Cụm ba Gấu từ mặt tường vỡ ép sụp hoàn toàn con rắn ba đầu xuống hào đá!"
+          "text": "Còn ngoài bức tường thành phía đông, bầu trời bỗng bùng nổ một cột khói thông linh khổng lồ — vị Tam Nhẫn tóc trắng Jiraiya đứng trên đỉnh đầu Cóc Đại Ca Gamabunta giáng cú chém kinh thiên động địa, phối hợp cùng dải Long Hỏa Trận của Phân bộ trưởng Mãng và thế gọng kìm của Cụm một Sói – Cụm ba Gấu từ mặt tường vỡ ép sụp hoàn toàn con rắn ba đầu xuống hào đá! Ngay sát chân tường vỡ và dọc ba con phố ngoại ô kế cận, lực lượng Quân Chính quy Konoha cũng đang chứng minh vì sao Làng Lá suốt nửa thế kỷ qua vẫn đứng đầu Ngũ Đại Nhẫn Quốc: các trung đội Trung nhẫn và Đặc biệt Thượng nhẫn dưới sự điều phối của Nara Shikaku và các gia tộc Ino–Shika–Chō, Aburame, Inuzuka không hề vỡ trận trước quân số địch mà chia tổ bốn người luân phiên dựng Thổ Lưu Bích cản mũi đột kích, bắn dây thép khóa khớp hàng chục con rối Sa Ẩn rồi dội Hỏa Độn liên hoàn ép ngược hai mũi xâm nhập phải co cụm chịu chết ngay ngoài vành đai dân cư. Mọi vết máu đổ trên mặt gạch phía đông đều đổi lại bằng việc không một toán quân địch nào chọc thủng được vào khu sơ tán bên trong."
         },
         {
           "type": "paragraph",
@@ -317,7 +337,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Toàn bộ khối hộp lửa tím khổng lồ chao đảo dữ dội một cái rồi vỡ tan thành hàng nghìn đốm tàn lửa bay tán loạn giữa trời trưa."
+          "text": "Toàn bộ khối hộp lửa tím khổng lồ chao đảo dữ dội một cái rồi vỡ tan thành hàng nghìn đốm tàn lửa bay tán loạn giữa trời trưa. Từ dưới các bậc đá lòng Đấu trường, Hatake Kakashi, Might Guy cùng hàng chục Trung nhẫn và Thượng nhẫn Konoha vừa dẹp xong đợt tấn công cuối trên khán đài đồng loạt ngước mặt lên — sững sờ nhìn khối kết giới bất khả xâm phạm của Tứ Quái bị xé toác ngay trên đỉnh trời, theo sau là màn đổ bộ tốc độ sấm sét của cả đội hình ANBU giữa mưa tàn lửa tím."
         },
         {
           "type": "paragraph",
@@ -365,7 +385,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Chỉ trong một nhịp thở ngắn ngủi, Hổ đã cắt ngang khoảng cách mười lăm mét như một vệt sét đen xuyên qua đường mở của Đội trưởng Bạch Tùng, lao thẳng tới ngay bên sườn Hokage Đệ Tam và Orochimaru."
+          "text": "Chỉ trong một nhịp thở ngắn ngủi, Hổ đã cắt ngang khoảng cách mười lăm mét như một vệt sét đen xuyên qua đường mở của Đội trưởng Bạch Tùng, lao thẳng tới ngay bên sườn Hokage Đệ Tam và Orochimaru. Từ dưới mặt sân Đấu trường ngước lên, vệt điện xanh trắng chói lòa xé ngang nắng trưa ấy sáng rực như một tia chớp giáng thẳng xuống giữa vòng vây của Tam Nhẫn, khiến cả Kakashi lẫn Guy đều phải nheo mắt thừa nhận một thực tế: cái bóng áo choàng trắng ngà đeo mặt nạ Bạch Hổ kia vừa làm được điều mà giữa chiến trường hỗn loạn lúc này hiếm ai kịp chạm tay tới."
         },
         {
           "type": "paragraph",

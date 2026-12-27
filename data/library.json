@@ -169,7 +169,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 6174,
+          "wordCount": 6859,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-011.json"
         },
         {
@@ -179,7 +179,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 4826,
+          "wordCount": 4855,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-012.json"
         },
         {
@@ -189,7 +189,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 4625,
+          "wordCount": 5045,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-013.json"
         },
         {
@@ -209,7 +209,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 4,
-          "wordCount": 7868,
+          "wordCount": 8429,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-015.json"
         },
         {
@@ -259,7 +259,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 8415,
+          "wordCount": 9168,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-020.json"
         },
         {
@@ -299,7 +299,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 6974,
+          "wordCount": 6978,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-024.json"
         },
         {
@@ -339,7 +339,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 6930,
+          "wordCount": 6935,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-028.json"
         },
         {
@@ -349,7 +349,7 @@
           "arcId": "arc-01",
           "availability": "verified_prose",
           "sectionCount": 1,
-          "wordCount": 9856,
+          "wordCount": 9898,
           "dataPath": "data/chapters/hoa-anh-bao-ngam-duoi-mat-na-ch-029.json"
         }
       ]
