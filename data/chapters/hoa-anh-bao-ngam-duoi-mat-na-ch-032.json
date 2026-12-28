@@ -1,0 +1,488 @@
+{
+  "id": "hoa-anh-bao-ngam-duoi-mat-na-ch-032",
+  "storyId": "hoa-anh-bao-ngam-duoi-mat-na",
+  "number": 32,
+  "title": "Bầu Trời Đỏ Rực Cánh Sắt",
+  "arcId": "arc-01",
+  "availability": "verified_prose",
+  "wordCount": 6316,
+  "source": {
+    "docId": null,
+    "tabId": null,
+    "verifiedAt": "2026-12-28"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "order": 1,
+      "heading": null,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tám giờ sáng Ngày bốn mươi lăm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai ngày nghỉ luân phiên hiếm hoi sau chiến dịch Đầm Lầy Quốc trôi qua trong tĩnh lặng đúng nghĩa — không mật báo khẩn, không ca trực đêm, cẳng tay trái Kōya đã hết hẳn vết bầm và bình chakra hồi đầy căng tràn. Đúng theo lệnh trực chiến cấp ba của Hokage Đệ Ngũ bắt đầu chuyển trạng thái từ sáng nay và khóa kín toàn bộ không phận lúc mười hai giờ trưa, sáng sớm Kōya vẫn dành ba tiếng đi tuần kiểm ngoài sáng dưới vỏ bọc Giáo quan Kiểm huấn Thực địa để khớp kín lịch trình công khai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nắng sớm cuối thu hanh vàng trải dọc con đường lát đá dẫn ngang cổng trước Bệnh viện Konoha. Kōya mặc chiếc sơ mi tối màu khoác áo gile xanh rêu đã bạc vai, kẹp tập sổ kiểm tra bãi tập dưới nách bước chậm rãi bên vệ đường. Đúng lúc đi ngang bậc thềm đá trước sảnh cấp cứu, một giọng quát quen thuộc ồn ào đến chói tai lập tức vang lên từ phía trước:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Này! Cậu kia đi đứng kiểu gì thế hả?! Đâm sầm vào người ta còn không thèm nhìn đường nữa!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tránh ra đi đồ đầu vàng ồn ào! Bệnh nhân đang nguy kịch, tôi không có thời gian đứng cãi nhau với mấy tên nhẫn giả Làng Lá các người!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước cửa sảnh Bệnh viện, Uzumaki Naruto đang xoa trán nhăn nhó cãi nhau tay đôi với một cậu thiếu niên trạc mười bốn mười lăm tuổi mặc bộ đồ nông thôn sờn rách đầy bụi đường — dáng người mảnh khảnh, giọng nói cao gắt đầy bướng bỉnh, trên lưng vẫn đang cõng một người đàn ông trung niên bị thương nặng chảy máu ướt đẫm vai áo. Ngay cạnh đó, Haruno Sakura và Hyūga Hinata đang vội vã gọi băng ca cấp cứu từ trong sảnh chạy ra, còn cách họ chừng năm bước chân, một người đàn ông lớn tuổi có chòm râu bạc cắt tỉa gọn gàng, khoác chiếc áo choàng vải nâu giản dị của lang y hành cước đang điềm tĩnh bước tới đỡ lấy cánh tay người bị thương."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bình tĩnh nào, Amaru, — giọng ông lang y ấm áp, trầm tĩnh và đầy vẻ hiền hậu khiến bầu không khí căng thẳng dịu hẳn xuống. — Xin lỗi các vị nhẫn giả trẻ của Konoha. Thằng bé này chỉ vì lo cho dân làng bị tấn công bất ngờ đêm qua nên mới nóng nảy quá lời. Ta là Shinnō, một thầy thuốc du hành — phiền cô bé y nhẫn cho chúng ta mượn phòng cấp cứu một chút được không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để em lo ngay! — Sakura không chần chừ nửa giây, cùng Hinata và hai y tá đỡ bệnh nhân lên băng ca đẩy nhanh vào sảnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hừ, may mà có ông bác này biết nói chuyện đấy nhé! — Naruto khoanh tay lầm bầm, rồi chợt khựng lại khi thấy bóng áo gile xanh rêu bước ngang qua cạnh mình. — Ơ, Giáo quan Tachibana! Thầy cũng qua Bệnh viện kiểm tra vết thương hay đi tuần nữa đấy?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi đi lấy giấy duyệt bãi tập ngoài cổng tây, — Kōya dừng bước cách nhóm trẻ chừng bốn mét, giữ nguyên nét mặt lười biếng khó tính thường ngày của gã giáo quan sinh tồn. — Còn cậu, tay phải vừa tháo nẹp chưa lâu đã đứng giữa cổng bệnh viện cãi nhau với bệnh nhân rồi à?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Em có cãi nhau đâu! Tại thằng nhóc đó húc thẳng vào em trước mà! — Naruto vội phân bua, còn cậu thiếu niên tên Amaru đứng cạnh ông lang y chỉ hừ lạnh một tiếng rồi quay phắt mặt đi theo băng ca vào trong."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thế nhưng ánh mắt đen trầm tĩnh của Kōya lại không dừng ở Naruto hay Amaru quá nửa giây."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay khoảnh khắc ông lang y tóc hoa râm tên Shinnō cúi xuống dùng một tay nâng nhẹ phần vai nặng trịch của người đàn ông bất tỉnh chuyển sang băng ca, bản năng thực chiến hơn mười năm trong Cục Ám Bộ của Kōya bất ngờ bắt được một chi tiết cực kỳ chói mắt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không một chút dồn sức dư thừa ở thắt lưng. Hai đầu gối khuỵu xuống rồi đứng thẳng dậy êm ru như lướt trên mặt nước, trọng tâm bàn chân khóa kín mọi góc mù xung quanh — và kỳ lạ nhất, mật độ cơ bắp ẩn dưới lớp áo vải nâu rộng thùng thình kia nén chặt như thép nguội, hoàn toàn không giống thể chất của một thầy thuốc già đi bộ đường dài. Khi ánh mắt Shinnō tình cờ lướt qua Kōya ở khoảng cách bốn mét, nụ cười hiền hậu trên môi ông ta vẫn giữ nguyên không đổi, nhưng đáy mắt nâu sẫm lại thoáng qua một tia dò xét sắc lạnh kéo dài chỉ bằng cái chớp mắt rồi biến mất sạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một vị khách điềm đạm quá mức giữa đúng ngày Konoha sắp bước vào trực chiến phòng không."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhìn kỹ quá đấy, Giáo quan, — giọng Hatake Kakashi vang lên lười biếng ngay bên vai trái Kōya. Vị Thượng nhẫn tóc bạc đang nhét cuốn sách bìa cam vào túi hông, con mắt phải duy nhất nheo lại đầy ẩn ý nhìn theo bóng lưng ông lang y vừa khuất sau cánh cửa kính phòng cấp cứu. — Thầy thuốc du hành tới từ vùng biên giới tây nam đấy. Mà sáng nay gió tây nam thổi mạnh thật, cậu thấy đúng không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Gió đổi chiều thì lá khô rụng nhiều, bên Trường Sinh tồn tụi tôi lại phải đi quét sân mệt nghỉ thôi, tiền bối, — Kōya đáp tỉnh bơ không hề lệch một nét mặt, kẹp lại tập sổ kiểm tra dưới nách. — Tôi còn ca bàn giao sổ trực trước trưa. Chào tiền bối."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anh gật đầu gọn với Kakashi rồi rẽ vào con hẻm vắng phía bắc khu bệnh viện — trong đầu đã ghim chặt cái tên Shinnō và ngôi làng biên giới vừa bị tập kích kia để chuyển ngay cho Phân bộ Phản gián đối chiếu."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười một giờ ba mươi phút trưa Ngày bốn mươi lăm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phòng tác chiến ngầm của Phân bộ Tác chiến dưới lòng núi Hokage hôm nay sáng trưng ánh đèn dầu và đặc quánh mùi thép lạnh. Toàn bộ lực lượng trực chiến cấp ba đã vào vị trí: Phân bộ trưởng Tác chiến Mãng đứng trước tấm bản đồ không phận Hỏa Quốc trong bộ áo choàng trắng ngà viền xám đen; ngay bên cạnh là Phân bộ trưởng Phản gián và Bảo vệ Hạc cùng hai vị Cụm trưởng — Sói của Cụm một và Hổ của Cụm hai, phía sau là đủ bốn vị Đội trưởng Cụm hai gồm Yết, Báo, Trăn, Ưng cùng ba thành viên còn lại của Tiểu đội một."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trực chiến cấp ba chính thức khóa chặt toàn bộ không phận từ mười hai giờ trưa nay, — giọng Phân bộ trưởng Mãng trầm nặng vang khắp căn phòng đá. — Mặt sáng do Ban Thượng nhẫn Nara Shikaku điều phối đã bố trí đủ các trung đội Trung nhẫn và Đặc biệt Thượng nhẫn phòng không, tổ kết giới không phận cùng các tổ Hỏa – Phong tầm xa trên mười hai tháp canh vành đai làng. Phần mặt tối của Cục Ám Bộ chia bốn cánh theo ba Phân bộ: Cụm một của Sói giữ vành đai tây nam và cổng chính; Cụm hai của Hổ trấn giữ trục trung tâm từ Bệnh viện Konoha tới khu dân cư nam; Phân bộ Phản gián của Hạc cùng Nhện Trắng khóa kín không phận Tháp Hokage và trung tâm kết giới; còn Phân bộ Oinin của Quạ cùng Cắt Đen chốt ở rìa tây chuẩn bị đánh chặn đường rút và thu hồi nguyên vẹn khí tài bay nếu địch dám mò vào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Địch dùng cánh sắt bay lượn trên trời mà bắt tụi tôi vác kiếm chạy bộ dưới đất thì hơi bất công đấy nhé, — Đội trưởng Ưng đứng cuối hàng khoác áo choàng trắng ngà trơn buông một câu khô khốc qua lớp mặt nạ. — May mà đội tôi chuyên bắn tầm xa, chứ mấy ông cận chiến như lão Báo chắc chỉ đứng dưới mái ngói nhảy lên chửi vọng theo thôi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu cứ lo bắn rụng được hai con chim sắt rồi hãy móc họng tôi, — Đội trưởng Báo cười khẩy, hai tay xoay nhẹ cặp đoản kiếm sau thắt lưng. — Chỉ cần cậu bắn gãy được nửa cái cánh cho chúng rơi xuống dưới hai chục mét, phần cắt cổ cứ để tôi lo cho sạch."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Mà chết dưới bom từ trên trời cũng có cái lợi đấy, — Dơi tựa vai vào cột đá, giọng đều đều lạnh tanh. — Ít ra rơi thành mảnh nhỏ thì bên Oinin của Quạ gom xác vào cuộn phong ấn đỡ tốn diện tích, nghĩa trang cũng khỏi phải đào hố sâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chồn hơi nhăn mặt sau lớp mặt nạ chồn trắng nhưng chẳng ai trong phòng cười rộ lên — kiểu đùa lạnh gáy trước giờ xuất kích đã thành hơi thở quen thuộc của Cục Ám Bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đủ rồi, — Phân bộ trưởng Hạc bước lên một bước, ánh mắt lạnh băng sau chiếc mặt nạ Hạc trắng viền đen dừng lại trên chiếc mặt nạ Bạch Hổ đối diện. — Hổ, lúc nãy cậu gửi mẩu tin mật từ cổng Bệnh viện về một thầy thuốc du hành tên Shinnō đi cùng một đứa trẻ từ ngôi làng tây nam vừa bị tập kích?"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng, — Hổ đáp gọn. — Bộ pháp không phát tiếng, lực nén cơ bắp ở ngưỡng nhẫn giả cấp cao nhưng lại hoàn toàn không để lộ luồng chakra thường. Giữa lúc tàn dư Không Quốc đang dò kết giới tây nam, một người xuất hiện đúng từ hướng đó với thương tích dân làng trùng khớp cần được Phản gián rà kỹ hồ sơ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Ta đã giao cho một tổ của Nhện Trắng bám ngầm quanh khu Bệnh viện xác minh lý lịch của gã Shinnō đó từ mười lăm phút trước rồi, — Hạc gật đầu sắc lạnh. — Nếu hắn thật sự có liên hệ với Không Nhẫn, hắn sẽ không bước ra khỏi cổng làng mà không có người của ta bám lưng đâu."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Các cụm vào vị trí trực ban ngày theo đúng phân cấp áo choàng tác chiến mở, — Phân bộ trưởng Mãng chốt lệnh ngắn gọn. — Nếu có báo động phòng không, đánh thẳng tay không cần chờ lệnh thứ hai. Giải tán!"
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mười sáu giờ ba mươi phút chiều Ngày bốn mươi lăm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nắng cuối thu vừa ngả sang màu đỏ quạch trên đỉnh núi khắc tượng năm vị Hokage thì tiếng chuông báo động không phận từ trung tâm kết giới Konoha bất ngờ rền vang xé toạc bầu trời chiều thanh bình!"
+        },
+        {
+          "type": "paragraph",
+          "text": "KENG! KENG! KENG!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— BÁO ĐỘNG PHÒNG KHÔNG! KHÔNG PHẬN TÂY NAM BỊ XÂM NHẬP!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên tầng mây thấp nhuộm ánh hoàng hôn phía tây nam, một mảng bầu trời đột ngột vặn xoắn rồi tách mở lớp ảo ảnh ngụy trang: một chiếc chiến thuyền bay bằng gỗ bọc thép đen dài hơn năm chục mét lơ lửng trên độ cao hai trăm mét ngoài tầm đánh thông thường — và từ hai bên mạn thuyền, hơn bốn chục bóng người đeo cặp cánh cơ khí bằng sắt gắn ống phun chakra lao vút xuống bầu trời Konoha như một bầy kền kền sắt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bọn Không Nhẫn thật sự dám đánh thẳng vào trung tâm làng giữa ban ngày! — Dơi đứng cạnh Hổ trên nóc tháp nước phía đông Bệnh viện Konoha căng cứng người, đôi mắt sau mặt nạ dơi xám ngước thẳng lên bầu trời đỏ rực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hàng chục ống phóng gắn trên tay đám Không Nhẫn khạc lửa chói gắt. Mưa bùa nổ và loạt kunai nén chakra rít chói tai trút xuống khu phố thương mại phía nam và vành đai quanh Bệnh viện Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ đỉnh tháp nước cao hai mươi mét, Hổ thu trọn vào tầm mắt phản ứng lạnh lùng, chuẩn xác của mạng lưới phòng không Chính quy Konoha phía dưới khu phố nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổ Kết Giới số hai, nâng vòm bảo vệ trục sơ tán nam! Góc bốn mươi lăm độ, cao ba mươi mét — Hỏa, Phong khai hỏa! — tiếng hô đanh gọn của một Đặc biệt Thượng nhẫn phòng không vang dội từ tháp canh phía tây."
+        },
+        {
+          "type": "paragraph",
+          "text": "RẦM! RẦM!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai tổ Trung nhẫn dưới mặt đường dập tay dựng liền bốn mảng Thổ Lưu Bích nối tiếp nhau tạo hành lang đá che kín lối rút của đoàn dân thường dọc chợ nam khỏi trận mưa mảnh nổ. Trên các mái ngói đỏ sát tháp canh, ba trung đội phòng không chia nhịp không một độ trễ: bốn Trung nhẫn kết Phong Độn thổi tạt cột khói đen mở tầm ngắm, ngay sau đó tám chiến binh còn lại phóng chéo màn lưới Hỏa Độn: Phượng Tiên Hỏa bùng thành một tấm lưới lửa dày đặc ở độ cao ba chục mét! Sáu tên Không Nhẫn lao xuống quá đà bị luồng gió lửa đan chéo cắt rách cánh sắt, cháy bùng như những bó đuốc rơi thẳng xuống bãi đất trống; ba tên khác vội kéo cần ngoặt gấp sang trái liền đâm sầm vào đám mây bọ ký sinh dày đặc do các chiến binh tộc Aburame vừa thả lên từ mái nhà đối diện, mất sạch lực đẩy rơi rầm xuống nơi các Trung nhẫn tộc Akimichi và Inuzuka đã đứng chờ sẵn khóa chặt!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới trục phố chính, từng tổ tuần tra chia chốt cách nhau ba mươi mét dẫn dòng người sơ tán xuống hầm trú ẩn cực kỳ trật tự, sẵn sàng dùng Thổ Độn và thân mình chắn những mảnh ngói vỡ rơi từ trên cao xuống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Xa hơn về cánh tây nam, một dải hỏa long rực đỏ dài hơn năm chục mét gầm vang bốc thẳng từ mặt đất lên xé toạc tầng không — Hỏa Độn: Long Hỏa Trận của Phân bộ trưởng Tác chiến Mãng! Bốn con rồng lửa cuốn phăng nguyên một phi đội tám tên Không Nhẫn vừa tách khỏi chiến thuyền bay thành tro bụi giữa trời chiều; ngay bên dưới ông, Cụm trưởng Cụm một Sói dẫn mười sáu chiến binh tung liên hoàn Phong – Hỏa khóa chặt cửa tây không cho chúng lọt sâu vào khu dân cư. Phía đỉnh Tháp Hokage, một vòm kết giới ánh lam trong suốt do Phân bộ trưởng Hạc và Cụm trưởng Nhện Trắng kích hoạt bung sáng rực rỡ, đẩy bật sạch ba phát pháo chakra tầm xa bắn từ mũi chiến thuyền bay dội ngược ra không trung!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thế nhưng mục tiêu tàn độc nhất của đợt không kích đầu tiên lại nhắm thẳng vào khu vực tập trung đông người nhất: Bệnh viện Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tách khỏi đội hình chính bằng đường vòng cực thấp lướt sát ngọn cây, một mũi xung kích tinh nhuệ gồm mười hai tên Không Nhẫn khoác giáp đen có nòng pháo chakra gắn trên vai bất ngờ bổ nhào thẳng xuống khoảng sân trước Bệnh viện — nơi Haruno Sakura, Hyūga Hinata, Uzumaki Naruto cùng thầy thuốc Shinnō và cậu bé Amaru đang gấp rút dìu các bệnh nhân sơ tán xuống hầm tránh bom!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không xong rồi! Bọn chúng nhắm thẳng vào sân Bệnh viện! — Sakura ngước mặt lên hét gấp khi thấy ba nòng pháo chakra tím trắng trên vai ba tên đi đầu đã tụ sáng chói lòa, chuẩn bị nã thẳng chùm tia hủy diệt xuống khoảng sân đầy thương binh!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Để tôi cản chúng! — Naruto nghiến răng gọi ngay bốn Ảnh Phân Thân định nhảy lên chắn phía trước, bên cạnh cậu Hinata mở Bạch Nhãn thủ thế Nhu Quyền, còn từ góc đường đối diện, Hatake Kakashi và Nara Shikamaru vừa kịp lao tới nhưng vẫn còn cách mặt sân hơn hai chục mét!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng khoảnh khắc ba chùm tia pháo chakra hợp nhất thành một cột năng lượng trắng tím gào thét trút thẳng từ độ cao năm chục mét xuống giữa sân Bệnh viện —"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vạt áo choàng trắng ngà viền xám đen của Hổ từ trên nóc tháp nước đổ thẳng xuống như mũi tên trắng, đáp mạnh hai chân xuống bức tường đá thấp chắn ngang ngay trước mặt Naruto, Sakura, Hinata và hàng chục bệnh nhân! Không thừa một động tác, anh cắn gọn đầu ngón cái dập ấn thông linh xuống nền đá cổng sân — cố tình căn góc nghiêng chếch ba mươi độ lên bầu trời:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thông Linh Chi Thuật: La Sinh Môn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ẦM!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nền sân gạch nứt toác dưới gót chân Hổ khi cánh cổng sắt đen cao mười lăm mét trồi vọt lên nghiêng mặt trước về phía chùm pháo đang đổ xuống!"
+        },
+        {
+          "type": "paragraph",
+          "text": "ĐOÀNG!!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cột năng lượng pháo chakra giáng sầm vào gương mặt ác quỷ bằng sắt đen làm cả cánh cổng rung bần bật, hơi nóng rát mặt phả ngược qua khe mặt nạ và lực phản chấn truyền dọc nền đá khiến cổ tay Hổ tê rần — nhưng độ nghiêng tính toán chính xác đã bẻ trượt toàn bộ luồng hủy diệt dội ngược thẳng lên bầu trời cao, nổ tung thành một quả cầu sáng chói giữa tầng mây mà không làm vỡ lấy một viên ngói của Bệnh viện Konoha!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Lại là anh mặt nạ Bạch Hổ!! — Naruto mở trừng mắt reo lên, còn Hinata và Sakura đứng sau lưng cậu nín thở nhìn vạt áo trắng ngà tung bay giữa làn khói trắng vừa bốc lên quanh cánh cổng quỷ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở góc bậc thềm bên phải cách đó mười lăm mét, giữa đám bệnh nhân đang cúi rạp xuống, ánh mắt của Shinnō thoáng co lại cực sắc khi nhìn thấy cánh cổng sắt đen cổ đại cùng khí thế lạnh buốt của vị chỉ huy ANBU — trước khi ông ta nhanh chóng thu lại vẻ kinh hãi giả tạo ôm chặt lấy vai Amaru."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắn rụng hết lũ chim sắt trên sân Bệnh viện! Không để một tên nào chạm mái nhà! — giọng Hổ qua lớp mặt nạ Bạch Hổ trầm lạnh vang dội khắp khoảng sân."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ bốn góc mái tòa nhà Bệnh viện, trọn bộ mười sáu chiến binh còn lại của Cụm hai xuất kích trong một pha phòng không tàn khốc đến nghẹt thở ngay trước mắt Naruto, Sakura, Hinata, Kakashi và Shikamaru!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Hàng không tầm cao giao cho Tiểu đội bốn! — Đội trưởng Ưng đứng trên đỉnh tháp đồng hồ Bệnh viện phất tay, bốn chiến binh đeo cung ngắn và phi tiêu dây thép kết Phong chakra bắn vút lên một loạt tên sắt rít chói tai đâm thủng liền hai bộ cánh cơ khí ở độ cao bốn chục mét, hất hai tên Không Nhẫn đầu tiên lao thẳng xuống bãi đất trống ngoài tường rào!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đỡ lấy, Cụm trưởng! — ngay dưới chân Hổ, Khỉ Xám và Đội trưởng Trăn cùng đập hai bàn tay xuống nền sân đá: một cột đá Thổ Độn cao mười hai mét trồi vọt lên nghiêng chếch về phía phi đội địch làm bàn đạp không trung, trong khi Dơi mượn bể nước phòng cháy vừa vỡ trên sân phóng vọt con Thủy Long Đạn gầm vang đánh thẳng vào sườn phải đội hình địch làm ba tên Không Nhẫn mất lái chao đảo!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đạp mạnh lên đỉnh cột đá đang trồi lên, lấy đà bật vọt thẳng lên độ cao hơn ba chục mét giữa bầu trời đỏ rực nắng chiều — ngay giữa tầm nhìn ngước lên của cả Naruto, Sakura, Hinata lẫn Hatake Kakashi!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thanh Hắc Thiết Trường Đao rời vỏ trong một đường chớp xanh trắng chói lòa của Lôi Mạch Lưu!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắn hắn! Đừng để hắn áp sát! — tên đội trưởng mũi tập kích Không Nhẫn hét gắt khi thấy chiếc áo choàng Cụm trưởng lao vọt lên ngang tầm bay của mình với tốc độ phi lý. Hắn vội xoay nòng pháo vai bên phải nhắm thẳng vào ngực Hổ — nhưng ở cự ly không trung tám mét, độ trễ kéo cò cơ khí không bao giờ nhanh bằng lưỡi thép của một cựu binh ANBU."
+        },
+        {
+          "type": "paragraph",
+          "text": "XOẸT! XOẸT!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa không trung không điểm tựa, Hổ nghiêng người né sát chùm tia tím lướt qua bên sườn làm cháy xém mép áo choàng, rồi xoay cổ tay cắt ngang qua thân tên Không Nhẫn dẫn đầu, chém đứt phăng bộ cánh sắt lẫn ống dẫn chakra sau lưng hắn trong chớp mắt! Không chờ trọng lực kéo mình rơi xuống, bàn chân trái Hổ đạp mạnh lên tấm giáp lưng kẻ đang rơi làm điểm tựa thứ hai vọt tiếp sang trái, tay trái kết gọn ba ấn bắn liền hai mũi Lôi Độn: Lôi Tiễn xuyên thẳng qua buồng đẩy chakra của hai tên bay kề bên!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ba bộ cánh cơ khí nổ phụt tóe lửa đen, cả ba tên Không Nhẫn rơi tự do xuống bãi cỏ ngoài cổng Bệnh viện với đường chém sắc lạnh ngang cổ và ngực — chết cứng trước khi kịp chạm đất!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dưới sân Bệnh viện, Hinata mở lớn đôi mắt Bạch Nhãn dõi theo trọn vẹn đường chuyển động không trọng lực ấy, giọng khẽ run lên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không cần cánh bay... chỉ mượn đà cột đá và lưng địch mà hạ gọn cả ba tên ở độ cao ba mươi mét trong chưa tới ba giây..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay tầng bay thấp hơn phía cánh đông, Đội trưởng Báo đạp thẳng lên bức tường đá của Trăn phóng vọt lên độ cao mười lăm mét, hai đường Phong Độn: Liệt Phong Trảm chém gãy đôi cánh sắt hai tên đang định xả bom xuống dãy phòng cấp cứu khiến chúng đập sầm xuống sân đá vỡ nát buồng đẩy. Sát mái hiên tầng ba, hai tên khác định thả bom khói mở đường rút liền bị Yết phóng loạt kim bạc chặn khớp tay và Mèo Rừng quăng dây thép siết cổ kéo giật mạnh xuống nền mái ngói xử lý dứt điểm trong im lặng. Ngay phía trên đỉnh cổng chính, Chồn phóng liền hai luồng Phượng Tiên Hỏa nung nổ khoang đạn của tên thứ mười thành quả cầu lửa đỏ rực giữa trời chiều!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chỉ còn lại hai tên cuối cùng của mũi tập kích hốt hoảng kéo cánh lao thấp sát mặt đường định tháo chạy ra ngã tư nam — nhưng đường rút của chúng đã bị lực lượng mặt sáng khóa chặt không một khe hở."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ mái nhà đối diện, Hatake Kakashi lao xiên như vệt sét trắng, Lôi Thiết rít lên tiếng ngàn chim đâm xuyên nát bộ giáp tên bay thấp nhất. Tên cuối cùng vừa ngoặt cánh tránh khỏi tầm với của Kakashi thì Nara Shikamaru đã khép gọn ấn tay, kéo dài sợi Ảnh Chân Tự mượn đúng cái bóng đổ dài của cánh cổng La Sinh Môn ngay trước khi nó tan thành làn khói trắng để móc cứng lấy cái bóng trên mặt đất của hắn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Bắt được rồi! Sakura! Naruto! — Shikamaru hô ngắn, giật mạnh cánh tay kéo tuột tên Không Nhẫn đang vùng vẫy giữa không trung rơi thẳng xuống mặt sân gạch!"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Chaannarō!! — Haruno Sakura bật nhảy đón đầu giáng một cú đấm quái lực đập vỡ bộ cánh sắt sau lưng hắn, đồng thời Naruto từ cánh trái lao tới ấn quả cầu Loa Toàn Hoàn xanh biếc trong lòng bàn tay trái hất văng tên cuối cùng đập sầm vào tường đá bất tỉnh hoàn toàn!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chưa đầy chín mươi giây kể từ tiếng chuông báo động đầu tiên, toàn bộ mũi tập kích mười hai tên Không Nhẫn nhắm vào Bệnh viện Konoha đã bị xóa sổ sạch sẽ không sót một tên nào!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hổ đáp nhẹ xuống mặt sân đá phủ đầy mảnh sắt cháy đen, vẩy sạch vết máu trên lưỡi đao đen rồi tra về vỏ. Cách anh chừng mười mét, Hatake Kakashi vừa thu tắt ánh sét trên bàn tay phải, con mắt duy nhất thoáng nhìn qua chiếc áo choàng Cụm trưởng viền xám đen rồi khẽ gật đầu đầy ăn ý:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đỡ phát pháo đó sắc lắm, Cụm trưởng ANBU. Nếu chậm một giây chắc nửa dãy phòng bệnh phía sau đã sập rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thu dọn hiện trường đi, — Hổ đáp trầm lạnh qua lớp mặt nạ sứ, không trao đổi thêm câu nào thừa thãi. — Bọn ngoài cổng tây đang rút rồi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đúng như lời anh nói, trên bầu trời phía tây nam, thấy toàn bộ đợt không kích đầu tiên bị mạng lưới phòng không chính quy và cả ba Phân bộ ANBU Konoha đánh tan tác mất gần nửa quân số chỉ sau năm phút, chiếc chiến thuyền bay liền gầm lên hồi còi trầm đục, xả khói đen che tầm nhìn rồi tăng tốc xoay mũi rút thẳng ra hướng biển tây nam!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngay giữa bãi cỏ ngoài cổng Bệnh viện, bốn bóng áo choàng đen ẩn mình chuyên biệt của đội thu hồi Oinin do Cụm trưởng Cắt Đen dẫn đầu đáp xuống không một tiếng động, nhanh chóng thu hồi bốn bộ cánh sắt cơ khí còn tương đối nguyên vẹn cùng các thi thể Không Nhẫn vào cuộn phong ấn mật trước khi đám đông dân làng kịp tiến lại gần."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trước khi xoay người rút lên nóc Bệnh viện tập hợp lại Cụm hai, Hổ cố tình sải bước ngang qua rìa bậc thềm sảnh cấp cứu ở cự ly chỉ chừng bốn mét, đi sát bên sườn anh là Yết. Dưới ánh nắng chiều xiên rõ mồn một, đúng khoảnh khắc Shinnō giơ tay phải lên gạt lớp bụi vữa trên vai cậu bé Amaru đang khóc nức nở đòi quay về làng, cả Hổ lẫn Yết đều bắt trọn một chi tiết lạnh gáy: trên mu bàn tay phải vị thầy thuốc kia có một vết sượt khá sâu do mảnh đá văng vừa rỉ máu đỏ tươi, vậy mà chỉ trong chưa đầy mười giây đã tự khép miệng khô cong không cần tới một chút ánh sáng y thuật nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Khả năng tái tạo tế bào tức thời không cần kết ấn y thuật... đó không phải cơ thể người thường, càng không phải một thầy thuốc già đi dạo khắp nơi, — Yết hạ giọng cực mảnh chỉ đủ Hổ nghe thấy. — Có thể là dạng bí thuật kích hoạt tế bào hoặc liên quan tới năng lượng nhân tạo trong đống cánh sắt vừa rớt xuống sân kia."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đừng động vào hắn ở đây, — Hổ đáp khẽ, ánh mắt lạnh băng khóa chặt bóng lưng Shinnō đang dìu Amaru bước vào sảnh Bệnh viện, nơi hai trinh sát cải trang của Nhện Trắng trong bộ áo nhân viên y tế cũng đã lặng lẽ bám theo sau. — Cắt đuôi sớm sẽ đánh động con cá lớn ngoài khơi. Tối nay lên Tháp báo thẳng cho Tsunade và Hạc."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai mươi giờ tối Ngày bốn mươi lăm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khói bụi của trận không kích chiều nay đã được các đội Chính quy và dân làng dọn dẹp gần xong. Nhờ lệnh trực chiến cấp ba kích hoạt đúng lúc cùng sự phối hợp chặt chẽ giữa các trung đội phòng không chính quy và cả ba Phân bộ ANBU, Konoha chỉ hư hại nhẹ vài dãy mái ngói và vài chục người bị thương phần mềm — không có một ca tử vong dân thường nào."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong phòng họp chiến thuật trên tầng cao nhất Tháp Hokage, bầu không khí vẫn căng như dây đàn. Trước mặt Hokage Đệ Ngũ Tsunade và Tham mưu trưởng Ban Thượng nhẫn Nara Shikaku là đủ mặt tầng chỉ huy cấp cao của cả ba Phân bộ: Tổng chỉ huy Sư đứng cạnh cửa sổ, Phân bộ trưởng Tác chiến Mãng, Phân bộ trưởng Oinin Quạ, Phân bộ trưởng Phản gián Hạc, cùng Cụm trưởng Cụm hai Hổ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trên chiếc bàn gỗ rộng giữa phòng là một bộ cánh cơ khí màu xám đen còn ám mùi khói sét do Cắt Đen vừa thu hồi từ sân Bệnh viện. Phân bộ trưởng Oinin Quạ tháo đôi găng tay giải phẫu màu trắng, giọng khô khốc vang lên:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Phòng giải phẫu khí tài của Oinin vừa mổ xong lõi động cơ của bốn bộ cánh sắt thu được chiều nay. Toàn bộ hệ thống bay và nòng pháo trên vai bọn chúng không chạy bằng chakra tự nhiên của người mặc, mà dùng một loại tinh thể chứa chakra bóng tối tinh luyện nhân tạo làm nguồn đẩy — công nghệ thất truyền của Không Quốc thời Đại chiến thứ hai, nhưng đã được cải tiến mạnh hơn gấp nhiều lần. Đáng ngại hơn: với mật độ tiêu hao của bốn chục bộ cánh và chiếc chiến thuyền bay kia, phía sau chúng chắc chắn phải có một căn cứ chủ lực hoặc một nguồn phát năng lượng bóng tối khổng lồ nằm ngoài khơi vùng biển tây nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trinh sát đường biển của Nhện Trắng vừa báo về cách đây hai mươi phút, — Phân bộ trưởng Hạc tiếp lời ngay, trải tấm hải đồ vùng biển tây nam Hỏa Quốc lên bàn. — Chiếc chiến thuyền bay đã rút thẳng về hướng quần đảo đá phía tây nam, cách ngôi làng biên giới của cậu bé Amaru và thầy thuốc Shinnō chưa đầy mười lăm kilômét đường chim bay. Và còn một điểm rất lạ từ báo cáo bổ sung của Hổ và tổ y nhẫn ANBU chiều nay..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hạc dừng một nhịp, nhìn thẳng sang Tsunade:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tổ giám sát của ta vừa rà sạch toàn bộ hồ sơ hành nghề y của Hỏa Quốc trong hai mươi năm qua: không hề tồn tại bất kỳ lang y nào tên Shinnō. Hơn nữa, chiều nay trong sân Bệnh viện, Hổ và y nhẫn của Cụm hai tận mắt ghi nhận gã này có bộ pháp ẩn lực của nhẫn giả cấp cao và tốc độ tự cầm máu dị thường không dùng y thuật. Thế nhưng cách đây một giờ, cậu bé Amaru đã khóc xin được đưa ông Shinnō quay gấp về ngôi làng bị đốt ở biên giới tây nam để cứu những người dân còn sống sót."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tsunade chống hai tay xuống mép bàn gỗ, đôi mắt nâu nheo lại sắc như dao:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Vừa hay đúng lúc Không Nhẫn tập kích Konoha thì một thầy thuốc không rõ lai lịch lại dẫn một đứa trẻ từ sát căn cứ địch chạy thẳng vào làng, rồi đòi dẫn đường quay ngược ra vùng biển tây nam... Nếu hắn là mồi câu hoặc nội gián của Không Quốc, ta càng không thể bắt giữ công khai ngay bây giờ làm đánh động căn cứ chính ngoài khơi của chúng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nara Shikaku khoanh tay gật đầu, đôi mắt đen sâu thẳm phân tích gọn gàng:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Đúng ý tôi, thưa Hokage Đệ Ngũ. Chúng ta cần tách làm hai mũi đánh song song sáng – tối thật kín. Mặt sáng thứ nhất: giao cho đội của Hatake Kakashi, Nara Shikamaru, Sai và Aburame Shino lập tức xuất phát ra cảng biển tây nam truy tìm căn cứ hạm đội chiến thuyền bay của Không Nhẫn. Mặt sáng thứ hai: giao Uzumaki Naruto, Haruno Sakura và Hyūga Hinata nhận nhiệm vụ hộ tống cậu bé Amaru và thầy thuốc Shinnō quay về ngôi làng biên giới kia — vừa làm nhiệm vụ cứu trợ công khai, vừa để kiểm chứng phản ứng thật của gã Shinnō đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Còn mặt tối của ANBU, — Tsunade ngẩng đầu lên, khóa ánh nhìn sắc lạnh vào Phân bộ trưởng Mãng và chiếc mặt nạ Bạch Hổ của Hổ. — Cụm một của Sói cùng Tiểu đội Trăn, Tiểu đội Ưng ở lại Konoha giữ vững phòng không nội đô phối hợp với các trung đội Chính quy đề phòng địch quay lại đánh úp đợt hai. Phân bộ Oinin của Quạ và Cắt Đen bám sát cánh biển cùng hướng tiến của đội Kakashi để khóa đường rút và xử lý công nghệ vũ khí bay của địch. Còn Cụm trưởng Hổ..."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Có mặt, — Hổ đáp gọn."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Cậu dẫn mũi xung kích chín người Cụm hai — Tiểu đội một và Tiểu đội Báo — xuất phát từ rạng sáng mai, bám ngầm tuyệt đối theo tuyến hộ tống của đội Naruto, Sakura và Hinata về ngôi làng của Amaru, — Tsunade gằn từng chữ rõ ràng. — Nếu gã Shinnō kia chỉ là người thường, bảo đảm an toàn cho cả đội mặt sáng rồi quay sang đánh kẹp hạm đội Không Nhẫn cùng Kakashi. Nhưng nếu hắn thật sự là đầu sỏ của Không Quốc và lộ nanh vuốt tại ngôi làng đó — lệnh của ta rất đơn giản: giữ mạng cho ba đứa nhỏ, và chặt đứt đầu hắn ngay tại chỗ trước khi thứ vũ khí bóng tối ngoài khơi kịp khai hỏa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Rõ thưa Hokage Đệ Ngũ! — Hổ cúi đầu nhận lệnh dứt khoát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng chỉ huy ANBU Sư đứng bên khung cửa sổ lúc này mới khẽ lên tiếng bằng giọng trầm đục đầy uy thế của vị lão tướng từng kinh qua hai cuộc Đại chiến:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Không Quốc năm xưa từng khiến Konoha đổ không ít máu trên bầu trời mới dọn sạch được. Lần này chúng dám trở lại nghĩa là đã chuẩn bị một thứ vũ khí vượt xa vài chiếc thuyền bay nhỏ lẻ. Hổ, mang đủ cuộn phong ấn nước và khí tài tầm cao — đánh trên bầu trời thì kẻ nào mất mặt đất trước kẻ đó chết."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Thuộc hạ nhớ rõ, thưa Tổng chỉ huy."
+        },
+        {
+          "type": "scene_break",
+          "marker": "***"
+        },
+        {
+          "type": "paragraph",
+          "text": "Năm giờ sáng Ngày bốn mươi sáu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sương sớm dày đặc phủ trắng rừng thông phía tây nam ngoài Cổng Chính Konoha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong bộ áo choàng đen xám chống gió ẩn mình đã thay lại đồng bộ cả đội, chín chiến binh mũi xung kích Cụm hai — Hổ, Yết, Dơi, Chồn, Mèo Rừng cùng Tiểu đội Báo gồm Báo, Khỉ Xám, Chó Săn và Linh Dương — đứng gọn trên những cành thông cao nhìn xuống con đường đất lờ mờ ánh đèn lồng phía dưới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Từ cổng làng, năm bóng người vừa bước ra bắt đầu hành trình hướng về vùng biên giới tây nam: Naruto đi đầu vừa ngáp vừa cãi vã nhỏ với cậu bé Amaru, Sakura và Hinata đi hai bên cảnh giới — và ngay giữa đội hình là bóng lưng gù nhẹ đầy vẻ hiền hậu của ông lang y tóc hoa râm Shinnō khoác chiếc túi thuốc vải nâu cũ kỹ."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Trông cái dáng đi lom khom đó mà bảo là cao thủ Không Quốc thì đúng là diễn còn giỏi hơn cả mấy ông gián điệp ROOT, — Đội trưởng Báo hạ giọng lầm bầm sau mặt nạ Báo Đốm, tay buộc chặt dây cặp đoản kiếm. — Chuyến này sang đất địch đánh nhau với lũ biết bay, nhóc Chồn liệu mà kéo cổ chúng xuống cho nhanh, đừng để tôi phải nhảy lên nóc cây hái từng đứa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Anh cứ lo giữ sạch gió cánh phải đi, dây thép với lửa tôi tự biết tính, — Chồn đáp lạnh tanh, ánh mắt sau mặt nạ chồn trắng cứng cỏi hơn hẳn những ngày đầu mới nhập đội."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yết đứng sát bên sườn trái Hổ, khẽ kiểm lại bao kim bạc bên hông rồi hạ giọng trầm xuống:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— Nhớ kỹ nhé, Hổ. Hai ống thuốc trung hòa hắc khí Quỷ Quốc đã dùng sạch ở Đầm Lầy Quốc rồi, kho chưa kịp pha lô mới — còn thứ chakra bóng tối trong lõi cánh sắt mà Quạ vừa mổ ra có cấu trúc nặng và hung bạo không kém hắc khí của Mōryō đâu. Lần này tuyệt đối không được lấy tay không đỡ đòn mù quáng nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Tôi biết chừng mực, — Hổ đáp bình thản, đôi mắt đen sau hai khe mặt nạ Bạch Hổ khóa chặt vào bóng lưng Shinnō đang khuất dần sau khúc cua rừng thông hướng ra biển tây nam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phía xa tít ngoài đường chân trời biển tây nam, những dải mây đen đặc quánh đang tụ thành một vòng xoáy kỳ dị bất thường giữa buổi bình minh — như thể có một khối sắt thép vô hình đang lơ lửng ẩn mình phía sau tầng mây dày chờ ngày giáng xuống mặt đất."
+        },
+        {
+          "type": "paragraph",
+          "text": "— Giữ cự ly bám dấu ba trăm mét, cắt hoàn toàn khí tức, — Hổ phất tay dứt khoát. — Xuất phát!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chín cái bóng áo choàng đen xám lặng lẽ lướt đi trên tầng tán rừng thông ướt sương, bám sát theo chuyến hành trình hướng về ngôi làng biên giới và cơn bão thép đang chờ sẵn ngoài khơi Không Quốc."
+        }
+      ]
+    }
+  ],
+  "endingLine": "Hết chương 32."
+}
